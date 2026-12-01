@@ -1,0 +1,262 @@
+{
+ "version": 1,
+ "id": "rrb-technician-2024",
+ "exam": "rrb-technician",
+ "year": 2024,
+ "name": { "en": "RRB Technician 2024 (CEN 02/2024)", "hi": "RRB तकनीशियन 2024 (CEN 02/2024)" },
+ "updatedAt": "2026-11-20",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 02/2024", "hi": "RRB पोर्टल: CEN 02/2024 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=02/2024&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 02/2024", "hi": "sarkariresult.com पेज, CEN 02/2024" },
+   "url": "https://www.sarkariresult.com/railway/rrb-technician-02-2024/",
+   "date": "2025-04-07",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 02/2024 detailed notification (English)", "hi": "CEN 02/2024 detailed notification (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176225906724901_Notification_Eng.pdf/examsDocuments",
+   "date": "2024-03-09",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 02/2024 corrigendum and addendum 1: enhancement of vacancies", "hi": "CEN 02/2024 corrigendum and addendum 1: enhancement of vacancies" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176225949834004_CORRIGENDUM_and_ADDENDUM_No_1.pdf/examsDocuments",
+   "date": "2024-08-22",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 02/2024 corrigendum and addendum 2: enhancement of vacancies", "hi": "CEN 02/2024 corrigendum and addendum 2: enhancement of vacancies" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176226001402107_Corrigendum_Addendum_2.pdf/examsDocuments",
+   "date": "2024-09-27",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 02/2024 Technician Grade I questions, responses and answer keys: objection notice", "hi": "CEN 02/2024 Technician Grade I questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176226127548315_Notice_Objection_Tracker_Tech_I.pdf/examsDocuments",
+   "date": "2024-12-25",
+   "official": true
+  },
+  "N5": {
+   "title": { "en": "CEN 02/2024 Technician Grade III questions, responses and answer keys: objection notice", "hi": "CEN 02/2024 Technician Grade III questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176226187497216_Objection_Tracker_TECHNICIAN_III_Eng.pdf/examsDocuments",
+   "date": "2025-01-05",
+   "official": true
+  },
+  "N6": {
+   "title": { "en": "CEN 02/2024 city intimation notice, Technician Grade I", "hi": "CEN 02/2024 city intimation notice, Technician Grade I" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176226097236913_City_Intimation_Notice_Tech_1__English.pdf/examsDocuments",
+   "date": "2024-12-10",
+   "official": true
+  },
+  "N7": {
+   "title": { "en": "CEN 02/2024 city intimation notice, Technician Grade III", "hi": "CEN 02/2024 city intimation notice, Technician Grade III" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176226107134914_Notice_City_Intimation_slip_and_helpdesk_link_Tech_III_Eng.pdf/examsDocuments",
+   "date": "2024-12-13",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-technician-2024.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2024-03-09",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-technician-2024.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2024-03-09",
+   "end": "2024-04-08",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2024.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2024-04-08",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2024.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2024-04-08",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2024.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2024-04-09",
+   "end": "2024-04-18",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2024.apply-start-2",
+   "kind": "apply-start",
+   "label": { "en": "Apply online (re-opened)", "hi": "ऑनलाइन आवेदन (पुनः खुला)" },
+   "start": "2024-10-02",
+   "end": "2024-10-16",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2024.city-slip",
+   "kind": "city-slip",
+   "label": { "en": "Exam city slip", "hi": "परीक्षा शहर पर्ची" },
+   "start": "2024-12-10",
+   "note": { "en": "Technician Grade I. Grade III followed on 13 Dec 2024.", "hi": "Technician Grade I। Grade III की पर्ची 13 दिसंबर 2024 को आई।" },
+   "verified": true,
+   "source": "N6"
+  },
+  {
+   "id": "rrb-technician-2024.exam",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2024-12-19",
+   "end": "2024-12-29",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2024.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer key", "hi": "उत्तर कुंजी" },
+   "start": "2024-12-25",
+   "note": { "en": "Technician Grade I. Grade III followed on 5 Jan 2025.", "hi": "Technician Grade I। Grade III की कुंजी 5 जनवरी 2025 को आई।" },
+   "verified": true,
+   "source": "N4"
+  },
+  {
+   "id": "rrb-technician-2024.document-verification",
+   "kind": "document-verification",
+   "label": { "en": "Document verification", "hi": "दस्तावेज़ सत्यापन" },
+   "start": "2025-03-12",
+   "note": { "en": "List and cut-off for document verification, Technician Grade I.", "hi": "दस्तावेज़ सत्यापन की सूची और कट-ऑफ, Technician Grade I।" },
+   "verified": true,
+   "source": "P"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-technician-2024.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "14,298",
+   "short": "14,298",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 14298,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2024.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST and PwBD.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST और दिव्यांग के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2024.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST and PwBD, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST और दिव्यांग के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2024.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "On 1 Jul 2024: 18 to 33 years for Technician Grade III; 18 to 36 years for Technician Grade I (Signal).", "hi": "1 जुलाई 2024 को: Technician Grade III के लिए 18 से 33 वर्ष; Technician Grade I (Signal) के लिए 18 से 36 वर्ष।" },
+   "short": "18–33/36",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2024.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Grade III: 10th plus ITI in a related trade. Grade I (Signal): B.Sc in Physics, Electronics, Computer Science, IT or Instrumentation, or a BE/B.Tech or diploma in the same streams.", "hi": "Grade III: संबंधित ट्रेड में 10वीं और ITI। Grade I (Signal): भौतिकी, इलेक्ट्रॉनिक्स, कंप्यूटर साइंस, IT या इंस्ट्रूमेंटेशन में B.Sc, या इन्हीं शाखाओं में BE/B.Tech या डिप्लोमा।" },
+   "short": "10th + ITI / B.Sc / diploma",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-technician-2024.notice-n1",
+   "date": "2024-03-09",
+   "type": "notice",
+   "title": { "en": "CEN 02/2024 detailed notification (English)", "hi": "CEN 02/2024 detailed notification (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-technician-2024.notice-n2",
+   "date": "2024-08-22",
+   "type": "notice",
+   "title": { "en": "CEN 02/2024 corrigendum and addendum 1: enhancement of vacancies", "hi": "CEN 02/2024 corrigendum and addendum 1: enhancement of vacancies" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-technician-2024.notice-n3",
+   "date": "2024-09-27",
+   "type": "notice",
+   "title": { "en": "CEN 02/2024 corrigendum and addendum 2: enhancement of vacancies", "hi": "CEN 02/2024 corrigendum and addendum 2: enhancement of vacancies" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-technician-2024.notice-n4",
+   "date": "2024-12-25",
+   "type": "answer-key",
+   "title": { "en": "CEN 02/2024 Technician Grade I questions, responses and answer keys: objection notice", "hi": "CEN 02/2024 Technician Grade I questions, responses and answer keys: objection notice" },
+   "source": "N4"
+  },
+  {
+   "id": "rrb-technician-2024.notice-n5",
+   "date": "2025-01-05",
+   "type": "answer-key",
+   "title": { "en": "CEN 02/2024 Technician Grade III questions, responses and answer keys: objection notice", "hi": "CEN 02/2024 Technician Grade III questions, responses and answer keys: objection notice" },
+   "source": "N5"
+  },
+  {
+   "id": "rrb-technician-2024.notice-n6",
+   "date": "2024-12-10",
+   "type": "notice",
+   "title": { "en": "CEN 02/2024 city intimation notice, Technician Grade I", "hi": "CEN 02/2024 city intimation notice, Technician Grade I" },
+   "source": "N6"
+  },
+  {
+   "id": "rrb-technician-2024.notice-n7",
+   "date": "2024-12-13",
+   "type": "notice",
+   "title": { "en": "CEN 02/2024 city intimation notice, Technician Grade III", "hi": "CEN 02/2024 city intimation notice, Technician Grade III" },
+   "source": "N7"
+  }
+ ],
+ "tables": [],
+ "pattern": [],
+ "sectionState": {
+  "pattern": "missing",
+  "cutoffs": "missing"
+ }
+}

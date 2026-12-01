@@ -1,0 +1,258 @@
+{
+ "version": 1,
+ "id": "ssc-cpo-2022",
+ "exam": "ssc-cpo",
+ "year": 2022,
+ "name": { "en": "SSC CPO 2022", "hi": "SSC CPO 2022" },
+ "updatedAt": "2026-11-20",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC CPO 2022 on sarkariresult.com", "hi": "SSC CPO 2022 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-cpo-si-2022/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "X1": {
+   "title": { "en": "Paper II Final Answer Key", "hi": "Paper II Final Answer Key" },
+   "url": "https://ssc.digialm.com/EForms/configuredHtml/2207/82673/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "X2": {
+   "title": { "en": "Notification", "hi": "अधिसूचना" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2022/08/notice_SICPO_10082022.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "X3": {
+   "title": { "en": "Syllabus", "hi": "Syllabus" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2022/08/SSC-CPO-SI-Detailed-Syllabus-2022.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-cpo-2022.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2022-08-10",
+   "raw": "10/08/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2022-08-30",
+   "raw": "30/08/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Fee Payment Last Date", "hi": "शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2022-08-30",
+   "raw": "30/08/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.fee-end-2",
+   "kind": "fee-end",
+   "label": { "en": "Last Date Offline Payment", "hi": "Last Date Offline Payment" },
+   "start": "2022-08-31",
+   "raw": "31/08/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2022-09-01",
+   "raw": "01/09/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.exam-paper-1",
+   "kind": "exam",
+   "label": { "en": "Exam Date Paper I", "hi": "परीक्षा तिथि पेपर I" },
+   "start": "2022-11-09",
+   "end": "2022-11-11",
+   "raw": "09-11 November 2022",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.answer-key-paper-1",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Paper I", "hi": "Answer Key Paper I" },
+   "start": "2022-11-16",
+   "raw": "16/11/2022",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.result-paper-1",
+   "kind": "result",
+   "label": { "en": "Result Available Paper I", "hi": "Result Available Paper I" },
+   "start": "2022-12-27",
+   "raw": "27/12/2022",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.marks-paper-1",
+   "kind": "marks",
+   "label": { "en": "Paper I Marks Available", "hi": "पेपर I अंक उपलब्ध" },
+   "start": "2023-01-03",
+   "end": "2023-01-18",
+   "raw": "03-18 January 2023",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.result-pet",
+   "kind": "result",
+   "label": { "en": "PET PST Result Available", "hi": "PET PST Result Available" },
+   "start": "2023-03-24",
+   "raw": "24/03/2023",
+   "tier": "pet",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.exam-paper-2",
+   "kind": "exam",
+   "label": { "en": "Exam Date Paper II", "hi": "परीक्षा तिथि पेपर II" },
+   "start": "2023-05-02",
+   "raw": "02/05/2023",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.answer-key-paper-2",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Paper II", "hi": "Answer Key Paper II" },
+   "start": "2023-05-11",
+   "raw": "11/05/2023",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.result-paper-2",
+   "kind": "result",
+   "label": { "en": "Result Available Paper II", "hi": "Result Available Paper II" },
+   "start": "2023-05-26",
+   "raw": "26/05/2023",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.document-verification",
+   "kind": "document-verification",
+   "label": { "en": "DV Test Date", "hi": "DV Test Date" },
+   "start": "2023-06-14",
+   "end": "2023-06-30",
+   "raw": "14-30 June 2023",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.final-answer-key-paper-2",
+   "kind": "final-answer-key",
+   "label": { "en": "Marks & Final Answer Key Available Paper II", "hi": "Marks & Final Answer Key Available Paper II" },
+   "start": "2023-06-24",
+   "raw": "24/06/2023",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.result",
+   "kind": "result",
+   "label": { "en": "Final Result Available", "hi": "अंतिम परिणाम उपलब्ध" },
+   "start": "2023-08-16",
+   "raw": "16/08/2023",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-cpo-2022.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "4,300",
+   "num": 4300,
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST / EXs", "hi": "SC / ST / पूर्व सैनिक" },
+   "value": "0/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/- (Exempted)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Jan 2022", "hi": "1 जनवरी 2022" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "20 Years",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2022.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "25 Years",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

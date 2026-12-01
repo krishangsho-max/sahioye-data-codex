@@ -1,0 +1,257 @@
+{
+ "version": 1,
+ "id": "ssc-selection-post-12",
+ "exam": "ssc-selection-post",
+ "year": 2024,
+ "name": { "en": "SSC Selection Post Phase 12 (2024)", "hi": "SSC Selection Post Phase 12 (2024)" },
+ "updatedAt": "2026-11-23",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC Selection Post Phase 12 (2024) on sarkariresult.com", "hi": "SSC Selection Post Phase 12 (2024) on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-selection-post-12th-2024/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "X1": {
+   "title": { "en": "Final Answer Key & Question Paper cum Response Sheet", "hi": "Final Answer Key & Question Paper cum Response Sheet" },
+   "url": "https://ssc.digialm.com/EForms/configuredHtml/32874/89487/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "L1": {
+   "title": { "en": "Final Answer Key Notice", "hi": "Final Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/RHQ_2024XII_Write-up_Final_Answer_Key_251024.pdf",
+   "official": true
+  },
+  "L2": {
+   "title": { "en": "Result (Graduation & above Level posts) (Result)", "hi": "Result (Graduation & above Level posts) (Result)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROL-GRD30824.pdf",
+   "official": true
+  },
+  "L3": {
+   "title": { "en": "Result (Graduation & above Level posts) (Cutoff)", "hi": "Result (Graduation & above Level posts) (Cutoff)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/Result-Writeup%20for%20Graduation%20and%20Above%20Level30824.pdf",
+   "official": true
+  },
+  "L4": {
+   "title": { "en": "Result (Higher Secondary (10+2) Level posts) (Result)", "hi": "Result (Higher Secondary (10+2) Level posts) (Result)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROL-HS30824.pdf",
+   "official": true
+  },
+  "L5": {
+   "title": { "en": "Result (Higher Secondary (10+2) Level posts) (Cutoff)", "hi": "Result (Higher Secondary (10+2) Level posts) (Cutoff)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/Result-Writeup%20for%20Higher%20Secondary(10+2)%20Level30824.pdf",
+   "official": true
+  },
+  "L6": {
+   "title": { "en": "Result (Matriculation Level posts) (Result)", "hi": "Result (Matriculation Level posts) (Result)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROL-MAT30824.pdf",
+   "official": true
+  },
+  "L7": {
+   "title": { "en": "Result (Matriculation Level posts) (Cutoff)", "hi": "Result (Matriculation Level posts) (Cutoff)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/Result-Writeup%20for%20Matriculation%20Level30824.pdf",
+   "official": true
+  },
+  "L8": {
+   "title": { "en": "Answer Key Notice", "hi": "Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_Tentative_Answer_Key_Phase-XII_2024_Selection_Posts.%20Final.pdf",
+   "official": true
+  },
+  "L9": {
+   "title": { "en": "Revised Exam Notice", "hi": "Revised Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/20240607_Reschedule%20of%20Examinations.pdf",
+   "official": true
+  },
+  "L10": {
+   "title": { "en": "Exam Notice", "hi": "Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/schedule%20exam%2008.04.2024.pdf",
+   "official": true
+  },
+  "L11": {
+   "title": { "en": "Apply Online (Registration)", "hi": "ऑनलाइन आवेदन (पंजीकरण)" },
+   "url": "https://ssc.gov.in/candidate-portal/one-time-registration/home-page",
+   "official": true
+  },
+  "L12": {
+   "title": { "en": "Apply Online (Login)", "hi": "Apply Online (Login)" },
+   "url": "https://ssc.gov.in/login",
+   "official": true
+  },
+  "L13": {
+   "title": { "en": "Date Extended Notice", "hi": "Date Extended Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_RHQ_2024.pdf",
+   "official": true
+  },
+  "L14": {
+   "title": { "en": "Notification", "hi": "अधिसूचना" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Phase-XII_Notification_2024_26022024.pdf",
+   "official": true
+  },
+  "L15": {
+   "title": { "en": "Region / Post Wise Vacancy Details", "hi": "Region / Post Wise Vacancy Details" },
+   "url": "https://ssc.gov.in/rhq-selection-post/rhq-post-details",
+   "official": true
+  },
+  "X2": {
+   "title": { "en": "Syllabus", "hi": "Syllabus" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2022/05/ssc-selection-syllabus.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "L16": {
+   "title": { "en": "Official Website (SSC Official Website)", "hi": "Official Website (SSC Official Website)" },
+   "url": "https://ssc.gov.in/",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-selection-post-12.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2024-02-26",
+   "raw": "26/02/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-12.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2024-03-26",
+   "raw": "26/03/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-12.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last Date Pay Exam Fee", "hi": "परीक्षा शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2024-03-27",
+   "raw": "27/03/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-12.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2024-03-30",
+   "end": "2024-04-01",
+   "raw": "30 March 2024 to 01 April 2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-12.exam",
+   "kind": "exam",
+   "label": { "en": "CBT Exam Date", "hi": "CBT परीक्षा तिथि" },
+   "start": "2024-06-20",
+   "end": "2024-06-26",
+   "raw": "20-26 June 2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-12.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card Available", "hi": "एडमिट कार्ड उपलब्ध" },
+   "raw": "Before Exam",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-12.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available", "hi": "आंसर की उपलब्ध" },
+   "start": "2024-07-02",
+   "raw": "02/07/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-12.result",
+   "kind": "result",
+   "label": { "en": "Result Available", "hi": "परिणाम उपलब्ध" },
+   "start": "2024-08-30",
+   "raw": "30/08/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-12.final-answer-key",
+   "kind": "final-answer-key",
+   "label": { "en": "Final Answer Key & Response Sheet Available", "hi": "Final Answer Key & Response Sheet Available" },
+   "start": "2024-10-25",
+   "raw": "25/10/2024",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-selection-post-12.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "2,049",
+   "num": 2049,
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-12.fee-1",
+   "kind": "fee",
+   "label": { "en": "Gen / EWS / OBC", "hi": "सामान्य / EWS / OBC" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-12.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST / PH", "hi": "SC / ST / PH" },
+   "value": "0/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-12.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-12.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Jan 2024", "hi": "1 जनवरी 2024" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-12.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "18 Years.",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-12.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "30 Years. (Post Wise)",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

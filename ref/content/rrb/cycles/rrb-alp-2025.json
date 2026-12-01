@@ -1,0 +1,1211 @@
+{
+ "version": 1,
+ "id": "rrb-alp-2025",
+ "exam": "rrb-alp",
+ "year": 2025,
+ "name": { "en": "RRB ALP 2025 (CEN 01/2025)", "hi": "RRB असिस्टेंट लोको पायलट 2025 (CEN 01/2025)" },
+ "updatedAt": "2026-11-25",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 01/2025", "hi": "RRB पोर्टल: CEN 01/2025 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=01/2025&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 01/2025", "hi": "sarkariresult.com पेज, CEN 01/2025" },
+   "url": "https://www.sarkariresult.com/railway/rrb-alp-cen-01-2025/",
+   "date": "2026-10-20",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 01/2025 detailed notification (English)", "hi": "CEN 01/2025 detailed notification (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176233215832901_Notification_Eng.pdf/examsDocuments",
+   "date": "2025-04-11",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 01/2025 corrigendum 1: timelines for applications and modification windows", "hi": "CEN 01/2025 corrigendum 1: timelines for applications and modification windows" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176233257064903_Corrigendum_1_CEN_01_2025_ALP_English_10_05_2025.pdf/examsDocuments",
+   "date": "2025-05-10",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 01/2025 tentative schedule of CBT-1", "hi": "CEN 01/2025 tentative schedule of CBT-1" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1769709700111Tentative-dates_CEN-01-2025ALP.pdf/examsDocuments",
+   "date": "2026-01-07",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 01/2025 CBT-1 questions, responses and answer keys: objection notice", "hi": "CEN 01/2025 CBT-1 questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1773827015062Notice_on_Answer_Key_and_Raising_of_Objection_CEN_No._01_2025%28ALP%29_English_18.03.2026.pdf/examsDocuments",
+   "date": "2026-03-18",
+   "official": true
+  },
+  "N5": {
+   "title": { "en": "CEN 01/2025 corrigendum 2: enhancement of vacancies", "hi": "CEN 01/2025 corrigendum 2: enhancement of vacancies" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/178037854974432._CEN-01-2025_Corrigendum-No.2_English.pdf/examsDocuments",
+   "date": "2026-05-21",
+   "official": true
+  },
+  "N6": {
+   "title": { "en": "CEN 01/2025 CBT-2 questions, responses and answer keys: objection notice", "hi": "CEN 01/2025 CBT-2 questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1786094901745Notice_on_Answer_Key_and_Raising_of_Objection_CEN_No._01_2025%28ALP%29_CBT-2__English.pdf/examsDocuments",
+   "date": "2026-08-05",
+   "official": true
+  },
+  "N7": {
+   "title": { "en": "CEN 01/2025 tentative schedule of CBAT", "hi": "CEN 01/2025 tentative schedule of CBAT" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1790854942816Tentative_dates_CEN__01-2025%28ALP%29_CBAT-English.pdf/examsDocuments",
+   "date": "2026-10-01",
+   "official": true
+  },
+  "N8": {
+   "title": { "en": "CEN 01/2025 rescheduled date of CBAT", "hi": "CEN 01/2025 rescheduled date of CBAT" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1793710341115Notice_re-schedule_of_CBAT_CEN-01-2025_ALP.pdf/examsDocuments",
+   "date": "2026-11-03",
+   "official": true
+  },
+  "SJ": {
+   "title": { "en": "RRB ALP CEN 01/2025, sarkarijob.com", "hi": "RRB ALP CEN 01/2025, sarkarijob.com" },
+   "url": "https://www.sarkarijob.com/rrb-alp/",
+   "date": "2026-11-13",
+   "official": false,
+   "site": "sarkarijob.com"
+  },
+  "PW": {
+   "title": { "en": "RRB ALP CBAT Re-Exam City Intimation Slip 2026 Out, PW", "hi": "RRB ALP CBAT Re-Exam City Intimation Slip 2026 Out, PW" },
+   "url": "https://www.pw.live/news/rrb-alp-cbat-re-exam-city-intimation-slip-2026-out",
+   "official": false,
+   "site": "pw.live"
+  },
+  "SH": {
+   "title": { "en": "RRB ALP Exam Pattern 2025, Shiksha", "hi": "RRB ALP Exam Pattern 2025, Shiksha" },
+   "url": "https://www.shiksha.com/exams/rrb-alp-exam-pattern?id=195994&isource=News",
+   "official": false,
+   "site": "shiksha.com"
+  },
+  "PX": {
+   "title": { "en": "RRB ALP Cut Off: RRB-wise CBT 1 and CBT 2, Pareeksha", "hi": "RRB ALP Cut Off: RRB-wise CBT 1 and CBT 2, Pareeksha" },
+   "url": "https://pareeksha.in/rrb-alp/cut-off",
+   "date": "2026-11-13",
+   "official": false,
+   "site": "pareeksha.in"
+  },
+  "GY": {
+   "title": { "en": "RRB ALP Cut Off 2026, Guidely", "hi": "RRB ALP Cut Off 2026, Guidely" },
+   "url": "https://guidely.in/exams/railway/rrb-alp-cut-off",
+   "official": false,
+   "site": "guidely.in"
+  },
+  "TB": {
+   "title": { "en": "RRB ALP CBT 2 Cut Off 2026 Out, Testbook", "hi": "RRB ALP CBT 2 Cut Off 2026 Out, Testbook" },
+   "url": "http://testbook.com/amp/rrb-alp/cbt-2-cut-off",
+   "official": false,
+   "site": "testbook.com"
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-alp-2025.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2025-04-11",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-alp-2025.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2025-04-12",
+   "end": "2025-05-19",
+   "note": { "en": "Applications opened 12 Apr 2025; the closing date was extended from 11 May to 19 May 2025 by Corrigendum-1.", "hi": "आवेदन 12 अप्रैल 2025 से शुरू हुए; अंतिम तिथि शुद्धिपत्र से 11 मई से बढ़ाकर 19 मई 2025 की गई।" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-alp-2025.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2025-05-19",
+   "note": { "en": "Closing extended from 11 May to 19 May 2025 by Corrigendum-1 (10 May 2025, p.1).", "hi": "अंतिम तिथि शुद्धिपत्र-1 (10 मई 2025, पृष्ठ 1) से 11 मई से बढ़ाकर 19 मई 2025 की गई।" },
+   "verified": true,
+   "source": "N2"
+  },
+  {
+   "id": "rrb-alp-2025.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2025-05-21",
+   "note": { "en": "Fee last date extended from 13 May to 21 May 2025 by Corrigendum-1 (10 May 2025, p.1).", "hi": "शुल्क की अंतिम तिथि शुद्धिपत्र-1 (10 मई 2025, पृष्ठ 1) से 13 मई से बढ़ाकर 21 मई 2025 की गई।" },
+   "verified": true,
+   "source": "N2"
+  },
+  {
+   "id": "rrb-alp-2025.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2025-05-22",
+   "end": "2025-05-31",
+   "note": { "en": "Modification window 22–31 May 2025 (Corrigendum-1, 10 May 2025, p.1).", "hi": "सुधार विंडो 22–31 मई 2025 (शुद्धिपत्र-1, 10 मई 2025, पृष्ठ 1)।" },
+   "verified": true,
+   "source": "N2"
+  },
+  {
+   "id": "rrb-alp-2025.city-slip-cbt-1",
+   "kind": "city-slip",
+   "label": { "en": "CBT-1 exam city slip", "hi": "CBT-1 परीक्षा शहर पर्ची" },
+   "start": "2026-02-04",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-alp-2025.exam-cbt-1",
+   "kind": "exam",
+   "label": { "en": "CBT-1 exam", "hi": "CBT-1 परीक्षा" },
+   "start": "2026-02-13",
+   "end": "2026-02-18",
+   "note": { "en": "A re-exam for some candidates was held on 11 Mar 2026.", "hi": "कुछ अभ्यर्थियों की पुन: परीक्षा 11 मार्च 2026 को हुई।" },
+   "tier": "cbt-1",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2025.answer-key-cbt-1",
+   "kind": "answer-key",
+   "label": { "en": "CBT-1 answer key", "hi": "CBT-1 उत्तर कुंजी" },
+   "start": "2026-03-18",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "N4"
+  },
+  {
+   "id": "rrb-alp-2025.result-cbt-1",
+   "kind": "result",
+   "label": { "en": "CBT-1 result", "hi": "CBT-1 परिणाम" },
+   "start": "2026-06-12",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-alp-2025.city-slip-cbt-2",
+   "kind": "city-slip",
+   "label": { "en": "CBT-2 exam city slip", "hi": "CBT-2 परीक्षा शहर पर्ची" },
+   "start": "2026-07-18",
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-alp-2025.admit-card-cbt-2",
+   "kind": "admit-card",
+   "label": { "en": "CBT-2 admit card", "hi": "CBT-2 प्रवेश पत्र" },
+   "start": "2026-07-24",
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-alp-2025.exam-cbt-2",
+   "kind": "exam",
+   "label": { "en": "CBT-2 exam", "hi": "CBT-2 परीक्षा" },
+   "start": "2026-07-28",
+   "tier": "cbt-2",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2025.answer-key-cbt-2",
+   "kind": "answer-key",
+   "label": { "en": "CBT-2 answer key", "hi": "CBT-2 उत्तर कुंजी" },
+   "start": "2026-08-05",
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "N6"
+  },
+  {
+   "id": "rrb-alp-2025.result-cbt-2",
+   "kind": "result",
+   "label": { "en": "CBT-2 result", "hi": "CBT-2 परिणाम" },
+   "start": "2026-10-01",
+   "note": { "en": "Shortlist and cut-off for the CBAT.", "hi": "CBAT के लिए सूची और कट-ऑफ।" },
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-alp-2025.city-slip-cbat",
+   "kind": "city-slip",
+   "label": { "en": "CBAT exam city slip", "hi": "CBAT परीक्षा शहर पर्ची" },
+   "start": "2026-10-20",
+   "tier": "cbat",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-alp-2025.admit-card-cbat",
+   "kind": "admit-card",
+   "label": { "en": "CBAT admit card", "hi": "CBAT प्रवेश पत्र" },
+   "start": "2026-10-26",
+   "tier": "cbat",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-alp-2025.exam-cbat",
+   "kind": "exam",
+   "label": { "en": "CBAT exam", "hi": "CBAT परीक्षा" },
+   "start": "2026-10-30",
+   "note": { "en": "Postponed at some centres; the re-exam was held on 12 Nov 2026 (third shift).", "hi": "कुछ केंद्रों पर स्थगित; पुन: परीक्षा 12 नवंबर 2026 (तीसरी पाली) को हुई।" },
+   "tier": "cbat",
+   "verified": false,
+   "source": "SR"
+  },
+{
+   "id": "rrb-alp-2025.city-slip-cbat-reexam",
+   "kind": "city-slip",
+   "label": { "en": "CBAT re-exam city slip", "hi": "CBAT पुन: परीक्षा शहर पर्ची" },
+   "start": "2026-11-04",
+   "note": { "en": "City slip for the rescheduled CBAT of 12 Nov 2026. Some sites report the slip went live on 5 Nov 2026.", "hi": "12 नवंबर 2026 की पुन: CBAT के लिए शहर पर्ची। कुछ साइटों के अनुसार पर्ची 5 नवंबर 2026 को जारी हुई।" },
+   "tier": "cbat",
+   "verified": false,
+   "source": "SJ"
+  },
+{
+   "id": "rrb-alp-2025.exam-cbat-reexam",
+   "kind": "exam",
+   "label": { "en": "CBAT re-exam (third shift)", "hi": "CBAT पुन: परीक्षा (तीसरी पाली)" },
+   "start": "2026-11-12",
+   "note": { "en": "Only for the 4 postponed centres (TC 9417, 9208, 7954, 30677) and candidates hit by technical problems on 30 Oct 2026.", "hi": "केवल 4 स्थगित केंद्रों (TC 9417, 9208, 7954, 30677) और 30 अक्टूबर 2026 को तकनीकी दिक्कत वाले अभ्यर्थियों के लिए।" },
+   "tier": "cbat",
+   "verified": false,
+   "source": "SJ"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-alp-2025.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "10,970",
+   "short": "10,970",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 10970,
+   "note": { "en": "10,970 after Corrigendum-2 (21 May 2026, paras 1–2); N1 notified 9,970.", "hi": "शुद्धिपत्र-2 (21 मई 2026, पैरा 1–2) के बाद 10,970; मूल सूचना में 9,970 थीं।" },
+   "verified": true,
+   "source": "N5"
+  },
+  {
+   "id": "rrb-alp-2025.vacancies-note",
+   "kind": "vacancies",
+   "label": { "en": "About the total", "hi": "कुल के बारे में" },
+   "value": { "en": "A corrigendum dated 21 May 2026 enhances the notified vacancies. The total above is from a third-party page; check the corrigendum.", "hi": "21 मई 2026 के शुद्धिपत्र में अधिसूचित रिक्तियाँ बढ़ाई गई हैं। ऊपर का कुल किसी अन्य साइट से है; शुद्धिपत्र देखें।" },
+   "verified": true,
+   "source": "N5"
+  },
+  {
+   "id": "rrb-alp-2025.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC, EWS and PwBD. ₹250 for SC, ST, Ex-Servicemen, women, transgender, minorities and EBC.", "hi": "सामान्य, OBC, EWS और दिव्यांग के लिए ₹500। SC, ST, पूर्व सैनिक, महिलाएँ, ट्रांसजेंडर, अल्पसंख्यक और EBC के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "note": { "en": "CEN 01/2025, para 7.0 (p.7). PwBD is not in the ₹250 list in this notice.", "hi": "CEN 01/2025, पैरा 7.0 (पृष्ठ 7)। इस सूचना में दिव्यांग ₹250 वाली सूची में नहीं हैं।" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-alp-2025.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC, EWS and PwBD; ₹250 for SC, ST, Ex-Servicemen, women, transgender, minorities and EBC, after you appear in the first-stage exam.", "hi": "सामान्य, OBC, EWS और दिव्यांग के लिए ₹400; SC, ST, पूर्व सैनिक, महिलाएँ, ट्रांसजेंडर, अल्पसंख्यक और EBC के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "note": { "en": "CEN 01/2025, para 7.0 (p.7).", "hi": "CEN 01/2025, पैरा 7.0 (पृष्ठ 7)।" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-alp-2025.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "18 to 30 years on 1 Jul 2025.", "hi": "1 जुलाई 2025 को 18 से 30 वर्ष।" },
+   "short": "18–30",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "note": { "en": "CEN 01/2025, para 5.0 (pp.6–7).", "hi": "CEN 01/2025, पैरा 5.0 (पृष्ठ 6–7)।" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-alp-2025.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "10th (matriculation/SSLC) plus ITI (NCVT/SCVT) in a listed trade, or 10th plus Course Completed Act Apprenticeship in a listed trade, or 10th plus a 3-year diploma in Mechanical, Electrical, Electronics or Automobile Engineering (a degree in these is also accepted).", "hi": "सूचीबद्ध ट्रेड में 10वीं (मैट्रिक/SSLC) के साथ ITI (NCVT/SCVT), या 10वीं के साथ सूचीबद्ध ट्रेड में कोर्स कम्प्लीटेड एक्ट अप्रेंटिसशिप, या 10वीं के साथ मैकेनिकल, इलेक्ट्रिकल, इलेक्ट्रॉनिक्स या ऑटोमोबाइल इंजीनियरिंग में 3 वर्षीय डिप्लोमा (इनकी डिग्री भी मान्य)।" },
+   "short": "10th + ITI / diploma",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "note": { "en": "CEN 01/2025, para 6.0 (p.7).", "hi": "CEN 01/2025, पैरा 6.0 (पृष्ठ 7)।" },
+   "verified": true,
+   "source": "N1"
+  },
+{
+   "id": "rrb-alp-2025.vacancies-corrigendum",
+   "kind": "vacancies",
+   "label": { "en": "Vacancy enhancement", "hi": "रिक्तियों में बढ़ोतरी" },
+   "value": { "en": "Corrigendum 2 (21 May 2026) raised the total from 9,970 to 10,970, revising Bhubaneswar, Bilaspur and Secunderabad.", "hi": "शुद्धिपत्र 2 (21 मई 2026) से कुल 9,970 से बढ़कर 10,970 हुआ; भुवनेश्वर, बिलासपुर और सिकंदराबाद में बदलाव हुआ।" },
+   "verified": true,
+   "source": "N1"
+  },
+{
+   "id": "rrb-alp-2025.stages",
+   "kind": "stages",
+   "label": { "en": "Stages", "hi": "चरण" },
+   "value": { "en": "CBT 1 (screening) → CBT 2 (Part A merit, Part B qualifying) → CBAT → Document Verification → Medical Examination. Final merit: 70% CBT-2 Part A + 30% CBAT. CBAT needs a T-score of 42 in each test battery.", "hi": "CBT 1 (छँटाई) → CBT 2 (Part A मेरिट, Part B क्वालिफाइंग) → CBAT → दस्तावेज़ सत्यापन → चिकित्सा परीक्षा। अंतिम मेरिट: 70% CBT-2 Part A + 30% CBAT। CBAT में हर टेस्ट बैटरी में T-स्कोर 42 चाहिए।" },
+   "verified": true,
+   "source": "N1"
+  },
+{
+   "id": "rrb-alp-2025.pay",
+   "kind": "pay",
+   "label": { "en": "Pay", "hi": "वेतन" },
+   "value": { "en": "Pay Level 2, initial basic pay ₹19,900 a month (₹19,900–63,200).", "hi": "पे लेवल 2, शुरुआती मूल वेतन ₹19,900 प्रति माह (₹19,900–63,200)।" },
+   "short": "₹19,900",
+   "shortLabel": { "en": "Pay", "hi": "वेतन" },
+   "num": 19900,
+   "verified": true,
+   "source": "N1"
+  },
+{
+   "id": "rrb-alp-2025.appeared-cbt-2",
+   "kind": "other",
+   "label": { "en": "Appeared in CBT-2", "hi": "CBT-2 में बैठे" },
+   "value": "1,60,014",
+   "short": "1,60,014",
+   "shortLabel": { "en": "Appeared in CBT-2", "hi": "CBT-2 में बैठे" },
+   "num": 160014,
+   "verified": false,
+   "source": "TB"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-alp-2025.notice-n1",
+   "date": "2025-04-11",
+   "type": "notice",
+   "title": { "en": "CEN 01/2025 detailed notification (English)", "hi": "CEN 01/2025 detailed notification (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-alp-2025.notice-n2",
+   "date": "2025-05-10",
+   "type": "notice",
+   "title": { "en": "CEN 01/2025 corrigendum 1: timelines for applications and modification windows", "hi": "CEN 01/2025 corrigendum 1: timelines for applications and modification windows" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-alp-2025.notice-n3",
+   "date": "2026-01-07",
+   "type": "notice",
+   "title": { "en": "CEN 01/2025 tentative schedule of CBT-1", "hi": "CEN 01/2025 tentative schedule of CBT-1" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-alp-2025.notice-n4",
+   "date": "2026-03-18",
+   "type": "answer-key",
+   "title": { "en": "CEN 01/2025 CBT-1 questions, responses and answer keys: objection notice", "hi": "CEN 01/2025 CBT-1 questions, responses and answer keys: objection notice" },
+   "source": "N4"
+  },
+  {
+   "id": "rrb-alp-2025.notice-n5",
+   "date": "2026-05-21",
+   "type": "notice",
+   "title": { "en": "CEN 01/2025 corrigendum 2: enhancement of vacancies", "hi": "CEN 01/2025 corrigendum 2: enhancement of vacancies" },
+   "source": "N5"
+  },
+  {
+   "id": "rrb-alp-2025.notice-n6",
+   "date": "2026-08-05",
+   "type": "answer-key",
+   "title": { "en": "CEN 01/2025 CBT-2 questions, responses and answer keys: objection notice", "hi": "CEN 01/2025 CBT-2 questions, responses and answer keys: objection notice" },
+   "source": "N6"
+  },
+  {
+   "id": "rrb-alp-2025.notice-n7",
+   "date": "2026-10-01",
+   "type": "notice",
+   "title": { "en": "CEN 01/2025 tentative schedule of CBAT", "hi": "CEN 01/2025 tentative schedule of CBAT" },
+   "source": "N7"
+  },
+  {
+   "id": "rrb-alp-2025.notice-n8",
+   "date": "2026-11-03",
+   "type": "notice",
+   "title": { "en": "CEN 01/2025 rescheduled date of CBAT", "hi": "CEN 01/2025 rescheduled date of CBAT" },
+   "source": "N8"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-alp-2025.vacancies",
+   "title": { "en": "Vacancies by RRB", "hi": "RRB के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "RRB Name", "hi": "RRB" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "RRB Ahemdabad WR",
+     "223",
+     "33",
+     "130",
+     "74",
+     "37",
+     "497"
+    ],
+    [
+     "RRB Ajmer NWR",
+     "162",
+     "49",
+     "133",
+     "262",
+     "73",
+     "679"
+    ],
+    [
+     "RRB Ajmer WCR",
+     "109",
+     "14",
+     "14",
+     "4",
+     "0",
+     "141"
+    ],
+    [
+     "RRB Bangalore SWR",
+     "NA",
+     "NA",
+     "NA",
+     "NA",
+     "NA",
+     "NA"
+    ],
+    [
+     "RRB Bhopal WR",
+     "23",
+     "0",
+     "11",
+     "12",
+     "0",
+     "46"
+    ],
+    [
+     "RRB Bhopal WCR",
+     "221",
+     "111",
+     "130",
+     "103",
+     "53",
+     "618"
+    ],
+    [
+     "RRB Bhubaneswar ECOR",
+     "646",
+     "92",
+     "193",
+     "270",
+     "154",
+     "1355"
+    ],
+    [
+     "RRB Bilaspur SECR",
+     "435",
+     "106",
+     "288",
+     "160",
+     "79",
+     "1068"
+    ],
+    [
+     "RRB Chandigarh NR",
+     "188",
+     "44",
+     "117",
+     "56",
+     "28",
+     "433"
+    ],
+    [
+     "RRB Chennai SR",
+     "155",
+     "41",
+     "73",
+     "56",
+     "37",
+     "362"
+    ],
+    [
+     "RRB Gorakhpur NER",
+     "32",
+     "7",
+     "21",
+     "12",
+     "28",
+     "100"
+    ],
+    [
+     "RRB Guwahati NFR",
+     "13",
+     "3",
+     "8",
+     "4",
+     "2",
+     "30"
+    ],
+    [
+     "RRB Jammu and Srinagar NR",
+     "4",
+     "0",
+     "0",
+     "3",
+     "1",
+     "8"
+    ],
+    [
+     "RRB Kolkata ER",
+     "194",
+     "51",
+     "103",
+     "71",
+     "39",
+     "458"
+    ],
+    [
+     "RRB Kolkata SER",
+     "95",
+     "48",
+     "61",
+     "39",
+     "19",
+     "262"
+    ],
+    [
+     "RRB Malda ER",
+     "171",
+     "33",
+     "103",
+     "66",
+     "37",
+     "410"
+    ],
+    [
+     "RRB Malda SER",
+     "10",
+     "2",
+     "6",
+     "4",
+     "2",
+     "24"
+    ],
+    [
+     "RRB Mumbai SCR",
+     "9",
+     "2",
+     "6",
+     "3",
+     "2",
+     "22"
+    ],
+    [
+     "RRB Mumbai CR",
+     "152",
+     "38",
+     "102",
+     "56",
+     "28",
+     "376"
+    ],
+    [
+     "RRB Mumbai WR",
+     "138",
+     "34",
+     "93",
+     "51",
+     "26",
+     "342"
+    ],
+    [
+     "RRB Muzaffarpur ECR",
+     "36",
+     "9",
+     "24",
+     "13",
+     "7",
+     "89"
+    ],
+    [
+     "RRB Patna ECR",
+     "14",
+     "3",
+     "9",
+     "5",
+     "2",
+     "33"
+    ],
+    [
+     "RRB Prayagraj NR",
+     "33",
+     "8",
+     "21",
+     "12",
+     "6",
+     "80"
+    ],
+    [
+     "RRB Prayagraj NCR",
+     "218",
+     "58",
+     "110",
+     "72",
+     "50",
+     "508"
+    ],
+    [
+     "RRB Ranchi ECR",
+     "234",
+     "58",
+     "156",
+     "87",
+     "43",
+     "578"
+    ],
+    [
+     "RRB Ranchi SER",
+     "255",
+     "66",
+     "164",
+     "105",
+     "45",
+     "635"
+    ],
+    [
+     "RRB Secunderabad SCR",
+     "435",
+     "110",
+     "216",
+     "136",
+     "70",
+     "967"
+    ],
+    [
+     "RRB Secunderabad ECOR",
+     "246",
+     "60",
+     "164",
+     "91",
+     "45",
+     "606"
+    ],
+    [
+     "RRB Siliuguri NFR",
+     "39",
+     "10",
+     "26",
+     "14",
+     "6",
+     "95"
+    ],
+    [
+     "RRB Thiruvanathapuram SR",
+     "55",
+     "21",
+     "32",
+     "25",
+     "15",
+     "148"
+    ]
+   ],
+   "note": { "en": "Kolkata ER/SER totals were swapped in the SarkariResult copy (ER 262, SER 458). Corrected to ER 458, SER 262: each row's categories add to these totals, and the ER/SER zone totals (868/921) match the notice.", "hi": "कोलकाता ER/SER के कुल SarkariResult वाली प्रति में उल्टे थे (ER 262, SER 458)। ER 458, SER 262 ठीक किए गए: हर पंक्ति की श्रेणियाँ इन्हीं कुलों को जोड़ती हैं, और ER/SER ज़ोन के कुल (868/921) सूचना से मेल खाते हैं।" },
+   "verified": false,
+   "source": "SR"
+  },
+{
+   "id": "rrb-alp-2025.cbt-1.cut-off",
+   "title": { "en": "CBT-1 cut-off (12 Jun 2026)", "hi": "CBT-1 कट-ऑफ (12 जून 2026)" },
+   "head": [
+    { "en": "RRB", "hi": "RRB" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "ExSM", "hi": "ExSM" }
+   ],
+   "rows": [
+    [
+     "Ahmedabad",
+     "76.85103",
+     "60.49914",
+     "62.1302",
+     "72.61955",
+     "42.09177",
+     "30.87991"
+    ],
+    [
+     "Ajmer",
+     "80.07302",
+     "69.9211",
+     "70.82843",
+     "74.02338",
+     "40",
+     "34.22223"
+    ],
+    [
+     "Bhopal",
+     "80.76767",
+     "69.44475",
+     "64.46821",
+     "76.37242",
+     "70.62399",
+     "30.22223"
+    ],
+    [
+     "Bhubaneswar",
+     "66.80188",
+     "55.60163",
+     "47.50881",
+     "57.8199",
+     "40.05239",
+     "34.24799"
+    ],
+    [
+     "Bilaspur",
+     "71.54055",
+     "40.64648",
+     "42.7918",
+     "64.38665",
+     "40.02531",
+     "27.54153"
+    ],
+    [
+     "Chandigarh",
+     "79.55556",
+     "71.28331",
+     "54.64369",
+     "73.92404",
+     "54.22223",
+     "34.65411"
+    ],
+    [
+     "Chennai",
+     "62.37670",
+     "49.31507",
+     "41.09589",
+     "56.94116",
+     "40.08920",
+     "31.20779"
+    ],
+    [
+     "Gorakhpur",
+     "80",
+     "65.67506",
+     "64.31303",
+     "74.54163",
+     "58.21923",
+     "36.88889"
+    ],
+    [
+     "Guwahati",
+     "58.92008",
+     "47.48859",
+     "46.57535",
+     "49.90044",
+     "40.6726",
+     "36.98631"
+    ],
+    [
+     "Jammu-Srinagar",
+     "65.75343",
+     "50.01455",
+     "41.11532",
+     "—",
+     "—",
+     "41.09589"
+    ],
+    [
+     "Kolkata",
+     "74.35724",
+     "56.23545",
+     "45.05622",
+     "61.62287",
+     "40.03743",
+     "31.11111"
+    ],
+    [
+     "Malda",
+     "72.49093",
+     "50.10793",
+     "35.55556",
+     "63.9705",
+     "40.01175",
+     "47.55556"
+    ],
+    [
+     "Mumbai",
+     "64.41441",
+     "46.92526",
+     "34.6643",
+     "53.91068",
+     "40.03734",
+     "33.04186"
+    ],
+    [
+     "Muzaffarpur",
+     "78.4903",
+     "49.13341",
+     "38.70739",
+     "72.0489",
+     "40.52247",
+     "54.06766"
+    ],
+    [
+     "Patna",
+     "81.33333",
+     "51.10838",
+     "30.89430",
+     "73.71505",
+     "41.51634",
+     "43.68254"
+    ],
+    [
+     "Prayagraj",
+     "80.09203",
+     "69.24046",
+     "69.00974",
+     "75.55556",
+     "64.44444",
+     "32.44444"
+    ],
+    [
+     "Ranchi",
+     "80.99413",
+     "64.19232",
+     "60.87197",
+     "77.51768",
+     "63.69711",
+     "32.88889"
+    ],
+    [
+     "Secunderabad",
+     "77.12505",
+     "63.25877",
+     "62.25942",
+     "72.85001",
+     "60.25052",
+     "30.05505"
+    ],
+    [
+     "Siliguri",
+     "73.07732",
+     "61.20014",
+     "50.43934",
+     "61.67093",
+     "40.40972",
+     "34.66667"
+    ],
+    [
+     "Thiruvananthapuram",
+     "59.05556",
+     "44.05326",
+     "25.06311",
+     "50.16991",
+     "40.69697",
+     "31.11111"
+    ]
+   ],
+   "note": { "en": "Normalised marks out of 100, for shortlisting to CBT-2. Jammu-Srinagar OBC/EWS were not printed on the sheet. Bengaluru has no vacancies under this CEN.", "hi": "CBT-2 की छँटाई के लिए 100 में से सामान्यीकृत अंक। जम्मू-श्रीनगर की OBC/EWS शीट पर नहीं छपी। बेंगलुरु में इस CEN में कोई रिक्ति नहीं है।" },
+   "verified": false,
+   "source": "PX"
+  },
+{
+   "id": "rrb-alp-2025.cbt-2.cut-off",
+   "title": { "en": "CBT-2 cut-off for CBAT (1 Oct 2026)", "hi": "CBAT के लिए CBT-2 कट-ऑफ (1 अक्टूबर 2026)" },
+   "head": [
+    { "en": "RRB", "hi": "RRB" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "ExSM", "hi": "ExSM" }
+   ],
+   "rows": [
+    [
+     "Ahmedabad",
+     "59.52381",
+     "30.5842",
+     "27.21089",
+     "51.70068",
+     "40.13605",
+     "35.37415"
+    ],
+    [
+     "Ajmer",
+     "63.94558",
+     "48.63946",
+     "37.41497",
+     "60.20408",
+     "40.13605",
+     "—"
+    ],
+    [
+     "Bhopal",
+     "67.68707",
+     "50.0",
+     "29.93197",
+     "64.28571",
+     "57.48299",
+     "42.17"
+    ],
+    [
+     "Bhubaneswar",
+     "40.13605",
+     "30.27211",
+     "25.17007",
+     "30.95238",
+     "40.13605",
+     "43.53742"
+    ],
+    [
+     "Bilaspur",
+     "40.13605",
+     "30.27211",
+     "25.5102",
+     "33.33334",
+     "40.47619",
+     "40.13"
+    ],
+    [
+     "Chandigarh",
+     "64.28571",
+     "50.68028",
+     "30.95238",
+     "59.18367",
+     "40.13605",
+     "32.31"
+    ],
+    [
+     "Chennai",
+     "53.7415",
+     "34.0136",
+     "26.53061",
+     "39.11564",
+     "41.4966",
+     "33.67347"
+    ],
+    [
+     "Gorakhpur",
+     "67.68707",
+     "49.31972",
+     "31.97279",
+     "63.60544",
+     "42.17687",
+     "41.15646"
+    ],
+    [
+     "Guwahati",
+     "46.93878",
+     "40.13605",
+     "32.99319",
+     "42.17687",
+     "41.15646",
+     "46.59"
+    ],
+    [
+     "Jammu-Srinagar",
+     "43.87755",
+     "36.05442",
+     "41.15646",
+     "—",
+     "—",
+     "42.17"
+    ],
+    [
+     "Kolkata",
+     "58.16327",
+     "30.27211",
+     "26.19048",
+     "30.27211",
+     "40.47619",
+     "30.95238"
+    ],
+    [
+     "Malda",
+     "60.54421",
+     "32.31293",
+     "25.85034",
+     "47.95918",
+     "40.13605",
+     "55.78232"
+    ],
+    [
+     "Mumbai",
+     "40.81633",
+     "30.61224",
+     "25.17007",
+     "30.27211",
+     "40.47619",
+     "43.19728"
+    ],
+    [
+     "Muzaffarpur",
+     "57.82313",
+     "35.03401",
+     "39.79592",
+     "41.15646",
+     "43.53742",
+     "53.40136"
+    ],
+    [
+     "Patna",
+     "45.23809",
+     "30.27211",
+     "—",
+     "31.63265",
+     "45.91837",
+     "32.99319"
+    ],
+    [
+     "Prayagraj",
+     "62.92517",
+     "38.43538",
+     "35.71429",
+     "58.5034",
+     "41.83673",
+     "44.21768"
+    ],
+    [
+     "Ranchi",
+     "62.58503",
+     "31.63265",
+     "34.0136",
+     "58.5034",
+     "40.47619",
+     "31.97279"
+    ],
+    [
+     "Secunderabad",
+     "40.13605",
+     "35.71429",
+     "28.57143",
+     "36.39456",
+     "40.13605",
+     "32.99319"
+    ],
+    [
+     "Siliguri",
+     "42.85714",
+     "32.31293",
+     "31.97279",
+     "33.67347",
+     "40.81633",
+     "40.81633"
+    ],
+    [
+     "Thiruvananthapuram",
+     "59.18367",
+     "30.61224",
+     "27.21089",
+     "50.34013",
+     "40.13605",
+     "32.65306"
+    ]
+   ],
+   "note": { "en": "Normalised Part A marks of the last candidate shortlisted for the CBAT. ExSM figures for Bhopal, Bilaspur, Chandigarh, Guwahati and Jammu-Srinagar are as reported rounded to 2 decimals. Ajmer did not print an ExSM figure.", "hi": "CBAT के लिए चुने गए अंतिम अभ्यर्थी के सामान्यीकृत Part A अंक। भोपाल, बिलासपुर, चंडीगढ़, गुवाहाटी और जम्मू-श्रीनगर के ExSM अंक 2 दशमलव तक बताए गए हैं। अजमेर ने ExSM अंक नहीं छापा।" },
+   "verified": false,
+   "source": "PX"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "CBT 1", "hi": "CBT 1" },
+   "rows": [
+    {
+     "section": { "en": "Mathematics", "hi": "गणित" },
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "section": { "en": "General Intelligence & Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 25,
+     "marks": 25
+    },
+    {
+     "section": { "en": "General Science", "hi": "सामान्य विज्ञान" },
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "section": { "en": "General Awareness & Current Affairs", "hi": "सामान्य जागरूकता और समसामयिक विषय" },
+     "questions": 10,
+     "marks": 10
+    }
+   ],
+   "minutes": 60,
+   "notes": [
+    { "en": "75 questions, 75 marks. 1/3 mark cut for each wrong answer. Screening only — marks are not counted in the final merit.", "hi": "75 प्रश्न, 75 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। केवल छँटाई के लिए — अंक अंतिम मेरिट में नहीं गिने जाते।" },
+    { "en": "Qualifying marks: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%. Shortlist for CBT-2 is 15 times the vacancies.", "hi": "क्वालिफाइंग अंक: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%। CBT-2 के लिए रिक्तियों का 15 गुना छँटाई होती है।" }
+   ],
+   "source": "SH"
+  },
+  {
+   "title": { "en": "CBT 2 — Part A", "hi": "CBT 2 — Part A" },
+   "rows": [
+    {
+     "section": { "en": "Mathematics", "hi": "गणित" },
+     "questions": 25,
+     "marks": 25
+    },
+    {
+     "section": { "en": "General Intelligence & Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 25,
+     "marks": 25
+    },
+    {
+     "section": { "en": "Basic Science & Engineering", "hi": "बुनियादी विज्ञान और इंजीनियरिंग" },
+     "questions": 40,
+     "marks": 40
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. Part A marks decide the CBAT shortlist and carry 70% of the final merit.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। Part A के अंक CBAT छँटाई तय करते हैं और अंतिम मेरिट में 70% भार रखते हैं।" },
+    { "en": "Qualifying marks: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%. CBAT shortlist is 8 times the vacancies.", "hi": "क्वालिफाइंग अंक: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%। CBAT के लिए रिक्तियों का 8 गुना छँटाई होती है।" }
+   ],
+   "source": "SH"
+  },
+  {
+   "title": { "en": "CBT 2 — Part B (trade)", "hi": "CBT 2 — Part B (ट्रेड)" },
+   "rows": [
+    {
+     "section": { "en": "Relevant trade", "hi": "संबंधित ट्रेड" },
+     "questions": 75,
+     "marks": 75
+    }
+   ],
+   "minutes": 60,
+   "notes": [
+    { "en": "75 questions, 75 marks. Qualifying only — 35% for all categories; marks are not counted in the merit.", "hi": "75 प्रश्न, 75 अंक। केवल क्वालिफाइंग — सभी श्रेणियों के लिए 35%; अंक मेरिट में नहीं गिने जाते।" },
+    { "en": "Part A and Part B are held back-to-back in one sitting of 2 hours 30 minutes.", "hi": "Part A और Part B एक ही बैठक में लगातार होते हैं, कुल 2 घंटे 30 मिनट।" }
+   ],
+   "source": "N1"
+  }
+ ],
+ "sectionState": {}
+}

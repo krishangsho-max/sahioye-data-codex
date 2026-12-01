@@ -1,0 +1,206 @@
+{
+ "version": 1,
+ "id": "ssc-je-2020",
+ "exam": "ssc-je",
+ "year": 2020,
+ "name": { "en": "SSC JE 2020", "hi": "SSC JE 2020" },
+ "updatedAt": "2026-11-20",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing", "vacancies": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC JE 2020 on sarkariresult.com", "hi": "SSC JE 2020 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-je-2020/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "L1": {
+   "title": { "en": "Paper II Admit Card (NR Delhi Region)", "hi": "Paper II Admit Card (NR Delhi Region)" },
+   "url": "https://sscnr.nic.in/newlook/Status_JEE_Exam_Paper_II_2020/CheckRoll.aspx",
+   "official": true
+  },
+  "X1": {
+   "title": { "en": "Paper II Exam Notice", "hi": "Paper II Exam Notice" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2021/08/Notice_regarding_schedule_of_Examination_06082021_1-scaled.jpg",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "X2": {
+   "title": { "en": "Final Answer Key", "hi": "अंतिम उत्तर कुंजी" },
+   "url": "https://ssc.digialm.com//EForms/configuredHtml/2207/64638/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-je-2020.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2020-10-01",
+   "raw": "01/10/2020",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2020-10-30",
+   "raw": "30/10/2020 Upto 11:30 PM Only",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last Date for Pay Exam Fee (Online)", "hi": "परीक्षा शुल्क (ऑनलाइन) भुगतान की अंतिम तिथि" },
+   "start": "2020-11-01",
+   "raw": "01/11/2020",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.fee-end-2",
+   "kind": "fee-end",
+   "label": { "en": "Last Date for Pay Exam Fee (Offline E Challan)", "hi": "Last Date for Pay Exam Fee (Offline E Challan)" },
+   "start": "2020-11-05",
+   "raw": "05/11/2020",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.exam-paper-1",
+   "kind": "exam",
+   "label": { "en": "Paper I Exam Date CBT Mode", "hi": "Paper I Exam Date CBT Mode" },
+   "start": "2021-03-22",
+   "end": "2021-03-24",
+   "raw": "22-24 March 2021",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.answer-key-paper-1",
+   "kind": "answer-key",
+   "label": { "en": "Paper I Answer Key Available", "hi": "Paper I Answer Key Available" },
+   "start": "2021-04-06",
+   "end": "2021-04-09",
+   "raw": "06-09 April 2021",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.result-paper-1",
+   "kind": "result",
+   "label": { "en": "Paper I Result Out", "hi": "Paper I Result Out" },
+   "start": "2021-06-30",
+   "raw": "30/06/2021",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.exam-paper-2",
+   "kind": "exam",
+   "label": { "en": "Paper II Exam Date", "hi": "पेपर II परीक्षा तिथि" },
+   "start": "2021-09-26",
+   "raw": "26/09/2021",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card Available", "hi": "एडमिट कार्ड उपलब्ध" },
+   "start": "2021-09-16",
+   "raw": "16/09/2021",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.result-paper-2",
+   "kind": "result",
+   "label": { "en": "Paper II Result Out", "hi": "Paper II Result Out" },
+   "start": "2022-02-25",
+   "raw": "25/02/2022",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.document-verification",
+   "kind": "document-verification",
+   "label": { "en": "DV Test Date", "hi": "DV Test Date" },
+   "start": "2022-04-05",
+   "end": "2022-04-08",
+   "raw": "05-08 April 2022",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-je-2020.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST / PH", "hi": "SC / ST / PH" },
+   "value": "0/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Jan 2021", "hi": "1 जनवरी 2021" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "NA",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "32 Years for CPWD & CWC Post Only",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2020.age-3",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "30 Years. (All Other Post)",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

@@ -1,0 +1,550 @@
+{
+ "version": 1,
+ "id": "rrb-ntpc-graduate-2026",
+ "exam": "rrb-ntpc-graduate",
+ "year": 2026,
+ "name": { "en": "RRB NTPC Graduate 2026 (CEN 06/2026)", "hi": "RRB एनटीपीसी (स्नातक) 2026 (CEN 06/2026)" },
+ "updatedAt": "2026-11-29",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 06/2026", "hi": "RRB पोर्टल: CEN 06/2026 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=06/2026&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 06/2026", "hi": "sarkariresult.com पेज, CEN 06/2026" },
+   "url": "https://www.sarkariresult.com/2026/rrb-ntpc-graduate-cen-06-2026/",
+   "date": "2026-11-06",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 06/2026 detailed notification (English)", "hi": "CEN 06/2026 detailed notification (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1791375679144CEN_06_2026_NTPC_G.pdf/examsDocuments",
+   "date": "2026-10-07",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 06/2026 indicative notice: tentative schedule of the first-stage CBT", "hi": "CEN 06/2026 indicative notice: tentative schedule of the first-stage CBT" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1791810302291Indicative_Notice_regarding_tentative_schedule_of_exam_under_CEN_06_2026.pdf/examsDocuments",
+   "date": "2026-10-12",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 06/2026 corrigendum 1: extension of the closing date for online applications", "hi": "CEN 06/2026 corrigendum 1: extension of the closing date for online applications" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1793972299088Extension_of_Closing_date_for_online_application_under_CEN_06_2026.pdf/examsDocuments",
+   "date": "2026-11-06",
+   "official": true
+  },
+  "OB": {
+   "title": { "en": "RRB NTPC Graduate Notification 2026 (CEN 06/2026), Oliveboard", "hi": "RRB NTPC Graduate Notification 2026 (CEN 06/2026), Oliveboard" },
+   "url": "https://www.oliveboard.in/blog/rrb-ntpc-graduate-notification/",
+   "date": "2026-10-30",
+   "official": false,
+   "site": "oliveboard.in"
+  },
+  "JJ": {
+   "title": { "en": "RRB NTPC Graduate Recruitment 2026 notification, JagranJosh", "hi": "RRB NTPC Graduate Recruitment 2026 notification, JagranJosh" },
+   "url": "https://www.jagranjosh.com/articles/rrb-ntpc-graduate-recruitment-2026-notification-out-for-3548-posts-check-apply-online-link-last-date-and-more-1800017520-1",
+   "date": "2026-10-07",
+   "official": false,
+   "site": "jagranjosh.com"
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-ntpc-graduate-2026.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2026-10-07",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2026-10-08",
+   "end": "2026-11-08",
+   "note": { "en": "The closing date was extended by a corrigendum dated 6 Nov 2026. The end date shown is from a third-party page.", "hi": "समापन तिथि 6 नवंबर 2026 के शुद्धिपत्र से बढ़ाई गई। दिखाई गई अंतिम तिथि किसी अन्य साइट से है।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2026-11-08",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2026-11-08",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2026-11-09",
+   "end": "2026-11-18",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.exam-cbt-1",
+   "kind": "exam",
+   "label": { "en": "CBT-1 exam (December 2026)", "hi": "CBT-1 परीक्षा (दिसंबर 2026)" },
+   "raw": "December 2026",
+   "tier": "cbt-1",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+    "id": "rrb-ntpc-graduate-2026.application-status",
+    "kind": "other",
+    "label": { "en": "Application status", "hi": "आवेदन स्थिति" },
+    "start": "2026-11-26",
+    "verified": false,
+    "source": "SR"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-ntpc-graduate-2026.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "3,548",
+   "short": "3,548",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 3548,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST, ex-servicemen, PwBD, women, transgender, minorities and EBC.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST, पूर्व सैनिक, दिव्यांग, महिलाएँ, ट्रांसजेंडर, अल्पसंख्यक और EBC के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST, ex-servicemen, PwBD, women, transgender, minorities and EBC, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST, पूर्व सैनिक, दिव्यांग, महिलाएँ, ट्रांसजेंडर, अल्पसंख्यक और EBC के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "18 to 33 years on 1 Jan 2027.", "hi": "1 जनवरी 2027 को 18 से 33 वर्ष।" },
+   "short": "18–33",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Bachelor's degree in any stream from a recognised university (or equivalent).", "hi": "मान्यता प्राप्त विश्वविद्यालय से किसी भी विषय में स्नातक (या समकक्ष)।" },
+   "short": "Graduate",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.stages",
+   "kind": "stages",
+   "label": { "en": "Stages", "hi": "चरण" },
+   "value": { "en": "CBT 1, CBT 2, Document Verification and Medical Examination. No typing skill test and no CBAT under CEN 06/2026.", "hi": "CBT 1, CBT 2, दस्तावेज़ सत्यापन और चिकित्सा परीक्षा। CEN 06/2026 में टाइपिंग टेस्ट और CBAT नहीं है।" },
+   "verified": false,
+   "source": "OB"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.qualifying-marks",
+   "kind": "other",
+   "label": { "en": "Minimum qualifying marks", "hi": "न्यूनतम क्वालिफाइंग अंक" },
+   "value": { "en": "CBT 1 and CBT 2: UR and EWS 40%, OBC-NCL and SC 30%, ST 25%.", "hi": "CBT 1 और CBT 2: UR और EWS के लिए 40%, OBC-NCL और SC के लिए 30%, ST के लिए 25%।" },
+   "verified": false,
+   "source": "OB"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.shortlist",
+   "kind": "other",
+   "label": { "en": "Shortlisting", "hi": "उम्मीदवारों की छँटाई" },
+   "value": { "en": "Usually, up to 15 times the community-wise vacancies are shortlisted for CBT 2. For document verification, candidates are usually called in a 1:1 ratio to vacancies.", "hi": "आमतौर पर CBT 2 के लिए हर श्रेणी की रिक्तियों के 15 गुना तक उम्मीदवार चुने जाते हैं। दस्तावेज़ सत्यापन के लिए आमतौर पर रिक्तियों के बराबर उम्मीदवार (1:1) बुलाए जाते हैं।" },
+   "verified": false,
+   "source": "OB"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.medical-standards",
+   "kind": "other",
+   "label": { "en": "Medical standards", "hi": "चिकित्सा मानक" },
+   "value": { "en": "Chief Commercial cum Ticket Supervisor B-2; Goods Train Manager A-2; Junior Accounts Assistant cum Typist C-2; Senior Clerk cum Typist C-2.", "hi": "मुख्य वाणिज्य सह टिकट पर्यवेक्षक B-2, मालगाड़ी प्रबंधक A-2, कनिष्ठ लेखा सहायक सह टाइपिस्ट C-2 और वरिष्ठ क्लर्क सह टाइपिस्ट C-2।" },
+   "verified": false,
+   "source": "OB"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-ntpc-graduate-2026.notice-n1",
+   "date": "2026-10-07",
+   "type": "notice",
+   "title": { "en": "CEN 06/2026 detailed notification (English)", "hi": "CEN 06/2026 detailed notification (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.notice-n2",
+   "date": "2026-10-12",
+   "type": "notice",
+   "title": { "en": "CEN 06/2026 indicative notice: tentative schedule of the first-stage CBT", "hi": "CEN 06/2026 indicative notice: tentative schedule of the first-stage CBT" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.notice-n3",
+   "date": "2026-11-06",
+   "type": "notice",
+   "title": { "en": "CEN 06/2026 corrigendum 1: extension of the closing date for online applications", "hi": "CEN 06/2026 corrigendum 1: extension of the closing date for online applications" },
+   "source": "N3"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-ntpc-graduate-2026.vacancies",
+   "title": { "en": "Vacancies by post and category", "hi": "पद और श्रेणी के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post Name", "hi": "पद" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Chief Commercial cum Ticket Supervisor",
+     "61",
+     "32",
+     "9",
+     "19",
+     "6",
+     "127"
+    ],
+    [
+     "Goods Train Manager",
+     "1166",
+     "687",
+     "253",
+     "424",
+     "220",
+     "2750"
+    ],
+    [
+     "Junior Accounts Assistant cum Typist",
+     "121",
+     "74",
+     "23",
+     "47",
+     "35",
+     "300"
+    ],
+    [
+     "Senior Clerk cum Typist",
+     "169",
+     "80",
+     "20",
+     "63",
+     "39",
+     "371"
+    ],
+    [
+     "All RRB Grand Total NTPC Graduate Level",
+     "1517",
+     "873",
+     "305",
+     "553",
+     "300",
+     "3548"
+    ]
+   ],
+   "verified": false,
+   "source": "JJ"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.vacancies-by-rrb",
+   "title": { "en": "Vacancies by RRB", "hi": "RRB के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "RRB Name", "hi": "RRB" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total Post", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "RRB Ahmedabad",
+     "06",
+     "06",
+     "03",
+     "03",
+     "01",
+     "19"
+    ],
+    [
+     "RRB Ajmer",
+     "153",
+     "66",
+     "28",
+     "45",
+     "12",
+     "304"
+    ],
+    [
+     "RRB Bengaluru",
+     "144",
+     "93",
+     "32",
+     "52",
+     "25",
+     "346"
+    ],
+    [
+     "RRB Bhopal",
+     "72",
+     "13",
+     "05",
+     "38",
+     "29",
+     "157"
+    ],
+    [
+     "RRB Bhubaneswar",
+     "80",
+     "37",
+     "02",
+     "17",
+     "10",
+     "146"
+    ],
+    [
+     "RRB Bilaspur",
+     "222",
+     "145",
+     "54",
+     "80",
+     "41",
+     "542"
+    ],
+    [
+     "RRB Chandigarh",
+     "27",
+     "13",
+     "04",
+     "08",
+     "07",
+     "59"
+    ],
+    [
+     "RRB Chennai",
+     "55",
+     "36",
+     "16",
+     "22",
+     "12",
+     "141"
+    ],
+    [
+     "RRB Gorakhpur",
+     "16",
+     "05",
+     "01",
+     "05",
+     "03",
+     "30"
+    ],
+    [
+     "RRB Guwahati",
+     "43",
+     "27",
+     "09",
+     "17",
+     "08",
+     "104"
+    ],
+    [
+     "RRB Jammu-Srinagar",
+     "27",
+     "18",
+     "04",
+     "10",
+     "07",
+     "66"
+    ],
+    [
+     "RRB Kolkata",
+     "141",
+     "90",
+     "29",
+     "47",
+     "25",
+     "332"
+    ],
+    [
+     "RRB Malda",
+     "05",
+     "02",
+     "02",
+     "09",
+     "08",
+     "26"
+    ],
+    [
+     "RRB Mumbai",
+     "69",
+     "41",
+     "13",
+     "23",
+     "09",
+     "155"
+    ],
+    [
+     "RRB Muzaffarpur",
+     "34",
+     "19",
+     "07",
+     "11",
+     "07",
+     "78"
+    ],
+    [
+     "RRB Patna",
+     "07",
+     "0",
+     "0",
+     "10",
+     "12",
+     "29"
+    ],
+    [
+     "RRB Prayagraj",
+     "110",
+     "66",
+     "24",
+     "41",
+     "24",
+     "265"
+    ],
+    [
+     "RRB Ranchi",
+     "152",
+     "104",
+     "35",
+     "58",
+     "28",
+     "377"
+    ],
+    [
+     "RRB Secunderabad",
+     "25",
+     "09",
+     "05",
+     "09",
+     "08",
+     "56"
+    ],
+    [
+     "RRB Siliguri",
+     "120",
+     "78",
+     "28",
+     "44",
+     "21",
+     "291"
+    ],
+    [
+     "RRB Thiruvananthapuram",
+     "09",
+     "05",
+     "04",
+     "04",
+     "03",
+     "25"
+    ]
+   ],
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "CBT 1", "hi": "CBT 1" },
+   "rows": [
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 40,
+     "marks": 40
+    },
+    {
+     "section": { "en": "Mathematics", "hi": "गणित" },
+     "questions": 30,
+     "marks": 30
+    },
+    {
+     "section": { "en": "General Intelligence & Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 30,
+     "marks": 30
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. Scribe users get 120 minutes.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। स्क्राइब वालों को 120 मिनट मिलते हैं।" },
+    { "en": "CBT 1 shortlists candidates for CBT 2.", "hi": "CBT 1 से CBT 2 के लिए छँटाई होती है।" }
+   ],
+   "source": "OB"
+  },
+  {
+   "title": { "en": "CBT 2", "hi": "CBT 2" },
+   "rows": [
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 50,
+     "marks": 50
+    },
+    {
+     "section": { "en": "Mathematics", "hi": "गणित" },
+     "questions": 35,
+     "marks": 35
+    },
+    {
+     "section": { "en": "General Intelligence & Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 35,
+     "marks": 35
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "120 questions, 120 marks. 1/3 mark cut for each wrong answer. Scribe users get 120 minutes.", "hi": "120 प्रश्न, 120 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। स्क्राइब वालों को 120 मिनट मिलते हैं।" },
+    { "en": "No typing skill test and no CBAT under CEN 06/2026.", "hi": "CEN 06/2026 में टाइपिंग टेस्ट और CBAT नहीं है।" }
+   ],
+   "source": "OB"
+  }
+ ],
+ "sectionState": {
+  "cutoffs": "not_announced"
+ }
+}

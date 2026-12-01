@@ -1,0 +1,778 @@
+{
+ "version": 1,
+ "id": "rrb-technician-2026",
+ "exam": "rrb-technician",
+ "year": 2026,
+ "name": { "en": "RRB Technician 2026 (CEN 02/2026)", "hi": "RRB तकनीशियन 2026 (CEN 02/2026)" },
+ "updatedAt": "2026-11-29",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 02/2026", "hi": "RRB पोर्टल: CEN 02/2026 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=02/2026&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 02/2026", "hi": "sarkariresult.com पेज, CEN 02/2026" },
+   "url": "https://www.sarkariresult.com/railway/rrb-technician-cen-02-2026/",
+   "date": "2026-10-15",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 02/2026 detailed notification (English)", "hi": "CEN 02/2026 detailed notification (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1783081193700Detailed_CEN_02_20262.pdf/examsDocuments",
+   "date": "2026-06-30",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 02/2026 tentative schedule of CBT", "hi": "CEN 02/2026 tentative schedule of CBT" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1789044386892Tentative_schedule_tec_02_2026_ENGLISH.pdf/examsDocuments",
+   "date": "2026-09-10",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 02/2026 notice to check application status", "hi": "CEN 02/2026 notice to check application status" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1789045819129notice_on_appln_status_ENGLISH.pdf/examsDocuments",
+   "date": "2026-09-10",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 02/2026 city intimation slip and helpdesk notice", "hi": "CEN 02/2026 city intimation slip and helpdesk notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1790508076412Notice_regarding_city_intimation_and_help_desk_link_dated_27_09.pdf/examsDocuments",
+   "date": "2026-09-27",
+   "official": true
+  },
+  "N5": {
+   "title": { "en": "CEN 02/2026 Technician Grade III questions, responses and answer keys: objection notice", "hi": "CEN 02/2026 Technician Grade III questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1792060491825Notice_on_viewing_of_obj_tracker__Tech_Grade_III.pdf/examsDocuments",
+   "date": "2026-10-15",
+   "official": true
+  },
+  "N6": {
+   "title": { "en": "CEN 02/2026 Technician Grade I (Signal) questions, responses and answer keys: objection notice", "hi": "CEN 02/2026 Technician Grade I (Signal) questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1792060256462Notice_on_viewing_of_obj_tracker_Tech_Grade-I_Signal.pdf/examsDocuments",
+   "date": "2026-10-15",
+   "official": true
+  },
+  "N7": {
+   "title": { "en": "CEN 02/2026 corrigendum 1: enhancement of Technician Grade III vacancies (categories 5, 12 and 15)", "hi": "CEN 02/2026 corrigendum 1: enhancement of Technician Grade III vacancies (categories 5, 12 and 15)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1792156271141Notice_for_enhancement_of_vacancies_dtd_16_10.pdf/examsDocuments",
+   "date": "2026-10-16",
+   "official": true
+  },
+  "BOE": {
+   "title": { "en": "BookOfExams: RRB Technician 2026 (pattern, stages, revised vacancies, objection dates)", "hi": "BookOfExams: RRB Technician 2026" },
+   "url": "https://www.bookofexams.in/rrb-technician/",
+   "date": "2026-11-24",
+   "official": false,
+   "site": "bookofexams.in"
+  },
+  "TB": {
+   "title": { "en": "Testbook: RRB Technician Vacancy 2026, 7,325 vacancies zone-wise", "hi": "Testbook: RRB Technician Vacancy 2026" },
+   "url": "https://testbook.com/news/rrb-technician-vacancy-2026-zone-wise/",
+   "date": "2026-10-16",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "GDV": {
+   "title": { "en": "Guidely: RRB Technician Vacancy", "hi": "Guidely: RRB Technician Vacancy" },
+   "url": "https://guidely.in/exams/railway/rrb-technician-vacancy",
+   "official": false,
+   "site": "guidely.in"
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-technician-2026.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2026-06-30",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-technician-2026.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2026-06-30",
+   "end": "2026-07-29",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2026.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2026-07-29",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2026.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2026-07-29",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2026.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2026-08-01",
+   "end": "2026-08-10",
+   "verified": false,
+   "source": "GDV"
+  },
+  {
+   "id": "rrb-technician-2026.city-slip",
+   "kind": "city-slip",
+   "label": { "en": "Exam city slip", "hi": "परीक्षा शहर पर्ची" },
+   "start": "2026-09-27",
+   "note": { "en": "Technician Grade III. The Grade I (Signal) link came on 2 Oct 2026.", "hi": "Technician Grade III। Grade I (Signal) का लिंक 2 अक्टूबर 2026 को आया।" },
+   "verified": true,
+   "source": "N4"
+  },
+  {
+   "id": "rrb-technician-2026.exam",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2026-10-06",
+   "end": "2026-10-09",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2026.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer key", "hi": "उत्तर कुंजी" },
+   "start": "2026-10-15",
+   "note": { "en": "Technician Grade III and Grade I (Signal) notices, both dated 15 Oct 2026.", "hi": "Technician Grade III और Grade I (Signal) की सूचनाएँ, दोनों 15 अक्टूबर 2026 की।" },
+   "verified": true,
+   "source": "N5"
+  },
+  {
+   "id": "rrb-technician-2026.objection-end",
+   "kind": "objection-end",
+   "label": { "en": "Last date to object to answer key", "hi": "उत्तर कुंजी पर आपत्ति की अंतिम तिथि" },
+   "start": "2026-10-22",
+   "note": { "en": "Window closed 22 Oct 2026 at 11:55 PM for both Grade I (Signal) and Grade III. Objection fee ₹50 per question.", "hi": "विंडो 22 अक्टूबर 2026 रात 11:55 बजे बंद हुई, Grade I (Signal) और Grade III दोनों के लिए। आपत्ति शुल्क ₹50 प्रति प्रश्न।" },
+   "verified": false,
+   "source": "BOE"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-technician-2026.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "7,325",
+   "short": "7,325",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 7325,
+   "verified": false,
+   "source": "BOE"
+  },
+  {
+   "id": "rrb-technician-2026.vacancies-note",
+   "kind": "vacancies",
+   "label": { "en": "About the total", "hi": "कुल के बारे में" },
+   "value": { "en": "Corrigendum 1 dated 16 Oct 2026 raised Grade III vacancies from 6,234 to 7,002 (+768): Carriage & Wagon +235, Fitter (OL) +523, Welder (OL) +10. Grade I (Signal) is unchanged at 323. Category split overall: UR 3,024, OBC 1,743, EWS 727, SC 1,156, ST 675.", "hi": "16 अक्टूबर 2026 के शुद्धिपत्र 1 से Grade III रिक्तियाँ 6,234 से बढ़कर 7,002 हो गईं (+768): Carriage & Wagon +235, Fitter (OL) +523, Welder (OL) +10। Grade I (Signal) 323 पर अपरिवर्तित है। कुल श्रेणीवार: UR 3,024, OBC 1,743, EWS 727, SC 1,156, ST 675।" },
+   "verified": false,
+   "source": "BOE"
+  },
+  {
+   "id": "rrb-technician-2026.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST and PwBD.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST और दिव्यांग के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2026.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST and PwBD, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST और दिव्यांग के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2026.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "On 1 Jul 2026: 18 to 30 years for Technician Grade III; 18 to 33 years for Technician Grade I (Signal).", "hi": "1 जुलाई 2026 को: Technician Grade III के लिए 18 से 30 वर्ष; Technician Grade I (Signal) के लिए 18 से 33 वर्ष।" },
+   "short": "18–30/33",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2026.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Grade III: 10th plus ITI in a related trade. Grade I (Signal): B.Sc in Physics, Electronics, Computer Science, IT or Instrumentation (or a mix of these), or a BE/B.Tech or 3-year diploma in the same streams.", "hi": "Grade III: संबंधित ट्रेड में 10वीं और ITI। Grade I (Signal): भौतिकी, इलेक्ट्रॉनिक्स, कंप्यूटर साइंस, IT या इंस्ट्रूमेंटेशन (या इनके मिश्रण) में B.Sc, या इन्हीं शाखाओं में BE/B.Tech या 3 वर्षीय डिप्लोमा।" },
+   "short": "10th + ITI / B.Sc / diploma",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2026.stages",
+   "kind": "stages",
+   "label": { "en": "Selection stages", "hi": "चयन चरण" },
+   "value": { "en": "Single CBT, then document verification and medical examination. There is no CBT-2 in this cycle.", "hi": "एक CBT, फिर दस्तावेज़ सत्यापन और चिकित्सा परीक्षा। इस चक्र में CBT-2 नहीं है।" },
+   "verified": false,
+   "source": "BOE"
+  },
+  {
+   "id": "rrb-technician-2026.pay",
+   "kind": "pay",
+   "label": { "en": "Pay", "hi": "वेतन" },
+   "value": { "en": "Technician Grade I (Signal) is Pay Level 5; Technician Grade III is Pay Level 2.", "hi": "Technician Grade I (Signal) वेतन स्तर 5 है; Technician Grade III वेतन स्तर 2 है।" },
+   "verified": false,
+   "source": "BOE"
+  },
+  {
+   "id": "rrb-technician-2026.shortlist",
+   "kind": "other",
+   "label": { "en": "Shortlisting", "hi": "उम्मीदवारों की छँटाई" },
+   "value": { "en": "Document verification calls candidates equal to the vacancies (1:1), RRB-wise, on CBT merit.", "hi": "हर RRB में CBT की मेरिट के आधार पर दस्तावेज़ सत्यापन के लिए रिक्तियों के बराबर उम्मीदवार (1:1) बुलाए जाते हैं।" },
+   "verified": false,
+   "source": "GDV"
+  },
+  {
+   "id": "rrb-technician-2026.medical-standards",
+   "kind": "other",
+   "label": { "en": "Medical standards", "hi": "चिकित्सा मानक" },
+   "value": { "en": "Grade I (Signal): B-1. Grade III depends on the trade: Track Machine A-3, Crane Driver B-2, open-line trades B-1, workshop and production-unit trades C-1.", "hi": "ग्रेड I (सिग्नल): B-1। ग्रेड III में ट्रेड के अनुसार मानक हैं: ट्रैक मशीन A-3, क्रेन चालक B-2, ओपन लाइन ट्रेड B-1 और वर्कशॉप व उत्पादन इकाई के ट्रेड C-1।" },
+   "verified": false,
+   "source": "GDV"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-technician-2026.notice-n1",
+   "date": "2026-06-30",
+   "type": "notice",
+   "title": { "en": "CEN 02/2026 detailed notification (English)", "hi": "CEN 02/2026 detailed notification (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-technician-2026.notice-n2",
+   "date": "2026-09-10",
+   "type": "notice",
+   "title": { "en": "CEN 02/2026 tentative schedule of CBT", "hi": "CEN 02/2026 tentative schedule of CBT" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-technician-2026.notice-n3",
+   "date": "2026-09-10",
+   "type": "notice",
+   "title": { "en": "CEN 02/2026 notice to check application status", "hi": "CEN 02/2026 notice to check application status" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-technician-2026.notice-n4",
+   "date": "2026-09-27",
+   "type": "notice",
+   "title": { "en": "CEN 02/2026 city intimation slip and helpdesk notice", "hi": "CEN 02/2026 city intimation slip and helpdesk notice" },
+   "source": "N4"
+  },
+  {
+   "id": "rrb-technician-2026.notice-n5",
+   "date": "2026-10-15",
+   "type": "answer-key",
+   "title": { "en": "CEN 02/2026 Technician Grade III questions, responses and answer keys: objection notice", "hi": "CEN 02/2026 Technician Grade III questions, responses and answer keys: objection notice" },
+   "source": "N5"
+  },
+  {
+   "id": "rrb-technician-2026.notice-n6",
+   "date": "2026-10-15",
+   "type": "answer-key",
+   "title": { "en": "CEN 02/2026 Technician Grade I (Signal) questions, responses and answer keys: objection notice", "hi": "CEN 02/2026 Technician Grade I (Signal) questions, responses and answer keys: objection notice" },
+   "source": "N6"
+  },
+  {
+   "id": "rrb-technician-2026.notice-n7",
+   "date": "2026-10-16",
+   "type": "notice",
+   "title": { "en": "CEN 02/2026 corrigendum 1: enhancement of Technician Grade III vacancies (categories 5, 12 and 15)", "hi": "CEN 02/2026 corrigendum 1: enhancement of Technician Grade III vacancies (categories 5, 12 and 15)" },
+   "source": "N7"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-technician-2026.vacancies",
+   "title": { "en": "Vacancies by post and category", "hi": "पद और श्रेणी के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post Name", "hi": "पद" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Technician Grade I Signal",
+     "120",
+     "84",
+     "32",
+     "50",
+     "37",
+     "323"
+    ],
+    [
+     "Technician Grade III",
+     "2904",
+     "1659",
+     "695",
+     "1106",
+     "638",
+     "7002"
+    ],
+    [
+     "Grand Total",
+     "3024",
+     "1743",
+     "727",
+     "1156",
+     "675",
+     "7325"
+    ]
+   ],
+   "verified": false,
+   "source": "TB"
+  },
+  {
+   "id": "rrb-technician-2026.vacancies-by-rrb",
+   "title": { "en": "Vacancies by RRB", "hi": "RRB के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "RRB Name", "hi": "RRB" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "RRB Ahmedabad",
+     "127",
+     "62",
+     "33",
+     "38",
+     "20",
+     "280"
+    ],
+    [
+     "RRB Ajmer",
+     "126",
+     "23",
+     "19",
+     "45",
+     "16",
+     "229"
+    ],
+    [
+     "RRB Bengaluru",
+     "95",
+     "59",
+     "34",
+     "63",
+     "39",
+     "290"
+    ],
+    [
+     "RRB Bhopal",
+     "124",
+     "43",
+     "18",
+     "30",
+     "11",
+     "226"
+    ],
+    [
+     "RRB Bhubaneswar",
+     "65",
+     "34",
+     "12",
+     "17",
+     "8",
+     "136"
+    ],
+    [
+     "RRB Bilaspur",
+     "88",
+     "25",
+     "8",
+     "14",
+     "12",
+     "147"
+    ],
+    [
+     "RRB Chandigarh",
+     "232",
+     "141",
+     "53",
+     "94",
+     "57",
+     "577"
+    ],
+    [
+     "RRB Chennai",
+     "233",
+     "150",
+     "58",
+     "100",
+     "69",
+     "610"
+    ],
+    [
+     "RRB Gorakhpur",
+     "96",
+     "48",
+     "26",
+     "36",
+     "28",
+     "234"
+    ],
+    [
+     "RRB Guwahati",
+     "190",
+     "135",
+     "56",
+     "83",
+     "42",
+     "506"
+    ],
+    [
+     "RRB Jammu-Srinagar",
+     "9",
+     "6",
+     "4",
+     "3",
+     "4",
+     "26"
+    ],
+    [
+     "RRB Kolkata",
+     "285",
+     "188",
+     "81",
+     "107",
+     "70",
+     "731"
+    ],
+    [
+     "RRB Malda",
+     "76",
+     "26",
+     "16",
+     "15",
+     "9",
+     "142"
+    ],
+    [
+     "RRB Mumbai",
+     "486",
+     "301",
+     "107",
+     "178",
+     "84",
+     "1156"
+    ],
+    [
+     "RRB Muzaffarpur",
+     "68",
+     "42",
+     "16",
+     "24",
+     "18",
+     "168"
+    ],
+    [
+     "RRB Patna",
+     "19",
+     "11",
+     "3",
+     "7",
+     "15",
+     "55"
+    ],
+    [
+     "RRB Prayagraj",
+     "127",
+     "72",
+     "20",
+     "42",
+     "21",
+     "282"
+    ],
+    [
+     "RRB Ranchi",
+     "108",
+     "67",
+     "28",
+     "83",
+     "23",
+     "309"
+    ],
+    [
+     "RRB Secunderabad",
+     "195",
+     "122",
+     "63",
+     "77",
+     "57",
+     "514"
+    ],
+    [
+     "RRB Siliguri",
+     "115",
+     "82",
+     "29",
+     "45",
+     "25",
+     "296"
+    ],
+    [
+     "RRB Thiruvananthapuram",
+     "160",
+     "106",
+     "43",
+     "55",
+     "47",
+     "411"
+    ],
+    [
+     "All RRBs",
+     "3024",
+     "1743",
+     "727",
+     "1156",
+     "675",
+     "7325"
+    ]
+   ],
+   "verified": false,
+   "source": "TB"
+  },
+  {
+   "id": "rrb-technician-2026.vacancies-by-trade",
+   "title": { "en": "Technician Grade III vacancies by trade (revised)", "hi": "Technician Grade III रिक्तियाँ, ट्रेड के अनुसार (संशोधित)" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Post / Trade", "hi": "पद / ट्रेड" },
+    { "en": "Vacancies", "hi": "रिक्तियाँ" }
+   ],
+   "rows": [
+    [
+     "2",
+     "Technician Grade III Track Machine",
+     "172"
+    ],
+    [
+     "3",
+     "Technician Grade III Blacksmith",
+     "306"
+    ],
+    [
+     "4",
+     "Technician Grade III Bridge",
+     "34"
+    ],
+    [
+     "5",
+     "Technician Grade III Carriage and Wagon",
+     "736"
+    ],
+    [
+     "6",
+     "Technician Grade III Diesel Electrical",
+     "206"
+    ],
+    [
+     "7",
+     "Technician Grade III Diesel Mechanical",
+     "346"
+    ],
+    [
+     "8",
+     "Technician Grade III Electrical / TRS",
+     "268"
+    ],
+    [
+     "9",
+     "Technician Grade III Electrical (GS)",
+     "329"
+    ],
+    [
+     "10",
+     "Technician Grade III Electrical (TRD)",
+     "152"
+    ],
+    [
+     "11",
+     "Technician Grade III EMU",
+     "147"
+    ],
+    [
+     "12",
+     "Technician Grade III Fitter (OL)",
+     "992"
+    ],
+    [
+     "13",
+     "Technician Grade III Refrigeration and Air Conditioning",
+     "162"
+    ],
+    [
+     "14",
+     "Technician Grade III (S & T)",
+     "320"
+    ],
+    [
+     "15",
+     "Technician Grade III Welder (OL)",
+     "160"
+    ],
+    [
+     "16",
+     "Technician Grade III Crane Driver",
+     "13"
+    ],
+    [
+     "17",
+     "Technician Grade III Carpenter (Workshop)",
+     "229"
+    ],
+    [
+     "18",
+     "Technician Grade III Electrical (PU & WS)",
+     "128"
+    ],
+    [
+     "19",
+     "Technician Grade III Fitter (PU & WS)",
+     "1109"
+    ],
+    [
+     "20",
+     "Technician Grade III Machinist (Workshop)",
+     "123"
+    ],
+    [
+     "21",
+     "Technician Grade III Mechanical (Workshop)",
+     "193"
+    ],
+    [
+     "22",
+     "Technician Grade III Millwright",
+     "170"
+    ],
+    [
+     "23",
+     "Technician Grade III Painter (Workshop)",
+     "77"
+    ],
+    [
+     "24",
+     "Technician Grade III Trimmer (Workshop)",
+     "46"
+    ],
+    [
+     "25",
+     "Technician Grade III Welder (PU & WS)",
+     "584"
+    ],
+    [
+     "",
+     "Grade III Total",
+     "7002"
+    ]
+   ],
+   "verified": false,
+   "source": "TB"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "CBT – Technician Grade 1 (Signal)", "hi": "CBT – Technician Grade 1 (Signal)" },
+   "rows": [
+    {
+     "section": { "en": "Basic Science and Engineering", "hi": "बुनियादी विज्ञान और इंजीनियरिंग" },
+     "questions": 35,
+     "marks": 35
+    },
+    {
+     "section": { "en": "Mathematics", "hi": "गणित" },
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "section": { "en": "Basics of Computers and Applications", "hi": "कंप्यूटर और अनुप्रयोगों की मूल बातें" },
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "section": { "en": "General Intelligence and Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 15,
+     "marks": 15
+    },
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 10,
+     "marks": 10
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer; 0 for unattempted. Marks are normalised across shifts.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा; बिना उत्तर पर 0। शिफ्टों के बीच अंकों का सामान्यीकरण होता है।" },
+    { "en": "Qualifying marks: 40% for UR and EWS, lower for reserved categories. Selection is on normalised merit.", "hi": "क्वालिफाइंग अंक: UR और EWS के लिए 40%, आरक्षित श्रेणियों के लिए कम। चयन सामान्यीकृत मेरिट पर होता है।" }
+   ],
+   "source": "BOE"
+  },
+  {
+   "title": { "en": "CBT – Technician Grade 3", "hi": "CBT – Technician Grade 3" },
+   "rows": [
+    {
+     "section": { "en": "General Science", "hi": "सामान्य विज्ञान" },
+     "questions": 40,
+     "marks": 40
+    },
+    {
+     "section": { "en": "Mathematics", "hi": "गणित" },
+     "questions": 25,
+     "marks": 25
+    },
+    {
+     "section": { "en": "General Intelligence and Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 25,
+     "marks": 25
+    },
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 10,
+     "marks": 10
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer; 0 for unattempted. Marks are normalised across shifts.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा; बिना उत्तर पर 0। शिफ्टों के बीच अंकों का सामान्यीकरण होता है।" },
+    { "en": "There is no CBT-2 in this cycle: a single CBT, then document verification and medical examination.", "hi": "इस चक्र में CBT-2 नहीं है: एक CBT, फिर दस्तावेज़ सत्यापन और चिकित्सा परीक्षा।" }
+   ],
+   "source": "BOE"
+  }
+ ],
+ "sectionState": {
+  "cutoffs": "not_announced"
+ }
+}

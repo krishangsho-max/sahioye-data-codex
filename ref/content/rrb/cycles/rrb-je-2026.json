@@ -1,0 +1,680 @@
+{
+ "version": 1,
+ "id": "rrb-je-2026",
+ "exam": "rrb-je",
+ "year": 2026,
+ "name": { "en": "RRB JE 2026 (CEN 04/2026)", "hi": "RRB JE 2026 (CEN 04/2026)" },
+ "updatedAt": "2026-11-29",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 04/2026", "hi": "RRB पोर्टल: CEN 04/2026 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=04/2026&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 04/2026", "hi": "sarkariresult.com पेज, CEN 04/2026" },
+   "url": "https://www.sarkariresult.com/2026/railway-rrb-junior-engineer-cen-04-2026/",
+   "date": "2026-11-11",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 04/2026 detailed notification: JE, DMS and CMA (English)", "hi": "CEN 04/2026 detailed notification: JE, DMS and CMA (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1787058904504CEN_04_2026_JE_DMS_English.pdf/examsDocuments",
+   "date": "2026-08-13",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 04/2026 corrigendum 1", "hi": "CEN 04/2026 corrigendum 1" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1787573094557Corrigendum_1_CEN_04-2026_English.pdf/examsDocuments",
+   "date": "2026-08-18",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 04/2026 revised tentative schedule of CBT-I", "hi": "CEN 04/2026 revised tentative schedule of CBT-I" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1791020485858JE_Revised_Schedule_of_CBT-I.pdf/examsDocuments",
+   "date": "2026-10-02",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 04/2026 notice to check application status", "hi": "CEN 04/2026 notice to check application status" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1791366722209Notice_on_application_status_CEN_04-2026_07.10.2026.pdf/examsDocuments",
+   "date": "2026-10-07",
+   "official": true
+  },
+  "N5": {
+   "title": { "en": "CEN 04/2026 city intimation slip and helpdesk notice", "hi": "CEN 04/2026 city intimation slip and helpdesk notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1792247858944Notice_downloading_city_intimation_slip_CEN-04-2026_JE.pdf/examsDocuments",
+   "date": "2026-10-17",
+   "official": true
+  },
+  "N6": {
+   "title": { "en": "CEN 04/2026 revised schedule of CBT-I", "hi": "CEN 04/2026 revised schedule of CBT-I" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1793185530306Reschedule_Notice_of_CBT-I_CEN-04-2026_JEs_English.pdf/examsDocuments",
+   "date": "2026-10-28",
+   "official": true
+  },
+  "N7": {
+   "title": { "en": "CEN 04/2026 corrigendum 2: enhancement of JE (P. Way) and JE (S&T/Signal) vacancies", "hi": "CEN 04/2026 corrigendum 2: enhancement of JE (P. Way) and JE (S&T/Signal) vacancies" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1793795455502Corrigendum_2_CEN_04-2026_%28Enhancement_JE_P.Way_%26_JE_Signal%29_04.11.2024.pdf/examsDocuments",
+   "date": "2026-11-04",
+   "official": true
+  },
+  "N8": {
+   "title": { "en": "CEN 04/2026 CBT-I questions, responses and answer keys: objection notice", "hi": "CEN 04/2026 CBT-I questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1794316405987Notice_Objection_Tracker_CBT-I_CEN-04-2026_%28JE%29.pdf/examsDocuments",
+   "date": "2026-11-10",
+   "official": true
+  },
+  "N9": {
+   "title": { "en": "CEN 04/2026 extension of the objection window for CBT-I", "hi": "CEN 04/2026 extension of the objection window for CBT-I" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1795007398320Extension_Notice_Objection_Tracker_CBT-I_CEN_04-2026_%28JE%29_18.11.2026.pdf/examsDocuments",
+   "date": "2026-11-18",
+   "official": true
+  },
+  "A247": {
+   "title": { "en": "Adda247: RRB JE Syllabus 2026, CBT 1 & CBT 2 exam pattern", "hi": "Adda247: RRB JE Syllabus 2026" },
+   "url": "https://www.adda247.com/rrb-je/syllabus",
+   "official": false,
+   "site": "adda247.com"
+  },
+  "OB": {
+   "title": { "en": "Oliveboard: RRB JE Vacancy 2026, 4,487 revised vacancies zone-wise", "hi": "Oliveboard: RRB JE Vacancy 2026" },
+   "url": "https://www.oliveboard.in/blog/rrb-je-vacancy/",
+   "date": "2026-11-17",
+   "official": false,
+   "site": "oliveboard.in"
+  },
+  "G": {
+   "title": { "en": "Guidely: RRB JE Result 2026 (CBT 1 dates, revised vacancies)", "hi": "Guidely: RRB JE Result 2026" },
+   "url": "http://guidely.in/exams/railway/rrb-je-result",
+   "date": "2026-11-20",
+   "official": false,
+   "site": "guidely.in"
+  },
+  "AG": {
+   "title": { "en": "AglaSem: RRB JE Result 2026, CEN 04/2026 status (objection window to 20 Nov)", "hi": "AglaSem: RRB JE Result 2026" },
+   "url": "https://career.aglasem.com/railway/rrb-je/result",
+   "date": "2026-11-19",
+   "official": false,
+   "site": "career.aglasem.com"
+  },
+  "JAI": {
+   "title": { "en": "JobsAlertsIndia: RRB JE 2026 (post-wise vacancies, corrigendum chain)", "hi": "JobsAlertsIndia: RRB JE 2026" },
+   "url": "https://jobsalertsindia.com/rrb-je-2026/",
+   "official": false,
+   "site": "jobsalertsindia.com"
+  },
+  "PK": {
+   "title": { "en": "Pareeksha: RRB JE Exam Pattern", "hi": "Pareeksha: RRB JE Exam Pattern" },
+   "url": "https://pareeksha.in/rrb-je/exam-pattern",
+   "official": false,
+   "site": "pareeksha.in"
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-je-2026.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2026-08-13",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-je-2026.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2026-08-14",
+   "end": "2026-09-13",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2026.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2026-09-13",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2026.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2026-09-15",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2026.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2026-09-16",
+   "end": "2026-09-25",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2026.city-slip-cbt-1",
+   "kind": "city-slip",
+   "label": { "en": "CBT-1 exam city slip", "hi": "CBT-1 परीक्षा शहर पर्ची" },
+   "start": "2026-10-17",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "N5"
+  },
+  {
+   "id": "rrb-je-2026.admit-card-cbt-1",
+   "kind": "admit-card",
+   "label": { "en": "CBT-1 admit card", "hi": "CBT-1 प्रवेश पत्र" },
+   "start": "2026-10-23",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-je-2026.exam-cbt-1",
+   "kind": "exam",
+   "label": { "en": "CBT-1 exam", "hi": "CBT-1 परीक्षा" },
+   "start": "2026-10-27",
+   "end": "2026-11-02",
+   "note": { "en": "Main exam 27–28 Oct 2026. Four postponed Andhra Pradesh centres re-examined on 2 Nov 2026 (revised schedule notice of 28 Oct).", "hi": "मुख्य परीक्षा 27–28 अक्टूबर 2026। आंध्र प्रदेश के चार स्थगित केंद्रों की पुनः परीक्षा 2 नवंबर 2026 को हुई (28 अक्टूबर की संशोधित सूचना)।" },
+   "tier": "cbt-1",
+   "verified": false,
+   "source": "G"
+  },
+  {
+   "id": "rrb-je-2026.answer-key-cbt-1",
+   "kind": "answer-key",
+   "label": { "en": "CBT-1 answer key", "hi": "CBT-1 उत्तर कुंजी" },
+   "start": "2026-11-10",
+   "note": { "en": "The objection window was extended by a notice dated 18 Nov 2026.", "hi": "आपत्ति की अवधि 18 नवंबर 2026 की सूचना से बढ़ाई गई।" },
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "N8"
+  },
+  {
+   "id": "rrb-je-2026.objection-end-cbt-1",
+   "kind": "objection-end",
+   "label": { "en": "Last date to object to CBT-1 answer key", "hi": "CBT-1 उत्तर कुंजी पर आपत्ति की अंतिम तिथि" },
+   "start": "2026-11-20",
+   "note": { "en": "Window 11–20 Nov 2026; first closing date 17 Nov, extended by the notice dated 18 Nov 2026.", "hi": "विंडो 11–20 नवंबर 2026; पहली अंतिम तिथि 17 नवंबर थी, 18 नवंबर 2026 की सूचना से बढ़ाई गई।" },
+   "tier": "cbt-1",
+   "verified": false,
+   "source": "AG"
+  },
+  {
+    "id": "rrb-je-2026.application-status",
+    "kind": "other",
+    "label": { "en": "Application status", "hi": "आवेदन स्थिति" },
+    "start": "2026-10-07",
+    "verified": false,
+    "source": "SR"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-je-2026.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "4,487",
+   "short": "4,487",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 4487,
+   "verified": false,
+   "source": "OB"
+  },
+  {
+   "id": "rrb-je-2026.vacancies-note",
+   "kind": "vacancies",
+   "label": { "en": "About the total", "hi": "कुल के बारे में" },
+   "value": { "en": "Corrigendum 2 dated 4 Nov 2026 raised the total from 4,029 to 4,487, adding 423 JE (P. Way) and 35 JE (S&T/Signal) posts. Post-wise: Junior Engineer 4,128, Depot Material Superintendent 324, Chemical & Metallurgical Assistant 35. Category split: UR 1,898, OBC 1,041, EWS 441, SC 703, ST 404.", "hi": "4 नवंबर 2026 के शुद्धिपत्र 2 से कुल 4,029 से बढ़कर 4,487 हो गया, JE (P. Way) के 423 और JE (S&T/Signal) के 35 पद जुड़े। पदवार: Junior Engineer 4,128, Depot Material Superintendent 324, Chemical & Metallurgical Assistant 35। श्रेणीवार: UR 1,898, OBC 1,041, EWS 441, SC 703, ST 404।" },
+   "verified": false,
+   "source": "OB"
+  },
+  {
+   "id": "rrb-je-2026.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST, PwBD and women.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST, दिव्यांग और महिलाएँ के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2026.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST, PwBD and women, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST, दिव्यांग और महिलाएँ के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2026.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "18 to 33 years on 1 Jan 2027.", "hi": "1 जनवरी 2027 को 18 से 33 वर्ष।" },
+   "short": "18–33",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2026.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Engineering diploma or degree in the discipline of the post (post-wise details are in the notification).", "hi": "पद के विषय में इंजीनियरिंग डिप्लोमा या डिग्री (पद अनुसार ब्योरा अधिसूचना में)।" },
+   "short": "Diploma / degree",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2026.stages",
+   "kind": "stages",
+   "label": { "en": "Selection stages", "hi": "चयन चरण" },
+   "value": { "en": "CBT 1 (screening), CBT 2, document verification and medical examination. Final merit is based on CBT 2 marks.", "hi": "CBT 1 (छँटाई), CBT 2, दस्तावेज़ सत्यापन और चिकित्सा परीक्षा। अंतिम मेरिट CBT 2 के अंकों पर बनती है।" },
+   "verified": false,
+   "source": "A247"
+  },
+  {
+   "id": "rrb-je-2026.shortlist",
+   "kind": "other",
+   "label": { "en": "Shortlisting", "hi": "उम्मीदवारों की छँटाई" },
+   "value": { "en": "Document verification calls candidates equal to the vacancies (1:1), on CBT 2 merit.", "hi": "CBT 2 की मेरिट के आधार पर दस्तावेज़ सत्यापन के लिए रिक्तियों के बराबर उम्मीदवार (1:1) बुलाए जाते हैं।" },
+   "verified": false,
+   "source": "PK"
+  },
+  {
+   "id": "rrb-je-2026.medical-standards",
+   "kind": "other",
+   "label": { "en": "Medical standards", "hi": "चिकित्सा मानक" },
+   "value": { "en": "A-3, B-1, B-2 or C-1, depending on the post.", "hi": "पद के अनुसार A-3, B-1, B-2 या C-1।" },
+   "verified": false,
+   "source": "PK"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-je-2026.notice-n1",
+   "date": "2026-08-13",
+   "type": "notice",
+   "title": { "en": "CEN 04/2026 detailed notification: JE, DMS and CMA (English)", "hi": "CEN 04/2026 detailed notification: JE, DMS and CMA (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-je-2026.notice-n2",
+   "date": "2026-08-18",
+   "type": "notice",
+   "title": { "en": "CEN 04/2026 corrigendum 1", "hi": "CEN 04/2026 corrigendum 1" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-je-2026.notice-n3",
+   "date": "2026-10-02",
+   "type": "notice",
+   "title": { "en": "CEN 04/2026 revised tentative schedule of CBT-I", "hi": "CEN 04/2026 revised tentative schedule of CBT-I" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-je-2026.notice-n4",
+   "date": "2026-10-07",
+   "type": "notice",
+   "title": { "en": "CEN 04/2026 notice to check application status", "hi": "CEN 04/2026 notice to check application status" },
+   "source": "N4"
+  },
+  {
+   "id": "rrb-je-2026.notice-n5",
+   "date": "2026-10-17",
+   "type": "notice",
+   "title": { "en": "CEN 04/2026 city intimation slip and helpdesk notice", "hi": "CEN 04/2026 city intimation slip and helpdesk notice" },
+   "source": "N5"
+  },
+  {
+   "id": "rrb-je-2026.notice-n6",
+   "date": "2026-10-28",
+   "type": "notice",
+   "title": { "en": "CEN 04/2026 revised schedule of CBT-I", "hi": "CEN 04/2026 revised schedule of CBT-I" },
+   "source": "N6"
+  },
+  {
+   "id": "rrb-je-2026.notice-n7",
+   "date": "2026-11-04",
+   "type": "notice",
+   "title": { "en": "CEN 04/2026 corrigendum 2: enhancement of JE (P. Way) and JE (S&T/Signal) vacancies", "hi": "CEN 04/2026 corrigendum 2: enhancement of JE (P. Way) and JE (S&T/Signal) vacancies" },
+   "source": "N7"
+  },
+  {
+   "id": "rrb-je-2026.notice-n8",
+   "date": "2026-11-10",
+   "type": "answer-key",
+   "title": { "en": "CEN 04/2026 CBT-I questions, responses and answer keys: objection notice", "hi": "CEN 04/2026 CBT-I questions, responses and answer keys: objection notice" },
+   "source": "N8"
+  },
+  {
+   "id": "rrb-je-2026.notice-n9",
+   "date": "2026-11-18",
+   "type": "notice",
+   "title": { "en": "CEN 04/2026 extension of the objection window for CBT-I", "hi": "CEN 04/2026 extension of the objection window for CBT-I" },
+   "source": "N9"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-je-2026.vacancies",
+   "title": { "en": "Vacancies by post and category", "hi": "पद और श्रेणी के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post Name", "hi": "पद" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Junior Engineer, DMS and CMA (all posts)",
+     "1898",
+     "1041",
+     "441",
+     "703",
+     "404",
+     "4487"
+    ]
+   ],
+   "verified": false,
+   "source": "OB"
+  },
+  {
+   "id": "rrb-je-2026.vacancies-by-rrb",
+   "title": { "en": "Vacancies by RRB", "hi": "RRB के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "RRB Name", "hi": "RRB" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "RRB Ahmedabad",
+     "49",
+     "38",
+     "17",
+     "24",
+     "19",
+     "147"
+    ],
+    [
+     "RRB Ajmer",
+     "125",
+     "74",
+     "25",
+     "44",
+     "14",
+     "282"
+    ],
+    [
+     "RRB Bengaluru",
+     "119",
+     "80",
+     "32",
+     "45",
+     "23",
+     "299"
+    ],
+    [
+     "RRB Bhopal",
+     "94",
+     "51",
+     "17",
+     "31",
+     "17",
+     "210"
+    ],
+    [
+     "RRB Bhubaneswar",
+     "75",
+     "46",
+     "21",
+     "31",
+     "13",
+     "186"
+    ],
+    [
+     "RRB Bilaspur",
+     "82",
+     "47",
+     "22",
+     "31",
+     "26",
+     "208"
+    ],
+    [
+     "RRB Chandigarh",
+     "77",
+     "49",
+     "13",
+     "31",
+     "13",
+     "183"
+    ],
+    [
+     "RRB Chennai",
+     "153",
+     "84",
+     "45",
+     "63",
+     "36",
+     "381"
+    ],
+    [
+     "RRB Gorakhpur",
+     "67",
+     "40",
+     "25",
+     "44",
+     "22",
+     "198"
+    ],
+    [
+     "RRB Guwahati",
+     "135",
+     "88",
+     "31",
+     "55",
+     "30",
+     "339"
+    ],
+    [
+     "RRB Jammu-Srinagar",
+     "86",
+     "27",
+     "11",
+     "16",
+     "12",
+     "152"
+    ],
+    [
+     "RRB Kolkata",
+     "208",
+     "110",
+     "53",
+     "64",
+     "52",
+     "487"
+    ],
+    [
+     "RRB Malda",
+     "9",
+     "7",
+     "3",
+     "8",
+     "3",
+     "30"
+    ],
+    [
+     "RRB Mumbai",
+     "176",
+     "96",
+     "38",
+     "68",
+     "36",
+     "414"
+    ],
+    [
+     "RRB Muzaffarpur",
+     "15",
+     "12",
+     "4",
+     "10",
+     "5",
+     "46"
+    ],
+    [
+     "RRB Patna",
+     "51",
+     "29",
+     "11",
+     "28",
+     "15",
+     "134"
+    ],
+    [
+     "RRB Prayagraj",
+     "167",
+     "69",
+     "28",
+     "49",
+     "33",
+     "346"
+    ],
+    [
+     "RRB Ranchi",
+     "59",
+     "33",
+     "13",
+     "22",
+     "9",
+     "136"
+    ],
+    [
+     "RRB Secunderabad",
+     "69",
+     "12",
+     "9",
+     "15",
+     "6",
+     "111"
+    ],
+    [
+     "RRB Siliguri",
+     "37",
+     "27",
+     "12",
+     "13",
+     "8",
+     "97"
+    ],
+    [
+     "RRB Thiruvananthapuram",
+     "45",
+     "22",
+     "11",
+     "11",
+     "12",
+     "101"
+    ],
+    [
+     "All RRBs",
+     "1898",
+     "1041",
+     "441",
+     "703",
+     "404",
+     "4487"
+    ]
+   ],
+   "verified": false,
+   "source": "OB"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "CBT 1", "hi": "CBT 1" },
+   "rows": [
+    {
+     "section": { "en": "Mathematics", "hi": "गणित" },
+     "questions": 30,
+     "marks": 30
+    },
+    {
+     "section": { "en": "General Intelligence & Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 25,
+     "marks": 25
+    },
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 15,
+     "marks": 15
+    },
+    {
+     "section": { "en": "General Science", "hi": "सामान्य विज्ञान" },
+     "questions": 30,
+     "marks": 30
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. Scribe users get 120 minutes.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। स्क्राइब वालों को 120 मिनट मिलते हैं।" },
+    { "en": "CBT 1 is qualifying only; it shortlists about 15 times the vacancies for CBT 2. Qualifying marks: UR/EWS 40%, OBC/SC 30%, ST 25%.", "hi": "CBT 1 केवल क्वालिफाइंग है; इससे CBT 2 के लिए रिक्तियों के लगभग 15 गुना उम्मीदवार छाँटे जाते हैं। क्वालिफाइंग अंक: UR/EWS 40%, OBC/SC 30%, ST 25%।" }
+   ],
+   "source": "A247"
+  },
+  {
+   "title": { "en": "CBT 2", "hi": "CBT 2" },
+   "rows": [
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 15,
+     "marks": 15
+    },
+    {
+     "section": { "en": "Physics & Chemistry", "hi": "भौतिकी और रसायन" },
+     "questions": 15,
+     "marks": 15
+    },
+    {
+     "section": { "en": "Basics of Computers & Applications", "hi": "कंप्यूटर और अनुप्रयोगों की मूल बातें" },
+     "questions": 10,
+     "marks": 10
+    },
+    {
+     "section": { "en": "Basics of Environment & Pollution Control", "hi": "पर्यावरण और प्रदूषण नियंत्रण की मूल बातें" },
+     "questions": 10,
+     "marks": 10
+    },
+    {
+     "section": { "en": "Technical Abilities", "hi": "तकनीकी योग्यता" },
+     "questions": 100,
+     "marks": 100
+    }
+   ],
+   "minutes": 120,
+   "notes": [
+    { "en": "150 questions, 150 marks. 1/3 mark cut for each wrong answer. Scribe users get 160 minutes.", "hi": "150 प्रश्न, 150 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। स्क्राइब वालों को 160 मिनट मिलते हैं।" },
+    { "en": "CBT 2 decides the final merit. Its Technical Abilities section follows the engineering discipline of the post applied for.", "hi": "CBT 2 से अंतिम मेरिट बनती है। इसका तकनीकी योग्यता खंड आवेदित पद की इंजीनियरिंग शाखा के अनुसार होता है।" }
+   ],
+   "source": "A247"
+  }
+ ],
+ "sectionState": {
+  "cutoffs": "not_announced"
+ }
+}

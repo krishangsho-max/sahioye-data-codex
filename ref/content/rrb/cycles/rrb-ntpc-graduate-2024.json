@@ -1,0 +1,495 @@
+{
+ "version": 1,
+ "id": "rrb-ntpc-graduate-2024",
+ "exam": "rrb-ntpc-graduate",
+ "year": 2024,
+ "name": { "en": "RRB NTPC Graduate 2024 (CEN 05/2024)", "hi": "RRB एनटीपीसी (स्नातक) 2024 (CEN 05/2024)" },
+ "updatedAt": "2026-11-20",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 05/2024", "hi": "RRB पोर्टल: CEN 05/2024 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=05/2024&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 05/2024", "hi": "sarkariresult.com पेज, CEN 05/2024" },
+   "url": "https://www.sarkariresult.com/railway/rrb-ntpc-graduate-05-2024/",
+   "date": "2026-07-09",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 05/2024 detailed notification: NTPC Graduate (English)", "hi": "CEN 05/2024 detailed notification: NTPC Graduate (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176232569856201_Notification_Eng.pdf/examsDocuments",
+   "date": "2024-09-13",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 05/2024 corrigendum 5", "hi": "CEN 05/2024 corrigendum 5" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1778502855344Corrigendum_No.5_CEN_5_2024_-English.pdf/examsDocuments",
+   "date": "2024-12-24",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 05/2024 tentative schedule of CBT-I", "hi": "CEN 05/2024 tentative schedule of CBT-I" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176232898347008_Tetative_Schedule_eng.pdf/examsDocuments",
+   "date": "2025-05-13",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 05/2024 CBT-I questions, responses and answer keys: objection notice", "hi": "CEN 05/2024 CBT-I questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176232972487012_Objection_tracker_NTPC_G_CEN_05_2024_English.pdf/examsDocuments",
+   "date": "2025-06-30",
+   "official": true
+  },
+  "N5": {
+   "title": { "en": "CEN 05/2024 schedule of CBT-2", "hi": "CEN 05/2024 schedule of CBT-2" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176232986544715_SChedule_CBT_2_Eng.pdf/examsDocuments",
+   "date": "2025-09-20",
+   "official": true
+  },
+  "N6": {
+   "title": { "en": "CEN 05/2024 CBT-2 (13 Oct 2025) questions, responses and answer keys: objection notice", "hi": "CEN 05/2024 CBT-2 (13 Oct 2025) questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176233036068416_CBT_2__objection__tracker_english.pdf/examsDocuments",
+   "date": "2025-10-17",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-ntpc-graduate-2024.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2024-09-13",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2024-09-14",
+   "end": "2024-10-20",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2024-10-20",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2024-10-22",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2024-10-23",
+   "end": "2024-10-30",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.city-slip-cbt-1",
+   "kind": "city-slip",
+   "label": { "en": "CBT-1 exam city slip", "hi": "CBT-1 परीक्षा शहर पर्ची" },
+   "start": "2025-05-26",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.exam-cbt-1",
+   "kind": "exam",
+   "label": { "en": "CBT-1 exam", "hi": "CBT-1 परीक्षा" },
+   "start": "2025-06-05",
+   "end": "2025-06-24",
+   "tier": "cbt-1",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.answer-key-cbt-1",
+   "kind": "answer-key",
+   "label": { "en": "CBT-1 answer key", "hi": "CBT-1 उत्तर कुंजी" },
+   "start": "2025-06-30",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "N4"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.result-cbt-1",
+   "kind": "result",
+   "label": { "en": "CBT-1 result", "hi": "CBT-1 परिणाम" },
+   "start": "2025-09-19",
+   "note": { "en": "Shortlist and cut-off for CBT-2.", "hi": "CBT-2 के लिए सूची और कट-ऑफ।" },
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.city-slip-cbt-2",
+   "kind": "city-slip",
+   "label": { "en": "CBT-2 exam city slip", "hi": "CBT-2 परीक्षा शहर पर्ची" },
+   "start": "2025-10-03",
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.admit-card-cbt-2",
+   "kind": "admit-card",
+   "label": { "en": "CBT-2 admit card", "hi": "CBT-2 प्रवेश पत्र" },
+   "start": "2025-10-03",
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.exam-cbt-2",
+   "kind": "exam",
+   "label": { "en": "CBT-2 exam", "hi": "CBT-2 परीक्षा" },
+   "start": "2025-10-13",
+   "note": { "en": "Date as given in the title of the objection notice.", "hi": "आपत्ति सूचना के शीर्षक में दी गई तिथि।" },
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "N6"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.answer-key-cbt-2",
+   "kind": "answer-key",
+   "label": { "en": "CBT-2 answer key", "hi": "CBT-2 उत्तर कुंजी" },
+   "start": "2025-10-17",
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "N6"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.result",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "start": "2026-05-07",
+   "note": { "en": "List and cut-off for document verification.", "hi": "दस्तावेज़ सत्यापन की सूची और कट-ऑफ।" },
+   "verified": true,
+   "source": "P"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-ntpc-graduate-2024.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "8,113",
+   "short": "8,113",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 8113,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST, PwBD and women.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST, दिव्यांग और महिलाएँ के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST, PwBD and women, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST, दिव्यांग और महिलाएँ के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "18 to 36 years on 1 Jan 2025.", "hi": "1 जनवरी 2025 को 18 से 36 वर्ष।" },
+   "short": "18–36",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Bachelor's degree in any stream from a recognised university.", "hi": "मान्यता प्राप्त विश्वविद्यालय से किसी भी विषय में स्नातक।" },
+   "short": "Graduate",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-ntpc-graduate-2024.notice-n1",
+   "date": "2024-09-13",
+   "type": "notice",
+   "title": { "en": "CEN 05/2024 detailed notification: NTPC Graduate (English)", "hi": "CEN 05/2024 detailed notification: NTPC Graduate (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.notice-n2",
+   "date": "2024-12-24",
+   "type": "notice",
+   "title": { "en": "CEN 05/2024 corrigendum 5", "hi": "CEN 05/2024 corrigendum 5" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.notice-n3",
+   "date": "2025-05-13",
+   "type": "notice",
+   "title": { "en": "CEN 05/2024 tentative schedule of CBT-I", "hi": "CEN 05/2024 tentative schedule of CBT-I" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.notice-n4",
+   "date": "2025-06-30",
+   "type": "answer-key",
+   "title": { "en": "CEN 05/2024 CBT-I questions, responses and answer keys: objection notice", "hi": "CEN 05/2024 CBT-I questions, responses and answer keys: objection notice" },
+   "source": "N4"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.notice-n5",
+   "date": "2025-09-20",
+   "type": "notice",
+   "title": { "en": "CEN 05/2024 schedule of CBT-2", "hi": "CEN 05/2024 schedule of CBT-2" },
+   "source": "N5"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2024.notice-n6",
+   "date": "2025-10-17",
+   "type": "answer-key",
+   "title": { "en": "CEN 05/2024 CBT-2 (13 Oct 2025) questions, responses and answer keys: objection notice", "hi": "CEN 05/2024 CBT-2 (13 Oct 2025) questions, responses and answer keys: objection notice" },
+   "source": "N6"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-ntpc-graduate-2024.vacancies",
+   "title": { "en": "Vacancies by RRB", "hi": "RRB के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "RRB Zone Name", "hi": "RRB Zone Name" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "RRB Ahmedabad",
+     "202",
+     "137",
+     "61",
+     "79",
+     "37",
+     "516"
+    ],
+    [
+     "RRB Ajmer",
+     "56",
+     "35",
+     "14",
+     "20",
+     "7",
+     "132"
+    ],
+    [
+     "RRB Bengaluru",
+     "206",
+     "134",
+     "49",
+     "71",
+     "36",
+     "496"
+    ],
+    [
+     "RRB Bhopal",
+     "65",
+     "25",
+     "21",
+     "32",
+     "12",
+     "155"
+    ],
+    [
+     "RRB Bhubaneswar",
+     "328",
+     "199",
+     "68",
+     "108",
+     "55",
+     "758"
+    ],
+    [
+     "RRB Bilaspur",
+     "273",
+     "168",
+     "69",
+     "88",
+     "51",
+     "649"
+    ],
+    [
+     "RRB Chandigarh",
+     "228",
+     "65",
+     "29",
+     "59",
+     "29",
+     "410"
+    ],
+    [
+     "RRB Chennai",
+     "195",
+     "105",
+     "37",
+     "65",
+     "34",
+     "436"
+    ],
+    [
+     "RRB Gorakhpur",
+     "54",
+     "33",
+     "13",
+     "19",
+     "10",
+     "129"
+    ],
+    [
+     "RRB Guwahati",
+     "213",
+     "140",
+     "51",
+     "74",
+     "38",
+     "516"
+    ],
+    [
+     "RRB Jammu-Srinagar",
+     "60",
+     "38",
+     "14",
+     "20",
+     "13",
+     "145"
+    ],
+    [
+     "RRB Kolkata",
+     "628",
+     "329",
+     "116",
+     "188",
+     "121",
+     "1382"
+    ],
+    [
+     "RRB Malda",
+     "83",
+     "50",
+     "21",
+     "28",
+     "16",
+     "198"
+    ],
+    [
+     "RRB Mumbai",
+     "319",
+     "217",
+     "99",
+     "126",
+     "66",
+     "827"
+    ],
+    [
+     "RRB Muzaffarpur",
+     "4",
+     "4",
+     "1",
+     "2",
+     "1",
+     "12"
+    ],
+    [
+     "RRB Prayagraj",
+     "103",
+     "56",
+     "21",
+     "34",
+     "13",
+     "227"
+    ],
+    [
+     "RRB Patna",
+     "48",
+     "28",
+     "10",
+     "16",
+     "9",
+     "111"
+    ],
+    [
+     "RRB Ranchi",
+     "133",
+     "87",
+     "31",
+     "49",
+     "22",
+     "322"
+    ],
+    [
+     "RRB Secunderabad",
+     "212",
+     "101",
+     "60",
+     "66",
+     "39",
+     "478"
+    ],
+    [
+     "RRB Siliguri",
+     "17",
+     "10",
+     "4",
+     "6",
+     "3",
+     "40"
+    ],
+    [
+     "RRB Thiruvananthapuram",
+     "67",
+     "33",
+     "21",
+     "30",
+     "23",
+     "174"
+    ]
+   ],
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "pattern": [],
+ "sectionState": {
+  "pattern": "missing",
+  "cutoffs": "missing"
+ }
+}

@@ -1,0 +1,770 @@
+{
+ "version": 1,
+ "id": "ssc-cpo-2025",
+ "exam": "ssc-cpo",
+ "year": 2025,
+ "name": { "en": "SSC CPO SI 2025", "hi": "SSC CPO SI 2025" },
+ "updatedAt": "2026-11-26",
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC CPO SI 2025 on sarkariresult.com", "hi": "SSC CPO SI 2025 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-cpo-si-2025/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "L1": {
+   "title": { "en": "Paper II Exam Date", "hi": "Paper II Exam Date" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Exams_notice_02112026.pdf",
+   "official": true
+  },
+  "L2": {
+   "title": { "en": "PET Result (List-1)", "hi": "PET Result (List-1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_1_29102026.pdf",
+   "official": true
+  },
+  "L3": {
+   "title": { "en": "PET Result (List-2)", "hi": "PET Result (List-2)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_2_29102026.pdf",
+   "official": true
+  },
+  "L4": {
+   "title": { "en": "PET Result (List-3)", "hi": "PET Result (List-3)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_3_29102026.pdf",
+   "official": true
+  },
+  "L5": {
+   "title": { "en": "PET Result (Cut Off)", "hi": "PET Result (Cut Off)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/writeup_29102026.pdf",
+   "official": true
+  },
+  "L6": {
+   "title": { "en": "Paper I Marks", "hi": "Paper I Marks" },
+   "url": "https://ssc.gov.in/login",
+   "official": true
+  },
+  "L7": {
+   "title": { "en": "Final Answer Key & Marks Notice", "hi": "Final Answer Key & Marks Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_21042026.pdf",
+   "official": true
+  },
+  "L8": {
+   "title": { "en": "Result (List 1)", "hi": "Result (List 1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/sicpo_25_LIST-1.pdf",
+   "official": true
+  },
+  "L9": {
+   "title": { "en": "Result (List 2)", "hi": "Result (List 2)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/sicpo_25_LIST-2.pdf",
+   "official": true
+  },
+  "L10": {
+   "title": { "en": "Result (List 3)", "hi": "Result (List 3)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/sicpo_25_LIST-3.pdf",
+   "official": true
+  },
+  "L11": {
+   "title": { "en": "Paper I Cutoff", "hi": "Paper I Cutoff" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/write-up%20CPO%202025.pdf",
+   "official": true
+  },
+  "L12": {
+   "title": { "en": "Check Vacancy Details", "hi": "Check Vacancy Details" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative%20Vacancies-%20SI%20CPO,%202025.pdf",
+   "official": true
+  },
+  "L13": {
+   "title": { "en": "Answer Key Notice", "hi": "Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_24122025.pdf",
+   "official": true
+  },
+  "L14": {
+   "title": { "en": "Exam City Notice", "hi": "Exam City Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_29112025.pdf",
+   "official": true
+  },
+  "L15": {
+   "title": { "en": "Paper I Exam Notice", "hi": "Paper I Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_10112025.pdf",
+   "official": true
+  },
+  "L16": {
+   "title": { "en": "Notification", "hi": "Notification" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2025.pdf",
+   "official": true
+  },
+  "P1": {
+   "title": { "en": "Recruitment of Sub-Inspector in Delhi Police and CAPFs Examination, 2025 – Declaration of result of Paper-I for qualifying candidates to appear in Physical Endurance Test (PET)/ Physical Standard Test (PST) – reg.", "hi": "Recruitment of Sub-Inspector in Delhi Police and CAPFs Examination, 2025 – Declaration of result of Paper-I for qualifying candidates to appear in Physical Endurance Test (PET)/ Physical Standard Test (PST) – reg." },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/write-up%20CPO%202025.pdf",
+   "date": "2026-03-30",
+   "official": true
+  },
+  "P2": {
+   "title": { "en": "SSC CPO Admit Card 2025 - Download Hall Ticket (via freejobalert.com)", "hi": "SSC CPO Admit Card 2025 - Download Hall Ticket (via freejobalert.com)" },
+   "url": "https://www.freejobalert.com/articles/ssc-cpo-si-admit-card-2025-3032187",
+   "date": "2025-12-08",
+   "official": false,
+   "site": "freejobalert.com"
+  },
+  "X1": {
+   "title": { "en": "Paper 2 Exam City Notice", "hi": "Paper 2 Exam City Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_18112026.pdf",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-cpo-2025.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2025-09-26",
+   "raw": "26/09/2025",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-cpo-2025.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2025-10-16",
+   "raw": "16/10/2025 upto 11 PM",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-cpo-2025.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Fee Payment Last Date", "hi": "शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2025-10-17",
+   "raw": "17/10/2025",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-cpo-2025.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2025-10-24",
+   "end": "2025-10-26",
+   "raw": "24-26 October 2025",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-cpo-2025.other",
+   "kind": "other",
+   "label": { "en": "Self Slot Booking", "hi": "सेल्फ स्लॉट बुकिंग" },
+   "start": "2025-11-17",
+   "end": "2025-11-21",
+   "raw": "17-21 November 2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2025.city-slip-tier-1",
+   "kind": "city-slip",
+   "label": { "en": "Tier 1 exam city slip", "hi": "टियर 1 परीक्षा शहर पर्ची" },
+   "start": "2025-11-29",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "L14"
+  },
+  {
+   "id": "ssc-cpo-2025.admit-card-tier-1",
+   "kind": "admit-card",
+   "label": { "en": "Tier 1 admit card", "hi": "टियर 1 प्रवेश पत्र" },
+   "start": "2025-12-07",
+   "tier": "tier-1",
+   "verified": false,
+   "source": "P2"
+  },
+  {
+   "id": "ssc-cpo-2025.exam-paper-1",
+   "kind": "exam",
+   "label": { "en": "Exam Date Paper I", "hi": "परीक्षा तिथि पेपर I" },
+   "start": "2025-12-09",
+   "end": "2025-12-12",
+   "raw": "09 to 12 December 2025",
+   "tier": "paper-1",
+   "verified": true,
+   "source": "L13"
+  },
+  {
+   "id": "ssc-cpo-2025.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available", "hi": "आंसर की उपलब्ध" },
+   "start": "2025-12-24",
+   "end": "2025-12-27",
+   "endNote": { "en": "6 PM", "hi": "शाम 6 बजे" },
+   "raw": "24/12/2025",
+   "verified": true,
+   "source": "L13"
+  },
+  {
+   "id": "ssc-cpo-2025.result-paper-1",
+   "kind": "result",
+   "label": { "en": "Paper I Result Available", "hi": "पेपर I परिणाम उपलब्ध" },
+   "start": "2026-03-30",
+   "raw": "30/03/2026",
+   "tier": "paper-1",
+   "verified": true,
+   "source": "L7"
+  },
+  {
+   "id": "ssc-cpo-2025.marks-paper-1",
+   "kind": "marks",
+   "label": { "en": "Paper I Marks Available", "hi": "पेपर I अंक उपलब्ध" },
+   "start": "2026-04-21",
+   "end": "2026-05-06",
+   "endNote": { "en": "6 PM", "hi": "शाम 6 बजे" },
+   "raw": "21/04/2026",
+   "tier": "paper-1",
+   "verified": true,
+   "source": "L7"
+  },
+  {
+   "id": "ssc-cpo-2025.result-pet",
+   "kind": "result",
+   "label": { "en": "PET/PST Result Available", "hi": "PET/PST परिणाम उपलब्ध" },
+   "start": "2026-10-29",
+   "raw": "29/10/2026",
+   "verified": true,
+   "source": "L5"
+  },
+  {
+   "id": "ssc-cpo-2025.exam-paper-2",
+   "kind": "exam",
+   "label": { "en": "Exam Date Paper II", "hi": "परीक्षा तिथि पेपर II" },
+   "start": "2026-11-28",
+   "raw": "28/11/2026",
+   "tier": "paper-2",
+   "verified": true,
+   "source": "L1"
+  },
+  {
+   "id": "ssc-cpo-2025.city-slip-paper-2",
+   "kind": "city-slip",
+   "label": { "en": "Paper 2 exam city available", "hi": "Paper 2 परीक्षा शहर उपलब्ध" },
+   "start": "2026-11-18",
+   "raw": "18/11/2026",
+   "tier": "paper-2",
+   "verified": true,
+   "source": "X1"
+  },
+  {
+   "id": "ssc-cpo-2025.admit-card-paper-2",
+   "kind": "admit-card",
+   "label": { "en": "Paper II admit card", "hi": "पेपर II प्रवेश पत्र" },
+   "start": "2026-11-25",
+   "raw": "25/11/2026",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-cpo-2025.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "3,073",
+   "num": 3073,
+   "verified": true,
+   "source": "L12"
+  },
+  {
+   "id": "ssc-cpo-2025.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-cpo-2025.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST / EXs", "hi": "SC / ST / पूर्व सैनिक" },
+   "value": "0/-",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-cpo-2025.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/- (Exempted)",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-cpo-2025.fee-4",
+   "kind": "fee",
+   "label": { "en": "Correction Charge", "hi": "सुधार शुल्क" },
+   "value": "200/- First Time",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-cpo-2025.fee-5",
+   "kind": "fee",
+   "label": { "en": "Correction Charge", "hi": "सुधार शुल्क" },
+   "value": "500/- (Second Time)",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-cpo-2025.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Aug 2025", "hi": "1 अगस्त 2025" },
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-cpo-2025.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "20 Years.",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-cpo-2025.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "25 Years.",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-cpo-2025.qualification-delhi-police-si",
+   "kind": "qualification",
+   "label": { "en": "Sub-Inspector, Delhi Police", "hi": "सब-इंस्पेक्टर, दिल्ली पुलिस" },
+   "value": "Bachelor's degree from a recognised university or equivalent. Male candidates also need a valid driving licence for LMV (motorcycle and car) on the date of the physical tests",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-cpo-2025.qualification-capf-si",
+   "kind": "qualification",
+   "label": { "en": "Sub-Inspector, other forces", "hi": "सब-इंस्पेक्टर, अन्य बल" },
+   "value": "Bachelor's degree from a recognised university or equivalent",
+   "verified": true,
+   "source": "L16"
+  }
+ ],
+ "notices": [
+  {
+   "id": "ssc-cpo-2025.notice-l14",
+   "date": "2025-11-28",
+   "type": "notice",
+   "title": { "en": "Sub-Inspector in Delhi Police and CAPFs Examination (CBE), 2025 - regarding", "hi": "दिल्ली पुलिस और सीएपीएफ में उप-निरीक्षक परीक्षा (सीबीई), 2025 के संबंध में" },
+   "source": "L14"
+  },
+  {
+   "id": "ssc-cpo-2025.notice-p1",
+   "date": "2026-03-30",
+   "type": "cut-off",
+   "title": { "en": "SI in Delhi Police and CAPFs 2025 - Declaration of Paper-I result for PET/PST", "hi": "दिल्ली पुलिस और CAPF में उप-निरीक्षक परीक्षा, 2025 - PET/PST हेतु पेपर-I के परिणाम की घोषणा" },
+   "source": "P1"
+  },
+  {
+   "id": "ssc-cpo-2025.notice-p2",
+   "date": "2026-10-29",
+   "type": "result",
+   "title": { "en": "SI in Delhi Police and CAPFs 2025 - Declaration of result of PET/PST for appearing in Paper-II", "hi": "दिल्ली पुलिस और CAPF में उप-निरीक्षक परीक्षा, 2025 - पेपर-II में उपस्थित होने के लिए PET/PST के परिणाम की घोषणा" },
+   "source": "L5"
+  }
+ ],
+ "tables": [
+  {
+   "id": "ssc-cpo-2025.cut-offs",
+   "title": { "en": "Paper-I cut-off marks, List-I: Female", "hi": "पेपर-I कट-ऑफ अंक, सूची-I: महिला" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off marks", "hi": "कट-ऑफ अंक" },
+    { "en": "Candidates available", "hi": "उपलब्ध उम्मीदवार" }
+   ],
+   "rows": [
+    [
+     "UR",
+     128.0161,
+     743
+    ],
+    [
+     "OBC",
+     124.22057,
+     1601
+    ],
+    [
+     "SC",
+     100.91972,
+     867
+    ],
+    [
+     "ST",
+     95.19641,
+     426
+    ],
+    [
+     "EWS",
+     126.55856,
+     660
+    ],
+    [
+     "ESM",
+     40,
+     23
+    ]
+   ],
+   "note": { "en": "Total candidates available: 4320. Candidates qualifying at UR cut-off are shown under their own categories: 87 SC, 26 ST, 955 OBC and 600 EWS.", "hi": "कुल उपलब्ध उम्मीदवार: 4320। UR कट-ऑफ पर योग्य उम्मीदवार अपनी श्रेणी में दिखाए गए हैं: 87 SC, 26 ST, 955 OBC और 600 EWS।" },
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-cpo-2025.cut-offs-list-ii-male",
+   "title": { "en": "Paper-I cut-off marks, List-II: Male", "hi": "पेपर-I कट-ऑफ अंक, सूची-II: पुरुष" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off marks", "hi": "कट-ऑफ अंक" },
+    { "en": "Candidates available", "hi": "उपलब्ध उम्मीदवार" }
+   ],
+   "rows": [
+    [
+     "UR",
+     119.47517,
+     4975
+    ],
+    [
+     "OBC",
+     115.02519,
+     15858
+    ],
+    [
+     "SC",
+     88.95164,
+     9518
+    ],
+    [
+     "ST",
+     89.06234,
+     4771
+    ],
+    [
+     "EWS",
+     114.60115,
+     6678
+    ],
+    [
+     "ESM",
+     40,
+     2267
+    ]
+   ],
+   "note": { "en": "Total candidates available: 44067. Candidates qualifying at UR cut-off are shown under their own categories: 1608 SC, 744 ST, 74 ESM, 9925 OBC and 5456 EWS.", "hi": "कुल उपलब्ध उम्मीदवार: 44067। UR कट-ऑफ पर योग्य उम्मीदवार अपनी श्रेणी में दिखाए गए हैं: 1608 SC, 744 ST, 74 ESM, 9925 OBC और 5456 EWS।" },
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-cpo-2025.cut-offs-list-iii-male-departmental",
+   "title": { "en": "Paper-I cut-off marks, List-III: Male Departmental of Delhi Police", "hi": "पेपर-I कट-ऑफ अंक, सूची-III: दिल्ली पुलिस के पुरुष विभागीय उम्मीदवार" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off marks", "hi": "कट-ऑफ अंक" },
+    { "en": "Candidates available", "hi": "उपलब्ध उम्मीदवार" }
+   ],
+   "rows": [
+    [
+     "UR",
+     127.92622,
+     46
+    ],
+    [
+     "OBC",
+     116.64021,
+     86
+    ],
+    [
+     "SC",
+     101.67331,
+     46
+    ],
+    [
+     "ST",
+     94.89506,
+     24
+    ],
+    [
+     "EWS",
+     120.78203,
+     26
+    ],
+    [
+     "ESM",
+     "-",
+     "-"
+    ]
+   ],
+   "note": { "en": "Total candidates available: 228. The file shows no cut-off or count for ESM (\"-\"). Candidates qualifying at UR cut-off are shown under their own categories: 9 SC, 4 ST, 43 OBC and 18 EWS.", "hi": "कुल उपलब्ध उम्मीदवार: 228। फ़ाइल में ESM के लिए कट-ऑफ या संख्या नहीं दी गई है (\"-\")। UR कट-ऑफ पर योग्य उम्मीदवार अपनी श्रेणी में दिखाए गए हैं: 9 SC, 4 ST, 43 OBC और 18 EWS।" },
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-cpo-2025.vacancies-category",
+   "title": { "en": "Category-wise vacancies", "hi": "श्रेणी-वार रिक्तियाँ" },
+   "head": [
+    { "en": "Force", "hi": "बल" },
+    { "en": "Gender", "hi": "लिंग" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Delhi Police",
+     "Male",
+     "63",
+     "15",
+     "35",
+     "19",
+     "10",
+     "142"
+    ],
+    [
+     "Delhi Police",
+     "Female",
+     "32",
+     "7",
+     "17",
+     "9",
+     "5",
+     "70"
+    ],
+    [
+     "BSF",
+     "Male",
+     "87",
+     "21",
+     "57",
+     "31",
+     "16",
+     "212"
+    ],
+    [
+     "BSF",
+     "Female",
+     "4",
+     "1",
+     "3",
+     "2",
+     "1",
+     "11"
+    ],
+    [
+     "CISF",
+     "Male",
+     "473",
+     "116",
+     "314",
+     "175",
+     "86",
+     "1164"
+    ],
+    [
+     "CISF",
+     "Female",
+     "53",
+     "13",
+     "35",
+     "19",
+     "10",
+     "130"
+    ],
+    [
+     "CRPF",
+     "Male",
+     "407",
+     "101",
+     "272",
+     "151",
+     "75",
+     "1006"
+    ],
+    [
+     "CRPF",
+     "Female",
+     "10",
+     "2",
+     "6",
+     "3",
+     "2",
+     "23"
+    ],
+    [
+     "ITBP",
+     "Male",
+     "85",
+     "18",
+     "52",
+     "32",
+     "11",
+     "198"
+    ],
+    [
+     "ITBP",
+     "Female",
+     "15",
+     "3",
+     "9",
+     "6",
+     "2",
+     "35"
+    ],
+    [
+     "SSB",
+     "Male",
+     "30",
+     "7",
+     "14",
+     "15",
+     "5",
+     "71"
+    ],
+    [
+     "SSB",
+     "Female",
+     "6",
+     "1",
+     "4",
+     "0",
+     "0",
+     "11"
+    ]
+   ],
+   "verified": true,
+   "source": "L12"
+  },
+  {
+   "id": "ssc-cpo-2025.physical-standards",
+   "title": { "en": "Physical eligibility", "hi": "शारीरिक पात्रता" },
+   "head": [
+    { "en": "Gender", "hi": "लिंग" },
+    { "en": "Height", "hi": "ऊँचाई" },
+    { "en": "Chest", "hi": "सीना" },
+    { "en": "Race", "hi": "दौड़" },
+    { "en": "Time", "hi": "समय" },
+    { "en": "Long jump", "hi": "लंबी कूद" },
+    { "en": "High jump", "hi": "ऊँची कूद" },
+    { "en": "Shot put", "hi": "गोला फेंक" },
+    { "en": "Chances", "hi": "अवसर" }
+   ],
+   "rows": [
+    [
+     { "en": "Male: General / OBC / SC", "hi": "पुरुष: सामान्य / OBC / SC" },
+     "170 cm",
+     "80–85 cm",
+     "100 m",
+     "16 sec",
+     "3.65 m",
+     "1.2 m",
+     "4.5 m",
+     "3"
+    ],
+    [
+     { "en": "Male: ST", "hi": "पुरुष: ST" },
+     "162.5 cm",
+     "77–82 cm",
+     "100 m",
+     "16 sec",
+     "3.65 m",
+     "1.2 m",
+     "4.5 m",
+     "3"
+    ],
+    [
+     { "en": "Female: General / OBC / SC", "hi": "महिला: सामान्य / OBC / SC" },
+     "157 cm",
+     "NA",
+     "100 m",
+     "18 sec",
+     "2.7 m",
+     "0.9 m",
+     "NA",
+     "3"
+    ],
+    [
+     { "en": "Female: ST", "hi": "महिला: ST" },
+     "154 cm",
+     "NA",
+     "100 m",
+     "18 sec",
+     "2.7 m",
+     "0.9 m",
+     "NA",
+     "3"
+    ]
+   ],
+   "verified": true,
+   "source": "L16"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "Paper I (computer based)", "hi": "पेपर I (कंप्यूटर आधारित)" },
+   "rows": [
+    {
+     "section": { "en": "General Intelligence and Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 50,
+     "marks": 50
+    },
+    {
+     "section": { "en": "General Knowledge and General Awareness", "hi": "सामान्य ज्ञान और सामान्य जागरूकता" },
+     "questions": 50,
+     "marks": 50
+    },
+    {
+     "section": { "en": "Quantitative Aptitude", "hi": "मात्रात्मक योग्यता" },
+     "questions": 50,
+     "marks": 50
+    },
+    {
+     "section": { "en": "English Comprehension", "hi": "अंग्रेज़ी बोध" },
+     "questions": 50,
+     "marks": 50
+    }
+   ],
+   "minutes": 120,
+   "notes": [
+    { "en": "2 hours in all, with a sectional timer of 30 minutes for each part.", "hi": "कुल 2 घंटे, हर भाग के लिए 30 मिनट का सेक्शनल टाइमर।" },
+    { "en": "0.25 mark cut for each wrong answer.", "hi": "हर गलत उत्तर पर 0.25 अंक कटेगा।" },
+    { "en": "Then PST/PET, Paper II and a detailed medical exam. All stages are mandatory.", "hi": "इसके बाद PST/PET, पेपर II और विस्तृत मेडिकल परीक्षा। सभी चरण अनिवार्य हैं।" },
+    { "en": "Minimum qualifying marks in Paper I: UR 30%, OBC and EWS 25%, others 20%. NCC certificate bonus in each paper: C 10 marks, B 6 marks, A 4 marks.", "hi": "पेपर I में न्यूनतम क्वालीफाइंग अंक: UR 30%, OBC और EWS 25%, अन्य 20%। हर पेपर में NCC प्रमाणपत्र बोनस: C 10 अंक, B 6 अंक, A 4 अंक।" }
+   ],
+   "source": "L16"
+  },
+  {
+   "title": { "en": "Paper II (computer based)", "hi": "पेपर II (कंप्यूटर आधारित)" },
+   "rows": [
+    {
+     "section": { "en": "English Language and Comprehension", "hi": "अंग्रेज़ी भाषा और बोध" },
+     "questions": 200,
+     "marks": 200
+    }
+   ],
+   "minutes": 120,
+   "notes": [
+    { "en": "2 hours.", "hi": "2 घंटे।" },
+    { "en": "0.25 mark cut for each wrong answer.", "hi": "हर गलत उत्तर पर 0.25 अंक कटेगा।" }
+   ],
+   "source": "L16"
+  }
+ ],
+ "sections": [
+  {
+   "id": "physical",
+   "title": { "en": "Physical standards (PET/PST)", "hi": "शारीरिक मानक (PET/PST)" }
+  }
+ ]
+}

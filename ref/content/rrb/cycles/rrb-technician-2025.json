@@ -1,0 +1,791 @@
+{
+ "version": 1,
+ "id": "rrb-technician-2025",
+ "exam": "rrb-technician",
+ "year": 2025,
+ "name": { "en": "RRB Technician 2025 (CEN 02/2025)", "hi": "RRB तकनीशियन 2025 (CEN 02/2025)" },
+ "updatedAt": "2026-11-24",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 02/2025", "hi": "RRB पोर्टल: CEN 02/2025 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=02/2025&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 02/2025", "hi": "sarkariresult.com पेज, CEN 02/2025" },
+   "url": "https://www.sarkariresult.com/railway/rrb-technician-cen-02-2025/",
+   "date": "2026-06-16",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 02/2025 detailed notification (English)", "hi": "CEN 02/2025 detailed notification (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176233319662901_Notification_Eng.pdf/examsDocuments",
+   "date": "2025-06-27",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 02/2025 tentative schedule of CBT", "hi": "CEN 02/2025 tentative schedule of CBT" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1768029673612CEN_02-2025_Tentative_Exam_Notice.pdf/examsDocuments",
+   "date": "2026-01-08",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 02/2025 revised tentative schedule of CBT", "hi": "CEN 02/2025 revised tentative schedule of CBT" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1771309038293CEN_02_2025_notice_on_Tentative_schedule_changes_dated_16022026-Eng.pdf/examsDocuments",
+   "date": "2026-02-16",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 02/2025 Technician Grade III questions, responses and answer keys: objection notice", "hi": "CEN 02/2025 Technician Grade III questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/177737569197518032026_Gr-3__English_CEN_02_2025_notice_on_Objection_Tracker.pdf/examsDocuments",
+   "date": "2026-03-18",
+   "official": true
+  },
+  "N5": {
+   "title": { "en": "CEN 02/2025 Technician Grade I (Signal) questions, responses and answer keys: objection notice", "hi": "CEN 02/2025 Technician Grade I (Signal) questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/177737581192827032026_Tech_Gr_1_English_Objection_Tracker_Notice.pdf/examsDocuments",
+   "date": "2026-03-27",
+   "official": true
+  },
+  "OB": {
+   "title": { "en": "RRB Technician Exam Pattern 2026-27, Oliveboard", "hi": "RRB Technician Exam Pattern 2026-27, Oliveboard" },
+   "url": "https://www.oliveboard.in/rrb-technician-exam-pattern/",
+   "official": false,
+   "site": "oliveboard.in"
+  },
+  "JJ": {
+   "title": { "en": "RRB Technician Exam Pattern 2025: Grade 1 & 3, JagranJosh", "hi": "RRB Technician Exam Pattern 2025: Grade 1 & 3, JagranJosh" },
+   "url": "https://www.jagranjosh.com/articles/rrb-technician-exam-pattern-2025-check-grade-1-and-3-exam-total-marks-marking-scheme-paper-pattern-1800000189-1",
+   "official": false,
+   "site": "jagranjosh.com"
+  },
+  "MA": {
+   "title": { "en": "RRB Technician 2025 — Grade-I Signal and Grade-III, CEN 02/2025, MintAffairs", "hi": "RRB Technician 2025 — Grade-I Signal and Grade-III, CEN 02/2025, MintAffairs" },
+   "url": "https://www.mintaffairs.com/govt-jobs/rrb-technician-2025",
+   "official": false,
+   "site": "mintaffairs.com"
+  },
+  "RZ": {
+   "title": { "en": "RRB Technician 2025 Result, Rozgaro", "hi": "RRB Technician 2025 Result, Rozgaro" },
+   "url": "https://www.rozgaro.in/railway/rrb/technician-cen-02-2025/result",
+   "official": false,
+   "site": "rozgaro.in"
+  },
+  "PX": {
+   "title": { "en": "RRB Technician Cut Off: Board-wise (CEN 02/2025), Pareeksha", "hi": "RRB Technician Cut Off: Board-wise (CEN 02/2025), Pareeksha" },
+   "url": "https://pareeksha.in/rrb-technician/cut-off",
+   "date": "2026-11-13",
+   "official": false,
+   "site": "pareeksha.in"
+  },
+  "SB": {
+   "title": { "en": "RRB Technician CEN 02/2025 Result, SarkariBharatResult", "hi": "RRB Technician CEN 02/2025 Result, SarkariBharatResult" },
+   "url": "https://sarkaribharatresult.com/railway-rrb-technician-cen-02-2025-result/",
+   "official": false,
+   "site": "sarkaribharatresult.com"
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-technician-2025.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2025-06-27",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-technician-2025.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2025-06-28",
+   "end": "2025-08-07",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2025.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2025-08-07",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2025.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2025-08-09",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2025.exam",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2026-03-06",
+   "end": "2026-03-13",
+   "note": { "en": "Held on 6, 9, 10 and 13 March 2026.", "hi": "6, 9, 10 और 13 मार्च 2026 को हुई।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2025.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer key", "hi": "उत्तर कुंजी" },
+   "start": "2026-03-18",
+   "note": { "en": "Technician Grade III. The Grade I (Signal) notice is dated 27 Mar 2026.", "hi": "Technician Grade III। Grade I (Signal) की सूचना 27 मार्च 2026 की है।" },
+   "verified": true,
+   "source": "N4"
+  },
+  {
+   "id": "rrb-technician-2025.result",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "start": "2026-05-21",
+   "note": { "en": "Technician Grade I (Signal): shortlist for document verification. Grade III followed on 30 May 2026.", "hi": "Technician Grade I (Signal): दस्तावेज़ सत्यापन के लिए सूची। Grade III की सूची 30 मई 2026 को आई।" },
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-technician-2025.document-verification",
+   "kind": "document-verification",
+   "label": { "en": "Document verification", "hi": "दस्तावेज़ सत्यापन" },
+   "start": "2026-07-01",
+   "note": { "en": "Schedule of document verification and medical examination published.", "hi": "दस्तावेज़ सत्यापन और मेडिकल जाँच का कार्यक्रम जारी हुआ।" },
+   "verified": true,
+   "source": "P"
+  },
+{
+   "id": "rrb-technician-2025.admit-card-dv",
+   "kind": "admit-card",
+   "label": { "en": "DV admit card", "hi": "DV प्रवेश पत्र" },
+   "start": "2026-06-16",
+   "note": { "en": "E-call letters for document verification.", "hi": "दस्तावेज़ सत्यापन के लिए ई-कॉल लेटर।" },
+   "tier": "dv",
+   "verified": false,
+   "source": "SR"
+  },
+{
+   "id": "rrb-technician-2025.result-panel",
+   "kind": "result",
+   "label": { "en": "Final result (provisional panels)", "hi": "अंतिम परिणाम (अनंतिम पैनल)" },
+   "start": "2026-08-04",
+   "note": { "en": "RRBs issue provisional part panels zone-wise from August 2026: Chennai Grade-III panel 11 Sep (1,174 candidates); Grade-I 3rd panel 16 Nov; supplementary result 18 Nov 2026. Check your own RRB.", "hi": "RRB अगस्त 2026 से ज़ोन अनुसार अनंतिम पार्ट पैनल जारी कर रहे हैं: चेन्नई Grade-III पैनल 11 सितंबर (1,174 अभ्यर्थी); Grade-I तीसरा पैनल 16 नवंबर; पूरक परिणाम 18 नवंबर 2026। अपना RRB देखें।" },
+   "verified": false,
+   "source": "MA"
+  },
+{
+   "id": "rrb-technician-2025.document-verification-2",
+   "kind": "document-verification",
+   "label": { "en": "Document verification (2nd round)", "hi": "दस्तावेज़ सत्यापन (दूसरा दौर)" },
+   "start": "2026-11-13",
+   "note": { "en": "2nd-round DV and medical shortlists for Grade III and Grade I (Signal) published 13 Nov 2026.", "hi": "Grade III और Grade I (Signal) के दूसरे दौर की DV और मेडिकल सूची 13 नवंबर 2026 को जारी हुई।" },
+   "verified": false,
+   "source": "RZ"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-technician-2025.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "6,238",
+   "short": "6,238",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 6238,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2025.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST and PwBD.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST और दिव्यांग के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2025.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST and PwBD, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST और दिव्यांग के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2025.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "On 1 Jul 2025: 18 to 30 years for Technician Grade III; 18 to 33 years for Technician Grade I (Signal).", "hi": "1 जुलाई 2025 को: Technician Grade III के लिए 18 से 30 वर्ष; Technician Grade I (Signal) के लिए 18 से 33 वर्ष।" },
+   "short": "18–30/33",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2025.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Grade III: 10th plus ITI in a related trade. Grade I (Signal): B.Sc in Physics, Electronics, Computer Science, IT or Instrumentation (or a mix of these), or a BE/B.Tech or 3-year diploma in the same streams.", "hi": "Grade III: संबंधित ट्रेड में 10वीं और ITI। Grade I (Signal): भौतिकी, इलेक्ट्रॉनिक्स, कंप्यूटर साइंस, IT या इंस्ट्रूमेंटेशन (या इनके मिश्रण) में B.Sc, या इन्हीं शाखाओं में BE/B.Tech या 3 वर्षीय डिप्लोमा।" },
+   "short": "10th + ITI / B.Sc / diploma",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  },
+{
+   "id": "rrb-technician-2025.stages",
+   "kind": "stages",
+   "label": { "en": "Stages", "hi": "चरण" },
+   "value": { "en": "Single-stage CBT (separate papers for Grade I Signal and Grade III) → Document Verification → Medical Examination. Final merit on CBT marks.", "hi": "एक चरण की CBT (Grade I Signal और Grade III के अलग पेपर) → दस्तावेज़ सत्यापन → चिकित्सा परीक्षा। अंतिम मेरिट CBT अंकों पर।" },
+   "verified": false,
+   "source": "OB"
+  },
+{
+   "id": "rrb-technician-2025.pay",
+   "kind": "pay",
+   "label": { "en": "Pay", "hi": "वेतन" },
+   "value": { "en": "Grade I (Signal): Pay Level 5, ₹29,200 a month. Grade III: Pay Level 2, ₹19,900 a month.", "hi": "Grade I (Signal): पे लेवल 5, ₹29,200 प्रति माह। Grade III: पे लेवल 2, ₹19,900 प्रति माह।" },
+   "short": "₹29,200 / ₹19,900",
+   "shortLabel": { "en": "Pay", "hi": "वेतन" },
+   "verified": false,
+   "source": "SB"
+  },
+{
+   "id": "rrb-technician-2025.applications",
+   "kind": "other",
+   "label": { "en": "Applications and attendance", "hi": "आवेदन और उपस्थिति" },
+   "value": { "en": "Valid applications: 1,06,084 for Grade I (Signal) and 7,35,440 for Grade III. Candidates who attended the CBT: 46,138 and 4,48,500.", "hi": "मान्य आवेदन: Grade I (Signal) के लिए 1,06,084 और Grade III के लिए 7,35,440। CBT में बैठे अभ्यर्थी: 46,138 और 4,48,500।" },
+   "verified": false,
+   "source": "PX"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-technician-2025.notice-n1",
+   "date": "2025-06-27",
+   "type": "notice",
+   "title": { "en": "CEN 02/2025 detailed notification (English)", "hi": "CEN 02/2025 detailed notification (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-technician-2025.notice-n2",
+   "date": "2026-01-08",
+   "type": "notice",
+   "title": { "en": "CEN 02/2025 tentative schedule of CBT", "hi": "CEN 02/2025 tentative schedule of CBT" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-technician-2025.notice-n3",
+   "date": "2026-02-16",
+   "type": "notice",
+   "title": { "en": "CEN 02/2025 revised tentative schedule of CBT", "hi": "CEN 02/2025 revised tentative schedule of CBT" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-technician-2025.notice-n4",
+   "date": "2026-03-18",
+   "type": "answer-key",
+   "title": { "en": "CEN 02/2025 Technician Grade III questions, responses and answer keys: objection notice", "hi": "CEN 02/2025 Technician Grade III questions, responses and answer keys: objection notice" },
+   "source": "N4"
+  },
+  {
+   "id": "rrb-technician-2025.notice-n5",
+   "date": "2026-03-27",
+   "type": "answer-key",
+   "title": { "en": "CEN 02/2025 Technician Grade I (Signal) questions, responses and answer keys: objection notice", "hi": "CEN 02/2025 Technician Grade I (Signal) questions, responses and answer keys: objection notice" },
+   "source": "N5"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-technician-2025.vacancies",
+   "title": { "en": "Vacancies by post", "hi": "पद के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post Name", "hi": "पद" },
+    { "en": "Total Post", "hi": "कुल पद" }
+   ],
+   "rows": [
+    [
+     "Technician Grade I (Signal)",
+     "183"
+    ],
+    [
+     "Technician Grade III (Open Line)",
+     "6055"
+    ],
+    [
+     "Total",
+     "6238"
+    ]
+   ],
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-technician-2025.grade-1.cut-off",
+   "title": { "en": "Grade I (Signal) cut-off for DV (May 2026)", "hi": "Grade I (Signal) DV कट-ऑफ (मई 2026)" },
+   "head": [
+    { "en": "RRB (Zone)", "hi": "RRB (ज़ोन)" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" }
+   ],
+   "rows": [
+    [
+     "Ahmedabad (WR)",
+     "82.65306",
+     "72.78911",
+     "—",
+     "76.87074",
+     "76.19048"
+    ],
+    [
+     "Ajmer (NWR)",
+     "79.5918",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Bengaluru (SWR)",
+     "79.59184",
+     "73.46939",
+     "71.08844",
+     "—",
+     "—"
+    ],
+    [
+     "Bhopal (WCR)",
+     "81.63265",
+     "77.55102",
+     "72.10885",
+     "79.2517",
+     "80.27211"
+    ],
+    [
+     "Bhopal (WR)",
+     "81.4433",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Bhubaneswar (ECoR)",
+     "79.2517",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Bilaspur (CR)",
+     "77.55102",
+     "71.42857",
+     "73.46939",
+     "73.12926",
+     "76.87074"
+    ],
+    [
+     "Bilaspur (SECR)",
+     "—",
+     "70.06803",
+     "—",
+     "—",
+     "64.28571"
+    ],
+    [
+     "Chandigarh (NR)",
+     "82.65306",
+     "77.21089",
+     "74.82993",
+     "80.95238",
+     "81.97279"
+    ],
+    [
+     "Chennai (SR)",
+     "80.95238",
+     "76.53061",
+     "73.80952",
+     "—",
+     "—"
+    ],
+    [
+     "Guwahati (NFR)",
+     "80.95238",
+     "73.80952",
+     "61.22449",
+     "77.89115",
+     "78.2313"
+    ],
+    [
+     "Jammu-Srinagar (NR)",
+     "80.9524",
+     "75.5102",
+     "—",
+     "70.068",
+     "75.5102"
+    ],
+    [
+     "Kolkata (ER)",
+     "—",
+     "—",
+     "—",
+     "—",
+     "86.73469"
+    ],
+    [
+     "Muzaffarpur (ECR)",
+     "84.35374",
+     "72.78911",
+     "—",
+     "—",
+     "78.57143"
+    ],
+    [
+     "Prayagraj (NCR)",
+     "—",
+     "74.14966",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Ranchi",
+     "78.2313",
+     "77.21089",
+     "67.34694",
+     "77.55102",
+     "—"
+    ],
+    [
+     "Siliguri (NFR)",
+     "83.6735",
+     "81.2925",
+     "—",
+     "79.5918",
+     "77.551"
+    ]
+   ],
+   "note": { "en": "Normalised marks out of 100, of the last candidate shortlisted for document verification. A dash means the notice printed no figure for that community. Malda, Mumbai and Thiruvananthapuram rows were not found.", "hi": "दस्तावेज़ सत्यापन के लिए चुने गए अंतिम अभ्यर्थी के 100 में से सामान्यीकृत अंक। डैश का मतलब है कि सूचना में उस श्रेणी का अंक नहीं छपा। मालदा, मुंबई और तिरुवनंतपुरम की पंक्तियाँ नहीं मिलीं।" },
+   "verified": false,
+   "source": "PX"
+  },
+  {
+   "id": "rrb-technician-2025.grade-3.cut-off",
+   "title": { "en": "Grade III cut-off range, UR only (May 2026)", "hi": "Grade III कट-ऑफ सीमा, केवल UR (मई 2026)" },
+   "head": [
+    { "en": "RRB", "hi": "RRB" },
+    { "en": "Lowest UR (post, zone)", "hi": "सबसे कम UR (पद, ज़ोन)" },
+    { "en": "Highest UR (post, zone)", "hi": "सबसे ज़्यादा UR (पद, ज़ोन)" }
+   ],
+   "rows": [
+    [
+     "Ahmedabad",
+     "62.56303 (Millwright PU and WS, WR)",
+     "91.78126 (S and T, WR)"
+    ],
+    [
+     "Ajmer",
+     "73.34013 (Carriage and Wagon, NWR)",
+     "93.33334 (S and T, NWR)"
+    ],
+    [
+     "Bengaluru",
+     "77.86984 (Mechanical PU and WS, RWF)",
+     "89.25378 (S and T, SWR)"
+    ],
+    [
+     "Bhopal",
+     "80.72455 (Fitter OL, WR)",
+     "91.58752 (S and T, WCR)"
+    ],
+    [
+     "Bhubaneswar",
+     "72.30117 (Blacksmith, ECoR)",
+     "83.33333 (S and T, ECoR)"
+    ],
+    [
+     "Bilaspur",
+     "51.05416 (Blacksmith, SECR)",
+     "86.66666 (S and T, SECR)"
+    ],
+    [
+     "Chandigarh",
+     "44.45368 (Millwright PU and WS, NR)",
+     "92.42161 (S and T and Electrical TRD, NR)"
+    ],
+    [
+     "Chennai",
+     "55.67376 (Blacksmith, SR)",
+     "90.47628 (S and T, SR)"
+    ],
+    [
+     "Gorakhpur",
+     "61.42828 (Blacksmith, NER)",
+     "90.17544 (Electrical GS and Electrical TRD, NER)"
+    ],
+    [
+     "Guwahati",
+     "61.3542 (Blacksmith, NFR)",
+     "90.42553 (S and T, NFR)"
+    ],
+    [
+     "Jammu-Srinagar",
+     "49.39421 (Millwright PU and WS, DMW)",
+     "90.87719 (Electrical TRD, NR)"
+    ],
+    [
+     "Kolkata",
+     "64.60833 (Blacksmith, ER)",
+     "93.33334 (S and T, ER)"
+    ],
+    [
+     "Mumbai",
+     "56.71505 (Trimmer Workshop, CR)",
+     "92.94234 (S and T, SCR)"
+    ],
+    [
+     "Patna",
+     "83.85965 (Welder OL, ECR; the only row)",
+     "83.85965 (Welder OL, ECR; the only row)"
+    ],
+    [
+     "Prayagraj",
+     "78.11119 (Welder OL, NCR)",
+     "91.22807 (S and T, NCR)"
+    ],
+    [
+     "Ranchi",
+     "72.19731 (Welder OL, ECR)",
+     "91.22807 (S and T, SER)"
+    ],
+    [
+     "Secunderabad",
+     "53.58639 (Blacksmith, ECoR)",
+     "91.92982 (S and T, ECoR)"
+    ],
+    [
+     "Siliguri",
+     "82.5069 (Fitter OL, NFR)",
+     "93.05555 (S and T, NFR)"
+    ],
+    [
+     "Thiruvananthapuram",
+     "56.19458 (Blacksmith, SR)",
+     "84.94624 (Electrical GS, SR)"
+    ]
+   ],
+   "note": { "en": "Grade III has 29 post categories; each board publishes a cut-off per post, zone and community. This table shows only the lowest and highest UR figure per board. Malda has no Grade III cut-off notice; Muzaffarpur shows zero Grade III applications.", "hi": "Grade III में 29 पद श्रेणियाँ हैं; हर बोर्ड हर पद, ज़ोन और श्रेणी के लिए अलग कट-ऑफ देता है। इस तालिका में हर बोर्ड का सबसे कम और सबसे ज़्यादा UR अंक ही है। मालदा की Grade III कट-ऑफ सूचना नहीं मिली; मुज़फ़्फ़रपुर में Grade III के शून्य आवेदन थे।" },
+   "verified": false,
+   "source": "PX"
+  },
+  {
+   "id": "rrb-technician-2025.grade-3.fitter.cut-off",
+   "title": { "en": "Grade III cut-off — Fitter (PU and WS), Category 23", "hi": "ग्रेड III कट-ऑफ — फिटर (PU और WS), श्रेणी 23" },
+   "head": [
+    { "en": "RRB (Zone)", "hi": "RRB (ज़ोन)" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" }
+   ],
+   "rows": [
+    [
+     "Ahmedabad (WR)",
+     "72.77523",
+     "—",
+     "49.75273",
+     "71.92683",
+     "70.83733"
+    ],
+    [
+     "Ajmer (NWR)",
+     "79.60133",
+     "67.36677",
+     "66.14641",
+     "75.34722",
+     "64.06027"
+    ],
+    [
+     "Bilaspur (SECR)",
+     "78.24561",
+     "72.59792",
+     "64.30534",
+     "77.47221",
+     "62.14002"
+    ],
+    [
+     "Chandigarh (NR)",
+     "81.84421",
+     "75.24032",
+     "66.66666",
+     "80.70176",
+     "76.40678"
+    ],
+    [
+     "Chennai (ICF)",
+     "76.53430",
+     "71.97107",
+     "61.29581",
+     "75.85941",
+     "71.60054"
+    ],
+    [
+     "Chennai (SR)",
+     "77.23357",
+     "70.90485",
+     "62.37014",
+     "75.79024",
+     "70.89141"
+    ],
+    [
+     "Guwahati (NFR)",
+     "78.00048",
+     "75.15527",
+     "57.91072",
+     "75.53191",
+     "70.17785"
+    ],
+    [
+     "Jammu-Srinagar (RCF)",
+     "84.8558",
+     "75.07001",
+     "69.46791",
+     "—",
+     "80.70176"
+    ],
+    [
+     "Kolkata (CLW)",
+     "85.99862",
+     "78.44572",
+     "67.71093",
+     "84.90758",
+     "81.28306"
+    ],
+    [
+     "Kolkata (ER)",
+     "81.84365",
+     "75.78082",
+     "62.9183",
+     "80.63759",
+     "76.94602"
+    ],
+    [
+     "Kolkata (SER)",
+     "85.99862",
+     "77.54386",
+     "69.1106",
+     "84.40392",
+     "80.95119"
+    ],
+    [
+     "Mumbai (CR)",
+     "81.52253",
+     "76.41625",
+     "62.30523",
+     "80.56947",
+     "75.07519"
+    ],
+    [
+     "Mumbai (WR)",
+     "79.17903",
+     "72.91872",
+     "54.53031",
+     "77.89474",
+     "73.28644"
+    ],
+    [
+     "Prayagraj (NCR)",
+     "87.24685",
+     "78.53809",
+     "72.94221",
+     "85.52503",
+     "86.59896"
+    ]
+   ],
+   "note": { "en": "Fitter (PU and WS) is the largest Grade III category (2,106 of 6,055 vacancies). Normalised marks out of 100, of the last candidate shortlisted for document verification. A dash means the notice printed no figure for that community. Complete per-post cut-off tables for all 29 Grade III categories are in the 21 RRB notices.", "hi": "फिटर (PU और WS) ग्रेड III की सबसे बड़ी श्रेणी है (6,055 में से 2,106 रिक्तियाँ)। दस्तावेज़ सत्यापन के लिए चुने गए अंतिम अभ्यर्थी के सामान्यीकृत अंक, 100 में से। डैश का अर्थ है कि सूचना में उस समुदाय का अंक नहीं छपा है। सभी 29 ग्रेड III श्रेणियों की पूरी कट-ऑफ तालिकाएँ 21 RRB सूचनाओं में हैं।" },
+   "verified": false,
+   "source": "PX"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "CBT — Technician Grade I (Signal)", "hi": "CBT — Technician Grade I (Signal)" },
+   "rows": [
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 10,
+     "marks": 10
+    },
+    {
+     "section": { "en": "General Intelligence & Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 15,
+     "marks": 15
+    },
+    {
+     "section": { "en": "Basics of Computers & Applications", "hi": "कंप्यूटर और अनुप्रयोग की मूल बातें" },
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "section": { "en": "Mathematics", "hi": "गणित" },
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "section": { "en": "Basic Science & Engineering", "hi": "बुनियादी विज्ञान और इंजीनियरिंग" },
+     "questions": 35,
+     "marks": 35
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. Scribe users get 120 minutes.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। स्क्राइब वालों को 120 मिनट मिलते हैं।" },
+    { "en": "Qualifying marks: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%.", "hi": "क्वालिफाइंग अंक: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%।" }
+   ],
+   "source": "OB"
+  },
+  {
+   "title": { "en": "CBT — Technician Grade III", "hi": "CBT — Technician Grade III" },
+   "rows": [
+    {
+     "section": { "en": "Mathematics", "hi": "गणित" },
+     "questions": 25,
+     "marks": 25
+    },
+    {
+     "section": { "en": "General Intelligence & Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 25,
+     "marks": 25
+    },
+    {
+     "section": { "en": "General Science", "hi": "सामान्य विज्ञान" },
+     "questions": 40,
+     "marks": 40
+    },
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 10,
+     "marks": 10
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. Scribe users get 120 minutes.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। स्क्राइब वालों को 120 मिनट मिलते हैं।" },
+    { "en": "Qualifying marks: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%.", "hi": "क्वालिफाइंग अंक: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%।" }
+   ],
+   "source": "OB"
+  }
+ ],
+ "sectionState": {}
+}

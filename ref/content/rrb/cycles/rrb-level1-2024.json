@@ -1,0 +1,216 @@
+{
+ "version": 1,
+ "id": "rrb-level1-2024",
+ "exam": "rrb-level1",
+ "year": 2024,
+ "name": { "en": "RRB Level 1 (Group D) 2024 (CEN 08/2024)", "hi": "RRB लेवल-1 / ग्रुप-डी 2024 (CEN 08/2024)" },
+ "updatedAt": "2026-11-20",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 08/2024", "hi": "RRB पोर्टल: CEN 08/2024 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=08/2024&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 08/2024", "hi": "sarkariresult.com पेज, CEN 08/2024" },
+   "url": "https://www.sarkariresult.com/railway/rrb-group-d-cen-08-2024/",
+   "date": "2026-07-02",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 08/2024 detailed notification: Level 1 (English)", "hi": "CEN 08/2024 detailed notification: Level 1 (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176232099530801_Detailed_CEN_08_2024.pdf/examsDocuments",
+   "date": "2025-01-22",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 08/2024 corrigendum 1", "hi": "CEN 08/2024 corrigendum 1" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176232148711404_Corrigendum_1_CEN_08_2024_dtd_19_02_2025.pdf/examsDocuments",
+   "date": "2025-02-19",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 08/2024 tentative schedule of the CBT", "hi": "CEN 08/2024 tentative schedule of the CBT" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176232167802205_Schedule_CBT_CEN_08_2024_Level_1_English.pdf/examsDocuments",
+   "date": "2025-09-08",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 08/2024 CBT (27 Nov 2025 to 10 Feb 2026) questions, responses and answer keys: objection notice", "hi": "CEN 08/2024 CBT (27 Nov 2025 to 10 Feb 2026) questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1771316146405Notice_on__Objection_Tracker_Against_CEN_No__08_2024_Eng.pdf/examsDocuments",
+   "date": "2026-02-17",
+   "official": true
+  },
+  "N5": {
+   "title": { "en": "CEN 08/2024 cut-off marks for the Physical Efficiency Test", "hi": "CEN 08/2024 cut-off marks for the Physical Efficiency Test" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1782994053222CEN08_2024_Level-1_Cutoff_for_PET_Result_01072026-639185170065873482.pdf/examsDocuments",
+   "date": "2026-07-01",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-level1-2024.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2025-01-22",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-level1-2024.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2025-01-23",
+   "end": "2025-03-01",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-level1-2024.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2025-03-01",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-level1-2024.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2025-03-03",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-level1-2024.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2025-03-04",
+   "end": "2025-03-13",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-level1-2024.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2025-11-24",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-level1-2024.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer key", "hi": "उत्तर कुंजी" },
+   "start": "2026-02-17",
+   "verified": true,
+   "source": "N4"
+  },
+  {
+   "id": "rrb-level1-2024.result",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "start": "2026-07-01",
+   "note": { "en": "Score card and cut-off for the Physical Efficiency Test.", "hi": "शारीरिक दक्षता परीक्षा का स्कोर कार्ड और कट-ऑफ।" },
+   "verified": true,
+   "source": "N5"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-level1-2024.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "32,438",
+   "short": "32,438",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 32438,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-level1-2024.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST, PwBD, EBC and women.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST, दिव्यांग, EBC और महिलाएँ के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-level1-2024.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST, PwBD, EBC and women, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST, दिव्यांग, EBC और महिलाएँ के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-level1-2024.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "18 to 36 years on 1 Jan 2025.", "hi": "1 जनवरी 2025 को 18 से 36 वर्ष।" },
+   "short": "18–36",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-level1-2024.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "10th (matriculation) pass or ITI, from a recognised board or institute. A physical efficiency test is part of the selection.", "hi": "मान्यता प्राप्त बोर्ड से 10वीं (मैट्रिक) पास या ITI। चयन में शारीरिक दक्षता परीक्षा शामिल है।" },
+   "short": "10th / ITI",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-level1-2024.notice-n1",
+   "date": "2025-01-22",
+   "type": "notice",
+   "title": { "en": "CEN 08/2024 detailed notification: Level 1 (English)", "hi": "CEN 08/2024 detailed notification: Level 1 (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-level1-2024.notice-n2",
+   "date": "2025-02-19",
+   "type": "notice",
+   "title": { "en": "CEN 08/2024 corrigendum 1", "hi": "CEN 08/2024 corrigendum 1" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-level1-2024.notice-n3",
+   "date": "2025-09-08",
+   "type": "notice",
+   "title": { "en": "CEN 08/2024 tentative schedule of the CBT", "hi": "CEN 08/2024 tentative schedule of the CBT" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-level1-2024.notice-n4",
+   "date": "2026-02-17",
+   "type": "answer-key",
+   "title": { "en": "CEN 08/2024 CBT (27 Nov 2025 to 10 Feb 2026) questions, responses and answer keys: objection notice", "hi": "CEN 08/2024 CBT (27 Nov 2025 to 10 Feb 2026) questions, responses and answer keys: objection notice" },
+   "source": "N4"
+  },
+  {
+   "id": "rrb-level1-2024.notice-n5",
+   "date": "2026-07-01",
+   "type": "cut-off",
+   "title": { "en": "CEN 08/2024 cut-off marks for the Physical Efficiency Test", "hi": "CEN 08/2024 cut-off marks for the Physical Efficiency Test" },
+   "source": "N5"
+  }
+ ],
+ "tables": [],
+ "pattern": [],
+ "sectionState": {
+  "pattern": "missing",
+  "cutoffs": "missing"
+ }
+}

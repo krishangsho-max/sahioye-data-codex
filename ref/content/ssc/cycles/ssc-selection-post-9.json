@@ -1,0 +1,188 @@
+{
+ "version": 1,
+ "id": "ssc-selection-post-9",
+ "exam": "ssc-selection-post",
+ "year": 2021,
+ "name": { "en": "SSC Selection Post Phase 9 (2021)", "hi": "SSC Selection Post Phase 9 (2021)" },
+ "updatedAt": "2026-11-20",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC Selection Post Phase 9 (2021) on sarkariresult.com", "hi": "SSC Selection Post Phase 9 (2021) on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-selection-post-ix/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "X1": {
+   "title": { "en": "Answer Key", "hi": "उत्तर कुंजी" },
+   "url": "https://ssc.digialm.com//EForms/configuredHtml/2207/68535/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "X2": {
+   "title": { "en": "Postponed Notice (Only for Election State)", "hi": "Postponed Notice (Only for Election State)" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2022/01/Document1.jpg",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-selection-post-9.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2021-09-24",
+   "raw": "24/09/2021",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-9.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2021-10-25",
+   "raw": "25/10/2021 Upto 05:00 PM Only",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-9.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last Date Pay Exam Fee", "hi": "परीक्षा शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2021-10-28",
+   "raw": "28/10/2021",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-9.fee-end-2",
+   "kind": "fee-end",
+   "label": { "en": "Last Date Offline Payment", "hi": "Last Date Offline Payment" },
+   "start": "2021-11-01",
+   "raw": "01/11/2021",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-9.exam",
+   "kind": "exam",
+   "label": { "en": "CBT Exam Date", "hi": "CBT परीक्षा तिथि" },
+   "start": "2022-02-02",
+   "end": "2022-02-10",
+   "raw": "02-10 February 2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-9.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card Available", "hi": "एडमिट कार्ड उपलब्ध" },
+   "start": "2022-01-25",
+   "raw": "25/01/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-9.exam-2",
+   "kind": "exam",
+   "label": { "en": "UP Region CBT Exam Date", "hi": "UP Region CBT Exam Date" },
+   "start": "2022-03-14",
+   "end": "2022-03-16",
+   "raw": "14-16 March 2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-9.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available", "hi": "आंसर की उपलब्ध" },
+   "start": "2022-03-31",
+   "raw": "31/03/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-9.result",
+   "kind": "result",
+   "label": { "en": "Result Available", "hi": "परिणाम उपलब्ध" },
+   "start": "2022-07-01",
+   "raw": "01/07/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-9.result-2",
+   "kind": "result",
+   "label": { "en": "Additional Result Available", "hi": "अतिरिक्त परिणाम उपलब्ध" },
+   "start": "2022-12-08",
+   "raw": "08/12/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-9.result-3",
+   "kind": "result",
+   "label": { "en": "2nd Additional Result Available", "hi": "2nd Additional Result Available" },
+   "start": "2022-12-23",
+   "raw": "23/12/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-9.result-4",
+   "kind": "result",
+   "label": { "en": "3rd Additional Result Available", "hi": "3rd Additional Result Available" },
+   "start": "2023-02-10",
+   "raw": "10/02/2023",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-selection-post-9.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "3,200+",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-9.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC", "hi": "General / OBC" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-9.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST / PH / Women", "hi": "SC / ST / PH / Women" },
+   "value": "0/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-9.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Jan 2021", "hi": "1 जनवरी 2021" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-9.age-1",
+   "kind": "age",
+   "label": { "en": "Age Limit", "hi": "आयु सीमा" },
+   "value": "18-30 Years Post Wise",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

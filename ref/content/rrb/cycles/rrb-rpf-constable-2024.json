@@ -1,0 +1,249 @@
+{
+ "version": 1,
+ "id": "rrb-rpf-constable-2024",
+ "exam": "rrb-rpf-constable",
+ "year": 2024,
+ "name": { "en": "RRB RPF Constable 2024 (CEN RPF 02/2024)", "hi": "RPF कांस्टेबल (कार्यकारी) 2024 (CEN RPF 02/2024)" },
+ "updatedAt": "2026-11-20",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN RPF 02/2024", "hi": "RRB पोर्टल: CEN RPF 02/2024 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=RPF 02/2024&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN RPF 02/2024", "hi": "sarkariresult.com पेज, CEN RPF 02/2024" },
+   "url": "https://www.sarkariresult.com/railway/rpf-constable-si-cen-01-02-2024/",
+   "date": "2026-02-23",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN RPF 02/2024 detailed notification: Constable (English)", "hi": "CEN RPF 02/2024 detailed notification: Constable (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176225558469801_Detailed_CEN_RPF_02_2024_Constable_English.pdf/examsDocuments",
+   "date": "2024-04-14",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN RPF 02/2024 tentative schedule of the CBT", "hi": "CEN RPF 02/2024 tentative schedule of the CBT" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176225792296006_Notice_Tentative_Schedule_for_CBT_CEN_RPF02_2024_Constable_English.pdf/examsDocuments",
+   "date": "2025-01-28",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN RPF 02/2024 tentative schedule of PET, PMT and document verification", "hi": "CEN RPF 02/2024 tentative schedule of PET, PMT and document verification" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176226026128712_RPF_Constable_PT_PMT_DV_notice_17_102_2025.pdf/examsDocuments",
+   "date": "2025-10-17",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN RPF 02/2024 panel and cut-off marks for Constable (Executive)", "hi": "CEN RPF 02/2024 panel and cut-off marks for Constable (Executive)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1792663234223Panel_%26_Cut-off_RPF_Constable.pdf/examsDocuments",
+   "date": "2026-02-16",
+   "official": true
+  },
+  "N5": {
+   "title": { "en": "CEN RPF 02/2024 zone allotment and medical examination notice", "hi": "CEN RPF 02/2024 zone allotment and medical examination notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1771996052576rpf022024-ZoneAllotment%26ME.pdf/examsDocuments",
+   "date": "2026-02-23",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-rpf-constable-2024.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2024-04-14",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2024-04-15",
+   "end": "2024-05-14",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2024-05-14",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2024-05-14",
+   "note": { "en": "Fee payment was re-opened for unpaid applicants on 18 to 20 May 2024.", "hi": "अवैतनिक आवेदकों के लिए शुल्क भुगतान 18 से 20 मई 2024 को फिर खुला।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2024-05-15",
+   "end": "2024-05-24",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.city-slip-cbt-1",
+   "kind": "city-slip",
+   "label": { "en": "CBT-1 exam city slip", "hi": "CBT-1 परीक्षा शहर पर्ची" },
+   "start": "2025-02-21",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.exam-cbt-1",
+   "kind": "exam",
+   "label": { "en": "CBT-1 exam", "hi": "CBT-1 परीक्षा" },
+   "start": "2025-03-02",
+   "end": "2025-03-20",
+   "tier": "cbt-1",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.answer-key-cbt-1",
+   "kind": "answer-key",
+   "label": { "en": "CBT-1 answer key", "hi": "CBT-1 उत्तर कुंजी" },
+   "start": "2025-03-24",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.result-cbt-1",
+   "kind": "result",
+   "label": { "en": "CBT-1 result", "hi": "CBT-1 परिणाम" },
+   "start": "2025-06-19",
+   "note": { "en": "Result of the CBT and cut-off.", "hi": "CBT का परिणाम और कट-ऑफ।" },
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.admit-card-pet",
+   "kind": "admit-card",
+   "label": { "en": "PET admit card", "hi": "PET प्रवेश पत्र" },
+   "start": "2025-10-23",
+   "note": { "en": "E-call letter for PET, PMT and document verification.", "hi": "PET, PMT और दस्तावेज़ सत्यापन के लिए ई-कॉल लेटर।" },
+   "tier": "pet",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.result",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "start": "2026-02-16",
+   "note": { "en": "Final panel and cut-off marks.", "hi": "अंतिम पैनल और कट-ऑफ अंक।" },
+   "verified": true,
+   "source": "N4"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-rpf-constable-2024.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "4,208",
+   "short": "4,208",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 4208,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST, PwBD and women.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST, दिव्यांग और महिलाएँ के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST, PwBD and women, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST, दिव्यांग और महिलाएँ के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "18 to 28 years on 1 Jul 2024.", "hi": "1 जुलाई 2024 को 18 से 28 वर्ष।" },
+   "short": "18–28",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "10th (matriculation) pass from a recognised board.", "hi": "मान्यता प्राप्त बोर्ड से 10वीं (मैट्रिक) पास।" },
+   "short": "10th pass",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-rpf-constable-2024.notice-n1",
+   "date": "2024-04-14",
+   "type": "notice",
+   "title": { "en": "CEN RPF 02/2024 detailed notification: Constable (English)", "hi": "CEN RPF 02/2024 detailed notification: Constable (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.notice-n2",
+   "date": "2025-01-28",
+   "type": "notice",
+   "title": { "en": "CEN RPF 02/2024 tentative schedule of the CBT", "hi": "CEN RPF 02/2024 tentative schedule of the CBT" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.notice-n3",
+   "date": "2025-10-17",
+   "type": "notice",
+   "title": { "en": "CEN RPF 02/2024 tentative schedule of PET, PMT and document verification", "hi": "CEN RPF 02/2024 tentative schedule of PET, PMT and document verification" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.notice-n4",
+   "date": "2026-02-16",
+   "type": "result",
+   "title": { "en": "CEN RPF 02/2024 panel and cut-off marks for Constable (Executive)", "hi": "CEN RPF 02/2024 panel and cut-off marks for Constable (Executive)" },
+   "source": "N4"
+  },
+  {
+   "id": "rrb-rpf-constable-2024.notice-n5",
+   "date": "2026-02-23",
+   "type": "notice",
+   "title": { "en": "CEN RPF 02/2024 zone allotment and medical examination notice", "hi": "CEN RPF 02/2024 zone allotment and medical examination notice" },
+   "source": "N5"
+  }
+ ],
+ "tables": [],
+ "pattern": [],
+ "sectionState": {
+  "pattern": "missing",
+  "cutoffs": "missing"
+ }
+}

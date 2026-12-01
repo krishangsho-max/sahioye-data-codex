@@ -1,0 +1,389 @@
+{
+ "version": 1,
+ "id": "ssc-cgl-2026",
+ "exam": "ssc-cgl",
+ "year": 2026,
+ "name": { "en": "SSC CGL 2026", "hi": "SSC CGL 2026" },
+ "lead": { "en": "Combined Graduate Level Examination, 2026. Tier 1 is over (30 Sep–28 Oct); the tentative answer key came out on 4 Nov and objections closed on 7 Nov. The Tier 1 result is awaited, and Tier 2 is due in December 2026 (tentative).", "hi": "संयुक्त स्नातक स्तर परीक्षा, 2026। टियर 1 समाप्त (30 सितंबर–28 अक्टूबर); अस्थायी उत्तर कुंजी 4 नवंबर को आई और आपत्तियाँ 7 नवंबर को बंद हुईं। टियर 1 परिणाम का इंतज़ार है, और टियर 2 दिसंबर 2026 (अस्थायी) में होगा।" },
+ "updatedAt": "2026-11-29",
+ "sectionState": { "cutoffs": "not_announced" },
+ "sources": {
+  "N1": {
+   "title": { "en": "CGL 2026 notification", "hi": "CGL 2026 अधिसूचना" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
+   "date": "2026-05-21",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "Application window reopened", "hi": "आवेदन विंडो फिर खुली" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CGLE_Reopen_23062026.pdf",
+   "date": "2026-06-23",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "Tier 1 exam schedule", "hi": "टियर 1 परीक्षा कार्यक्रम" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20Notice%202026_cgle_2026_12092026.pdf",
+   "date": "2026-09-12",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "Tentative vacancies (as on 24 Sep 2026)", "hi": "अस्थायी रिक्तियाँ (24 सितंबर 2026 तक)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative_vacancy_CGLE2026_24092026.pdf",
+   "date": "2026-09-24",
+   "official": true
+  },
+  "N5": {
+   "title": { "en": "Tier 1 tentative answer key", "hi": "टियर 1 अस्थायी उत्तर कुंजी" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf",
+   "date": "2026-11-04",
+   "official": true
+  },
+  "N6": {
+   "title": { "en": "Tier 1 exam city and admit card", "hi": "टियर 1 परीक्षा शहर और प्रवेश पत्र" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/cgle_2026_city_live_21092026.pdf",
+   "date": "2026-09-21",
+   "official": true
+  },
+  "O1": {
+   "title": { "en": "SSC CGL exam pattern 2026 (Oliveboard)", "hi": "SSC CGL परीक्षा पैटर्न 2026 (ऑलिवबोर्ड)" },
+   "url": "https://www.oliveboard.in/ssc-cgl-exam-pattern/",
+   "official": false,
+   "site": "oliveboard.in"
+  },
+  "S1": {
+   "title": { "en": "CGL Tier 1 answer key and result (Testbook)", "hi": "CGL टियर 1 उत्तर कुंजी और परिणाम (टेस्टबुक)" },
+   "url": "https://testbook.com/news/ssc-cgl-2026-answer-key-out/",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "S2": {
+   "title": { "en": "CGL Tier 1 result status (Sakori)", "hi": "CGL टियर 1 परिणाम स्थिति (सकोरी)" },
+   "url": "https://sakori.in/jobs/ssc-cgl-result-2026-tier-i-answer-key-out-check-result-status",
+   "official": false,
+   "site": "sakori.in"
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-cgl-2026.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2026-05-21",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-cgl-2026.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Online application starts", "hi": "ऑनलाइन आवेदन शुरू" },
+   "start": "2026-05-21",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-cgl-2026.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date to pay fee", "hi": "शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2026-06-23",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-cgl-2026.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2026-06-25",
+   "verified": true,
+   "source": "N2"
+  },
+  {
+   "id": "ssc-cgl-2026.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2026-06-29",
+   "end": "2026-07-01",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-cgl-2026.exam-tier-1",
+   "kind": "exam",
+   "label": { "en": "Tier 1 exam", "hi": "टियर 1 परीक्षा" },
+   "start": "2026-09-30",
+   "end": "2026-10-28",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "N5"
+  },
+  {
+   "id": "ssc-cgl-2026.exam-tier-2",
+   "kind": "exam",
+   "label": { "en": "Exam Date Tier II", "hi": "परीक्षा तिथि टियर II" },
+   "note": { "en": "December 2026 (tentative)", "hi": "दिसंबर 2026 (अस्थायी)" },
+   "tier": "tier-2",
+   "verified": false,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-cgl-2026.answer-key-tier-1",
+   "kind": "answer-key",
+   "label": { "en": "Tier 1 answer key", "hi": "टियर 1 उत्तर कुंजी" },
+   "start": "2026-11-04",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "N5"
+  },
+  {
+   "id": "ssc-cgl-2026.objection-end-tier-1",
+   "kind": "objection-end",
+   "label": { "en": "Answer key objections close (9 PM)", "hi": "उत्तर कुंजी आपत्ति बंद (रात 9 बजे)" },
+   "start": "2026-11-07",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "N5"
+  },
+  {
+   "id": "ssc-cgl-2026.final-answer-key-tier-1",
+   "kind": "final-answer-key",
+   "label": { "en": "Tier 1 final answer key", "hi": "टियर 1 अंतिम उत्तर कुंजी" },
+   "note": { "en": "Expected by late November 2026", "hi": "नवंबर 2026 के अंत तक अपेक्षित" },
+   "tier": "tier-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2026.result-tier-1",
+   "kind": "result",
+   "label": { "en": "Tier 1 result", "hi": "टियर 1 परिणाम" },
+   "note": { "en": "Expected in December 2026; no date announced yet", "hi": "दिसंबर 2026 में अपेक्षित; अभी कोई तिथि घोषित नहीं" },
+   "tier": "tier-1",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-cgl-2026.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies (tentative)", "hi": "रिक्तियाँ (अस्थायी)" },
+   "value": "10,731",
+   "num": 10731,
+   "verified": true,
+   "source": "N4"
+  },
+  {
+   "id": "ssc-cgl-2026.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Graduate", "hi": "स्नातक" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-cgl-2026.age",
+   "kind": "age",
+   "label": { "en": "Age limit, by post", "hi": "आयु सीमा, पद अनुसार" },
+   "value": "18–32",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-cgl-2026.fee",
+   "kind": "fee",
+   "label": { "en": "Application fee", "hi": "आवेदन शुल्क" },
+   "value": "₹100",
+   "num": 100,
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-cgl-2026.stages",
+   "kind": "stages",
+   "label": { "en": "Exam tiers", "hi": "परीक्षा चरण" },
+   "value": "2",
+   "num": 2,
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-cgl-2026.vacancies-notification",
+   "kind": "vacancies",
+   "label": { "en": "In the notification", "hi": "अधिसूचना में" },
+   "value": "12,256",
+   "short": "12,256",
+   "shortLabel": { "en": "Vacancies in notification", "hi": "अधिसूचना में रिक्तियाँ" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-cgl-2026.candidates-tier-1",
+   "kind": "other",
+   "label": { "en": "Candidates in Tier 1", "hi": "टियर 1 में अभ्यर्थी" },
+   "value": "28,52,665",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [
+  {
+   "id": "ssc-cgl-2026.notice-n1",
+   "date": "2026-05-21",
+   "type": "notice",
+   "title": { "en": "SSC CGL 2026 notification released", "hi": "SSC CGL 2026 अधिसूचना जारी" },
+   "source": "N1"
+  },
+  {
+   "id": "ssc-cgl-2026.notice-n2",
+   "date": "2026-06-23",
+   "type": "notice",
+   "title": { "en": "Application window reopened till 25 Jun", "hi": "आवेदन विंडो 25 जून तक फिर खुली" },
+   "source": "N2"
+  },
+  {
+   "id": "ssc-cgl-2026.notice-n3",
+   "date": "2026-09-12",
+   "type": "notice",
+   "title": { "en": "Tier 1 exam schedule announced", "hi": "टियर 1 परीक्षा कार्यक्रम घोषित" },
+   "source": "N3"
+  },
+  {
+   "id": "ssc-cgl-2026.notice-n6",
+   "date": "2026-09-21",
+   "type": "admit-card",
+   "title": { "en": "Tier 1 exam city and admit card notice", "hi": "टियर 1 परीक्षा शहर और प्रवेश पत्र सूचना" },
+   "source": "N6"
+  },
+  {
+   "id": "ssc-cgl-2026.notice-n4",
+   "date": "2026-09-24",
+   "type": "notice",
+   "title": { "en": "Tentative vacancy list: 10,731 posts", "hi": "अस्थायी रिक्ति सूची: 10,731 पद" },
+   "source": "N4"
+  },
+  {
+   "id": "ssc-cgl-2026.notice-n5",
+   "date": "2026-11-04",
+   "type": "answer-key",
+   "title": { "en": "Tier 1 tentative answer key released, objections till 7 Nov (9 PM)", "hi": "टियर 1 अस्थायी उत्तर कुंजी जारी, आपत्ति 7 नवंबर (रात 9 बजे) तक" },
+   "source": "N5"
+  }
+ ],
+ "tables": [],
+ "pattern": [
+  {
+   "title": { "en": "Tier 1 (computer based)", "hi": "टियर 1 (कंप्यूटर आधारित)" },
+   "rows": [
+    {
+     "section": { "en": "General Intelligence and Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 25,
+     "marks": 50,
+     "minutes": 15
+    },
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 25,
+     "marks": 50,
+     "minutes": 15
+    },
+    {
+     "section": { "en": "Quantitative Aptitude", "hi": "मात्रात्मक योग्यता" },
+     "questions": 25,
+     "marks": 50,
+     "minutes": 15
+    },
+    {
+     "section": { "en": "English Comprehension", "hi": "अंग्रेज़ी बोध" },
+     "questions": 25,
+     "marks": 50,
+     "minutes": 15
+    }
+   ],
+   "minutes": 60,
+   "notes": [
+    { "en": "New in 2026: each section has a fixed 15-minute timer.", "hi": "2026 में नया: हर खंड के लिए 15 मिनट का तय टाइमर है।" },
+    { "en": "0.5 mark cut for each wrong answer.", "hi": "हर गलत उत्तर पर 0.5 अंक कटेगा।" },
+    { "en": "Tier 1 is qualifying only; its marks do not count in the final merit.", "hi": "टियर 1 सिर्फ क्वालीफाइंग है; इसके अंक अंतिम मेरिट में नहीं गिने जाते।" }
+   ],
+   "source": "O1"
+  },
+  {
+   "title": { "en": "Tier 2, Paper 1, Session 1", "hi": "टियर 2, पेपर 1, सत्र 1" },
+   "rows": [
+    {
+     "section": { "en": "Mathematical Abilities", "hi": "गणितीय क्षमता" },
+     "questions": 30,
+     "marks": 90,
+     "minutes": 30
+    },
+    {
+     "section": { "en": "Reasoning and General Intelligence", "hi": "तर्कशक्ति और सामान्य बुद्धि" },
+     "questions": 30,
+     "marks": 90,
+     "minutes": 30
+    },
+    {
+     "section": { "en": "English Language and Comprehension", "hi": "अंग्रेज़ी भाषा और बोध" },
+     "questions": 45,
+     "marks": 135,
+     "minutes": 40
+    },
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 25,
+     "marks": 75,
+     "minutes": 20
+    },
+    {
+     "section": { "en": "Computer Knowledge (qualifying)", "hi": "कंप्यूटर ज्ञान (क्वालीफाइंग)" },
+     "questions": 20,
+     "marks": 60,
+     "minutes": 15
+    }
+   ],
+   "notes": [
+    { "en": "1 mark cut for each wrong answer.", "hi": "हर गलत उत्तर पर 1 अंक कटेगा।" },
+    { "en": "Session 1 is 2 hours 15 minutes. Session 2 on the same day is the Data Entry Speed Test: about 2,000 key depressions in 15 minutes, qualifying only.", "hi": "सत्र 1 कुल 2 घंटे 15 मिनट का है। उसी दिन सत्र 2 में डेटा एंट्री स्पीड टेस्ट है: 15 मिनट में लगभग 2,000 की-डिप्रेशन, सिर्फ क्वालीफाइंग।" },
+    { "en": "Only Sections 1 and 2 (390 marks) count in the merit list; Computer Knowledge and the speed test must be passed but add no marks.", "hi": "मेरिट सूची में सिर्फ खंड 1 और 2 (390 अंक) गिने जाते हैं; कंप्यूटर ज्ञान और स्पीड टेस्ट पास करना ज़रूरी है, पर इनके अंक नहीं जुड़ते।" },
+    { "en": "Minimum qualifying marks: UR 30%, OBC and EWS 25%, others 20%.", "hi": "न्यूनतम क्वालीफाइंग अंक: UR 30%, OBC और EWS 25%, अन्य 20%।" }
+   ],
+   "source": "O1"
+  },
+  {
+   "title": { "en": "Tier 2, Paper 2 — Statistics (JSO only)", "hi": "टियर 2, पेपर 2 — सांख्यिकी (सिर्फ JSO)" },
+   "rows": [
+    {
+     "section": { "en": "Statistics", "hi": "सांख्यिकी" },
+     "questions": 100,
+     "marks": 200
+    }
+   ],
+   "minutes": 120,
+   "notes": [
+    { "en": "Only for Junior Statistical Officer and Statistical Investigator Grade 2 posts.", "hi": "सिर्फ कनिष्ठ सांख्यिकी अधिकारी और सांख्यिकीय अन्वेषक ग्रेड 2 पदों के लिए।" },
+    { "en": "0.5 mark cut for each wrong answer.", "hi": "हर गलत उत्तर पर 0.5 अंक कटेगा।" }
+   ],
+   "source": "O1"
+  },
+  {
+   "title": { "en": "Tier 2, Paper 3 — General Studies, Finance and Economics (AAO only)", "hi": "टियर 2, पेपर 3 — सामान्य अध्ययन, वित्त और अर्थशास्त्र (सिर्फ AAO)" },
+   "rows": [
+    {
+     "section": { "en": "Part A: Finance and Accounts", "hi": "भाग A: वित्त और लेखा" },
+     "questions": 40,
+     "marks": 80
+    },
+    {
+     "section": { "en": "Part B: Economics and Governance", "hi": "भाग B: अर्थशास्त्र और शासन" },
+     "questions": 60,
+     "marks": 120
+    }
+   ],
+   "minutes": 120,
+   "notes": [
+    { "en": "Only for Assistant Audit Officer and Assistant Accounts Officer posts.", "hi": "सिर्फ सहायक लेखा परीक्षा अधिकारी और सहायक लेखा अधिकारी पदों के लिए।" },
+    { "en": "0.5 mark cut for each wrong answer.", "hi": "हर गलत उत्तर पर 0.5 अंक कटेगा।" }
+   ],
+   "source": "O1"
+  }
+ ]
+}

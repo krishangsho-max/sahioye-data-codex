@@ -1,0 +1,609 @@
+{
+ "version": 1,
+ "id": "rrb-alp-2024",
+ "exam": "rrb-alp",
+ "year": 2024,
+ "name": { "en": "RRB ALP 2024 (CEN 01/2024)", "hi": "RRB असिस्टेंट लोको पायलट 2024 (CEN 01/2024)" },
+ "updatedAt": "2026-11-20",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 01/2024", "hi": "RRB पोर्टल: CEN 01/2024 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=01/2024&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 01/2024", "hi": "sarkariresult.com पेज, CEN 01/2024" },
+   "url": "https://www.sarkariresult.com/railway/rrb-alp-cen-01-2024/",
+   "date": "2026-10-01",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 01/2024 detailed notification (English)", "hi": "CEN 01/2024 detailed notification (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176225218936102_notification_English.pdf/examsDocuments",
+   "date": "2024-01-19",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 01/2024 corrigendum 1: modification in age limit", "hi": "CEN 01/2024 corrigendum 1: modification in age limit" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176226062244608_Corrigendum_1_CEN_01_2024_04_07_2024_%28English%29.pdf/examsDocuments",
+   "date": "2024-07-04",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 01/2024 CBT-1 questions, responses and answer keys: objection notice", "hi": "CEN 01/2024 CBT-1 questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176226302824114_CBT_I_ALP_OBJECTION_TRACKER_NOTICE_05_12_2024.pdf/examsDocuments",
+   "date": "2024-12-05",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 01/2024 tentative schedule of CBT-II (with CEN 03/2024)", "hi": "CEN 01/2024 tentative schedule of CBT-II (with CEN 03/2024)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1762263478772Notice_Tentative_Schedule_for_CBT_II_CEN_01_2024_ALP_and_CEN_03_2024_JEs_English.pdf/examsDocuments",
+   "date": "2025-02-18",
+   "official": true
+  },
+  "N5": {
+   "title": { "en": "CEN 01/2024 CBT-2 questions, responses and answer keys: objection notice", "hi": "CEN 01/2024 CBT-2 questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176226669134023_Notice_Objection_Tracker_CEN_01_2024_08_05_2025.pdf/examsDocuments",
+   "date": "2025-05-08",
+   "official": true
+  },
+  "N6": {
+   "title": { "en": "CEN 01/2024 schedule of the CBAT", "hi": "CEN 01/2024 schedule of the CBAT" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176226719436124_CBAT_SCHEDULE_NOTICE_CEN_01_2024_ALP_26_06_2025__%28english%29.pdf/examsDocuments",
+   "date": "2025-06-26",
+   "official": true
+  },
+  "N7": {
+   "title": { "en": "CEN 01/2024 city intimation slip notice for CBT-1", "hi": "CEN 01/2024 city intimation slip notice for CBT-1" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176226103146710_Notice_on_City_intimation_slip_English_15_11_2024.pdf/examsDocuments",
+   "date": "2024-11-15",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-alp-2024.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2024-01-19",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-alp-2024.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2024-01-20",
+   "end": "2024-02-19",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2024.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2024-02-19",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2024.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2024-02-19",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2024.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2024-02-20",
+   "end": "2024-02-29",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2024.city-slip-cbt-1",
+   "kind": "city-slip",
+   "label": { "en": "CBT-1 exam city slip", "hi": "CBT-1 परीक्षा शहर पर्ची" },
+   "start": "2024-11-15",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "N7"
+  },
+  {
+   "id": "rrb-alp-2024.admit-card-cbt-1",
+   "kind": "admit-card",
+   "label": { "en": "CBT-1 admit card", "hi": "CBT-1 प्रवेश पत्र" },
+   "start": "2024-11-21",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-alp-2024.exam-cbt-1",
+   "kind": "exam",
+   "label": { "en": "CBT-1 exam", "hi": "CBT-1 परीक्षा" },
+   "start": "2024-11-25",
+   "end": "2024-11-29",
+   "tier": "cbt-1",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2024.answer-key-cbt-1",
+   "kind": "answer-key",
+   "label": { "en": "CBT-1 answer key", "hi": "CBT-1 उत्तर कुंजी" },
+   "start": "2024-12-05",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "N3"
+  },
+  {
+   "id": "rrb-alp-2024.result-cbt-1",
+   "kind": "result",
+   "label": { "en": "CBT-1 result", "hi": "CBT-1 परिणाम" },
+   "start": "2025-02-26",
+   "note": { "en": "Shortlist and cut-off for CBT-2.", "hi": "CBT-2 के लिए सूची और कट-ऑफ।" },
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-alp-2024.city-slip-cbt-2",
+   "kind": "city-slip",
+   "label": { "en": "CBT-2 exam city slip", "hi": "CBT-2 परीक्षा शहर पर्ची" },
+   "start": "2025-03-11",
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-alp-2024.admit-card-cbt-2",
+   "kind": "admit-card",
+   "label": { "en": "CBT-2 admit card", "hi": "CBT-2 प्रवेश पत्र" },
+   "start": "2025-03-16",
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-alp-2024.exam-cbt-2",
+   "kind": "exam",
+   "label": { "en": "CBT-2 exam", "hi": "CBT-2 परीक्षा" },
+   "start": "2025-03-19",
+   "end": "2025-03-20",
+   "note": { "en": "Some centres were rescheduled to 2 to 6 May 2025.", "hi": "कुछ केंद्रों की परीक्षा 2 से 6 मई 2025 को हुई।" },
+   "tier": "cbt-2",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2024.answer-key-cbt-2",
+   "kind": "answer-key",
+   "label": { "en": "CBT-2 answer key", "hi": "CBT-2 उत्तर कुंजी" },
+   "start": "2025-05-08",
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "N5"
+  },
+  {
+   "id": "rrb-alp-2024.result-cbt-2",
+   "kind": "result",
+   "label": { "en": "CBT-2 result", "hi": "CBT-2 परिणाम" },
+   "start": "2025-07-01",
+   "note": { "en": "Shortlist and cut-off for the CBAT.", "hi": "CBAT के लिए सूची और कट-ऑफ।" },
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-alp-2024.result-cbat",
+   "kind": "result",
+   "label": { "en": "CBAT result", "hi": "CBAT परिणाम" },
+   "start": "2025-10-01",
+   "note": { "en": "Result and cut-off of the CBAT, and the list for document verification.", "hi": "CBAT का परिणाम और कट-ऑफ, और दस्तावेज़ सत्यापन की सूची।" },
+   "tier": "cbat",
+   "verified": true,
+   "source": "P"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-alp-2024.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "18,799",
+   "short": "18,799",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 18799,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2024.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for EBC and women.", "hi": "सामान्य, OBC और EWS के लिए ₹500। EBC और महिलाएँ के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2024.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for EBC and women, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; EBC और महिलाएँ के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2024.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "18 to 33 years on 1 Jul 2024.", "hi": "1 जुलाई 2024 को 18 से 33 वर्ष।" },
+   "short": "18–33",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2024.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "10th (matriculation/SSLC) plus ITI (NCVT/SCVT) in a listed trade, or plus a diploma in Mechanical, Electrical, Electronics or Automobile Engineering.", "hi": "सूचीबद्ध ट्रेड में 10वीं (मैट्रिक/SSLC) के साथ ITI (NCVT/SCVT), या मैकेनिकल, इलेक्ट्रिकल, इलेक्ट्रॉनिक्स या ऑटोमोबाइल इंजीनियरिंग में डिप्लोमा।" },
+   "short": "10th + ITI / diploma",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2024.corrigenda",
+   "kind": "other",
+   "label": { "en": "Corrigenda", "hi": "शुद्धिपत्र" },
+   "value": { "en": "Notices of 19 Jun 2024 (enhancement of vacancies) and 4 Jul 2024 (age limit and revised vacancy table) changed the notified numbers. The age limit above is from a third-party page.", "hi": "19 जून 2024 (रिक्तियों में वृद्धि) और 4 जुलाई 2024 (आयु सीमा और संशोधित रिक्ति तालिका) की सूचनाओं ने अधिसूचित संख्याएँ बदलीं। ऊपर की आयु सीमा किसी अन्य साइट से है।" },
+   "verified": true,
+   "source": "P"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-alp-2024.notice-n1",
+   "date": "2024-01-19",
+   "type": "notice",
+   "title": { "en": "CEN 01/2024 detailed notification (English)", "hi": "CEN 01/2024 detailed notification (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-alp-2024.notice-n2",
+   "date": "2024-07-04",
+   "type": "notice",
+   "title": { "en": "CEN 01/2024 corrigendum 1: modification in age limit", "hi": "CEN 01/2024 corrigendum 1: modification in age limit" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-alp-2024.notice-n3",
+   "date": "2024-12-05",
+   "type": "answer-key",
+   "title": { "en": "CEN 01/2024 CBT-1 questions, responses and answer keys: objection notice", "hi": "CEN 01/2024 CBT-1 questions, responses and answer keys: objection notice" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-alp-2024.notice-n4",
+   "date": "2025-02-18",
+   "type": "notice",
+   "title": { "en": "CEN 01/2024 tentative schedule of CBT-II (with CEN 03/2024)", "hi": "CEN 01/2024 tentative schedule of CBT-II (with CEN 03/2024)" },
+   "source": "N4"
+  },
+  {
+   "id": "rrb-alp-2024.notice-n5",
+   "date": "2025-05-08",
+   "type": "answer-key",
+   "title": { "en": "CEN 01/2024 CBT-2 questions, responses and answer keys: objection notice", "hi": "CEN 01/2024 CBT-2 questions, responses and answer keys: objection notice" },
+   "source": "N5"
+  },
+  {
+   "id": "rrb-alp-2024.notice-n6",
+   "date": "2025-06-26",
+   "type": "notice",
+   "title": { "en": "CEN 01/2024 schedule of the CBAT", "hi": "CEN 01/2024 schedule of the CBAT" },
+   "source": "N6"
+  },
+  {
+   "id": "rrb-alp-2024.notice-n7",
+   "date": "2024-11-15",
+   "type": "notice",
+   "title": { "en": "CEN 01/2024 city intimation slip notice for CBT-1", "hi": "CEN 01/2024 city intimation slip notice for CBT-1" },
+   "source": "N7"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-alp-2024.vacancies",
+   "title": { "en": "Vacancies by RRB", "hi": "RRB के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "RRB Name", "hi": "RRB" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "RRB Ahemdabad WR",
+     "394",
+     "132",
+     "67",
+     "244",
+     "100",
+     "937"
+    ],
+    [
+     "RRB Ajmer NWR",
+     "314",
+     "113",
+     "56",
+     "204",
+     "74",
+     "761"
+    ],
+    [
+     "RRB Bangalore SWR",
+     "640",
+     "235",
+     "118",
+     "426",
+     "157",
+     "1576"
+    ],
+    [
+     "RRB Bhopal WCR",
+     "466",
+     "87",
+     "62",
+     "52",
+     "62",
+     "729"
+    ],
+    [
+     "RRB Bhopal WR",
+     "42",
+     "15",
+     "07",
+     "27",
+     "10",
+     "101"
+    ],
+    [
+     "RRB Bhubaneswar ECOR",
+     "412",
+     "141",
+     "68",
+     "254",
+     "55",
+     "930"
+    ],
+    [
+     "RRB Bilaspur CR",
+     "251",
+     "21",
+     "52",
+     "96",
+     "42",
+     "462"
+    ],
+    [
+     "RRB Bilaspur SECR",
+     "1610",
+     "595",
+     "298",
+     "1072",
+     "398",
+     "3973"
+    ],
+    [
+     "RRB Chandigarh NR",
+     "170",
+     "22",
+     "13",
+     "87",
+     "32",
+     "324"
+    ],
+    [
+     "RRB Chennai SR",
+     "182",
+     "105",
+     "43",
+     "105",
+     "58",
+     "493"
+    ],
+    [
+     "RRB Gorakhpur NER",
+     "58",
+     "22",
+     "11",
+     "39",
+     "13",
+     "143"
+    ],
+    [
+     "RRB Guwahati NFR",
+     "138",
+     "52",
+     "25",
+     "92",
+     "34",
+     "341"
+    ],
+    [
+     "RRB Jammu and Srinagar NR",
+     "52",
+     "20",
+     "10",
+     "35",
+     "13",
+     "130"
+    ],
+    [
+     "RRB Kolkata ER",
+     "337",
+     "123",
+     "62",
+     "224",
+     "74",
+     "820"
+    ],
+    [
+     "RRB Kolkata SER",
+     "100",
+     "35",
+     "80",
+     "64",
+     "24",
+     "303"
+    ],
+    [
+     "RRB Malda ER",
+     "284",
+     "67",
+     "71",
+     "78",
+     "62",
+     "562"
+    ],
+    [
+     "RRB Malda SER",
+     "86",
+     "28",
+     "13",
+     "50",
+     "10",
+     "187"
+    ],
+    [
+     "RRB Mumbai SCR",
+     "35",
+     "13",
+     "06",
+     "23",
+     "09",
+     "86"
+    ],
+    [
+     "RRB Mumbai WR",
+     "137",
+     "51",
+     "25",
+     "91",
+     "34",
+     "338"
+    ],
+    [
+     "RRB Mumbai CR",
+     "570",
+     "199",
+     "99",
+     "357",
+     "96",
+     "1321"
+    ],
+    [
+     "RRB Muzaffarpur ECR",
+     "15",
+     "05",
+     "03",
+     "11",
+     "04",
+     "38"
+    ],
+    [
+     "RRB Patna ECR",
+     "15",
+     "06",
+     "03",
+     "10",
+     "04",
+     "38"
+    ],
+    [
+     "RRB Prayagraj NCR",
+     "493",
+     "58",
+     "60",
+     "90",
+     "101",
+     "802"
+    ],
+    [
+     "RRB Prayagraj NR",
+     "21",
+     "07",
+     "03",
+     "12",
+     "02",
+     "45"
+    ],
+    [
+     "RRB Ranchi SER",
+     "189",
+     "110",
+     "34",
+     "127",
+     "51",
+     "511"
+    ],
+    [
+     "RRB Secunderabad ECOR",
+     "248",
+     "125",
+     "74",
+     "152",
+     "66",
+     "665"
+    ],
+    [
+     "RRB Secunderabad SCR",
+     "756",
+     "273",
+     "149",
+     "491",
+     "194",
+     "1863"
+    ],
+    [
+     "RRB Siliuguri NFR",
+     "35",
+     "13",
+     "07",
+     "23",
+     "09",
+     "87"
+    ],
+    [
+     "RRB Thiruvanathapuram SR",
+     "99",
+     "62",
+     "60",
+     "02",
+     "10",
+     "233"
+    ]
+   ],
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "pattern": [],
+ "sectionState": {
+  "pattern": "missing",
+  "cutoffs": "missing"
+ }
+}

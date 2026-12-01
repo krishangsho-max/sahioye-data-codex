@@ -1,0 +1,275 @@
+{
+ "version": 1,
+ "id": "ssc-cpo-2020",
+ "exam": "ssc-cpo",
+ "year": 2020,
+ "name": { "en": "SSC CPO 2020", "hi": "SSC CPO 2020" },
+ "updatedAt": "2026-11-20",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC CPO 2020 on sarkariresult.com", "hi": "SSC CPO 2020 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-cpo-si-2020/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "L1": {
+   "title": { "en": "Paper II Admit Card NR Region", "hi": "Paper II Admit Card NR Region" },
+   "url": "https://sscnr.nic.in/newlook/AdmitCard_SIDP_PAPER_II_2020/Instructions.aspx",
+   "official": true
+  },
+  "X1": {
+   "title": { "en": "Final Answer Key", "hi": "अंतिम उत्तर कुंजी" },
+   "url": "https://ssc.digialm.com/EForms/configuredHtml/2207/68440/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "X2": {
+   "title": { "en": "Answer Key", "hi": "उत्तर कुंजी" },
+   "url": "https://ssc.digialm.com//EForms/configuredHtml/2207/64627/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "X3": {
+   "title": { "en": "Admit Card (NR Delhi Region)", "hi": "Admit Card (NR Delhi Region)" },
+   "url": "https://www.sscnr.net.in/newlook/Status_SIDP_PAPER_I_2020/CheckRoll.aspx",
+   "official": false,
+   "site": "sscnr.net.in",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-cpo-2020.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2020-06-17",
+   "raw": "17/06/2020",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2020-07-16",
+   "raw": "16/07/2020 upto 11:30 Pm Only",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last Date Fee Payment", "hi": "Last Date Fee Payment" },
+   "start": "2020-07-18",
+   "raw": "18/07/2020",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.fee-end-2",
+   "kind": "fee-end",
+   "label": { "en": "Last Date Offline Payment", "hi": "Last Date Offline Payment" },
+   "start": "2020-07-22",
+   "raw": "22/07/2020",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.exam-paper-1",
+   "kind": "exam",
+   "label": { "en": "Exam Date Paper I", "hi": "परीक्षा तिथि पेपर I" },
+   "start": "2020-11-23",
+   "end": "2020-11-25",
+   "raw": "23-25 November 2020",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.admit-card-paper-1",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card Available Paper I", "hi": "Admit Card Available Paper I" },
+   "start": "2020-11-12",
+   "raw": "12/11/2020",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.answer-key-paper-1",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available Paper I", "hi": "Answer Key Available Paper I" },
+   "start": "2020-12-20",
+   "end": "2020-12-24",
+   "raw": "20-24 December 2020",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.result-paper-1",
+   "kind": "result",
+   "label": { "en": "Result Available Paper I", "hi": "Result Available Paper I" },
+   "start": "2021-02-26",
+   "raw": "26/02/2021",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.result-paper-1-2",
+   "kind": "result",
+   "label": { "en": "Additional Result Paper I", "hi": "Additional Result Paper I" },
+   "start": "2021-03-30",
+   "raw": "30/03/2021",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.exam-pet",
+   "kind": "exam",
+   "label": { "en": "PET/PST Exam Date", "hi": "PET/PST Exam Date" },
+   "start": "2021-08-11",
+   "end": "2021-08-23",
+   "raw": "11-23 August 2021",
+   "tier": "pet",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.result",
+   "kind": "result",
+   "label": { "en": "Result Available", "hi": "परिणाम उपलब्ध" },
+   "start": "2021-09-28",
+   "raw": "28/09/2021",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.exam-paper-2",
+   "kind": "exam",
+   "label": { "en": "Exam Date Paper II", "hi": "परीक्षा तिथि पेपर II" },
+   "start": "2021-11-08",
+   "raw": "08/11/2021",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.answer-key-paper-2",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key AvailablePaper II", "hi": "Answer Key AvailablePaper II" },
+   "start": "2021-11-18",
+   "raw": "18/11/2021",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.result-paper-2",
+   "kind": "result",
+   "label": { "en": "Result Available Paper II", "hi": "Result Available Paper II" },
+   "start": "2022-01-06",
+   "raw": "06/01/2022",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.exam-dme",
+   "kind": "exam",
+   "label": { "en": "DME Exam Date", "hi": "DME Exam Date" },
+   "start": "2022-04-18",
+   "end": "2022-04-25",
+   "raw": "18-25 April 2022",
+   "tier": "dme",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.document-verification",
+   "kind": "document-verification",
+   "label": { "en": "DV Exam Date", "hi": "DV Exam Date" },
+   "start": "2022-06-14",
+   "end": "2022-06-17",
+   "raw": "14-17 June 2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.result-2",
+   "kind": "result",
+   "label": { "en": "Final Result Available", "hi": "अंतिम परिणाम उपलब्ध" },
+   "start": "2022-07-15",
+   "raw": "15/07/2022",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-cpo-2020.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "1,564",
+   "num": 1564,
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC", "hi": "General / OBC" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST / EXs", "hi": "SC / ST / पूर्व सैनिक" },
+   "value": "0/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/- (Exempted)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Jan 2021", "hi": "1 जनवरी 2021" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "20 Years",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2020.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "25 Years",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

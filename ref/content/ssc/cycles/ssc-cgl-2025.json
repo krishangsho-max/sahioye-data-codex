@@ -1,0 +1,1366 @@
+{
+ "version": 1,
+ "id": "ssc-cgl-2025",
+ "exam": "ssc-cgl",
+ "year": 2025,
+ "name": { "en": "SSC CGL 2025", "hi": "SSC CGL 2025" },
+ "updatedAt": "2026-11-29",
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC CGL 2025 on sarkariresult.com", "hi": "SSC CGL 2025 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-cgl-2025/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "L1": {
+   "title": { "en": "Tier II Marks", "hi": "Tier II Marks" },
+   "url": "https://ssc.gov.in/login",
+   "official": true
+  },
+  "L2": {
+   "title": { "en": "Tier II Final Answer Key & Marks Notice", "hi": "Tier II Final Answer Key & Marks Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/AnswerKeys/Final_writeup_17062026.pdf",
+   "official": true
+  },
+  "L3": {
+   "title": { "en": "Final Result Dt 14/05/2026 (List 1)", "hi": "Final Result Dt 14/05/2026 (List 1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_1_14052026.pdf",
+   "official": true
+  },
+  "L4": {
+   "title": { "en": "Final Result Dt 14/05/2026 (List 2)", "hi": "Final Result Dt 14/05/2026 (List 2)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_2_14052026.pdf",
+   "official": true
+  },
+  "L5": {
+   "title": { "en": "Final Result Dt 14/05/2026 (List 3)", "hi": "Final Result Dt 14/05/2026 (List 3)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/cgle_LIST-3_08042026.pdf",
+   "official": true
+  },
+  "L6": {
+   "title": { "en": "Final Result Dt 14/05/2026 (Cutoff)", "hi": "Final Result Dt 14/05/2026 (Cutoff)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_3_14052026.pdf",
+   "official": true
+  },
+  "L7": {
+   "title": { "en": "Final Result Notice / Cutoff", "hi": "Final Result Notice / Cutoff" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_14052026.pdf",
+   "official": true
+  },
+  "L8": {
+   "title": { "en": "Result (List 1)", "hi": "Result (List 1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/cgle_LIST-1_08042026.pdf",
+   "official": true
+  },
+  "L9": {
+   "title": { "en": "Result (List 2)", "hi": "Result (List 2)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/cgle_LIST-2_08042026.pdf",
+   "official": true
+  },
+  "L10": {
+   "title": { "en": "Result (Cutoff)", "hi": "Result (Cutoff)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write%20up_FTRA%20CGLE%20Exam%202025_08042026.pdf",
+   "official": true
+  },
+  "P1": {
+   "title": { "en": "Information regarding the city of examination and Admission Certificate for the candidates of Combined Graduate Level Examination, 2025 (Tier-I).", "hi": "Information regarding the city of examination and Admission Certificate for the candidates of Combined Graduate Level Examination, 2025 (Tier-I)." },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_03092025_2.pdf",
+   "date": "2025-09-03",
+   "official": true
+  },
+  "P2": {
+   "title": { "en": "Combined Graduate Level Examination, 2025 (Tier-I) – Information regarding City of Examination & Admission Certificate.", "hi": "Combined Graduate Level Examination, 2025 (Tier-I) – Information regarding City of Examination & Admission Certificate." },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_08092025_2.pdf",
+   "date": "2025-09-08",
+   "official": true
+  },
+  "P3": {
+   "title": { "en": "IMPORTANT NOTICE", "hi": "IMPORTANT NOTICE" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CGLE%2014%20Oct_Final.pdf",
+   "date": "2025-10-03",
+   "official": true
+  },
+  "P4": {
+   "title": { "en": "Information regarding the city of examination, Admission Certificate for the candidates of Combined Graduate Level Examination, 2025 (Tier-II).", "hi": "Information regarding the city of examination, Admission Certificate for the candidates of Combined Graduate Level Examination, 2025 (Tier-II)." },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_1_09012026.pdf",
+   "date": "2026-01-09",
+   "official": true
+  },
+  "K1": {
+   "title": { "en": "Tier II tentative answer key and response sheet notice", "hi": "Tier II tentative answer key and response sheet notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/AnswerKeys/Tentative_answer_key_30012026.pdf",
+   "date": "2026-01-30",
+   "official": true
+  },
+  "P5": {
+   "title": { "en": "Tier I result write-up and answer key (CGLE 2025)", "hi": "Tier I result write-up and answer key (CGLE 2025)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_AnswerKey_Tier-I_CGLE_25.pdf",
+   "date": "2025-10-16",
+   "official": true
+  },
+  "X1": {
+   "title": { "en": "Notification", "hi": "अधिसूचना" },
+   "url": "https://doc.sarkariresults.org.in/SarkariResult.Com_SSC_CGL_Notice_of_adv_cgl_2025.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "X2": {
+   "title": { "en": "Tier II Answer Key", "hi": "Tier II आंसर की" },
+   "url": "https://ssc.digialm.com/EForms/configuredHtml/32874/97464/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "X3": {
+   "title": { "en": "Tier II Answer Key Notice", "hi": "Tier II Answer Key Notice" },
+   "url": "https://doc.sarkariresults.org.in/Tentative_answer_key_30012026.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-cgl-2025.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2025-06-09",
+   "raw": "09/06/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2025-07-04",
+   "raw": "04/07/2025 upto 11 PM Only",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Online Fee Payment Last Date", "hi": "ऑनलाइन शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2025-07-05",
+   "raw": "05/07/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2025-07-09",
+   "end": "2025-07-11",
+   "raw": "09-11 July 2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.exam-tier-1",
+   "kind": "exam",
+   "label": { "en": "Exam Date Tier I", "hi": "परीक्षा तिथि टियर I" },
+   "start": "2025-09-12",
+   "end": "2025-09-26",
+   "raw": "12-26 September 2025",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-cgl-2025.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card Available", "hi": "एडमिट कार्ड उपलब्ध" },
+   "raw": "Before Exam",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.city-slip-1",
+   "kind": "city-slip",
+   "label": { "en": "Exam city slip", "hi": "परीक्षा शहर पर्ची" },
+   "start": "2025-09-03",
+   "tier": 1,
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-cgl-2025.city-slip-1-2",
+   "kind": "city-slip",
+   "label": { "en": "Exam city slip", "hi": "परीक्षा शहर पर्ची" },
+   "start": "2025-10-05",
+   "tier": 1,
+   "verified": true,
+   "source": "P3"
+  },
+  {
+   "id": "ssc-cgl-2025.admit-card-1",
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2025-10-09",
+   "tier": 1,
+   "verified": true,
+   "source": "P3"
+  },
+  {
+   "id": "ssc-cgl-2025.exam-1-3",
+   "kind": "exam",
+   "label": { "en": "Tier I re-exam (14 Oct)", "hi": "टियर I पुन: परीक्षा (14 अक्टूबर)" },
+   "start": "2025-10-14",
+   "tier": 1,
+   "verified": true,
+   "source": "P5"
+  },
+  {
+   "id": "ssc-cgl-2025.exam-tier-2",
+   "kind": "exam",
+   "label": { "en": "Exam Date Tier II", "hi": "परीक्षा तिथि टियर II" },
+   "start": "2026-01-18",
+   "end": "2026-01-19",
+   "raw": "18-19 January 2026",
+   "tier": "tier-2",
+   "verified": true,
+   "source": "L10"
+  },
+  {
+   "id": "ssc-cgl-2025.answer-key-tier-2",
+   "kind": "answer-key",
+   "label": { "en": "Tier II Answer Key Available", "hi": "टियर II आंसर की उपलब्ध" },
+   "start": "2026-01-30",
+   "end": "2026-02-03",
+   "endNote": { "en": "8 PM", "hi": "रात 8 बजे" },
+   "raw": "30/01/2026",
+   "tier": "tier-2",
+   "verified": false,
+   "source": "K1"
+  },
+  {
+   "id": "ssc-cgl-2025.other",
+   "kind": "other",
+   "label": { "en": "Option Form Filling Last Date", "hi": "ऑप्शन फ़ॉर्म भरने की अंतिम तिथि" },
+   "start": "2026-03-12",
+   "raw": "12/03/2026",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.result",
+   "kind": "result",
+   "label": { "en": "Final Result Declared", "hi": "अंतिम परिणाम घोषित" },
+   "start": "2026-05-14",
+   "raw": "14/05/2026",
+   "verified": true,
+   "source": "L2"
+  },
+  {
+   "id": "ssc-cgl-2025.final-answer-key-tier-2",
+   "kind": "final-answer-key",
+   "label": { "en": "Final Answer Key Tier II & Marks Released", "hi": "टियर II फाइनल आंसर की और अंक जारी" },
+   "start": "2026-06-17",
+   "end": "2026-07-16",
+   "endNote": { "en": "9 PM", "hi": "रात 9 बजे" },
+   "raw": "17/06/2026",
+   "tier": "tier-2",
+   "verified": true,
+   "source": "L2"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-cgl-2025.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "15,118",
+   "num": 15118,
+   "verified": true,
+   "source": "L7"
+  },
+  {
+   "id": "ssc-cgl-2025.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST / PH", "hi": "SC / ST / PH" },
+   "value": "0/- (Nil)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/- (Exempted)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.fee-4",
+   "kind": "fee",
+   "label": { "en": "Correction Fee First Time", "hi": "सुधार शुल्क (पहली बार)" },
+   "value": "200/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.fee-5",
+   "kind": "fee",
+   "label": { "en": "Correction Fee Second Time", "hi": "सुधार शुल्क (दूसरी बार)" },
+   "value": "500/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Aug 2025", "hi": "1 अगस्त 2025" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "18 Years .",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "27-32 Years (Post Wise)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.qualification-jso",
+   "kind": "qualification",
+   "label": { "en": "Junior Statistical Officer", "hi": "जूनियर सांख्यिकी अधिकारी" },
+   "value": "Bachelor's degree in any stream or subject with 60 marks in Mathematics at 10+2 level, or a bachelor's degree with Statistics as one of the subjects",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.qualification-si-grade-ii",
+   "kind": "qualification",
+   "label": { "en": "Statistical Investigator Grade-II", "hi": "सांख्यिकी अन्वेषक ग्रेड-II" },
+   "value": "Bachelor's degree in any subject with Statistics as one of the subjects",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.qualification-nhrc-ra",
+   "kind": "qualification",
+   "label": { "en": "Research Assistant in NHRC", "hi": "NHRC में रिसर्च असिस्टेंट" },
+   "value": "Bachelor's degree in any stream from a recognised university in India",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.qualification-other-posts",
+   "kind": "qualification",
+   "label": { "en": "All other posts", "hi": "अन्य सभी पद" },
+   "value": "Bachelor's degree in any stream from a recognised university in India",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [
+  {
+   "id": "ssc-cgl-2025.notice-p1",
+   "date": "2025-09-03",
+   "type": "admit-card",
+   "title": { "en": "Information regarding the city of examination and Admission Certificate for the candidates of Combined Graduate Level Examination, 2025 (Tier-I)", "hi": "संयुक्त स्नातक स्तरीय परीक्षा, 2025 (टियर-I) के अभ्यर्थियों के लिए परीक्षा शहर और प्रवेश प्रमाण-पत्र के संबंध में जानकारी" },
+   "source": "P1"
+  },
+  {
+   "id": "ssc-cgl-2025.notice-p2",
+   "date": "2025-09-08",
+   "type": "notice",
+   "title": { "en": "Combined Graduate Level Examination, 2025 (Tier-I) – Information regarding City of Examination & Admission Certificate", "hi": "संयुक्त स्नातक स्तरीय परीक्षा, 2025 (टियर-I) – परीक्षा शहर और प्रवेश प्रमाण-पत्र के संबंध में जानकारी" },
+   "source": "P2"
+  },
+  {
+   "id": "ssc-cgl-2025.notice-p3",
+   "date": "2025-10-03",
+   "type": "admit-card",
+   "title": { "en": "Important Notice – City and Admit Card live for candidates of CGLE 2025 – Exam on 14.10.2025", "hi": "महत्वपूर्ण सूचना – सीजीएलई 2025 के अभ्यर्थियों के लिए परीक्षा शहर और प्रवेश पत्र लाइव – परीक्षा 14.10.2025 को" },
+   "source": "P3"
+  },
+  {
+   "id": "ssc-cgl-2025.notice-p4",
+   "date": "2026-01-09",
+   "type": "admit-card",
+   "title": { "en": "Information regarding the city of examination, Admission Certificate for the candidates of Combined Graduate Level Examination, 2025 (Tier-II)", "hi": "संयुक्त स्नातक स्तरीय परीक्षा, 2025 (टियर-II) के अभ्यर्थियों के लिए परीक्षा शहर और प्रवेश प्रमाण-पत्र के संबंध में जानकारी" },
+   "source": "P4"
+  },
+  {
+   "id": "ssc-cgl-2025.notice-l10",
+   "date": "2026-04-08",
+   "type": "cut-off",
+   "title": { "en": "CGLE 2025 - Declaration of First Round of Tentative Allocation (FRTA), with cut-offs", "hi": "CGLE 2025 - प्रथम दौर की अस्थायी आवंटन (FRTA) घोषणा, कट-ऑफ सहित" },
+   "source": "L10"
+  }
+ ],
+ "tables": [
+  {
+   "id": "ssc-cgl-2025.cut-offs",
+   "title": { "en": "Tier-II Paper-I cut-off marks in Section-I and Section-II (for evaluation of Section-III and Section-IV)", "hi": "टियर-II पेपर-I के खंड-I और खंड-II के कट-ऑफ अंक (खंड-III और खंड-IV के मूल्यांकन हेतु)" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off marks in Section-I", "hi": "खंड-I में कट-ऑफ अंक" },
+    { "en": "Cut-off marks in Section-II", "hi": "खंड-II में कट-ऑफ अंक" }
+   ],
+   "rows": [
+    [
+     "UR",
+     54,
+     63
+    ],
+    [
+     "OBC",
+     45,
+     52.5
+    ],
+    [
+     "EWS",
+     45,
+     52.5
+    ],
+    [
+     "SC",
+     36,
+     42
+    ],
+    [
+     "ST",
+     36,
+     42
+    ],
+    [
+     "ESM",
+     36,
+     42
+    ],
+    [
+     "OH",
+     36,
+     42
+    ],
+    [
+     "HH",
+     36,
+     42
+    ],
+    [
+     "VH",
+     36,
+     42
+    ],
+    [
+     "Pwd_Others",
+     36,
+     42
+    ]
+   ],
+   "note": { "en": "Tier-I cut-offs (result write-up of 18.12.2025) are not included because that official file could not be opened from ssc.gov.in.", "hi": "टियर-I के कट-ऑफ (18.12.2025 के परिणाम विवरण) शामिल नहीं हैं, क्योंकि वह आधिकारिक फ़ाइल ssc.gov.in से नहीं खुल सकी।" },
+   "verified": true,
+   "source": "L10"
+  },
+  {
+   "id": "ssc-cgl-2025.cut-offs-tier-2-ckt",
+   "title": { "en": "Tier-II Section-III Computer Knowledge Test (CKT) cut-off marks, out of 60", "hi": "टियर-II खंड-III कंप्यूटर ज्ञान परीक्षा (CKT) कट-ऑफ अंक, 60 में से" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off marks (out of 60)", "hi": "कट-ऑफ अंक (60 में से)" }
+   ],
+   "rows": [
+    [
+     "UR",
+     24
+    ],
+    [
+     "OBC",
+     21
+    ],
+    [
+     "EWS",
+     21
+    ],
+    [
+     "SC",
+     18
+    ],
+    [
+     "ST",
+     18
+    ],
+    [
+     "ESM",
+     18
+    ],
+    [
+     "OH",
+     18
+    ],
+    [
+     "HH",
+     18
+    ],
+    [
+     "VH",
+     18
+    ],
+    [
+     "PWD-Others",
+     18
+    ]
+   ],
+   "note": { "en": "For posts requiring Computer Proficiency Test (CPT).", "hi": "कंप्यूटर प्रवीणता परीक्षा (CPT) वाले पदों के लिए।" },
+   "verified": true,
+   "source": "L10"
+  },
+  {
+   "id": "ssc-cgl-2025.cut-offs-tier-2-dest",
+   "title": { "en": "Tier-II Section-IV Data Entry Speed Test (DEST) cut-off, percentage of mistakes allowed", "hi": "टियर-II खंड-IV डेटा एंट्री स्पीड टेस्ट (DEST) कट-ऑफ, अनुमत त्रुटि प्रतिशत" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off on percentage of mistakes", "hi": "त्रुटियों के प्रतिशत पर कट-ऑफ" }
+   ],
+   "rows": [
+    [
+     "UR",
+     "5%"
+    ],
+    [
+     "OBC",
+     "7%"
+    ],
+    [
+     "SC",
+     "7%"
+    ],
+    [
+     "ST",
+     "7%"
+    ],
+    [
+     "EWS",
+     "7%"
+    ],
+    [
+     "ESM",
+     "7%"
+    ],
+    [
+     "OH",
+     "10%"
+    ],
+    [
+     "HH",
+     "10%"
+    ],
+    [
+     "VH",
+     "10%"
+    ],
+    [
+     "PwD-Others",
+     "10%"
+    ]
+   ],
+   "note": { "en": "For posts requiring CPT and DEST.", "hi": "CPT और DEST वाले पदों के लिए।" },
+   "verified": true,
+   "source": "L10"
+  },
+  {
+   "id": "ssc-cgl-2025.vacancies-posts",
+   "title": { "en": "Posts by pay level", "hi": "पद, वेतन स्तर अनुसार" },
+   "head": [
+    { "en": "Pay level", "hi": "वेतन स्तर" },
+    { "en": "Post", "hi": "पद" },
+    { "en": "Department", "hi": "विभाग" },
+    { "en": "Age limit", "hi": "आयु सीमा" }
+   ],
+   "rows": [
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Assistant Section Officer ASO",
+     "Central Secretariat Service",
+     "20-30 years"
+    ],
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Assistant Section Officer ASO",
+     "Intelligence Bureau",
+     "18-30 years"
+    ],
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Assistant Section Officer ASO",
+     "Ministry of Railways",
+     "20-30 years"
+    ],
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Assistant Section Officer ASO",
+     "Ministry of External Affairs",
+     "20-30 years"
+    ],
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Assistant Section Officer ASO",
+     "AFHQ",
+     "20-30 years"
+    ],
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Assistant Section Officer ASO",
+     "Ministry of Electronics and Information Technology",
+     "18-30 years"
+    ],
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Assistant / Assistant Section Officer ASO",
+     "Other Ministries/ Departments/ Organizations",
+     "18-30 years"
+    ],
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Inspector of Income Tax",
+     "CBDT",
+     "18-30 years"
+    ],
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Inspector, (Central Excise)",
+     "CBIC",
+     "18-30 years"
+    ],
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Inspector (Preventive Officer)",
+     "CBIC",
+     "18-30 years"
+    ],
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Inspector (Examiner)",
+     "CBIC",
+     "18-30 years"
+    ],
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Assistant Enforcement Officer AEO",
+     "Directorate of Enforcement, Department of Revenue",
+     "18-30 years"
+    ],
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Sub Inspector SI",
+     "Central Bureau of Investigation CBI",
+     "20-30 years"
+    ],
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Inspector Posts",
+     "Department of Posts, Ministry of Communications",
+     "18-30 years"
+    ],
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Inspector",
+     "Central Bureau of Narcotics, Ministry of Finance",
+     "18-30 Years"
+    ],
+    [
+     "Level 7 (₹44,900–142,400)",
+     "Section Head",
+     "Director General of Foreign Trade",
+     "18-30 Years"
+    ],
+    [
+     "Level 6 (₹35,400–112,400)",
+     "Assistant / Assistant Section Officer ASO",
+     "Other Ministries/ Departments/ Organizations",
+     "18-30 years"
+    ],
+    [
+     "Level 6 (₹35,400–112,400)",
+     "Executive Assistant",
+     "CBIC",
+     "18-30 Years"
+    ],
+    [
+     "Level 6 (₹35,400–112,400)",
+     "Research Assistant RA",
+     "National Human Rights Commission (NHRC)",
+     "18-30 Years"
+    ],
+    [
+     "Level 6 (₹35,400–112,400)",
+     "Divisional Accountant",
+     "Offices under C&AG",
+     "18-30 Years"
+    ],
+    [
+     "Level 6 (₹35,400–112,400)",
+     "Sub Inspector SI",
+     "National Investigation Agency (NIA)",
+     "18-30 Years"
+    ],
+    [
+     "Level 6 (₹35,400–112,400)",
+     "Sub-Inspector SI / Junior Intelligence Officer JIO",
+     "Narcotics Control Bureau (MHA)",
+     "18-30 Years"
+    ],
+    [
+     "Level 6 (₹35,400–112,400)",
+     "Junior Statistical Officer JSO",
+     "Ministry of Statistics & Programme Implementation.",
+     "18-32 Years"
+    ],
+    [
+     "Level 6 (₹35,400–112,400)",
+     "Statistical Investigator Grade-II",
+     "Ministry of Home Affairs",
+     "18-30 Years"
+    ],
+    [
+     "Level 6 (₹35,400–112,400)",
+     "Office Superintendent",
+     "CBDT",
+     "18-30 Years"
+    ],
+    [
+     "Level 5 (₹29,200–92,300)",
+     "Auditor",
+     "Offices under C&AG",
+     "18-27 Years"
+    ],
+    [
+     "Level 5 (₹29,200–92,300)",
+     "Auditor",
+     "Offices under CGDA",
+     "18-27 Years"
+    ],
+    [
+     "Level 5 (₹29,200–92,300)",
+     "Auditor",
+     "Other Ministry/ Departments",
+     "18-27 Years"
+    ],
+    [
+     "Level 5 (₹29,200–92,300)",
+     "Accountant",
+     "Offices under C&AG",
+     "18-27 Years"
+    ],
+    [
+     "Level 5 (₹29,200–92,300)",
+     "Accountant",
+     "Controller General of Accounts",
+     "18-27 Years"
+    ],
+    [
+     "Level 5 (₹29,200–92,300)",
+     "Accountant / Junior Accountant",
+     "Other Ministry/ Departments",
+     "18-27 Years"
+    ],
+    [
+     "Level 4 (₹25,500–81,100)",
+     "Postal Assistant PA / Sorting Assistant SA",
+     "Department of Posts, Ministry of Communications",
+     "18-27 Years"
+    ],
+    [
+     "Level 4 (₹25,500–81,100)",
+     "Senior Secretariat Assistant SSA / Upper Division Clerks UDC",
+     "Central Govt. Offices/ Ministries other than CSCS cadres.",
+     "18-27 Years"
+    ],
+    [
+     "Level 4 (₹25,500–81,100)",
+     "Senior Administrative Assistant SAA",
+     "Military Engineering Services, Ministry of Defence",
+     "18-27 Years"
+    ],
+    [
+     "Level 4 (₹25,500–81,100)",
+     "Tax Assistant",
+     "CBDT & CBIC",
+     "18-27 Years"
+    ],
+    [
+     "Level 4 (₹25,500–81,100)",
+     "Sub Inspector SI",
+     "Central Bureau of Narcotics, Ministry of Finance",
+     "18-27 Years"
+    ]
+   ],
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.cut-offs-final-jso-si",
+   "title": { "en": "Final cut-off marks: JSO and Statistical Investigator Grade II (out of 590)", "hi": "अंतिम कट-ऑफ अंक: JSO और सांख्यिकीय अन्वेषक ग्रेड II (590 में से)" },
+   "head": [
+    { "en": "Post code", "hi": "पद कोड" },
+    { "en": "Post and department", "hi": "पद और विभाग" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" }
+   ],
+   "rows": [
+    [
+     "C36",
+     { "en": "Statistical Investigator Grade II, Registrar General and Census Commissioner of India", "hi": "सांख्यिकीय अन्वेषक ग्रेड II, भारत के महापंजीयक और जनगणना आयुक्त" },
+     384.0,
+     372.5,
+     368.5,
+     366.0,
+     342.5
+    ],
+    [
+     "C37",
+     { "en": "Junior Statistical Officer, Subordinate Statistical Services Division", "hi": "कनिष्ठ सांख्यिकी अधिकारी, अधीनस्थ सांख्यिकी सेवा प्रभाग" },
+     394.5,
+     388.5,
+     391.5,
+     373.5,
+     356.5
+    ]
+   ],
+   "note": { "en": "These are the marks of the last selected candidate for each post and category. Tier II Paper I Sections I and II plus Paper II, final result of 14 May 2026. \"–\" means no vacancy was listed for the category. ESM, OH, HH, VH and PwD cut-offs are in SSC's write-up.", "hi": "ये हर पद और श्रेणी में अंतिम चयनित उम्मीदवार के अंक हैं। टियर II पेपर I के खंड I और II तथा पेपर II, 14 मई 2026 का अंतिम परिणाम। \"–\" का मतलब है कि उस श्रेणी के लिए कोई रिक्ति सूची में नहीं थी। ESM, OH, HH, VH और PwD के कट-ऑफ SSC के परिणाम विवरण में हैं।" },
+   "verified": true,
+   "source": "L7"
+  },
+  {
+   "id": "ssc-cgl-2025.cut-offs-final-posts",
+   "title": { "en": "Final cut-off marks: all other posts (out of 390)", "hi": "अंतिम कट-ऑफ अंक: बाकी सभी पद (390 में से)" },
+   "head": [
+    { "en": "Post code", "hi": "पद कोड" },
+    { "en": "Post and department", "hi": "पद और विभाग" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" }
+   ],
+   "rows": [
+    [
+     "B01",
+     { "en": "Inspector (Examiner), CBIC", "hi": "निरीक्षक (परीक्षक), CBIC" },
+     325.0,
+     326.0,
+     323.0,
+     308.0,
+     299.0
+    ],
+    [
+     "B02",
+     { "en": "Inspector (Preventive Officer), CBIC", "hi": "निरीक्षक (निवारक अधिकारी), CBIC" },
+     320.0,
+     318.0,
+     319.0,
+     303.0,
+     293.0
+    ],
+    [
+     "B03",
+     { "en": "Assistant/ASO, EPFO", "hi": "सहायक/ASO, EPFO" },
+     338.0,
+     330.0,
+     331.0,
+     315.0,
+     312.0
+    ],
+    [
+     "B04",
+     { "en": "Inspector (Central Excise), CBIC", "hi": "निरीक्षक (केंद्रीय उत्पाद शुल्क), CBIC" },
+     319.0,
+     316.0,
+     315.0,
+     305.0,
+     292.0
+    ],
+    [
+     "B05",
+     { "en": "Assistant Enforcement Officer, Enforcement Directorate", "hi": "सहायक प्रवर्तन अधिकारी, प्रवर्तन निदेशालय" },
+     362.0,
+     342.0,
+     "–",
+     336.0,
+     326.0
+    ],
+    [
+     "B06",
+     { "en": "Assistant/ASO, National Informatics Centre", "hi": "सहायक/ASO, राष्ट्रीय सूचना विज्ञान केंद्र" },
+     344.0,
+     "–",
+     347.0,
+     "–",
+     "–"
+    ],
+    [
+     "B07",
+     { "en": "Assistant/ASO, Central Administrative Tribunal", "hi": "सहायक/ASO, केंद्रीय प्रशासनिक अधिकरण" },
+     "–",
+     "–",
+     343.0,
+     "–",
+     "–"
+    ],
+    [
+     "B08",
+     { "en": "Inspector, Central Bureau of Narcotics", "hi": "निरीक्षक, केंद्रीय नारकोटिक्स ब्यूरो" },
+     361.0,
+     355.0,
+     355.0,
+     333.0,
+     "–"
+    ],
+    [
+     "B09",
+     { "en": "Assistant/ASO, Ministry of External Affairs", "hi": "सहायक/ASO, विदेश मंत्रालय" },
+     348.0,
+     343.0,
+     345.0,
+     328.0,
+     329.0
+    ],
+    [
+     "B10",
+     { "en": "Assistant/ASO, Election Commission of India", "hi": "सहायक/ASO, भारत निर्वाचन आयोग" },
+     "–",
+     346.0,
+     349.0,
+     "–",
+     "–"
+    ],
+    [
+     "B11",
+     { "en": "Assistant/ASO, Ministry of Electronics and IT", "hi": "सहायक/ASO, इलेक्ट्रॉनिक्स और आईटी मंत्रालय" },
+     360.0,
+     "–",
+     "–",
+     "–",
+     320.0
+    ],
+    [
+     "B12",
+     { "en": "Assistant/ASO, Intelligence Bureau", "hi": "सहायक/ASO, इंटेलिजेंस ब्यूरो" },
+     332.0,
+     329.0,
+     332.0,
+     314.0,
+     304.0
+    ],
+    [
+     "B13",
+     { "en": "Sub Inspector, CBI", "hi": "उप निरीक्षक, CBI" },
+     330.0,
+     329.0,
+     334.0,
+     311.0,
+     303.0
+    ],
+    [
+     "B14",
+     { "en": "Assistant/ASO, Ministry of Railways", "hi": "सहायक/ASO, रेल मंत्रालय" },
+     350.0,
+     346.0,
+     349.0,
+     335.0,
+     325.0
+    ],
+    [
+     "B15",
+     { "en": "Income Tax Inspector, CBDT", "hi": "आयकर निरीक्षक, CBDT" },
+     342.0,
+     334.0,
+     334.0,
+     322.0,
+     313.0
+    ],
+    [
+     "B16",
+     { "en": "Assistant Section Officer, DoPT (Central Secretariat Service)", "hi": "सहायक अनुभाग अधिकारी, DoPT (केंद्रीय सचिवालय सेवा)" },
+     331.0,
+     324.0,
+     327.0,
+     311.0,
+     299.0
+    ],
+    [
+     "B17",
+     { "en": "Assistant Section Officer, Armed Forces Headquarters", "hi": "सहायक अनुभाग अधिकारी, सशस्त्र बल मुख्यालय" },
+     328.0,
+     323.0,
+     326.0,
+     310.0,
+     298.0
+    ],
+    [
+     "B18",
+     { "en": "Assistant, Ministry of Tourism", "hi": "सहायक, पर्यटन मंत्रालय" },
+     347.0,
+     "–",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "B19",
+     { "en": "Inspector of Posts, Department of Posts", "hi": "डाक निरीक्षक, डाक विभाग" },
+     331.0,
+     328.0,
+     331.0,
+     311.0,
+     306.0
+    ],
+    [
+     "B20",
+     { "en": "Executive Assistant, CBIC", "hi": "कार्यकारी सहायक, CBIC" },
+     316.0,
+     313.0,
+     314.0,
+     297.0,
+     288.0
+    ],
+    [
+     "B21",
+     { "en": "Assistant, Enforcement Directorate", "hi": "सहायक, प्रवर्तन निदेशालय" },
+     "–",
+     326.0,
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "B22",
+     { "en": "Assistant, TRAI", "hi": "सहायक, TRAI" },
+     326.0,
+     "–",
+     "–",
+     310.0,
+     "–"
+    ],
+    [
+     "B23",
+     { "en": "Assistant, Department of Official Language", "hi": "सहायक, राजभाषा विभाग" },
+     331.0,
+     331.0,
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "B24",
+     { "en": "Assistant, Ministry of Corporate Affairs", "hi": "सहायक, कॉर्पोरेट कार्य मंत्रालय" },
+     "–",
+     "–",
+     "–",
+     306.0,
+     "–"
+    ],
+    [
+     "B25",
+     { "en": "Assistant, Ministry of Mines", "hi": "सहायक, खान मंत्रालय" },
+     319.0,
+     317.0,
+     313.0,
+     304.0,
+     288.0
+    ],
+    [
+     "B26",
+     { "en": "Assistant, Ministry of Textiles", "hi": "सहायक, वस्त्र मंत्रालय" },
+     329.0,
+     "–",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "B27",
+     { "en": "Assistant, Indian Coast Guard", "hi": "सहायक, भारतीय तटरक्षक" },
+     325.0,
+     321.0,
+     325.0,
+     309.0,
+     301.0
+    ],
+    [
+     "B28",
+     { "en": "Assistant, Directorate of Forensic Science Services", "hi": "सहायक, फॉरेंसिक विज्ञान सेवा निदेशालय" },
+     { "en": "Marks not shown", "hi": "अंक नहीं दिए" },
+     327.0,
+     324.0,
+     "–",
+     "–"
+    ],
+    [
+     "B29",
+     { "en": "Assistant/ASO, Narcotics Control Bureau", "hi": "सहायक/ASO, नारकोटिक्स कंट्रोल ब्यूरो" },
+     331.0,
+     330.0,
+     "–",
+     317.0,
+     314.0
+    ],
+    [
+     "B30",
+     { "en": "Sub-Inspector/JIO, Narcotics Control Bureau", "hi": "उप निरीक्षक/JIO, नारकोटिक्स कंट्रोल ब्यूरो" },
+     323.0,
+     322.0,
+     322.0,
+     303.0,
+     295.0
+    ],
+    [
+     "B31",
+     { "en": "Sub Inspector, National Investigation Agency", "hi": "उप निरीक्षक, राष्ट्रीय जांच एजेंसी" },
+     328.0,
+     320.0,
+     328.0,
+     306.0,
+     294.0
+    ],
+    [
+     "B32",
+     { "en": "Assistant, Ministry of Statistics and Programme Implementation", "hi": "सहायक, सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय" },
+     "–",
+     323.0,
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "B33",
+     { "en": "Office Superintendent, CBDT", "hi": "कार्यालय अधीक्षक, CBDT" },
+     317.0,
+     311.0,
+     313.0,
+     296.0,
+     283.0
+    ],
+    [
+     "B34",
+     { "en": "Section Head, Directorate General of Foreign Trade", "hi": "अनुभाग प्रमुख, विदेश व्यापार महानिदेशालय" },
+     323.0,
+     318.0,
+     318.0,
+     300.0,
+     290.0
+    ],
+    [
+     "B35",
+     { "en": "Assistant, Department of Commerce", "hi": "सहायक, वाणिज्य विभाग" },
+     325.0,
+     "–",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "D38",
+     { "en": "Accountant/Junior Accountant, Comptroller and Auditor General of India", "hi": "लेखाकार/कनिष्ठ लेखाकार, भारत के नियंत्रक और महालेखा परीक्षक" },
+     315.0,
+     311.0,
+     312.0,
+     296.0,
+     282.0
+    ],
+    [
+     "D39",
+     { "en": "Auditor, Controller General of Defence Accounts", "hi": "लेखा परीक्षक, रक्षा लेखा महानियंत्रक" },
+     312.0,
+     309.0,
+     310.0,
+     294.0,
+     280.0
+    ],
+    [
+     "D40",
+     { "en": "Accountant/Junior Accountant, Department of Posts", "hi": "लेखाकार/कनिष्ठ लेखाकार, डाक विभाग" },
+     311.0,
+     310.0,
+     312.0,
+     294.0,
+     282.0
+    ],
+    [
+     "D41",
+     { "en": "Accountant/Junior Accountant, Controller General of Communication Accounts", "hi": "लेखाकार/कनिष्ठ लेखाकार, संचार लेखा महानियंत्रक" },
+     313.0,
+     310.0,
+     311.0,
+     295.0,
+     281.0
+    ],
+    [
+     "D42",
+     { "en": "UDC/SSA, Office of Development Commissioner (MSME)", "hi": "UDC/SSA, विकास आयुक्त कार्यालय (MSME)" },
+     310.0,
+     309.0,
+     310.0,
+     293.0,
+     279.0
+    ],
+    [
+     "D43",
+     { "en": "Tax Assistant, CBIC", "hi": "कर सहायक, CBIC" },
+     308.0,
+     307.0,
+     308.0,
+     292.0,
+     276.0
+    ],
+    [
+     "D44",
+     { "en": "UDC/SSA, Department of Science and Technology", "hi": "UDC/SSA, विज्ञान और प्रौद्योगिकी विभाग" },
+     309.0,
+     308.0,
+     309.0,
+     293.0,
+     278.0
+    ],
+    [
+     "D45",
+     { "en": "UDC/SSA, Central Bureau of Narcotics", "hi": "UDC/SSA, केंद्रीय नारकोटिक्स ब्यूरो" },
+     313.0,
+     310.0,
+     311.0,
+     297.0,
+     "–"
+    ],
+    [
+     "D46",
+     { "en": "Sub Inspector, Central Bureau of Narcotics", "hi": "उप निरीक्षक, केंद्रीय नारकोटिक्स ब्यूरो" },
+     322.0,
+     322.0,
+     "–",
+     314.0,
+     "–"
+    ],
+    [
+     "D47",
+     { "en": "UDC/SSA, Ministry of Mines", "hi": "UDC/SSA, खान मंत्रालय" },
+     309.0,
+     308.0,
+     308.0,
+     293.0,
+     277.0
+    ],
+    [
+     "D48",
+     { "en": "UDC/SSA, Directorate General Defence Estates", "hi": "UDC/SSA, रक्षा संपदा महानिदेशालय" },
+     309.0,
+     308.0,
+     309.0,
+     294.0,
+     278.0
+    ],
+    [
+     "D49",
+     { "en": "UDC/SSA, Ministry of Electronics and IT", "hi": "UDC/SSA, इलेक्ट्रॉनिक्स और आईटी मंत्रालय" },
+     319.0,
+     312.0,
+     312.0,
+     300.0,
+     278.0
+    ],
+    [
+     "D50",
+     { "en": "UDC/SSA, Ministry of Textiles", "hi": "UDC/SSA, वस्त्र मंत्रालय" },
+     309.0,
+     309.0,
+     308.0,
+     "–",
+     288.0
+    ],
+    [
+     "D51",
+     { "en": "UDC/SSA, Department of Water Resources, River Development and Ganga Rejuvenation", "hi": "UDC/SSA, जल संसाधन, नदी विकास और गंगा संरक्षण विभाग" },
+     309.0,
+     "–",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "D52",
+     { "en": "UDC/SSA, Border Roads Organisation (male only)", "hi": "UDC/SSA, सीमा सड़क संगठन (केवल पुरुष)" },
+     308.0,
+     "–",
+     307.0,
+     { "en": "Marks not shown", "hi": "अंक नहीं दिए" },
+     "–"
+    ],
+    [
+     "D53",
+     { "en": "UDC/SSA, Department of Agriculture Cooperation and Farmers Welfare", "hi": "UDC/SSA, कृषि सहकारिता और किसान कल्याण विभाग" },
+     309.0,
+     "–",
+     308.0,
+     "–",
+     "–"
+    ],
+    [
+     "D54",
+     { "en": "UDC/SSA, Directorate General of Health Services", "hi": "UDC/SSA, स्वास्थ्य सेवा महानिदेशालय" },
+     310.0,
+     "–",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "D55",
+     { "en": "Tax Assistant, CBDT", "hi": "कर सहायक, CBDT" },
+     309.0,
+     308.0,
+     308.0,
+     293.0,
+     277.0
+    ],
+    [
+     "D56",
+     { "en": "UDC, Department of Consumer Affairs", "hi": "UDC, उपभोक्ता मामले विभाग" },
+     309.0,
+     "–",
+     "–",
+     295.0,
+     "–"
+    ],
+    [
+     "D57",
+     { "en": "UDC, Narcotics Control Bureau", "hi": "UDC, नारकोटिक्स कंट्रोल ब्यूरो" },
+     "–",
+     "–",
+     "–",
+     293.0,
+     "–"
+    ]
+   ],
+   "note": { "en": "These are the marks of the last selected candidate for each post and category. Tier II Paper I Sections I and II, final result of 14 May 2026. \"–\" means no vacancy was listed for the category. \"Marks not shown\" means the seat was filled but SSC prints no marks against that category. ESM, OH, HH, VH and PwD cut-offs are in SSC's write-up.", "hi": "ये हर पद और श्रेणी में अंतिम चयनित उम्मीदवार के अंक हैं। टियर II पेपर I के खंड I और II, 14 मई 2026 का अंतिम परिणाम। \"–\" का मतलब है कि उस श्रेणी के लिए कोई रिक्ति सूची में नहीं थी। \"अंक नहीं दिए\" का मतलब है कि सीट भरी गई, लेकिन SSC ने उस श्रेणी के अंक नहीं दिए। ESM, OH, HH, VH और PwD के कट-ऑफ SSC के परिणाम विवरण में हैं।" },
+   "verified": true,
+   "source": "L7"
+  }
+ ],
+ "pattern": []
+}

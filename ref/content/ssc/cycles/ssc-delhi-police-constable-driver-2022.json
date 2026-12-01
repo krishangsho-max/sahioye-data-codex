@@ -1,0 +1,216 @@
+{
+ "version": 1,
+ "id": "ssc-delhi-police-constable-driver-2022",
+ "exam": "ssc-delhi-police",
+ "year": 2022,
+ "name": { "en": "SSC Delhi Police Constable (Driver) 2022", "hi": "SSC Delhi Police Constable (Driver) 2022" },
+ "updatedAt": "2026-11-20",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC Delhi Police Constable (Driver) 2022 on sarkariresult.com", "hi": "SSC Delhi Police Constable (Driver) 2022 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-delhi-police-driver-jul22/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "X1": {
+   "title": { "en": "Final Answer Key", "hi": "अंतिम उत्तर कुंजी" },
+   "url": "https://ssc.digialm.com/EForms/configuredHtml/2207/69867/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2022-07-08",
+   "raw": "08/07/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2022-07-29",
+   "raw": "29/07/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Pay Fee Online Last Date", "hi": "ऑनलाइन शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2022-07-30",
+   "raw": "30/07/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2022-08-02",
+   "raw": "02/08/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.exam",
+   "kind": "exam",
+   "label": { "en": "CBT Exam Date", "hi": "CBT परीक्षा तिथि" },
+   "start": "2022-10-21",
+   "raw": "21/10/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available", "hi": "आंसर की उपलब्ध" },
+   "start": "2022-11-04",
+   "raw": "04/11/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.result",
+   "kind": "result",
+   "label": { "en": "Result Available", "hi": "परिणाम उपलब्ध" },
+   "start": "2022-12-29",
+   "raw": "29/12/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.final-answer-key",
+   "kind": "final-answer-key",
+   "label": { "en": "Final Answer Key Available", "hi": "फाइनल आंसर की उपलब्ध" },
+   "start": "2023-01-16",
+   "raw": "16/01/2023",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.exam-pet",
+   "kind": "exam",
+   "label": { "en": "PET/PST Exam Date", "hi": "PET/PST Exam Date" },
+   "start": "2023-04-14",
+   "end": "2023-04-28",
+   "raw": "14-28 April 2023",
+   "tier": "pet",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.exam-trade-test",
+   "kind": "exam",
+   "label": { "en": "Trade Test Exam Date", "hi": "Trade Test Exam Date" },
+   "start": "2023-10-10",
+   "end": "2023-11-08",
+   "raw": "10/10/2023 to 08/11/2023",
+   "tier": "trade-test",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.result-2",
+   "kind": "result",
+   "label": { "en": "Final Result Available", "hi": "अंतिम परिणाम उपलब्ध" },
+   "start": "2023-12-09",
+   "raw": "09/12/2023",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.marks",
+   "kind": "marks",
+   "label": { "en": "Detailed Marks Available", "hi": "Detailed Marks Available" },
+   "start": "2024-02-15",
+   "raw": "15/02/2024",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "1,411",
+   "num": 1411,
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST", "hi": "SC / ST" },
+   "value": "0/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.fee-3",
+   "kind": "fee",
+   "label": { "en": "Correction Charge First Time", "hi": "Correction Charge First Time" },
+   "value": "200/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.fee-4",
+   "kind": "fee",
+   "label": { "en": "Correction Charge Second Time", "hi": "Correction Charge Second Time" },
+   "value": "500/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Jul 2022", "hi": "1 जुलाई 2022" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "21 Years",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "30 Years",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-driver-2022.age-3",
+   "kind": "age",
+   "label": { "en": "Age Between", "hi": "Age Between" },
+   "value": "02/07/1992 to 01/07/2001",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

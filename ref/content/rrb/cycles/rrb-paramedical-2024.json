@@ -1,0 +1,418 @@
+{
+ "version": 1,
+ "id": "rrb-paramedical-2024",
+ "exam": "rrb-paramedical",
+ "year": 2024,
+ "name": { "en": "RRB Paramedical 2024 (CEN 04/2024)", "hi": "RRB पैरामेडिकल 2024 (CEN 04/2024)" },
+ "updatedAt": "2026-11-20",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 04/2024", "hi": "RRB पोर्टल: CEN 04/2024 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=04/2024&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 04/2024", "hi": "sarkariresult.com पेज, CEN 04/2024" },
+   "url": "https://www.sarkariresult.com/railway/rrb-paramedical-cen-04-2024/",
+   "date": "2025-05-06",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 04/2024 original notification (English)", "hi": "CEN 04/2024 original notification (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176215950437801_Notification_-Eng.pdf/examsDocuments",
+   "date": "2024-08-12",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 04/2024 corrigendum: modification in vacancies", "hi": "CEN 04/2024 corrigendum: modification in vacancies" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176215974508202_Corrigendum_15-08-24_English.pdf/examsDocuments",
+   "date": "2024-08-15",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 04/2024 exam schedule of the CBT", "hi": "CEN 04/2024 exam schedule of the CBT" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176216110313006_Eaxm_schedule_Eng.pdf/examsDocuments",
+   "date": "2025-04-23",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 04/2024 questions, responses and answer keys: objection notice", "hi": "CEN 04/2024 questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176216181907007_Special_Notice_06-05-25.pdf/examsDocuments",
+   "date": "2025-05-06",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-paramedical-2024.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2024-08-12",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-paramedical-2024.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2024-08-17",
+   "end": "2024-09-16",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2024.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2024-09-16",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2024.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2024-09-16",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2024.city-slip",
+   "kind": "city-slip",
+   "label": { "en": "Exam city slip", "hi": "परीक्षा शहर पर्ची" },
+   "start": "2025-04-19",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-paramedical-2024.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2025-04-25",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-paramedical-2024.exam",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2025-04-28",
+   "end": "2025-04-30",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2024.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer key", "hi": "उत्तर कुंजी" },
+   "start": "2025-05-06",
+   "verified": true,
+   "source": "N4"
+  },
+  {
+   "id": "rrb-paramedical-2024.result",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "start": "2025-08-11",
+   "note": { "en": "Score card link for the CBT. Provisional panels followed in 2026.", "hi": "CBT का स्कोर कार्ड लिंक। अनंतिम पैनल 2026 में आए।" },
+   "verified": true,
+   "source": "P"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-paramedical-2024.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "1,376",
+   "short": "1,376",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 1376,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2024.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST and PwBD.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST और दिव्यांग के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2024.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST and PwBD, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST और दिव्यांग के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2024.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "On 1 Jan 2025: minimum 18 to 21 years and maximum 33 to 43 years, depending on the post.", "hi": "1 जनवरी 2025 को: पद के अनुसार न्यूनतम 18 से 21 वर्ष और अधिकतम 33 से 43 वर्ष।" },
+   "short": "18–43, by post",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2024.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Post-wise: a nursing, pharmacy, radiography, laboratory or other health certificate, diploma or degree.", "hi": "पद अनुसार: नर्सिंग, फार्मेसी, रेडियोग्राफी, प्रयोगशाला या अन्य स्वास्थ्य क्षेत्र का प्रमाणपत्र, डिप्लोमा या डिग्री।" },
+   "short": "Health qualification, by post",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-paramedical-2024.notice-n1",
+   "date": "2024-08-12",
+   "type": "notice",
+   "title": { "en": "CEN 04/2024 original notification (English)", "hi": "CEN 04/2024 original notification (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-paramedical-2024.notice-n2",
+   "date": "2024-08-15",
+   "type": "notice",
+   "title": { "en": "CEN 04/2024 corrigendum: modification in vacancies", "hi": "CEN 04/2024 corrigendum: modification in vacancies" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-paramedical-2024.notice-n3",
+   "date": "2025-04-23",
+   "type": "notice",
+   "title": { "en": "CEN 04/2024 exam schedule of the CBT", "hi": "CEN 04/2024 exam schedule of the CBT" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-paramedical-2024.notice-n4",
+   "date": "2025-05-06",
+   "type": "answer-key",
+   "title": { "en": "CEN 04/2024 questions, responses and answer keys: objection notice", "hi": "CEN 04/2024 questions, responses and answer keys: objection notice" },
+   "source": "N4"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-paramedical-2024.vacancies",
+   "title": { "en": "Vacancies by RRB", "hi": "RRB के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "RRB Name", "hi": "RRB" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "RRB Ahmedabad WR",
+     "32",
+     "10",
+     "03",
+     "04",
+     "02",
+     "51"
+    ],
+    [
+     "RRB Ajmer NWR",
+     "17",
+     "05",
+     "02",
+     "08",
+     "02",
+     "34"
+    ],
+    [
+     "RRB Bangalore SWR",
+     "39",
+     "15",
+     "05",
+     "15",
+     "08",
+     "82"
+    ],
+    [
+     "RRB Bhopal WR / WCR",
+     "25",
+     "04",
+     "02",
+     "07",
+     "03",
+     "41"
+    ],
+    [
+     "RRB Bhubaneswar ECOR",
+     "02",
+     "02",
+     "0",
+     "03",
+     "01",
+     "08"
+    ],
+    [
+     "RRB Bilaspur CR / SECR",
+     "23",
+     "11",
+     "05",
+     "06",
+     "03",
+     "48"
+    ],
+    [
+     "RRB Chandigarh NR",
+     "32",
+     "09",
+     "01",
+     "03",
+     "03",
+     "48"
+    ],
+    [
+     "RRB Chennai SR",
+     "65",
+     "16",
+     "22",
+     "23",
+     "17",
+     "143"
+    ],
+    [
+     "RRB Gorakhpur NER",
+     "36",
+     "19",
+     "07",
+     "13",
+     "08",
+     "83"
+    ],
+    [
+     "RRB Guwahati NFR",
+     "35",
+     "25",
+     "08",
+     "20",
+     "07",
+     "95"
+    ],
+    [
+     "RRB Jammu and Srinagar NR / RCF / DMW",
+     "13",
+     "01",
+     "01",
+     "03",
+     "01",
+     "19"
+    ],
+    [
+     "RRB Kolkata ER / SER / Metro",
+     "112",
+     "55",
+     "16",
+     "28",
+     "18",
+     "229"
+    ],
+    [
+     "RRB Malda ER / SER",
+     "19",
+     "05",
+     "02",
+     "06",
+     "0",
+     "32"
+    ],
+    [
+     "RRB Mumbai SCR / WR / CR",
+     "119",
+     "51",
+     "15",
+     "34",
+     "17",
+     "236"
+    ],
+    [
+     "RRB Muzaffarpur ECR",
+     "10",
+     "01",
+     "0",
+     "02",
+     "03",
+     "16"
+    ],
+    [
+     "RRB Patna ECR",
+     "14",
+     "09",
+     "03",
+     "06",
+     "03",
+     "35"
+    ],
+    [
+     "RRB Prayagraj NCR / NR / DLW",
+     "27",
+     "03",
+     "07",
+     "07",
+     "02",
+     "41"
+    ],
+    [
+     "RRB Ranchi SER / ECR",
+     "12",
+     "08",
+     "02",
+     "06",
+     "02",
+     "30"
+    ],
+    [
+     "RRB Secunderabad ECOR / SCR",
+     "46",
+     "15",
+     "07",
+     "04",
+     "07",
+     "79"
+    ],
+    [
+     "RRB Siliuguri NFR",
+     "13",
+     "05",
+     "02",
+     "04",
+     "02",
+     "26"
+    ],
+    [
+     "Total Vacancy",
+     "686",
+     "269",
+     "110",
+     "202",
+     "109",
+     "1376"
+    ]
+   ],
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "pattern": [],
+ "sectionState": {
+  "pattern": "missing",
+  "cutoffs": "missing"
+ }
+}

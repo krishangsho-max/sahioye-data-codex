@@ -1,0 +1,641 @@
+{
+ "version": 1,
+ "id": "ssc-delhi-police-constable-exe-2025",
+ "exam": "ssc-delhi-police",
+ "year": 2025,
+ "name": { "en": "SSC Delhi Police Constable (Executive) 2025", "hi": "SSC Delhi Police Constable (Executive) 2025" },
+ "updatedAt": "2026-11-20",
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC Delhi Police Constable (Executive) 2025 on sarkariresult.com", "hi": "SSC Delhi Police Constable (Executive) 2025 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-dp-constable-executive-2025/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "L1": {
+   "title": { "en": "PE&MT Admit Card", "hi": "PE&MT Admit Card" },
+   "url": "https://sscnr.nic.in/newlook/DPCE_Admit_Card/DPCE_Admit_Card.HTML",
+   "official": true
+  },
+  "L2": {
+   "title": { "en": "PE&MT Admit Card Notice", "hi": "PE&MT Admit Card Notice" },
+   "url": "https://delhipolice.gov.in/RecruitmentFile/16902_Notice%20for%20fresh%20admit%20card%20DP%20Website.pdf",
+   "official": true
+  },
+  "L3": {
+   "title": { "en": "Marks", "hi": "Marks" },
+   "url": "https://ssc.gov.in/login",
+   "official": true
+  },
+  "L4": {
+   "title": { "en": "Final Answer Key with Marks Notice", "hi": "Final Answer Key with Marks Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_Final_Answer_Keys_CBE_Executive_2025..pdf",
+   "official": true
+  },
+  "L5": {
+   "title": { "en": "Result (List 1)", "hi": "Result (List 1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_I_ROL_MALE_19062026.pdf",
+   "official": true
+  },
+  "L6": {
+   "title": { "en": "Result (List 2)", "hi": "Result (List 2)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_II_ROL_FEM_19062026.pdf",
+   "official": true
+  },
+  "L7": {
+   "title": { "en": "Result (List 3)", "hi": "Result (List 3)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_III_ROL_CAN_19062026.pdf",
+   "official": true
+  },
+  "L8": {
+   "title": { "en": "Cutoff / Notice", "hi": "Cutoff / Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_dpce_19062026.pdf",
+   "official": true
+  },
+  "L9": {
+   "title": { "en": "Revised Vacancy Details", "hi": "Revised Vacancy Details" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice1_25022026.pdf",
+   "official": true
+  },
+  "L10": {
+   "title": { "en": "Answer Key Notice", "hi": "Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_Tentative_Answer_Keys_DP_Executive_2025.pdf",
+   "official": true
+  },
+  "L11": {
+   "title": { "en": "Self Slot Booking", "hi": "Self Slot Booking" },
+   "url": "https://ssc.gov.in/",
+   "official": true
+  },
+  "L12": {
+   "title": { "en": "Exam Notice", "hi": "Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_28112025.pdf",
+   "official": true
+  },
+  "L13": {
+   "title": { "en": "Notification", "hi": "Notification" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_DPCE_2025.pdf",
+   "official": true
+  },
+  "P1": {
+   "title": { "en": "Self-Slot Selection by the candidates for Constable (Driver)-Male in Delhi Police Examination, 2025; Head Constable (Ministerial) in Delhi Police Exam, 2025; Head Constable {Assistant Wireless Operator (AWO)/ Tele-Printer Operator (TPO)} in Delhi Police Examination, 2025; and Constable (Executive) Male and Female in Delhi Police Examination, 2025 – reg.", "hi": "Self-Slot Selection by the candidates for Constable (Driver)-Male in Delhi Police Examination, 2025; Head Constable (Ministerial) in Delhi Police Exam, 2025; Head Constable {Assistant Wireless Operator (AWO)/ Tele-Printer Operator (TPO)} in Delhi Police Examination, 2025; and Constable (Executive) Male and Female in Delhi Police Examination, 2025 – reg." },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/self%20slot%20notice%20for%20DP(1).pdf",
+   "date": "2025-12-04",
+   "official": true
+  },
+  "P2": {
+   "title": { "en": "INSTRUCTIONS REGARDING PRINT/DOWNLOAD OF ADMIT CARD OF DELHI POLICE CONSTABLE EXECUTIVE EXAM – 2025", "hi": "INSTRUCTIONS REGARDING PRINT/DOWNLOAD OF ADMIT CARD OF DELHI POLICE CONSTABLE EXECUTIVE EXAM – 2025" },
+   "url": "https://sscnr.nic.in/newlook/downloads/2026/ImportantNotice/Instruction.pdf",
+   "date": "2026-09-18",
+   "official": true
+  },
+  "P3": {
+   "title": { "en": "NOTICE FOR CONDUCT OF PE&MT OF DELHI POLICE, CONSTABLE (EXECUTIVE) EXAMINATION- 2025", "hi": "NOTICE FOR CONDUCT OF PE&MT OF DELHI POLICE, CONSTABLE (EXECUTIVE) EXAMINATION- 2025" },
+   "url": "https://sscnr.nic.in/newlook/downloads/2026/ImportantNotice/Notice_DPCE_2025.pdf",
+   "date": "2026-09-11",
+   "official": true
+  },
+  "X1": {
+   "title": { "en": "Final Answer Key", "hi": "अंतिम आंसर की" },
+   "url": "https://sscexams.cbexams.com/DPCExecutivep2025EFinalkeydjfdlandingpage/loginnew.aspx",
+   "official": false,
+   "site": "cbexams.com",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2025-09-22",
+   "raw": "22/09/2025",
+   "verified": true,
+   "source": "L13"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2025-10-31",
+   "raw": "31/10/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last Date Pay Exam Fee", "hi": "परीक्षा शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2025-10-31",
+   "raw": "31/10/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.other",
+   "kind": "other",
+   "label": { "en": "Self Slot Booking", "hi": "सेल्फ स्लॉट बुकिंग" },
+   "start": "2025-12-05",
+   "end": "2025-12-30",
+   "raw": "05 to 30 December 2025",
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.city-slip",
+   "kind": "city-slip",
+   "label": { "en": "Exam city slip", "hi": "परीक्षा शहर पर्ची" },
+   "start": "2025-12-05",
+   "end": "2025-12-30",
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.other-duration-for-self-slot-selection-05-12-2",
+   "kind": "other",
+   "label": { "en": "Duration for Self-Slot selection: 05.12.2025 to 30.12.2025 (11.00 PM)", "hi": "सेल्फ स्लॉट चयन: 05.12.2025 से 30.12.2025 (रात 11 बजे) तक" },
+   "start": "2025-12-05",
+   "end": "2025-12-30",
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.exam",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2025-12-18",
+   "end": "2026-01-06",
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.other-computer-based-examination-conducted-fro-tier-1",
+   "kind": "other",
+   "label": { "en": "Computer Based Examination conducted from 18.12.2025 to 06.01.2026", "hi": "कंप्यूटर आधारित परीक्षा 18.12.2025 से 06.01.2026 तक" },
+   "start": "2025-12-18",
+   "end": "2026-01-06",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "L8"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available", "hi": "आंसर की उपलब्ध" },
+   "start": "2026-01-13",
+   "raw": "13/01/2026",
+   "verified": true,
+   "source": "L10"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.objection-end",
+   "kind": "objection-end",
+   "label": { "en": "Last date for objections", "hi": "आपत्ति की अंतिम तिथि" },
+   "start": "2026-01-13",
+   "end": "2026-01-16",
+   "verified": true,
+   "source": "L10"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.result",
+   "kind": "result",
+   "label": { "en": "Result Available", "hi": "परिणाम उपलब्ध" },
+   "start": "2026-06-19",
+   "raw": "19/06/2026",
+   "verified": true,
+   "source": "L8"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.final-answer-key",
+   "kind": "final-answer-key",
+   "label": { "en": "Final Answer Key Available", "hi": "फाइनल आंसर की उपलब्ध" },
+   "start": "2026-07-07",
+   "raw": "07/07/2026",
+   "verified": true,
+   "source": "L4"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.exam-pet",
+   "kind": "exam",
+   "label": { "en": "PE&MT Exam Start", "hi": "PE&MT शुरू" },
+   "start": "2026-09-18",
+   "raw": "18/09/2026",
+   "tier": "pet",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card Available", "hi": "एडमिट कार्ड उपलब्ध" },
+   "start": "2026-09-10",
+   "raw": "10/09/2026",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.other-the-pe-mt-of-delhi-police-constable-exec-tier-1",
+   "kind": "other",
+   "label": { "en": "The PE&MT of Delhi Police, Constable (Executive) Examination-2025 is scheduled to be conducted from 18.09.2026 to 26.09.2026", "hi": "दिल्ली पुलिस कांस्टेबल (एग्जीक्यूटिव) परीक्षा-2025 का PE&MT 18.09.2026 से 26.09.2026 तक होना है" },
+   "start": "2026-09-18",
+   "end": "2026-09-26",
+   "tier": "tier-1",
+   "verified": false,
+   "source": "P3"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "7,201",
+   "num": 7201,
+   "verified": true,
+   "source": "L9"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": true,
+   "source": "L13"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST", "hi": "SC / ST" },
+   "value": "0/-",
+   "verified": true,
+   "source": "L13"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/-",
+   "verified": true,
+   "source": "L13"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Jul 2025", "hi": "1 जुलाई 2025" },
+   "verified": true,
+   "source": "L13"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "18 Years",
+   "verified": true,
+   "source": "L13"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "25 Years",
+   "verified": true,
+   "source": "L13"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.qualification-constable-executive",
+   "kind": "qualification",
+   "label": { "en": "Constable (Executive)", "hi": "कांस्टेबल (एग्जीक्यूटिव)" },
+   "value": "10+2 (Intermediate) pass from a recognised board",
+   "verified": true,
+   "source": "L13"
+  }
+ ],
+ "notices": [
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.notice-p1",
+   "date": "2025-12-04",
+   "type": "notice",
+   "title": { "en": "Self-slot selection for Delhi Police exams 2025 (incl. Constable Executive)", "hi": "दिल्ली पुलिस परीक्षा, 2025 (कांस्टेबल कार्यकारी सहित) हेतु स्वयं-स्लॉट चयन" },
+   "source": "P1"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.notice-l10",
+   "date": "2026-01-13",
+   "type": "answer-key",
+   "title": { "en": "Constable (Executive) Delhi Police 2025: Uploading of tentative answer keys and response sheets", "hi": "कांस्टेबल (कार्यकारी) दिल्ली पुलिस परीक्षा, 2025: अनंतिम उत्तर कुंजी और रिस्पॉन्स शीट अपलोड करना" },
+   "source": "L10"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.notice-l8",
+   "date": "2026-06-19",
+   "type": "cut-off",
+   "title": { "en": "Constable (Executive) Delhi Police 2025: CBE result with last-selected-candidate marks per category", "hi": "कांस्टेबल (कार्यकारी) दिल्ली पुलिस परीक्षा, 2025: श्रेणीवार अंतिम चयनित अभ्यर्थी के अंकों सहित सीबीई परिणाम" },
+   "source": "L8"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.notice-p3",
+   "date": "2026-09-11",
+   "type": "notice",
+   "title": { "en": "Notice for conduct of PE&MT, Delhi Police Constable (Executive) 2025", "hi": "दिल्ली पुलिस कांस्टेबल (कार्यकारी) परीक्षा, 2025 हेतु पीईएंडएमटी आयोजन की सूचना" },
+   "source": "P3"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.notice-p2",
+   "date": "2026-09-18",
+   "type": "admit-card",
+   "title": { "en": "Instructions regarding print/download of admit card, Delhi Police Constable (Executive) 2025", "hi": "दिल्ली पुलिस कांस्टेबल (कार्यकारी) परीक्षा, 2025 का एडमिट कार्ड प्रिंट/डाउनलोड करने हेतु निर्देश" },
+   "source": "P2"
+  }
+ ],
+ "tables": [
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.cut-offs",
+   "title": { "en": "CBE marks of last selected candidate: Male (Open)", "hi": "सीबीई: अंतिम चयनित अभ्यर्थी के अंक, पुरुष (ओपन)" },
+   "head": [
+    { "en": "Post", "hi": "पद" },
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Vacancy", "hi": "रिक्तियाँ" },
+    { "en": "Candidates shortlisted", "hi": "शॉर्टलिस्ट अभ्यर्थी" },
+    { "en": "Details of last selected candidate: Total marks", "hi": "अंतिम चयनित अभ्यर्थी: कुल अंक" }
+   ],
+   "rows": [
+    [
+     "Constable (Exe.) - Open",
+     "EWS",
+     434,
+     6941,
+     68.54551
+    ],
+    [
+     "Constable (Exe.) - Open",
+     "SC",
+     729,
+     9945,
+     62.83696
+    ],
+    [
+     "Constable (Exe.) - Open",
+     "ST",
+     337,
+     4311,
+     60.08088
+    ],
+    [
+     "Constable (Exe.) - Open",
+     "OBC",
+     956,
+     13611,
+     70.05181
+    ],
+    [
+     "Constable (Exe.) - Open",
+     "UR",
+     1733,
+     3751,
+     70.05181
+    ]
+   ],
+   "note": { "en": "List-I (Male). The board's writeup says: 'Based on the cut-off fixed by the Commission in CBE'. The figures are printed under the column 'Details of Last Selected Candidate Total Marks' and are not labelled 'cut-off' in the file. Shortlisted count for UR is printed as 3751 with a footnote: 5035-EWS, 1197-SC, 267-ST and 10546-OBC candidates qualified at UR standard in Open subcategory.", "hi": "सूची-I (पुरुष)। बोर्ड के लेख में लिखा है: 'आयोग द्वारा सीबीई में तय कट-ऑफ के आधार पर'। आंकड़े 'अंतिम चयनित अभ्यर्थी के कुल अंक' कॉलम में दिए गए हैं और फ़ाइल में इन्हें 'कट-ऑफ' नहीं कहा गया है। UR के शॉर्टलिस्ट अभ्यर्थी 3751 हैं, साथ में पाद-टिप्पणी: UR मानक पर ओपन उपश्रेणी में योग्य 5035-EWS, 1197-SC, 267-ST और 10546-OBC अभ्यर्थी।" },
+   "verified": true,
+   "source": "L8"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.cut-offs-male-esm",
+   "title": { "en": "CBE marks of last selected candidate: Male (ESM)", "hi": "सीबीई: अंतिम चयनित अभ्यर्थी के अंक, पुरुष (ESM)" },
+   "head": [
+    { "en": "Post", "hi": "पद" },
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Vacancy", "hi": "रिक्तियाँ" },
+    { "en": "Candidates shortlisted", "hi": "शॉर्टलिस्ट अभ्यर्थी" },
+    { "en": "Details of last selected candidate: Total marks", "hi": "अंतिम चयनित अभ्यर्थी: कुल अंक" }
+   ],
+   "rows": [
+    [
+     "Constable (Exe.) -",
+     "EWS",
+     24,
+     78,
+     25
+    ],
+    [
+     "Post ESM [Others]",
+     "SC",
+     62,
+     117,
+     25
+    ],
+    [
+     "Post ESM [Others]",
+     "ST",
+     36,
+     25,
+     25
+    ],
+    [
+     "Post ESM [Others]",
+     "OBC",
+     53,
+     814,
+     28.79827
+    ],
+    [
+     "Post ESM [Others]",
+     "UR",
+     96,
+     1152,
+     28.79827
+    ],
+    [
+     "Constable (Exe.) - ESM [Commando]",
+     "EWS",
+     24,
+     94,
+     25
+    ],
+    [
+     "Constable (Exe.) - ESM [Commando]",
+     "SC",
+     138,
+     481,
+     25
+    ],
+    [
+     "Constable (Exe.) - ESM [Commando]",
+     "ST",
+     51,
+     223,
+     25
+    ],
+    [
+     "Constable (Exe.) - ESM [Commando]",
+     "OBC",
+     56,
+     1296,
+     25
+    ],
+    [
+     "Constable (Exe.) - ESM [Commando]",
+     "UR",
+     96,
+     1002,
+     25
+    ]
+   ],
+   "note": { "en": "ESM (Others and Commando) lists. The board prints these figures under 'Details of Last Selected Candidate Total Marks' and does not label them 'cut-off'. The first row's post label is printed in the file as 'Constable (Exe.) -' with the rest of the label missing. Values with a dash for Part A/B marks are not reproduced here.", "hi": "ESM ('अन्य' और 'कमांडो') सूचियाँ। बोर्ड ने ये आंकड़े 'अंतिम चयनित अभ्यर्थी के कुल अंक' के अंतर्गत दिए हैं और इन्हें 'कट-ऑफ' नहीं कहा है। पहली पंक्ति का पद-नाम फ़ाइल में 'Constable (Exe.) -' के रूप में अधूरा छपा है।" },
+   "verified": true,
+   "source": "L8"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.cut-offs-female-open",
+   "title": { "en": "CBE marks of last selected candidate: Female (Open)", "hi": "सीबीई: अंतिम चयनित अभ्यर्थी के अंक, महिला (ओपन)" },
+   "head": [
+    { "en": "Post", "hi": "पद" },
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Vacancy", "hi": "रिक्तियाँ" },
+    { "en": "Candidates shortlisted", "hi": "शॉर्टलिस्ट अभ्यर्थी" },
+    { "en": "Details of last selected candidate: Total marks", "hi": "अंतिम चयनित अभ्यर्थी: कुल अंक" }
+   ],
+   "rows": [
+    [
+     "Constable (Exe.)",
+     "EWS",
+     238,
+     3804,
+     61.55681
+    ],
+    [
+     "Constable (Exe.)",
+     "SC",
+     457,
+     6242,
+     54.60305
+    ],
+    [
+     "Constable (Exe.)",
+     "ST",
+     208,
+     2624,
+     49.06871
+    ],
+    [
+     "Constable (Exe.)",
+     "OBC",
+     525,
+     7248,
+     63.05564
+    ],
+    [
+     "Constable (Exe.)",
+     "UR",
+     948,
+     2317,
+     63.52622
+    ]
+   ],
+   "note": { "en": "List-II (Female). The board prints these figures under 'Details of Last Selected Candidate Total Marks' and does not label them 'cut-off'. Shortlisted count for UR is printed as 2317 with a footnote: 2751-EWS, 758-SC, 128-ST and 5422-OBC candidates qualified at UR standard.", "hi": "सूची-II (महिला)। बोर्ड ने ये आंकड़े 'अंतिम चयनित अभ्यर्थी के कुल अंक' के अंतर्गत दिए हैं और इन्हें 'कट-ऑफ' नहीं कहा है। UR के शॉर्टलिस्ट अभ्यर्थी 2317 हैं, साथ में पाद-टिप्पणी: UR मानक पर योग्य 2751-EWS, 758-SC, 128-ST और 5422-OBC अभ्यर्थी।" },
+   "verified": true,
+   "source": "L8"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.vacancies-category",
+   "title": { "en": "Category-wise vacancies", "hi": "श्रेणी-वार रिक्तियाँ" },
+   "head": [
+    { "en": "Post", "hi": "पद" },
+    { "en": "General", "hi": "सामान्य" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Delhi Police Constable Executive",
+     "2873",
+     "720",
+     "1590",
+     "1386",
+     "632",
+     "7201"
+    ]
+   ],
+   "verified": true,
+   "source": "L9"
+  },
+  {
+   "id": "ssc-delhi-police-constable-exe-2025.physical-standards",
+   "title": { "en": "Physical eligibility", "hi": "शारीरिक पात्रता" },
+   "head": [
+    { "en": "Measure", "hi": "माप" },
+    { "en": "Male", "hi": "पुरुष" },
+    { "en": "Female", "hi": "महिला" }
+   ],
+   "rows": [
+    [
+     { "en": "Height", "hi": "ऊँचाई" },
+     "170 cm",
+     "157 cm"
+    ],
+    [
+     { "en": "Race, 1,600 m", "hi": "दौड़, 1,600 मीटर" },
+     "6 minutes",
+     "8 minutes"
+    ],
+    [
+     { "en": "Long jump", "hi": "लंबी कूद" },
+     "14 feet",
+     "10 feet"
+    ],
+    [
+     { "en": "High jump", "hi": "ऊँची कूद" },
+     "3 ft 9 in",
+     "3 ft"
+    ]
+   ],
+   "verified": true,
+   "source": "L13"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "Computer based exam", "hi": "कंप्यूटर आधारित परीक्षा" },
+   "rows": [
+    {
+     "section": { "en": "Part A: General Knowledge/ Current Affairs", "hi": "भाग A: सामान्य ज्ञान / समसामयिकी" },
+     "questions": 50,
+     "marks": 50
+    },
+    {
+     "section": { "en": "Part B: Reasoning", "hi": "भाग B: तर्कशक्ति" },
+     "questions": 25,
+     "marks": 25
+    },
+    {
+     "section": { "en": "Part C: Numerical Ability", "hi": "भाग C: संख्यात्मक योग्यता" },
+     "questions": 15,
+     "marks": 15
+    },
+    {
+     "section": { "en": "Part D: Computer Fundamentals, MS Excel, MS Word, Communication, Internet, WWW and Web Browsers, etc.", "hi": "भाग D: कंप्यूटर की बुनियादी बातें, MS Excel, MS Word, संचार, इंटरनेट, WWW और वेब ब्राउज़र आदि" },
+     "questions": 10,
+     "marks": 10
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "One objective multiple-choice paper. 0.25 mark is cut for each wrong answer.", "hi": "एक वस्तुनिष्ठ बहुविकल्पीय प्रश्नपत्र। हर गलत उत्तर पर 0.25 अंक कटेगा।" },
+    { "en": "In English and Hindi only, Matriculation level.", "hi": "केवल अंग्रेज़ी और हिंदी में, मैट्रिकुलेशन स्तर।" },
+    { "en": "Scores from several shifts are normalised as per SSC's notice of 2 June 2025.", "hi": "कई शिफ्टों के अंक SSC की 2 जून 2025 की सूचना के अनुसार नॉर्मलाइज़ होते हैं।" },
+    { "en": "Then a qualifying Physical Endurance and Measurement Test (PE&MT) and a medical examination.", "hi": "इसके बाद क्वालीफाइंग शारीरिक सहनशक्ति और माप परीक्षा (PE&MT) और मेडिकल परीक्षा।" }
+   ],
+   "source": "L13"
+  }
+ ],
+ "sections": [
+  {
+   "id": "physical",
+   "title": { "en": "Physical standards (PET/PST)", "hi": "शारीरिक मानक (PET/PST)" }
+  }
+ ]
+}

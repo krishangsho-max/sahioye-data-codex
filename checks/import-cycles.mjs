@@ -1,55 +1,19 @@
 #!/usr/bin/env node
-// Imports arena.ai cycle files from data/inbox/cycles/*.json into app/content/.
-//   node scripts/import-cycles.mjs          write the files
-//   node scripts/import-cycles.mjs --dry    only print the report
-//   --inbox <dir>    read from another folder (default data/inbox/cycles)
-//   --content <dir>  write to another content folder (default app/content)
-//   --catalog <dir>  read exam lists from another folder (default data/inbox/catalog)
-//
-// The file format is "Arena cycle file" in docs/data-pipeline.md; the prompts are in docs/arena-prompts.md.
-// A file holds one cycle object, or an array of them. Per object:
-//   - It is validated first. A bad object is listed with every problem and skipped; nothing is guessed.
-//   - A new exam is added to exams.json; a known exam is left as it is.
-//   - app/content/cycles/<id>.json is written (new) or merged (existing) and registered in cycles/index.ts.
-//   - The hand-curated cycle files (PROTECTED) are only filled: a new record is added, but nothing that is already
-//     there is changed, confirmed or replaced (a different incoming value is listed as a conflict).
-//     A protected id that has no file yet is a new cycle and goes through. Exam lists never touch them.
-//
-// Boards: the exam id starts with the board ("ssc-", "rrb-"). Official hosts per board (BOARDS below).
-// Partial files are fine: a one-item file (syllabus, admit card, answer key, result, cut-off, notices) holds the cycle
-// block plus only the fields that item needs. It is merged into the cycle and never removes anything.
-// Exam lists: data/inbox/catalog/*.json (arena prompt (a)) adds the exams and an empty cycle for each listed cycle.
-//
-// Verified or tentative (docs/data-model.md): a record is `verified: true` only when its source is
-// official for its board (see BOARDS); every other record is `verified: false` with the source site named.
-// Arena checks its own output (CLAUDE.md), so this script only checks that the source is there and official.
-//
-// Merge rules, per record id (docs/data-model.md, "How data flows in"):
-//   1. A verified value is never overwritten. A different incoming value is listed as a conflict.
-//   2. An unverified value only fills a gap, or is confirmed (same value, official source).
-//   3. Two unverified values that disagree: the one from the newer source date wins; with no dates the old one stays.
-//   4. An unverified value is replaced when the incoming one is verified.
-// Safe to run again: records that are already there count as "same" and change nothing.
-// After a run: npx tsc --noEmit, npx eslint app, npm test (the tests run the data checks on all cycle files).
-import { readFile, readdir, writeFile } from "node:fs/promises";
+// Shared Format v1 validator and merge preview for Sahioye and its data repos.
+import { readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
+import glossary from "./glossary.json" with { type: "json" };
 
 export const VERSION = 1;
-// These lists mirror app/content/model.ts; test/import-cycles.test.ts fails if they drift apart.
+// These lists mirror app/lib/data/model.ts.
 export const DATE_KINDS = ["notification", "apply-start", "apply-end", "fee-end", "correction", "city-slip", "admit-card", "exam", "answer-key", "objection-end", "result", "final-answer-key", "marks", "document-verification", "other"];
 export const FACT_KINDS = ["vacancies", "fee", "age", "qualification", "stages", "pay", "other"];
 export const NOTICE_TYPES = ["notice", "admit-card", "answer-key", "result", "cut-off", "marks"];
 export const LEVELS = ["10th", "12th", "graduate", "diploma", "mixed"];
-// Hand-curated cycle files: the 2026 cycles written by hand or from researched JSON, plus Selection Post 14.
-// The importer never changes an existing one (a new file is fine). Keep in step with scripts/scrape/import-previous.mjs.
-export const PROTECTED = new Set([
-  "ssc-cgl-2026", "ssc-chsl-2026", "ssc-cpo-2026", "ssc-gd-2026", "ssc-je-2026", "ssc-steno-2026", "ssc-selection-post-14",
-  "ssc-mts-2026", "ssc-jht-2026", "ssc-delhi-police-constable-exe-2026", "ssc-delhi-police-hc-min-2026", "ssc-delhi-police-hc-awo-tpo-2026",
-]);
 // Derived fact ids (from the documents). `extra_facts` may not reuse them.
 const DERIVED_FACT_IDS = ["vacancies", "vacancies-in-the-notification", "age", "age-relaxation", "fee", "fee-exempt", "qualification", "stages"];
-/** Boards and their official hosts. A host matches when it is the domain or a subdomain of it (https only counts, see hostOf). */
+/** Official input hosts by board. Verification uses the narrower siteRule below. */
 export const BOARDS = {
   ssc: { name: "SSC", hosts: [/(^|\.)ssc\.gov\.in$/, /(^|\.)nic\.in$/] },
   rrb: { name: "RRB", hosts: [/(^|\.)rrbcdg\.gov\.in$/, /(^|\.)rrbapply\.gov\.in$/, /(^|\.)indianrailways\.gov\.in$/, /(^|\.)rrb[a-z0-9-]*\.gov\.in$/, /(^|\.)nic\.in$/] },
@@ -59,7 +23,7 @@ export const boardOf = (id) => {
   const b = typeof id === "string" ? id.split("-")[0] : "";
   return Object.hasOwn(BOARDS, b) ? b : null;
 };
-const TOP_KEYS = ["version", "exam", "cycle", "documents", "notices", "extra_facts", "tables", "pattern", "syllabus"];
+const TOP_KEYS = ["version", "source_type", "exam", "cycle", "documents", "notices", "extra_facts", "tables", "pattern", "syllabus"];
 
 // ---------- small helpers ----------
 
@@ -77,8 +41,9 @@ const dayHi = (iso) => `${+iso.slice(8, 10)} ${MONTHS_HI[+iso.slice(5, 7) - 1]} 
 
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const str = (v) => typeof v === "string" && v.trim() !== "";
-const isDay = (s) => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s) && new Date(`${s}T00:00:00Z`).toISOString().slice(0, 10) === s;
+const isDay = (s) => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s) && new Date(`${s}T00:00:00Z`).toJSON()?.slice(0, 10) === s;
 const isInt = (v) => Number.isInteger(v);
+const inRange = (v, max) => isInt(v) && v >= 0 && v <= max;
 const isObj = (v) => !!v && typeof v === "object" && !Array.isArray(v);
 
 /** The real URL out of a markdown link "[url](url)" (the notices inbox has these), or the string as it is. */
@@ -96,11 +61,20 @@ export const hostOf = (url) => {
     return null;
   }
 };
-/** True only for the board's official hosts (default SSC: ssc.gov.in, nic.in). Matches the host, not the start of the URL; https or http only. */
-export const isOfficial = (url, board = "ssc") => {
-  const h = hostOf(url);
-  return !!h && !!BOARDS[board] && BOARDS[board].hosts.some((re) => re.test(h));
+const COMPETITOR_HOSTS = [/(^|\.)sarkariresult\.com$/, /(^|\.)sarkariresults\.org\.in$/, /(^|\.)testbook\.com$/];
+const SOURCE_TYPES = ["competitor", "official"];
+
+// Mirror app/lib/data/model.ts siteRule. The data repo check also runs outside the app checkout.
+const VERIFIED_SITE = {
+  ssc: /^https?:\/\/([a-z0-9-]+\.)*ssc\.gov\.in(\/|$)/i,
+  rrb: /^https?:\/\/(([a-z0-9-]+\.)*rrb[a-z0-9-]*\.gov\.in|rrb\.indianrailways\.gov\.in)(\/|$)/i,
 };
+
+function allowedUrl(url, sourceType, board) {
+  const host = hostOf(url);
+  const hosts = sourceType === "competitor" ? COMPETITOR_HOSTS : BOARDS[board].hosts;
+  return !!host && SOURCE_TYPES.includes(sourceType) && hosts.some((rule) => rule.test(host));
+}
 
 // ---------- validation ----------
 
@@ -108,12 +82,29 @@ export const isOfficial = (url, board = "ssc") => {
  * Every problem in one cycle object, as readable lines. Empty means the object can be imported.
  * `knownExams` is the set of exam ids in exams.json.
  */
-export function validate(f, knownExams = new Set()) {
+export function validate(f, knownExams = new Set(), g = defaultGlossary) {
   const out = [];
   if (!isObj(f)) return ["not a JSON object"];
   // The board comes from the exam id; it decides which hosts are official.
   const board = boardOf(f.cycle?.exam) ?? boardOf(f.exam?.id) ?? "ssc";
-  const officialHosts = board === "rrb" ? "RRB (rrbcdg.gov.in, rrbapply.gov.in, indianrailways.gov.in, rrb*.gov.in) or nic.in" : "ssc.gov.in or nic.in";
+  if (!SOURCE_TYPES.includes(f.source_type)) out.push('source_type: expected "competitor" or "official"');
+  const checkUrl = (at, url) => {
+    if (!hostOf(url)) out.push(`${at}: not a web URL`);
+    else if (!allowedUrl(url, f.source_type, board)) out.push(`${at}: host "${hostOf(url)}" is not allowed for ${f.source_type} (${board})`);
+    else return true;
+    return false;
+  };
+  const applicationDates = new Map();
+  const collectApplicationDate = (date) => {
+    const { kind, tier } = dateKind(g, date);
+    if (kind !== "apply-start" && kind !== "apply-end") return;
+    const window = applicationDates.get(tier) ?? { starts: [], ends: [] };
+    if (kind === "apply-start") {
+      window.starts.push(date.start);
+      if (date.end) window.ends.push(date.end);
+    } else window.ends.push(date.end ?? date.start);
+    applicationDates.set(tier, window);
+  };
   if (f.version !== VERSION) out.push(`version is ${JSON.stringify(f.version)}, expected ${VERSION}`);
   for (const k of Object.keys(f)) if (!TOP_KEYS.includes(k)) out.push(`unknown top-level key "${k}"`);
 
@@ -149,7 +140,7 @@ export function validate(f, knownExams = new Set()) {
     if (c.exam && !examId && !knownExams.has(c.exam)) out.push(`exam "${c.exam}" is not in exams.json, so the "exam" block must describe it (not null)`);
   }
 
-  // documents (the facts format of data/inbox/facts, one object per official file)
+  // Documents declare source pages and their extracted values.
   const docs = f.documents ?? [];
   if (!Array.isArray(docs)) out.push("documents: must be an array");
   else
@@ -157,13 +148,18 @@ export function validate(f, knownExams = new Set()) {
       const at = `documents[${i}]`;
       if (!isObj(d)) return out.push(`${at}: not an object`);
       if (d.cycle !== undefined && isObj(c) && d.cycle !== c.id) out.push(`${at}.cycle "${d.cycle}" is not cycle.id`);
-      if (!hostOf(d.pdf_url)) out.push(`${at}.pdf_url: not a web URL`);
-      else docUrls.add(norm(d.pdf_url));
+      if (checkUrl(`${at}.pdf_url`, d.pdf_url)) docUrls.add(norm(d.pdf_url));
       if (!str(d.pdf_title)) out.push(`${at}.pdf_title: missing`);
       if (!isDay(d.pdf_date)) out.push(`${at}.pdf_date: "${d.pdf_date}" is not YYYY-MM-DD`);
-      for (const [j, x] of (d.dates ?? []).entries()) {
+      if (d.dates != null && !Array.isArray(d.dates)) out.push(`${at}.dates: must be an array`);
+      for (const [j, x] of (Array.isArray(d.dates) ? d.dates : []).entries()) {
         const w = `${at}.dates[${j}]`;
-        if (!str(x?.label_en)) out.push(`${w}.label_en: missing`);
+        if (!isObj(x)) {
+          out.push(`${w}: not an object`);
+          continue;
+        }
+        if (!str(x.label_en)) out.push(`${w}.label_en: missing`);
+        else if (isDay(x.start) && (x.end == null || isDay(x.end))) collectApplicationDate(x);
         if (x?.start !== null && x?.start !== undefined && !isDay(x.start)) out.push(`${w}.start: "${x.start}" is not YYYY-MM-DD or null`);
         if (x?.end !== null && x?.end !== undefined && !isDay(x.end)) out.push(`${w}.end: "${x.end}" is not YYYY-MM-DD or null`);
         if (x?.end && !x?.start) out.push(`${w}: end without start`);
@@ -171,17 +167,28 @@ export function validate(f, knownExams = new Set()) {
         if (x?.kind !== undefined && x.kind !== null && !DATE_KINDS.includes(x.kind)) out.push(`${w}.kind: "${x.kind}" is not a date kind`);
         if (x?.tier !== undefined && x.tier !== null && !SLUG.test(String(x.tier))) out.push(`${w}.tier: "${x.tier}" must be like tier-1`);
       }
+      if (d.vacancies != null && !isObj(d.vacancies)) out.push(`${at}.vacancies: must be an object or null`);
       const v = d.vacancies;
-      if (v && v.total !== null && v.total !== undefined && !(isInt(v.total) && v.total > 0)) out.push(`${at}.vacancies.total: must be a whole number above 0, or null`);
+      if (v && v.total !== null && v.total !== undefined && !(inRange(v.total, 200_000))) out.push(`${at}.vacancies.total: must be a whole number from 0 to 200,000, or null`);
+      if (d.age != null && !isObj(d.age)) out.push(`${at}.age: must be an object or null`);
       const a = d.age;
       if (a && (a.min !== null || a.max !== null)) {
         if (!isInt(a.min) || !isInt(a.max) || a.min > a.max) out.push(`${at}.age: min and max must be whole numbers, min <= max`);
         if (!isDay(a.as_on)) out.push(`${at}.age.as_on: "${a.as_on}" is not YYYY-MM-DD`);
       }
+      if (d.fee != null && !isObj(d.fee)) out.push(`${at}.fee: must be an object or null`);
       const fee = d.fee;
-      if (fee && fee.general !== null && fee.general !== undefined && !(isInt(fee.general) && fee.general >= 0)) out.push(`${at}.fee.general: must be a whole number, or null`);
-      for (const [j, s] of (d.stages ?? []).entries()) if (!str(s?.name_en)) out.push(`${at}.stages[${j}].name_en: missing`);
+      if (fee && fee.general !== null && fee.general !== undefined && !(inRange(fee.general, 5_000))) out.push(`${at}.fee.general: must be a whole number from 0 to 5,000, or null`);
+      if (d.stages != null && !Array.isArray(d.stages)) out.push(`${at}.stages: must be an array`);
+      for (const [j, s] of (Array.isArray(d.stages) ? d.stages : []).entries()) if (!str(s?.name_en)) out.push(`${at}.stages[${j}].name_en: missing`);
     });
+
+  for (const [tier, { starts, ends }] of applicationDates) {
+    const firstStart = starts.sort()[0];
+    if (firstStart && ends.some((end) => end < firstStart)) {
+      out.push(`application end precedes application start${tier ? ` (${tier})` : ""}`);
+    }
+  }
 
   // notices (the notices format of data/inbox/notices, without exam and year)
   const notices = f.notices ?? [];
@@ -193,17 +200,15 @@ export function validate(f, knownExams = new Set()) {
       if (!isDay(n.date)) out.push(`${at}.date: "${n.date}" is not YYYY-MM-DD`);
       if (!NOTICE_TYPES.includes(n.type)) out.push(`${at}.type: "${n.type}" is not one of ${NOTICE_TYPES.join(", ")}`);
       if (!str(n.title_en) || !str(n.title_hi)) out.push(`${at}: title_en and title_hi are both needed`);
-      if (!hostOf(n.url)) out.push(`${at}.url: not a web URL`);
-      else if (!isOfficial(n.url, board)) out.push(`${at}.url: notices are official files only (${officialHosts}), got ${hostOf(n.url)}`);
-      else noticeUrls.add(norm(n.url));
+      if (checkUrl(`${at}.url`, n.url)) noticeUrls.add(norm(n.url));
     });
 
   // blocks that point at a source by URL: the URL must be declared as a document or a notice
   const declared = (u) => docUrls.has(norm(u)) || noticeUrls.has(norm(u));
-  const src = (at, u, needOfficial) => {
-    if (!hostOf(u)) return out.push(`${at}.source_url: not a web URL`);
-    if (!declared(u)) out.push(`${at}.source_url: list this URL under "documents" (or "notices") first`);
-    if (needOfficial && !isOfficial(u, board)) out.push(`${at}.source_url: must be an ${officialHosts} file (this block has no verified flag)`);
+  const src = (at, url) => {
+    if (checkUrl(`${at}.source_url`, url) && !declared(url)) {
+      out.push(`${at}.source_url: must be declared under documents or notices`);
+    }
   };
 
   const facts = f.extra_facts ?? [];
@@ -221,7 +226,9 @@ export function validate(f, knownExams = new Set()) {
       if (!str(x.label_en) || !str(x.label_hi)) out.push(`${at}: label_en and label_hi are both needed`);
       if (!str(x.value_en)) out.push(`${at}.value_en: missing`);
       if (x.num !== undefined && x.num !== null && typeof x.num !== "number") out.push(`${at}.num: must be a number`);
-      src(at, x.source_url, false);
+      if (x.num != null && x.kind === "fee" && !inRange(x.num, 5_000)) out.push(`${at}.num: fee must be a whole number from 0 to 5,000`);
+      if (x.num != null && x.kind === "vacancies" && !inRange(x.num, 200_000)) out.push(`${at}.num: vacancies must be a whole number from 0 to 200,000`);
+      src(at, x.source_url);
     });
   }
 
@@ -244,7 +251,7 @@ export function validate(f, knownExams = new Set()) {
           else if (!r.every((x) => typeof x === "number" || typeof x === "string")) out.push(`${at}.rows[${j}]: cells are text or numbers`);
         });
       if (t.note_en !== undefined && t.note_en !== null && (!str(t.note_en) || !str(t.note_hi))) out.push(`${at}: note_en and note_hi go together`);
-      src(at, t.source_url, false);
+      src(at, t.source_url);
     });
   }
 
@@ -267,7 +274,7 @@ export function validate(f, knownExams = new Set()) {
       const ne = p.notes_en ?? [];
       const nh = p.notes_hi ?? [];
       if (!Array.isArray(ne) || !Array.isArray(nh) || ne.length !== nh.length || ![...ne, ...nh].every(str)) out.push(`${at}: notes_en and notes_hi must be lists of text of the same length`);
-      src(at, p.source_url, true);
+      src(at, p.source_url);
     });
 
   if (f.syllabus !== null && f.syllabus !== undefined && !isObj(f.syllabus)) out.push("syllabus: must be null or an object");
@@ -278,7 +285,7 @@ export function validate(f, knownExams = new Set()) {
 
 const slugOf = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40);
 
-/** Compiles the glossary rules once. `glossary` is app/content/glossary.json. */
+/** Compiles the Format v1 glossary rules once. */
 export function glossaryRules(glossary) {
   return {
     glossary,
@@ -286,6 +293,8 @@ export function glossaryRules(glossary) {
     tierRules: glossary.tierRules.map((r) => ({ re: new RegExp(r.match, "i"), tier: r.tier })),
   };
 }
+
+const defaultGlossary = glossaryRules(glossary);
 
 /** Kind and tier of a date: the file's own `kind` / `tier` when given, else the same label rules as import-facts.mjs. */
 export function dateKind(g, d) {
@@ -310,33 +319,42 @@ function dateLabel(g, kind, tier, d) {
   return t ? { en: `${t.en} ${base.en.toLowerCase()}`, hi: `${t.hi} ${base.hi}` } : base;
 }
 
-const valueText = (v) => (typeof v === "string" ? v : v?.en ?? "");
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
-/**
- * Decides what to do with a record that has the same id as an existing one.
- * "same": nothing to do. "confirm": same value, now with an official source. "replace" / "keep": the values differ.
- */
-export function resolve(old, neu, equal, oldSourceDate, neuSourceDate) {
-  if (equal) return neu.verified && !old.verified ? "confirm" : "same";
-  if (old.verified) return "keep"; // a verified value is never overwritten
-  if (neu.verified) return "replace";
-  return oldSourceDate && neuSourceDate && neuSourceDate >= oldSourceDate ? "replace" : "keep";
+function reviewChange(old, incoming) {
+  if (incoming.kind === "vacancies" && Number.isFinite(old.num) && Number.isFinite(incoming.num)
+    && 2 * Math.abs(incoming.num - old.num) >= Math.abs(old.num) && incoming.num !== old.num) {
+    return { old_value: old.num, new_value: incoming.num, reason: "vacancies_changed_by_50_percent" };
+  }
+  for (const field of ["start", "end"]) {
+    const previous = old[field] ?? (field === "end" ? old.start : undefined);
+    const next = incoming[field] ?? (field === "end" ? incoming.start : undefined);
+    const days = Math.abs(Date.parse(previous?.slice(0, 10)) - Date.parse(next?.slice(0, 10))) / 86_400_000;
+    if (days >= 60) return { old_value: previous, new_value: next, reason: `${field}_changed_by_60_days` };
+  }
+  return null;
+}
+
+export function resolve(old, incoming, equal, sourceType = incoming.verified ? "official" : "competitor") {
+  if (equal) return incoming.verified && !old.verified ? "confirm" : "same";
+  if (old.verified && sourceType === "official" && reviewChange(old, incoming)) return "hold";
+  return sourceType === "official" && (!old.verified || incoming.verified) ? "replace" : "keep";
 }
 
 /** The mutable report of one merge. */
-export const newReport = () => ({ added: { dates: 0, facts: 0, notices: 0, tables: 0, pattern: 0 }, confirmed: 0, replaced: 0, tentative: 0, same: 0, conflicts: [], skipped: [], notes: [] });
+export const newReport = () => ({ added: { dates: 0, facts: 0, notices: 0, tables: 0, pattern: 0 }, confirmed: 0, replaced: 0, tentative: 0, same: 0, conflicts: [], skipped: [], reviewHolds: [] });
 
 /**
  * Merges one validated cycle object into `base`, a cycle record (a new skeleton or the existing one).
- * Returns { cycle, changed, report }. `base` is not modified. `opts.fillOnly`: only add records, never change one that exists.
+ * A held proposal leaves the stored cycle untouched and returns a review task in the report.
  */
-export function mergeCycle(base, f, g, today = istToday(), opts = {}) {
+export function mergeCycle(base, f, g = defaultGlossary, today = istToday()) {
   const cy = structuredClone(base);
   const report = newReport();
   const id = cy.id;
   const board = boardOf(cy.exam) ?? "ssc";
   const before = JSON.stringify(cy);
+  const official = f.source_type === "official";
 
   const c = f.cycle;
   if (!cy.lead && c.lead_en) cy.lead = bi(c.lead_en, c.lead_hi);
@@ -354,11 +372,22 @@ export function mergeCycle(base, f, g, today = istToday(), opts = {}) {
       let n = 1;
       while (cy.sources[`${d.prefix}${n}`]) n++;
       key = `${d.prefix}${n}`;
-      const official = isOfficial(url, board);
       cy.sources[key] = { title: d.title, url: d.url, date: d.date, official, ...(official ? {} : { site: hostOf(url).replace(/^www\./, "") }) };
     }
     const s = cy.sources[key];
-    return { id: key, official: s.official, date: s.date ?? d?.date };
+    return { id: key, verified: official && s.official && VERIFIED_SITE[board].test(s.url) };
+  };
+
+  const addHold = (old, incoming) => {
+    report.reviewHolds.push({
+      type: "review_hold",
+      payload: {
+        record_id: id,
+        field: incoming.id,
+        ...reviewChange(old, incoming),
+        expires_at: new Date(Date.now() + 48 * 3600_000).toISOString(),
+      },
+    });
   };
 
   /** Puts `rec` (with `verified` and `source`) into `list` by id, following the merge rules. `place` is where a new one goes. */
@@ -371,7 +400,8 @@ export function mergeCycle(base, f, g, today = istToday(), opts = {}) {
       return "add";
     }
     const eq = equal(old, rec);
-    const act = opts.fillOnly ? (eq ? "same" : "keep") : resolve(old, rec, eq, cy.sources[old.source]?.date, cy.sources[rec.source]?.date);
+    const act = resolve(old, rec, eq, f.source_type);
+    if (act === "hold") addHold(old, rec);
     if (act === "same") report.same++;
     else if (act === "confirm") {
       Object.assign(old, { verified: true, source: rec.source });
@@ -381,7 +411,7 @@ export function mergeCycle(base, f, g, today = istToday(), opts = {}) {
       const show = (x) => String(JSON.stringify(x.value ?? x.start ?? x.rows ?? x.raw ?? x.label ?? null)).slice(0, 60);
       const o = show(old);
       const n = show(rec);
-      report.conflicts.push(`${label}: ${act === "keep" ? "kept" : "replaced"} ${o} (${old.verified ? "verified" : "tentative"}), incoming ${n} (${rec.verified ? "verified" : "tentative"})`);
+      report.conflicts.push(`${label}: ${act === "hold" ? "held" : act === "keep" ? "kept" : "replaced"} ${o} (${old.verified ? "verified" : "tentative"}), incoming ${n} (${rec.verified ? "verified" : "tentative"})`);
       if (act === "replace") {
         const keep = old.id;
         for (const k of Object.keys(old)) delete old[k];
@@ -396,7 +426,7 @@ export function mergeCycle(base, f, g, today = istToday(), opts = {}) {
   const seenDate = new Map();
   for (const d of f.documents ?? []) {
     const s = sourceFor(d.pdf_url);
-    const v = s.official;
+    const v = s.verified;
     const tag = `${id}`;
 
     for (const x of d.dates ?? []) {
@@ -415,6 +445,22 @@ export function mergeCycle(base, f, g, today = istToday(), opts = {}) {
         const alt = cy.dates.find((o) => o.kind === kind && (o.tier ?? undefined) === tier);
         if (alt) rec.id = alt.id;
       }
+      // Older cycles can store their deadline as the end of the application window.
+      if (kind === "apply-end" && !cy.dates.some((old) => old.id === rec.id)) {
+        const window = cy.dates.find((old) => old.kind === "apply-start" && old.tier === tier && old.end && old.verified);
+        if (window) {
+          const deadline = rec.end ?? rec.start;
+          if (window.end === deadline) continue;
+          report.conflicts.push(`${did}: existing verified application deadline ${window.end}, incoming ${deadline}`);
+          if (!rec.verified) continue;
+          const old = { start: window.end };
+          const incoming = { ...rec, start: deadline, end: undefined };
+          if (reviewChange(old, incoming)) {
+            addHold(old, incoming);
+            continue;
+          }
+        }
+      }
       put(cy.dates, rec, `${did}`, (o, r) => o.start === r.start && o.end === r.end, (list, r) => {
         const at = list.findIndex((o) => o.start && o.start > r.start);
         list.splice(at < 0 ? list.length : at, 0, r);
@@ -423,10 +469,14 @@ export function mergeCycle(base, f, g, today = istToday(), opts = {}) {
 
     const fact = (fid, kind, label, value, extra = {}) => {
       const rec = { id: `${id}.${fid}`, kind, label, value, ...extra, verified: v, source: s.id };
+      if (fid === "vacancies" && !cy.facts.some((old) => old.id === rec.id)) {
+        const alternate = cy.facts.find((old) => old.id === `${id}.vacancies-total`);
+        if (alternate) rec.id = alternate.id;
+      }
       put(cy.facts, rec, rec.id, (o, r) => same(o.value, r.value) && o.num === r.num);
     };
     const total = d.vacancies?.total;
-    if (total) fact("vacancies", "vacancies", bi("Vacancies (tentative)", "रिक्तियाँ (अस्थायी)"), total.toLocaleString("en-US"), { num: total });
+    if (isInt(total)) fact("vacancies", "vacancies", bi("Vacancies (tentative)", "रिक्तियाँ (अस्थायी)"), total.toLocaleString("en-US"), { num: total });
     else if (d.vacancies) report.skipped.push(`${tag}: vacancies: no total stated`);
     const a = d.age;
     if (a && isInt(a.min) && isInt(a.max)) {
@@ -447,7 +497,7 @@ export function mergeCycle(base, f, g, today = istToday(), opts = {}) {
   for (const x of f.extra_facts ?? []) {
     const s = sourceFor(x.source_url);
     const value = x.value_hi ? bi(x.value_en, x.value_hi) : x.value_en;
-    const rec = { id: `${id}.${x.id}`, kind: x.kind, label: bi(x.label_en, x.label_hi), value, ...(typeof x.num === "number" ? { num: x.num } : {}), ...(x.group ? { group: x.group } : {}), verified: s.official, source: s.id };
+    const rec = { id: `${id}.${x.id}`, kind: x.kind, label: bi(x.label_en, x.label_hi), value, ...(typeof x.num === "number" ? { num: x.num } : {}), ...(x.group ? { group: x.group } : {}), verified: s.verified, source: s.id };
     put(cy.facts, rec, rec.id, (o, r) => same(o.value, r.value) && o.num === r.num);
   }
 
@@ -456,7 +506,7 @@ export function mergeCycle(base, f, g, today = istToday(), opts = {}) {
     const s = sourceFor(t.source_url);
     const rec = {
       id: `${id}.${t.id}`, title: bi(t.title_en, t.title_hi), head: t.head_en.map((h, i) => bi(h, t.head_hi[i])), rows: t.rows,
-      ...(t.note_en ? { note: bi(t.note_en, t.note_hi) } : {}), verified: s.official, source: s.id,
+      ...(t.note_en ? { note: bi(t.note_en, t.note_hi) } : {}), verified: s.verified, source: s.id,
     };
     put(cy.tables, rec, rec.id, (o, r) => same([o.title, o.head, o.rows], [r.title, r.head, r.rows]));
   }
@@ -478,9 +528,9 @@ export function mergeCycle(base, f, g, today = istToday(), opts = {}) {
     else report.conflicts.push(`${id} pattern "${rec.title.en}": kept the existing table, incoming differs`);
   }
 
-  // ---- notices: same rules as import-notices.mjs ----
+  // The site model reserves its public notice list for official sources. Competitor URLs can still supply facts.
   const noticesBefore = new Set(cy.notices.map((n) => n.id));
-  for (const e of f.notices ?? []) {
+  for (const e of official ? f.notices ?? [] : []) {
     const url = cleanUrl(e.url);
     const s0 = Object.keys(cy.sources).find((k) => norm(cy.sources[k].url) === norm(url));
     if (s0 && cy.notices.some((n) => n.source === s0)) {
@@ -508,6 +558,22 @@ export function mergeCycle(base, f, g, today = istToday(), opts = {}) {
   report.added.tables = count(cy.tables, new Set(was.tables.map((x) => x.id)));
   report.added.pattern = cy.pattern.length - was.pattern.length;
 
+  if (report.reviewHolds.length) return { cycle: base, changed: false, status: "needs_review", report };
+
+  // A discarded value must not leave an unused source or make an otherwise unchanged cycle look updated.
+  const usedSources = new Set([...cy.dates, ...cy.facts, ...cy.tables, ...cy.pattern, ...cy.notices].map((item) => item.source));
+  for (const key of Object.keys(cy.sources)) {
+    if (!Object.hasOwn(base.sources, key) && !usedSources.has(key)) delete cy.sources[key];
+  }
+  for (const [section, populated] of Object.entries({
+    dates: cy.dates.some((date) => date.start),
+    vacancies: cy.facts.some((fact) => fact.kind === "vacancies" && !fact.section) || cy.tables.some((table) => table.id === `${id}.vacancies`),
+    pattern: cy.pattern.length > 0,
+    cutoffs: cy.tables.some((table) => /\.cut-?offs?$/.test(table.id)),
+    notices: cy.notices.length > 0,
+  })) {
+    if (populated && cy.sectionState) delete cy.sectionState[section];
+  }
   const changed = JSON.stringify(cy) !== before;
   if (changed) cy.updatedAt = today;
   return { cycle: cy, changed, report };
@@ -526,206 +592,77 @@ export function skeleton(f, today = istToday()) {
 /** The exam record for exams.json from the file's `exam` block. */
 export const examRecord = (e) => ({ id: e.id, body: boardOf(e.id) ?? "ssc", name: bi(e.name_en, e.name_hi), short: bi(e.short_en, e.short_hi), level: e.level });
 
-// ---------- cycles/index.ts ----------
-
-const varName = (id) => "c" + id.replace(/^ssc-/, "").split("-").map((p) => p[0].toUpperCase() + p.slice(1)).join("");
-
-/** Adds the import line and the array entry for a cycle file to the text of cycles/index.ts. */
-export function registerInIndex(text, id) {
-  if (text.includes(`from "./${id}.json"`)) return { text, added: false };
-  const name = varName(id);
-  if (new RegExp(`\\b${name}\\b`).test(text)) throw new Error(`cycles/index.ts: the name ${name} is already used`);
-  const lines = text.split("\n");
-  let lastImport = -1;
-  lines.forEach((l, i) => {
-    if (/^import \w+ from "\.\/.+\.json";$/.test(l)) lastImport = i;
-  });
-  const close = lines.lastIndexOf("];");
-  if (lastImport < 0 || close < lastImport) throw new Error("cycles/index.ts: unexpected layout, add the cycle by hand");
-  lines.splice(close, 0, `  ${name},`);
-  lines.splice(lastImport + 1, 0, `import ${name} from "./${id}.json";`);
-  return { text: lines.join("\n"), added: true };
-}
-
-// ---------- exam lists (arena prompt (a)) ----------
-
-/**
- * Turns one exam-list file (data/inbox/catalog/*.json) into cycle objects: an exam block and an empty cycle for each
- * listed cycle, plus its notification as a notice when it has an official URL and date. `board` is "SSC" or "RRB".
- * Returns { files, problems }; a bad exam or cycle is reported and left out.
- */
-export function catalogToFiles(cat) {
-  const files = [];
-  const problems = [];
-  const board = typeof cat?.board === "string" ? cat.board.toLowerCase() : "";
-  if (!isObj(cat) || cat.version !== VERSION || !Array.isArray(cat.exams)) return { files, problems: ["not an exam list: needs version 1 and an exams array"] };
-  if (!Object.hasOwn(BOARDS, board)) return { files, problems: [`board "${cat.board}" is not one of ${Object.values(BOARDS).map((b) => b.name).join(", ")}`] };
-  for (const e of cat.exams) {
-    const at = `exam ${e?.exam_id}`;
-    if (!isObj(e) || !str(e.exam_id) || !SLUG.test(e.exam_id) || !e.exam_id.startsWith(`${board}-`)) {
-      problems.push(`${at}: exam_id must be lowercase and start with "${board}-"`);
-      continue;
-    }
-    const exam = { id: e.exam_id, name_en: e.name_en, name_hi: e.name_hi, short_en: e.short_en, short_hi: e.short_hi, level: e.level };
-    for (const c of Array.isArray(e.cycles) ? e.cycles : []) {
-      const f = { version: VERSION, exam, cycle: { id: c?.cycle_id, exam: e.exam_id, year: c?.year, name_en: c?.name_en, name_hi: c?.name_hi } };
-      if (str(c?.notice_url) && isDay(c?.notice_date)) {
-        f.notices = [{ date: c.notice_date, type: "notice", title_en: `${c.name_en} notification`, title_hi: `${c.name_hi} अधिसूचना`, url: c.notice_url }];
-      }
-      const bad = validate(f, new Set());
-      // A notice URL that is not official is dropped (the cycle itself is still listed).
-      if (bad.some((x) => x.startsWith("notices[0].url")) && f.notices) {
-        delete f.notices;
-        problems.push(`${c.cycle_id}: notice_url is not an official ${BOARDS[board].name} file, left out`);
-      }
-      files.push(f);
-    }
-    if (!Array.isArray(e.cycles) || !e.cycles.length) problems.push(`${at}: no cycles listed, so the exam is not added (an exam comes in with its first cycle)`);
-  }
-  return { files, problems };
-}
-
-// ---------- the run ----------
-
 async function readJson(path) {
   return JSON.parse(await readFile(path, "utf8"));
 }
 
-/**
- * Reads the inbox and imports it. Returns the report; writes only when `dry` is false.
- * `opts`: { inbox, content, dry, today }.
- */
-export async function run(opts = {}) {
-  const inbox = opts.inbox ?? "data/inbox/cycles";
-  const content = opts.content ?? "app/content";
-  const dry = !!opts.dry;
-  const today = opts.today ?? istToday();
-  const cyclesDir = join(content, "cycles");
-
-  const g = glossaryRules(await readJson(join(content, "glossary.json")));
-  const examsFile = await readJson(join(content, "exams.json"));
-  const knownExams = new Set(examsFile.exams.map((e) => e.id));
-  let indexText = await readFile(join(cyclesDir, "index.ts"), "utf8");
-
-  let files = [];
+async function readOptionalJson(path) {
   try {
-    files = (await readdir(inbox)).filter((f) => f.endsWith(".json")).sort();
-  } catch {}
-  const catalogDir = opts.catalog ?? "data/inbox/catalog";
-  let catalogs = [];
-  try {
-    catalogs = (await readdir(catalogDir)).filter((f) => f.endsWith(".json")).sort();
-  } catch {}
+    return await readJson(path);
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+    return null;
+  }
+}
 
-  const rep = { files: files.length + catalogs.length, written: 0, objects: 0, newExams: [], cycles: [], bad: [], refused: [], conflicts: [], skipped: [], syllabus: [], notListed: [] };
-  const cycles = new Map(); // id -> { data, isNew, changed, report }
-
-  // Work list: exam lists first (they add exams and empty cycles), then the cycle files.
-  const work = [];
-  for (const file of catalogs) {
+/** Preview Format v1 files against the current site cycles or the synced data-repo reference. */
+export async function run({ inbox = "cycles", content = "ref/content", today = istToday() } = {}) {
+  const boards = new Map();
+  for (const board of Object.keys(BOARDS)) {
+    const exams = await readOptionalJson(join(content, board, "exams.json"));
+    if (exams) boards.set(board, new Set(exams.exams.map(({ id }) => id)));
+  }
+  const legacyExams = boards.size ? null : await readJson(join(content, "exams.json"));
+  const legacyIds = new Set(legacyExams?.exams.map(({ id }) => id));
+  const entries = await readdir(inbox, { recursive: true });
+  const files = entries.filter((path) => path.endsWith(".json")).sort();
+  const report = { bad: [], conflicts: [], reviewHolds: [], cycles: {} };
+  const proposals = [];
+  const originals = new Map();
+  for (const path of files) {
     try {
-      const { files: fs, problems } = catalogToFiles(await readJson(join(catalogDir, file)));
-      fs.forEach((f, i) => work.push({ f, at: `${file}[${i}]`, fromCatalog: true }));
-      for (const p of problems) rep.skipped.push(`${file}: ${p}`);
-    } catch (err) {
-      rep.bad.push(`${file}: not valid JSON (${err.message})`);
+      proposals.push({ path, input: await readJson(join(inbox, path)) });
+    } catch (error) {
+      report.bad.push(`${path}: ${error.message}`);
     }
   }
-  for (const file of files) {
-    let parsed;
-    try {
-      parsed = await readJson(join(inbox, file));
-    } catch (err) {
-      rep.bad.push(`${file}: not valid JSON (${err.message})`);
+
+  proposals.sort((a, b) => Number(!a.input?.exam) - Number(!b.input?.exam));
+  for (const { path, input } of proposals) {
+    const board = boardOf(input?.cycle?.exam);
+    const knownExams = boards.get(board) ?? legacyIds;
+    const errors = validate(input, knownExams);
+    if (errors.length) {
+      report.bad.push(...errors.map((error) => `${path}: ${error}`));
       continue;
     }
-    const items = Array.isArray(parsed) ? parsed : [parsed];
-    items.forEach((f, i) => work.push({ f, at: items.length > 1 || Array.isArray(parsed) ? `${file}[${i}]` : file }));
-  }
 
-  {
-    // Files that describe a new exam (an "exam" block) go first, so a one-item file of the same cycle can follow in any file-name order.
-    work.sort((a, b) => Number(!a.f?.exam) - Number(!b.f?.exam));
-    for (const { f, at, fromCatalog } of work) {
-      rep.objects++;
-      const errors = validate(f, knownExams);
-      if (errors.length) {
-        rep.bad.push(`${at}:\n${errors.map((e) => `      - ${e}`).join("\n")}`);
-        continue;
-      }
-      const id = f.cycle.id;
-      let entry = cycles.get(id);
-      if (!entry) {
-        let data = null;
-        try {
-          data = await readJson(join(cyclesDir, `${id}.json`));
-        } catch {}
-        if (data && PROTECTED.has(id) && fromCatalog) continue; // an exam list adds nothing to a hand-curated cycle
-        entry = { data: data ?? skeleton(f, today), isNew: !data, changed: !data, report: newReport(), objects: 0, fillOnly: !!data && PROTECTED.has(id) };
-        cycles.set(id, entry);
-      }
-      if (f.exam && !knownExams.has(f.exam.id)) {
-        examsFile.exams.push(examRecord(f.exam));
-        knownExams.add(f.exam.id);
-        rep.newExams.push(f.exam.id);
-      }
-      const { cycle, changed, report } = mergeCycle(entry.data, f, g, today, { fillOnly: entry.fillOnly });
-      entry.data = cycle;
-      entry.changed ||= changed;
-      entry.objects++;
-      for (const k of Object.keys(report.added)) entry.report.added[k] += report.added[k];
-      for (const k of ["confirmed", "replaced", "tentative", "same"]) entry.report[k] += report[k];
-      entry.report.conflicts.push(...report.conflicts);
-      entry.report.skipped.push(...report.skipped);
-      if (f.syllabus) rep.syllabus.push(`${at}: syllabus is not imported yet (it needs a mapping to app/content/syllabus; ask Claude)`);
-    }
+    const id = input.cycle.id;
+    if (report.cycles[id]?.status === "needs_review") continue;
+    const reference = boards.size ? join(content, board) : content;
+    const base = report.cycles[id]?.cycle ?? await readOptionalJson(join(reference, "cycles", `${id}.json`)) ?? skeleton(input, today);
+    if (!originals.has(id)) originals.set(id, base);
+    const result = mergeCycle(base, input, defaultGlossary, today);
+    if (result.status === "needs_review") result.cycle = originals.get(id);
+    report.cycles[id] = result;
+    if (input.exam) knownExams.add(input.exam.id);
+    report.conflicts.push(...result.report.conflicts);
+    report.reviewHolds.push(...result.report.reviewHolds);
   }
-
-  for (const [id, e] of cycles) {
-    const r = e.report;
-    const a = r.added;
-    rep.cycles.push(`${id}${e.isNew ? " (new)" : e.fillOnly ? " (hand-curated: gaps filled only)" : ""}: +${a.dates} dates, +${a.facts} facts, +${a.notices} notices, +${a.tables} tables, +${a.pattern} pattern; ${r.tentative} tentative, ${r.confirmed} confirmed, ${r.replaced} replaced, ${r.same} already there${e.changed ? "" : " (no change)"}`);
-    rep.conflicts.push(...r.conflicts);
-    rep.skipped.push(...r.skipped);
-    if (e.isNew) rep.notListed.push(id);
-    if (e.changed) rep.written++;
-    if (!dry && e.changed) {
-      await writeFile(join(cyclesDir, `${id}.json`), json(e.data));
-      if (e.isNew) {
-        const res = registerInIndex(indexText, id);
-        indexText = res.text;
-      }
-    }
-  }
-  if (!dry) {
-    if (rep.newExams.length) await writeFile(join(content, "exams.json"), json(examsFile));
-    if (rep.notListed.length) await writeFile(join(cyclesDir, "index.ts"), indexText);
-  }
-  return rep;
+  return report;
 }
 
-function print(rep, dry) {
-  const list = (title, xs) => xs.length && console.log(`\n${title} (${xs.length}):\n${xs.map((x) => `  - ${x}`).join("\n")}`);
-  console.log(`${dry ? "DRY RUN: " : ""}${rep.files} files, ${rep.objects} cycle objects read; ${rep.written} cycles ${dry ? "would be " : ""}written, ${rep.newExams.length} new exams.`);
-  list("New exams added to exams.json", rep.newExams);
-  list("Cycles", rep.cycles);
-  list("Conflicts (the existing verified value was kept, or see the line)", rep.conflicts);
-  list("Refused", rep.refused);
-  list("Bad objects, skipped (fix the JSON in arena and save it again)", rep.bad);
-  list("Left out of the cycle (no value in the file)", rep.skipped);
-  list("Not imported", rep.syllabus);
-  if (rep.notListed.length) console.log(`\nNew cycles have their own page and are in the sitemap. They are not on the home page or the exam list until they are added to LISTED in app/content/exams.ts.`);
-  if (!rep.files) console.log("The inbox is empty. Save arena's JSON as data/inbox/cycles/<cycle-id>-<item>.json first.");
-  else if (rep.written && !dry) console.log("\nNext: npx tsc --noEmit, npx eslint app, npm test, then look at the git diff.");
+export async function cli(args = process.argv.slice(2), defaults = {}) {
+  const arg = (name) => args.includes(name) ? args[args.indexOf(name) + 1] : undefined;
+  const report = await run({
+    inbox: arg("--inbox") ?? defaults.inbox,
+    content: arg("--content") ?? defaults.content,
+  });
+  for (const conflict of report.conflicts) console.log(`Conflict: ${conflict}`);
+  for (const task of report.reviewHolds) console.log(JSON.stringify({ status: "needs_review", ...task }));
+  for (const error of report.bad) console.error(error);
+  console.log(`G1 preview: ${Object.keys(report.cycles).length} cycles, ${report.bad.length} errors, ${report.reviewHolds.length} review holds.`);
+  if (report.bad.length || report.reviewHolds.length) process.exitCode = 1;
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const arg = (name) => {
-    const i = process.argv.indexOf(name);
-    return i > 0 ? process.argv[i + 1] : undefined;
-  };
-  const dry = process.argv.includes("--dry");
-  const rep = await run({ inbox: arg("--inbox"), content: arg("--content"), catalog: arg("--catalog"), dry });
-  print(rep, dry);
-  if (rep.bad.length || rep.refused.length) process.exitCode = 1;
-}
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await cli();

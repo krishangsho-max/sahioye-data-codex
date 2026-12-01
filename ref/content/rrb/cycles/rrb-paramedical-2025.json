@@ -1,0 +1,500 @@
+{
+ "version": 1,
+ "id": "rrb-paramedical-2025",
+ "exam": "rrb-paramedical",
+ "year": 2025,
+ "name": { "en": "RRB Paramedical 2025 (CEN 03/2025)", "hi": "RRB पैरामेडिकल 2025 (CEN 03/2025)" },
+ "updatedAt": "2026-11-24",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 03/2025", "hi": "RRB पोर्टल: CEN 03/2025 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=03/2025&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 03/2025", "hi": "sarkariresult.com पेज, CEN 03/2025" },
+   "url": "https://www.sarkariresult.com/railway/rrb-paramedical-03-2025/",
+   "date": "2026-06-16",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 03/2025 detailed notification (English)", "hi": "CEN 03/2025 detailed notification (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1762324449824Detailed_CEN_03_2025_Paramedical_English.pdf/examsDocuments",
+   "date": "2025-08-08",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 03/2025 corrigendum: revised timelines", "hi": "CEN 03/2025 corrigendum: revised timelines" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1762324963399Corrigendum_1_Paramedical_CEN_03_2025_revised_timelines.pdf/examsDocuments",
+   "date": "2025-09-08",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 03/2025 tentative schedule of CBT", "hi": "CEN 03/2025 tentative schedule of CBT" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1770119585154CEN_03_2025_Engnotice_07.01.2026.pdf/examsDocuments",
+   "date": "2026-01-07",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 03/2025 questions, responses and answer keys: objection notice", "hi": "CEN 03/2025 questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1778157664834Paramedical_03_2025_objection_track_Notice_Eng.pdf/examsDocuments",
+   "date": "2026-03-20",
+   "official": true
+  },
+  "CP": {
+   "title": { "en": "RRB Paramedical Result 2026 Out, Download Zone-wise Merit List PDFs (CEN 03/2025), CareerPower", "hi": "RRB Paramedical Result 2026, CareerPower" },
+   "url": "https://www.careerpower.in/rrb-paramedical-result.html",
+   "official": false,
+   "site": "careerpower.in"
+  },
+  "CP2": {
+   "title": { "en": "RRB Paramedical Exam Date 2026 Revised for Nursing Superintendent, Technician & Other Posts, CareerPower", "hi": "RRB Paramedical Exam Date 2026, CareerPower" },
+   "url": "https://www.careerpower.in/blog/rrb-paramedical-exam-date-2026",
+   "official": false,
+   "site": "careerpower.in"
+  },
+  "A247": {
+   "title": { "en": "RRB Paramedical Result 2026 Out @rrbapply.gov.in, Check Scorecard and Download Link, Adda247", "hi": "RRB Paramedical Result 2026, Adda247" },
+   "url": "https://www.adda247.com/exams/nursing/rrb-paramedical-result-2026/",
+   "official": false,
+   "site": "adda247.com"
+  },
+  "MA": {
+   "title": { "en": "RRB Paramedical 2025 — Nursing Superintendent, Pharmacist and other posts, CEN 03/2025, mintaffairs", "hi": "RRB Paramedical 2025 — CEN 03/2025, mintaffairs" },
+   "url": "https://www.mintaffairs.com/govt-jobs/rrb-paramedical-2025",
+   "official": false,
+   "site": "mintaffairs.com"
+  },
+  "RG": {
+   "title": { "en": "RRB Paramedical 2025 Result: Roll Number List and Next Steps, Rozgaro", "hi": "RRB Paramedical 2025 Result, Rozgaro" },
+   "url": "https://www.rozgaro.in/railway/rrb/paramedical-cen-03-2025/result",
+   "official": false,
+   "site": "rozgaro.in"
+  },
+  "RG2": {
+   "title": { "en": "RRB Paramedical Recruitment 2025 (CEN 03/2025), Rozgaro", "hi": "RRB Paramedical Recruitment 2025 (CEN 03/2025), Rozgaro" },
+   "url": "https://www.rozgaro.in/railway/rrb/paramedical-cen-03-2025",
+   "date": "2026-11-24",
+   "official": false,
+   "site": "rozgaro.in"
+  },
+  "AG": {
+   "title": { "en": "RRB Paramedical Result 2026: CEN 05/2026 Status, Score Card, aglasem", "hi": "RRB Paramedical Result 2026, aglasem" },
+   "url": "https://career.aglasem.com/railway/rrb-paramedical/result",
+   "official": false,
+   "site": "career.aglasem.com"
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-paramedical-2025.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2025-08-08",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-paramedical-2025.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2025-08-09",
+   "end": "2025-09-18",
+   "note": { "en": "A corrigendum of 8 Sep 2025 revised the timelines. The dates shown are from a third-party page.", "hi": "8 सितंबर 2025 के शुद्धिपत्र से समय-सीमा बदली। दिखाई गई तिथियाँ किसी अन्य साइट से हैं।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2025.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2025-09-18",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2025.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2025-09-20",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2025.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2025-09-21",
+   "end": "2025-09-30",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2025.city-slip",
+   "kind": "city-slip",
+   "label": { "en": "Exam city slip", "hi": "परीक्षा शहर पर्ची" },
+   "start": "2026-03-02",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-paramedical-2025.exam",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2026-03-11",
+   "end": "2026-03-13",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2025.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer key", "hi": "उत्तर कुंजी" },
+   "start": "2026-03-20",
+   "verified": true,
+   "source": "N4"
+  },
+  {
+   "id": "rrb-paramedical-2025.result",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "start": "2026-05-29",
+   "note": { "en": "Shortlist and cut-off marks for document verification.", "hi": "दस्तावेज़ सत्यापन के लिए सूची और कट-ऑफ अंक।" },
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-paramedical-2025.marks",
+   "kind": "marks",
+   "label": { "en": "Score card", "hi": "स्कोर कार्ड" },
+   "start": "2026-05-29",
+   "note": { "en": "The score card link stayed open till 15 Jun 2026.", "hi": "स्कोर कार्ड लिंक 15 जून 2026 तक खुला रहा।" },
+   "verified": false,
+   "source": "A247"
+  },
+  {
+   "id": "rrb-paramedical-2025.admit-card-dv",
+   "kind": "admit-card",
+   "label": { "en": "DV admit card", "hi": "DV प्रवेश पत्र" },
+   "start": "2026-06-16",
+   "tier": "dv",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2025.document-verification",
+   "kind": "document-verification",
+   "label": { "en": "Document verification", "hi": "दस्तावेज़ सत्यापन" },
+   "start": "2026-07-01",
+   "note": { "en": "Schedule of document verification and medical examination published.", "hi": "दस्तावेज़ सत्यापन और मेडिकल जाँच का कार्यक्रम जारी हुआ।" },
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-paramedical-2025.empanelment",
+   "kind": "result",
+   "label": { "en": "Empanelment lists (RRB-wise)", "hi": "पैनल सूचियाँ (RRB अनुसार)" },
+   "start": "2026-08-06",
+   "note": { "en": "Provisional panels issued RRB by RRB from 6 Aug 2026 (RRB Chandigarh main panel 7 Aug, part panel-1 7 Sep). Further part panels and a second round of DV ran through Nov 2026.", "hi": "6 अगस्त 2026 से RRB अनुसार अस्थायी पैनल जारी हुए (RRB चंडीगढ़ मुख्य पैनल 7 अगस्त, पार्ट पैनल-1 7 सितंबर)। आगे के पार्ट पैनल और DV का दूसरा दौर नवंबर 2026 तक चला।" },
+   "verified": false,
+   "source": "MA"
+  },
+  {
+   "id": "rrb-paramedical-2025.document-verification-2",
+   "kind": "document-verification",
+   "label": { "en": "Document verification (additional / round 2)", "hi": "दस्तावेज़ सत्यापन (अतिरिक्त / राउंड 2)" },
+   "start": "2026-11-23",
+   "end": "2026-12-15",
+   "note": { "en": "Additional and second-round DV: Secunderabad additional DV-I 23 Nov 2026 (block date 7 Dec); Siliguri 2nd round DV 30 Nov; Patna round-2 DV 3 Dec (Nursing Superintendent, 5 candidates; medical 4 Dec; block date 15 Dec); Chennai additional DV 7 Dec.", "hi": "अतिरिक्त और दूसरे राउंड की DV: सिकंदराबाद अतिरिक्त DV-I 23 नवंबर 2026 (ब्लॉक तिथि 7 दिसंबर); सिलीगुड़ी दूसरा राउंड DV 30 नवंबर; पटना राउंड-2 DV 3 दिसंबर (नर्सिंग सुपरिटेंडेंट, 5 अभ्यर्थी; मेडिकल 4 दिसंबर; ब्लॉक तिथि 15 दिसंबर); चेन्नई अतिरिक्त DV 7 दिसंबर।" },
+   "verified": false,
+   "source": "RG2"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-paramedical-2025.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "434",
+   "short": "434",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 434,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2025.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST and PwBD.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST और दिव्यांग के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2025.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST and PwBD, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST और दिव्यांग के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2025.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "On 1 Jan 2026: minimum 18 to 20 years and maximum 33 to 40 years, depending on the post.", "hi": "1 जनवरी 2026 को: पद के अनुसार न्यूनतम 18 से 20 वर्ष और अधिकतम 33 से 40 वर्ष।" },
+   "short": "18–40, by post",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2025.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Post-wise: a nursing, pharmacy, radiography, laboratory or other health certificate, diploma or degree.", "hi": "पद अनुसार: नर्सिंग, फार्मेसी, रेडियोग्राफी, प्रयोगशाला या अन्य स्वास्थ्य क्षेत्र का प्रमाणपत्र, डिप्लोमा या डिग्री।" },
+   "short": "Health qualification, by post",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2025.stages",
+   "kind": "stages",
+   "label": { "en": "Stages", "hi": "चरण" },
+   "value": { "en": "Single-stage CBT, then Document Verification and Medical Examination. Merit is on CBT marks; the medical exam follows DV, usually the next day at a railway hospital.", "hi": "एक चरण की CBT, फिर दस्तावेज़ सत्यापन और चिकित्सा परीक्षा। मेरिट CBT अंकों पर बनती है; मेडिकल जाँच DV के बाद, आमतौर पर अगले दिन रेलवे अस्पताल में होती है।" },
+   "verified": false,
+   "source": "CP"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-paramedical-2025.notice-n1",
+   "date": "2025-08-08",
+   "type": "notice",
+   "title": { "en": "CEN 03/2025 detailed notification (English)", "hi": "CEN 03/2025 detailed notification (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-paramedical-2025.notice-n2",
+   "date": "2025-09-08",
+   "type": "notice",
+   "title": { "en": "CEN 03/2025 corrigendum: revised timelines", "hi": "CEN 03/2025 corrigendum: revised timelines" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-paramedical-2025.notice-n3",
+   "date": "2026-01-07",
+   "type": "notice",
+   "title": { "en": "CEN 03/2025 tentative schedule of CBT", "hi": "CEN 03/2025 tentative schedule of CBT" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-paramedical-2025.notice-n4",
+   "date": "2026-03-20",
+   "type": "answer-key",
+   "title": { "en": "CEN 03/2025 questions, responses and answer keys: objection notice", "hi": "CEN 03/2025 questions, responses and answer keys: objection notice" },
+   "source": "N4"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-paramedical-2025.vacancies",
+   "title": { "en": "Vacancies by post and category", "hi": "पद और श्रेणी के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post Name", "hi": "पद" },
+    { "en": "General", "hi": "General" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Railway RRB Paramedical",
+     "198",
+     "39",
+     "79",
+     "72",
+     "46",
+     "434"
+    ]
+   ],
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2025.vacancies-by-post",
+   "title": { "en": "Vacancies by post", "hi": "पद के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post Name", "hi": "पद" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Nursing Superintendent",
+     "272"
+    ],
+    [
+     "Pharmacist (Entry Grade)",
+     "105"
+    ],
+    [
+     "Health & Malaria Inspector Grade II",
+     "33"
+    ],
+    [
+     "Lab Assistant Grade II",
+     "12"
+    ],
+    [
+     "ECG Technician",
+     "4"
+    ],
+    [
+     "Dialysis Technician",
+     "4"
+    ],
+    [
+     "Radiographer X-Ray Technician",
+     "4"
+    ],
+    [
+     "Total",
+     "434"
+    ]
+   ],
+   "verified": false,
+   "source": "CP2"
+  },
+  {
+   "id": "rrb-paramedical-2025.cutoffs",
+   "title": { "en": "CBT cut-off marks (for DV shortlist) — partial", "hi": "CBT कट-ऑफ अंक (DV के लिए) — आंशिक" },
+   "note": { "en": "Only the RRBs below were published in text form; the remaining RRBs' cut-offs are in the official result PDFs.", "hi": "नीचे सिर्फ वही RRB हैं जिनके कट-ऑफ टेक्स्ट में छपे; बाकी RRB के कट-ऑफ आधिकारिक परिणाम PDF में हैं।" },
+   "head": [
+    { "en": "RRB", "hi": "RRB" },
+    { "en": "Post code", "hi": "पद कोड" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "ESM", "hi": "ESM" }
+   ],
+   "rows": [
+    [
+     "Patna",
+     "1",
+     "77.84758",
+     "71.16763",
+     "64.47863",
+     "76.96227",
+     "77.84758",
+     "59.76465"
+    ],
+    [
+     "Patna",
+     "2",
+     "71.22807",
+     "--",
+     "--",
+     "--",
+     "--",
+     "--"
+    ],
+    [
+     "Bhubaneswar",
+     "1",
+     "74.41078",
+     "--",
+     "68.68687",
+     "--",
+     "--",
+     ""
+    ],
+    [
+     "Bhubaneswar",
+     "3",
+     "--",
+     "--",
+     "--",
+     "--",
+     "70.52632",
+     ""
+    ],
+    [
+     "Bhubaneswar",
+     "4",
+     "--",
+     "--",
+     "--",
+     "--",
+     "61.85567",
+     ""
+    ],
+    [
+     "Bhubaneswar",
+     "5",
+     "65.66667",
+     "60.33333",
+     "--",
+     "--",
+     "--",
+     ""
+    ],
+    [
+     "Bhubaneswar",
+     "7",
+     "--",
+     "--",
+     "67.66667",
+     "--",
+     "--",
+     ""
+    ]
+   ],
+   "verified": false,
+   "source": "CP"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "CBT", "hi": "CBT" },
+   "rows": [
+    {
+     "section": { "en": "Professional Ability", "hi": "व्यावसायिक योग्यता" },
+     "questions": 70,
+     "marks": 70
+    },
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 10,
+     "marks": 10
+    },
+    {
+     "section": { "en": "General Arithmetic, General Intelligence & Reasoning", "hi": "सामान्य अंकगणित, सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 10,
+     "marks": 10
+    },
+    {
+     "section": { "en": "General Science", "hi": "सामान्य विज्ञान" },
+     "questions": 10,
+     "marks": 10
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. Scribe users get 120 minutes.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। स्क्राइब वालों को 120 मिनट मिलते हैं।" },
+    { "en": "Qualifying marks: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%. The professional-ability paper differs by post.", "hi": "क्वालिफाइंग अंक: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%। व्यावसायिक योग्यता का पेपर पद के अनुसार अलग होता है।" },
+    { "en": "Negative marking is 1/3 of the marks for each wrong answer (notice, p.19). Some sites print 0.25; that figure is wrong for this CEN.", "hi": "हर गलत उत्तर पर 1/3 अंक कटता है (सूचना, पृष्ठ 19)। कुछ साइटों पर 0.25 छपा है; यह अंक इस CEN के लिए गलत है।" }
+   ],
+   "source": "RG2"
+  }
+ ],
+ "sectionState": {}
+}

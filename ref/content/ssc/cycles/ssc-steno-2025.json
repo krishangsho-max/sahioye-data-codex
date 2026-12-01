@@ -1,0 +1,583 @@
+{
+ "version": 1,
+ "id": "ssc-steno-2025",
+ "exam": "ssc-steno",
+ "year": 2025,
+ "name": { "en": "SSC Stenographer 2025", "hi": "SSC Stenographer 2025" },
+ "updatedAt": "2026-11-20",
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC Stenographer 2025 on sarkariresult.com", "hi": "SSC Stenographer 2025 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-stenographer-2025/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "Notice of Stenographer Grade C & D Examination, 2025 (F. No. E/16/2025-C-2)", "hi": "Notice of Stenographer Grade C & D Examination, 2025 (F. No. E/16/2025-C-2)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_steno_2025.pdf",
+   "date": "2025-06-06",
+   "official": true
+  },
+  "L1": {
+   "title": { "en": "Marks", "hi": "Marks" },
+   "url": "https://ssc.gov.in/login",
+   "official": true
+  },
+  "L2": {
+   "title": { "en": "Marks Notice", "hi": "Marks Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final_Marks_Writeup_07102026.pdf",
+   "official": true
+  },
+  "L3": {
+   "title": { "en": "Final Result (List I)", "hi": "Final Result (List I)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/STENO_RESULT_25082026.pdf",
+   "official": true
+  },
+  "L4": {
+   "title": { "en": "Final Result (List II)", "hi": "Final Result (List II)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL_CBE_25082026.pdf",
+   "official": true
+  },
+  "L5": {
+   "title": { "en": "Final Result (Cutoff)", "hi": "Final Result (Cutoff)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final_Result_Write_up_25082026.pdf",
+   "official": true
+  },
+  "L6": {
+   "title": { "en": "Final Result (FRTA) (Result)", "hi": "Final Result (FRTA) (Result)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL.pdf",
+   "official": true
+  },
+  "L7": {
+   "title": { "en": "Final Result (FRTA) (Cutoff)", "hi": "Final Result (FRTA) (Cutoff)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Result%20Writeup_2025_Steno%20C%20and%20Steno%20D.pdf",
+   "official": true
+  },
+  "L8": {
+   "title": { "en": "Option Cum Preference Form Notice", "hi": "Option Cum Preference Form Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Steno%202025%20Option-cum-preference.pdf",
+   "official": true
+  },
+  "L9": {
+   "title": { "en": "Skill Test Exam City Notice", "hi": "Skill Test Exam City Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Stenographer_Skill_Test_Notice_20012026.pdf",
+   "official": true
+  },
+  "P1": {
+   "title": { "en": "Stenographer Grade ‘C’ & ‘D’ Examination, 2025 — Information regarding City of Examination & Admission Certificate.", "hi": "Stenographer Grade ‘C’ & ‘D’ Examination, 2025 — Information regarding City of Examination & Admission Certificate." },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_31072025.pdf",
+   "date": "2025-07-31",
+   "official": true
+  },
+  "P2": {
+   "title": { "en": "Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) of Stenographer Grade 'C' & 'D' Examination, 2025 (CBE) - regarding.", "hi": "Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) of Stenographer Grade 'C' & 'D' Examination, 2025 (CBE) - regarding." },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/AnswerKeys/Answer_Key_22082025.pdf",
+   "date": "2025-08-22",
+   "official": true
+  },
+  "P3": {
+   "title": { "en": "Uploading of Final Answer Key(s) along with Candidates’ Response Sheet(s) and Marks of Stenographer Grade ‘C’ & ‘D’ Examination, 2025 – regarding.", "hi": "Uploading of Final Answer Key(s) along with Candidates’ Response Sheet(s) and Marks of Stenographer Grade ‘C’ & ‘D’ Examination, 2025 – regarding." },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/AnswerKeys/writeup_02012026.pdf",
+   "date": "2026-01-02",
+   "official": true
+  },
+  "P4": {
+   "title": { "en": "Stenographer Grade ‘C’ & ‘D’ Examination, 2025 – Declaration of Result of Computer Based Examination to call candidates for appearing in Skill Test in Stenography", "hi": "Stenographer Grade ‘C’ & ‘D’ Examination, 2025 – Declaration of Result of Computer Based Examination to call candidates for appearing in Skill Test in Stenography" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_28112025.pdf",
+   "date": "2025-11-28",
+   "official": true
+  },
+  "P5": {
+   "title": { "en": "Stenographer Grade ‘C’ and ‘D’ Examination, 2025 – Declaration of Revised First Round of Tentative Allocation (FRTA) – reg.", "hi": "Stenographer Grade ‘C’ and ‘D’ Examination, 2025 – Declaration of Revised First Round of Tentative Allocation (FRTA) – reg." },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_31072026.pdf",
+   "date": "2026-07-31",
+   "official": true
+  },
+  "P6": {
+   "title": { "en": "SSC Stenographer 2025 admit card update", "hi": "SSC Stenographer 2025 admit card update" },
+   "url": "https://utkarsh.com/exams/ssc-stenographer/ssc-stenographer-admit-card/ssc-stenographer-admit-card-2025-check-your-exam-city-intimation-slip",
+   "date": "2025-08-05",
+   "official": false,
+   "site": "utkarsh.com"
+  },
+  "P7": {
+   "title": { "en": "SSC Stenographer 2025 hall ticket release report", "hi": "SSC Stenographer 2025 hall ticket release report" },
+   "url": "https://www.careerindia.com/news/ssc-stenographer-admit-card-2025-released-today-at-ssc-gov-in-check-link-here-052079.html",
+   "date": "2025-08-04",
+   "official": false,
+   "site": "careerindia.com"
+  },
+  "X1": {
+   "title": { "en": "Notification", "hi": "अधिसूचना" },
+   "url": "https://doc.sarkariresults.org.in/SarkariResult.Com_SSC_Notice_of_adv_steno_2025.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-steno-2025.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2025-06-06",
+   "raw": "06/06/2025",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2025.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2025-06-26",
+   "raw": "26/06/2025 upto 11 PM",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2025.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Pay Exam Fee Last Date", "hi": "परीक्षा शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2025-06-27",
+   "raw": "27/06/2025",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2025.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2025-07-01",
+   "end": "2025-07-02",
+   "raw": "01-02 July 2025",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2025.city-slip-tier-1",
+   "kind": "city-slip",
+   "label": { "en": "Tier 1 exam city slip", "hi": "टियर 1 परीक्षा शहर पर्ची" },
+   "start": "2025-07-31",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-steno-2025.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2025-08-04",
+   "verified": false,
+   "source": "P6"
+  },
+  {
+   "id": "ssc-steno-2025.exam",
+   "kind": "exam",
+   "label": { "en": "CBT Exam Date", "hi": "CBT परीक्षा तिथि" },
+   "start": "2025-08-06",
+   "end": "2025-08-11",
+   "raw": "06-11 August 2025",
+   "verified": true,
+   "source": "P2"
+  },
+  {
+   "id": "ssc-steno-2025.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer key", "hi": "उत्तर कुंजी" },
+   "start": "2025-08-22",
+   "verified": true,
+   "source": "P2"
+  },
+  {
+   "id": "ssc-steno-2025.objection-end",
+   "kind": "objection-end",
+   "label": { "en": "Last date for objections", "hi": "आपत्ति की अंतिम तिथि" },
+   "start": "2025-08-25",
+   "verified": true,
+   "source": "P2"
+  },
+  {
+   "id": "ssc-steno-2025.final-answer-key",
+   "kind": "final-answer-key",
+   "label": { "en": "Final answer key", "hi": "अंतिम उत्तर कुंजी" },
+   "start": "2026-01-02",
+   "end": "2026-01-17",
+   "verified": true,
+   "source": "P3"
+  },
+  {
+   "id": "ssc-steno-2025.exam-skill-test",
+   "kind": "exam",
+   "label": { "en": "Skill Test Exam Date", "hi": "स्किल टेस्ट तिथि" },
+   "start": "2026-01-28",
+   "end": "2026-01-29",
+   "raw": "28-29 January 2026",
+   "tier": "skill-test",
+   "verified": true,
+   "source": "L8"
+  },
+  {
+   "id": "ssc-steno-2025.city-slip",
+   "kind": "city-slip",
+   "label": { "en": "Exam City Available", "hi": "परीक्षा शहर की जानकारी उपलब्ध" },
+   "start": "2026-01-20",
+   "raw": "20/01/2026",
+   "verified": true,
+   "source": "L9"
+  },
+  {
+   "id": "ssc-steno-2025.other",
+   "kind": "other",
+   "label": { "en": "Option Form Available", "hi": "ऑप्शन फ़ॉर्म उपलब्ध" },
+   "start": "2026-05-05",
+   "end": "2026-05-08",
+   "raw": "05-08 May 2026",
+   "verified": true,
+   "source": "L8"
+  },
+  {
+   "id": "ssc-steno-2025.result",
+   "kind": "result",
+   "label": { "en": "Final Result Available", "hi": "अंतिम परिणाम उपलब्ध" },
+   "start": "2026-08-25",
+   "raw": "25/08/2026",
+   "verified": true,
+   "source": "L5"
+  },
+  {
+   "id": "ssc-steno-2025.marks",
+   "kind": "marks",
+   "label": { "en": "Marks Available", "hi": "अंक उपलब्ध" },
+   "start": "2026-10-07",
+   "raw": "07/10/2026",
+   "verified": true,
+   "source": "L2"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-steno-2025.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "1,715",
+   "num": 1715,
+   "verified": true,
+   "source": "L5"
+  },
+  {
+   "id": "ssc-steno-2025.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2025.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST", "hi": "SC / ST" },
+   "value": "0/- (Nil)",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2025.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/- (Exempted)",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2025.fee-4",
+   "kind": "fee",
+   "label": { "en": "Correction Charge", "hi": "सुधार शुल्क" },
+   "value": "200/- First Time",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2025.fee-5",
+   "kind": "fee",
+   "label": { "en": "Correction Charge", "hi": "सुधार शुल्क" },
+   "value": "500/- Second Time",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2025.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Aug 2025", "hi": "1 अगस्त 2025" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2025.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "18 Years",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2025.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "27 Years for Grade D",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2025.age-3",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "30 Year for Grade C",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2025.qualification-grade-c-d",
+   "kind": "qualification",
+   "label": { "en": "Stenographer Grade C and Grade D", "hi": "स्टेनोग्राफर ग्रेड C और ग्रेड D" },
+   "value": "10+2 (Intermediate) pass from a recognised board in India",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2025.skill-test-transcription-time-grade-d",
+   "kind": "other",
+   "label": { "en": "Transcription time, Grade D", "hi": "ट्रांसक्रिप्शन समय, श्रेणी घ" },
+   "value": "English 50 minutes; Hindi 65 minutes",
+   "section": "skill-test",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2025.skill-test-transcription-time-grade-c",
+   "kind": "other",
+   "label": { "en": "Transcription time, Grade C", "hi": "ट्रांसक्रिप्शन समय, श्रेणी ग" },
+   "value": "English 40 minutes; Hindi 55 minutes",
+   "section": "skill-test",
+   "verified": true,
+   "source": "N1"
+  }
+ ],
+ "notices": [
+  {
+   "id": "ssc-steno-2025.notice-p1",
+   "date": "2025-07-31",
+   "type": "notice",
+   "title": { "en": "Stenographer Grade ‘C’ & ‘D’ Examination, 2025 — Information regarding City of Examination & Admission Certificate", "hi": "आशुलिपिक ग्रेड ‘C’ एवं ‘D’ परीक्षा, 2025 — परीक्षा शहर और प्रवेश प्रमाणपत्र के संबंध में सूचना" },
+   "source": "P1"
+  },
+  {
+   "id": "ssc-steno-2025.notice-p2",
+   "date": "2025-08-22",
+   "type": "answer-key",
+   "title": { "en": "Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) of Stenographer Grade 'C' and 'D' Examination, 2025", "hi": "आशुलिपिक ग्रेड 'C' और 'D' परीक्षा, 2025 की अनंतिम उत्तर कुंजियों के साथ अभ्यर्थियों की उत्तर-पत्रक अपलोड करने के संबंध में" },
+   "source": "P2"
+  },
+  {
+   "id": "ssc-steno-2025.notice-p4",
+   "date": "2025-11-28",
+   "type": "cut-off",
+   "title": { "en": "Stenographer Grade ‘C’ & ‘D’ Examination, 2025 – CBE result and cut-off marks for Skill Test shortlisting", "hi": "आशुलिपिक ग्रेड ‘C’ एवं ‘D’ परीक्षा, 2025 — कौशल परीक्षा के लिए सीबीई परिणाम और कट-ऑफ अंक" },
+   "source": "P4"
+  },
+  {
+   "id": "ssc-steno-2025.notice-p3",
+   "date": "2026-01-02",
+   "type": "answer-key",
+   "title": { "en": "Uploading of Final Answer Keys along with Candidates’ Response Sheets and Marks of Stenographer Grade 'C' and 'D' Examination, 2025", "hi": "आशुलिपिक ग्रेड 'C' और 'D' परीक्षा, 2025 की अंतिम उत्तर कुंजियों के साथ अभ्यर्थियों की उत्तर-पत्रक और अंक अपलोड करने के संबंध में" },
+   "source": "P3"
+  },
+  {
+   "id": "ssc-steno-2025.notice-p5",
+   "date": "2026-07-31",
+   "type": "cut-off",
+   "title": { "en": "Stenographer Grade ‘C’ and ‘D’ Examination, 2025 – Declaration of Revised First Round of Tentative Allocation (FRTA)", "hi": "आशुलिपिक ग्रेड ‘C’ एवं ‘D’ परीक्षा, 2025 — प्रथम दौर के संशोधित अस्थायी आवंटन की घोषणा" },
+   "source": "P5"
+  }
+ ],
+ "tables": [
+  {
+   "id": "ssc-steno-2025.cut-offs",
+   "title": { "en": "CBE cut-off marks for Stenographer Grade C", "hi": "आशुलिपिक ग्रेड C के लिए सीबीई कट-ऑफ अंक" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off marks", "hi": "कट-ऑफ अंक" }
+   ],
+   "rows": [
+    [
+     "SC",
+     135.44087
+    ],
+    [
+     "ST",
+     120.37748
+    ],
+    [
+     "OBC",
+     141.77465
+    ],
+    [
+     "EWS",
+     137.83071
+    ],
+    [
+     "UR",
+     142.42577
+    ],
+    [
+     "OH",
+     119.93641
+    ],
+    [
+     "HH",
+     73.62062
+    ],
+    [
+     "VH",
+     95.27935
+    ],
+    [
+     "Others-PWD",
+     "-"
+    ]
+   ],
+   "verified": true,
+   "source": "P4"
+  },
+  {
+   "id": "ssc-steno-2025.cut-offs-grade-d",
+   "title": { "en": "CBE cut-off marks for Stenographer Grade D", "hi": "आशुलिपिक ग्रेड D के लिए सीबीई कट-ऑफ अंक" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off marks", "hi": "कट-ऑफ अंक" }
+   ],
+   "rows": [
+    [
+     "SC",
+     117.77426
+    ],
+    [
+     "ST",
+     105.75225
+    ],
+    [
+     "OBC",
+     129.22305
+    ],
+    [
+     "EWS",
+     125.1331
+    ],
+    [
+     "UR",
+     132.30789
+    ],
+    [
+     "ESM",
+     40.27012
+    ],
+    [
+     "OH",
+     107.44537
+    ],
+    [
+     "HH",
+     40.20009
+    ],
+    [
+     "VH",
+     80.23427
+    ],
+    [
+     "Others-PWD",
+     51.94828
+    ]
+   ],
+   "verified": true,
+   "source": "P4"
+  },
+  {
+   "id": "ssc-steno-2025.cut-offs-skill-test-grade-c",
+   "title": { "en": "Skill Test cut-off by percentage of mistakes allowed — Stenographer Grade C", "hi": "आशुलिपिक ग्रेड C — अनुमत त्रुटियों के प्रतिशत के अनुसार कौशल परीक्षा कट-ऑफ" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off on percentage of mistakes allowed", "hi": "अनुमत त्रुटियों के प्रतिशत पर कट-ऑफ" }
+   ],
+   "rows": [
+    [
+     "UR",
+     5
+    ],
+    [
+     "All reserved categories",
+     7
+    ]
+   ],
+   "note": { "en": "Values are percentages of mistakes allowed, not CBE marks.", "hi": "ये अनुमत त्रुटियों के प्रतिशत हैं, सीबीई अंक नहीं।" },
+   "verified": true,
+   "source": "P5"
+  },
+  {
+   "id": "ssc-steno-2025.cut-offs-skill-test-grade-d",
+   "title": { "en": "Skill Test cut-off by percentage of mistakes allowed — Stenographer Grade D", "hi": "आशुलिपिक ग्रेड D — अनुमत त्रुटियों के प्रतिशत के अनुसार कौशल परीक्षा कट-ऑफ" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off on percentage of mistakes allowed", "hi": "अनुमत त्रुटियों के प्रतिशत पर कट-ऑफ" }
+   ],
+   "rows": [
+    [
+     "UR",
+     7
+    ],
+    [
+     "All reserved categories",
+     10
+    ]
+   ],
+   "note": { "en": "Values are percentages of mistakes allowed, not CBE marks.", "hi": "ये अनुमत त्रुटियों के प्रतिशत हैं, सीबीई अंक नहीं।" },
+   "verified": true,
+   "source": "P5"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "Computer based exam (CBE)", "hi": "कंप्यूटर आधारित परीक्षा (CBE)" },
+   "rows": [
+    {
+     "section": { "en": "Part I: General Intelligence and Reasoning", "hi": "भाग I: सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 50,
+     "marks": 50
+    },
+    {
+     "section": { "en": "Part II: General Awareness", "hi": "भाग II: सामान्य जागरूकता" },
+     "questions": 50,
+     "marks": 50
+    },
+    {
+     "section": { "en": "Part III: English Language and Comprehension", "hi": "भाग III: अंग्रेज़ी भाषा और बोध" },
+     "questions": 100,
+     "marks": 100
+    }
+   ],
+   "minutes": 120,
+   "notes": [
+    { "en": "Objective multiple choice, in English and Hindi. 0.25 mark cut for each wrong answer.", "hi": "वस्तुनिष्ठ बहुविकल्पीय, अंग्रेज़ी और हिंदी में। हर गलत उत्तर पर 0.25 अंक कटेगा।" },
+    { "en": "2 hours for all three parts (2 hours 40 minutes for candidates eligible for a scribe).", "hi": "तीनों भागों के लिए 2 घंटे (स्क्राइब के पात्र उम्मीदवारों के लिए 2 घंटे 40 मिनट)।" },
+    { "en": "Then a qualifying stenography skill test: one dictation of 10 minutes at 100 words per minute (Grade C) or 80 words per minute (Grade D), transcribed on computer.", "hi": "इसके बाद क्वालीफाइंग आशुलिपि स्किल टेस्ट: 10 मिनट का एक डिक्टेशन, ग्रेड C के लिए 100 और ग्रेड D के लिए 80 शब्द प्रति मिनट, कंप्यूटर पर लिप्यंतरण।" },
+    { "en": "Scores from several shifts are normalised as per SSC's notice of 2 June 2025.", "hi": "कई शिफ्टों के अंक SSC की 2 जून 2025 की सूचना के अनुसार नॉर्मलाइज़ होते हैं।" }
+   ],
+   "source": "N1"
+  }
+ ],
+ "sections": [
+  {
+   "id": "skill-test",
+   "title": { "en": "Skill test (stenography)", "hi": "स्किल टेस्ट (आशुलिपि)" }
+  }
+ ]
+}

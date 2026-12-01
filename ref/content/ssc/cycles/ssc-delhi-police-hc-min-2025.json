@@ -1,0 +1,804 @@
+{
+ "version": 1,
+ "id": "ssc-delhi-police-hc-min-2025",
+ "exam": "ssc-delhi-police",
+ "year": 2025,
+ "name": { "en": "SSC Delhi Police Head Constable (Ministerial) 2025", "hi": "SSC Delhi Police Head Constable (Ministerial) 2025" },
+ "updatedAt": "2026-11-20",
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC Delhi Police Head Constable (Ministerial) 2025 on sarkariresult.com", "hi": "SSC Delhi Police Head Constable (Ministerial) 2025 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-dp-head-constable-min-2025/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "L1": {
+   "title": { "en": "Postponed Notice", "hi": "Postponed Notice" },
+   "url": "https://delhipolice.gov.in/RecruitmentFile/67997_important%20notice%20pemt-2025.pdf",
+   "official": true
+  },
+  "L2": {
+   "title": { "en": "PE&MT/DV Admit Card", "hi": "PE&MT/DV Admit Card" },
+   "url": "https://sscnr.nic.in/newlook/site/admit_card.html",
+   "official": true
+  },
+  "L3": {
+   "title": { "en": "Additional Result (List 1)", "hi": "Additional Result (List 1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST1A_25062026.pdf",
+   "official": true
+  },
+  "L4": {
+   "title": { "en": "Additional Result (List 2)", "hi": "Additional Result (List 2)" },
+   "url": "https://ssc.gov.in/",
+   "official": true
+  },
+  "L5": {
+   "title": { "en": "Additional Result (List 3)", "hi": "Additional Result (List 3)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST3A_25062026.pdf",
+   "official": true
+  },
+  "L6": {
+   "title": { "en": "Cutoff Additional Result", "hi": "Cutoff Additional Result" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/writeup_dphcm_25062026.pdf",
+   "official": true
+  },
+  "L7": {
+   "title": { "en": "Marks", "hi": "Marks" },
+   "url": "https://ssc.gov.in/login",
+   "official": true
+  },
+  "L8": {
+   "title": { "en": "Final Answer Key Notice", "hi": "Final Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_Final_Answer_Keys_CBE_min_2025..pdf",
+   "official": true
+  },
+  "L9": {
+   "title": { "en": "Result (List 1)", "hi": "Result (List 1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST1_05062026.pdf",
+   "official": true
+  },
+  "L10": {
+   "title": { "en": "Result (List 2)", "hi": "Result (List 2)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST2_05062026.pdf",
+   "official": true
+  },
+  "L11": {
+   "title": { "en": "Result (List 3)", "hi": "Result (List 3)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST3_05062026.pdf",
+   "official": true
+  },
+  "L12": {
+   "title": { "en": "Cutoff", "hi": "Cutoff" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_05062026.pdf",
+   "official": true
+  },
+  "L13": {
+   "title": { "en": "Revised Vacancy Details", "hi": "Revised Vacancy Details" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice3_25022026.pdf",
+   "official": true
+  },
+  "L14": {
+   "title": { "en": "Answer Key", "hi": "Answer Key" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_Ministerial_05022026.pdf",
+   "official": true
+  },
+  "L15": {
+   "title": { "en": "Exam Notice", "hi": "Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_28112025.pdf",
+   "official": true
+  },
+  "L16": {
+   "title": { "en": "Notification", "hi": "Notification" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_DPHCM_2025.pdf",
+   "official": true
+  },
+  "P1": {
+   "title": { "en": "Head Constable (Ministerial) in Delhi Police Examination, 2025 – Declaration of result of Computer Based Examination for shortlisting candidates to appear in Physical Endurance & Measurement Test (PE&MT)/ Document Verification (DV)/ Trade Test (Skill Test).", "hi": "Head Constable (Ministerial) in Delhi Police Examination, 2025 – Declaration of result of Computer Based Examination for shortlisting candidates to appear in Physical Endurance & Measurement Test (PE&MT)/ Document Verification (DV)/ Trade Test (Skill Test)." },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/writeup_05062026.pdf",
+   "date": "2026-06-05",
+   "official": true
+  },
+  "P2": {
+   "title": { "en": "Self-Slot Selection by the candidates for Constable (Driver)-Male in Delhi Police Examination, 2025; Head Constable (Ministerial) in Delhi Police Exam, 2025; Head Constable {Assistant Wireless Operator (AWO)/ Tele-Printer Operator (TPO)} in Delhi Police Examination, 2025; and Constable (Executive) Male and Female in Delhi Police Examination, 2025 - reg.", "hi": "Self-Slot Selection by the candidates for Constable (Driver)-Male in Delhi Police Examination, 2025; Head Constable (Ministerial) in Delhi Police Exam, 2025; Head Constable {Assistant Wireless Operator (AWO)/ Tele-Printer Operator (TPO)} in Delhi Police Examination, 2025; and Constable (Executive) Male and Female in Delhi Police Examination, 2025 - reg." },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/self%20slot%20notice%20for%20DP(1).pdf",
+   "date": "2025-12-04",
+   "official": true
+  },
+  "P3": {
+   "title": { "en": "NOTICE FOR CONDUCT OF PE&MT OF DELHI POLICE, HEAD CONSTABLE (MINISTERIAL) EXAMINATION-2025 (SSC Northern Region)", "hi": "NOTICE FOR CONDUCT OF PE&MT OF DELHI POLICE, HEAD CONSTABLE (MINISTERIAL) EXAMINATION-2025 (SSC Northern Region)" },
+   "url": "https://sscnr.nic.in/newlook/downloads/2026/ImportantNotice/PEMT_NOTICE_DPHCM.pdf",
+   "date": "2026-07-22",
+   "official": true
+  },
+  "P4": {
+   "title": { "en": "IMPORTANT NOTICE - Postponement of Physical Endurance and Measurement Test (PE and MT) for various Examinations in Delhi Police Examination-2025 (Delhi Police Recruitment: Delhi)", "hi": "IMPORTANT NOTICE - Postponement of Physical Endurance and Measurement Test (PE and MT) for various Examinations in Delhi Police Examination-2025 (Delhi Police Recruitment: Delhi)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_27072026.pdf",
+   "date": "2026-07-27",
+   "official": true
+  },
+  "P5": {
+   "title": { "en": "NOTICE FOR CONDUCT OF PHYSICAL ENDURANCE & MEASUREMENT TEST (PE&MT) AND DV OF DELHI POLICE HEAD CONSTABLE (MINISTERIAL) EXAMINATION-2022 AND 2025 (SSC Northern Region)", "hi": "NOTICE FOR CONDUCT OF PHYSICAL ENDURANCE & MEASUREMENT TEST (PE&MT) AND DV OF DELHI POLICE HEAD CONSTABLE (MINISTERIAL) EXAMINATION-2022 AND 2025 (SSC Northern Region)" },
+   "url": "https://sscnr.nic.in/newlook/downloads/2026/ImportantNotice/Notice_on_website.pdf",
+   "date": "2026-08-22",
+   "official": true
+  },
+  "P6": {
+   "title": { "en": "CORRIGENDUM - Conduct of PE and MT, Head Constable (Ministerial) in Delhi Police Examination, 2025 (F. No. HQ-C-3016/1/2026-C-3)", "hi": "CORRIGENDUM - Conduct of PE and MT, Head Constable (Ministerial) in Delhi Police Examination, 2025 (F. No. HQ-C-3016/1/2026-C-3)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_DPHCM2025_03092026.pdf",
+   "date": "2026-09-03",
+   "official": true
+  },
+  "P7": {
+   "title": { "en": "INSTRUCTIONS REGARDING PRINT/DOWNLOAD OF ADMIT CARD OF DELHI POLICE CONSTABLE EXECUTIVE EXAM - 2025 (SSC Northern Region)", "hi": "INSTRUCTIONS REGARDING PRINT/DOWNLOAD OF ADMIT CARD OF DELHI POLICE CONSTABLE EXECUTIVE EXAM - 2025 (SSC Northern Region)" },
+   "url": "https://sscnr.nic.in/newlook/downloads/2026/ImportantNotice/Instruction.pdf",
+   "date": "2026-09-18",
+   "official": true
+  },
+  "P8": {
+   "title": { "en": "NOTICE FOR CONDUCT OF PE&MT OF DELHI POLICE, HEAD CONSTABLE (MINISTERIAL) EXAMINATION-2022 and 2025 (SSC Northern Region)", "hi": "NOTICE FOR CONDUCT OF PE&MT OF DELHI POLICE, HEAD CONSTABLE (MINISTERIAL) EXAMINATION-2022 and 2025 (SSC Northern Region)" },
+   "url": "https://sscnr.nic.in/newlook/downloads/2026/ImportantNotice/PEMT_NOTICE_FOR_DPHCM_on_delhi_police_website.pdf",
+   "date": "2026-09-22",
+   "official": true
+  },
+  "P9": {
+   "title": { "en": "IMPORTANT NOTICE - PHYSICAL ENDURANCE & MEASUREMENT TEST (PE&MT) FOR CANDIDATES PROVISIONALLY ALLOWED BY THE HON'BLE CAT IN RESPECT OF CONSTABLE (EXE.), CONSTABLE (DRIVER), HC (MINISTERIAL) AND HC (AWO/TPO), DELHI POLICE EXAMINATION-2025 (Delhi Police Recruitment: Delhi)", "hi": "IMPORTANT NOTICE - PHYSICAL ENDURANCE & MEASUREMENT TEST (PE&MT) FOR CANDIDATES PROVISIONALLY ALLOWED BY THE HON'BLE CAT IN RESPECT OF CONSTABLE (EXE.), CONSTABLE (DRIVER), HC (MINISTERIAL) AND HC (AWO/TPO), DELHI POLICE EXAMINATION-2025 (Delhi Police Recruitment: Delhi)" },
+   "url": "https://delhipolice.gov.in/assets/img/28918_Notice%20for%20PEMT%20CAT%20ALLOWED.pdf",
+   "date": "2026-10-03",
+   "official": false,
+   "site": "delhipolice.gov.in"
+  },
+  "P10": {
+   "title": { "en": "NOTICE FOR PE&MT OF DELHI POLICE EXAM - admit cards for candidates provisionally allowed by the Hon'ble CAT (SSC Northern Region)", "hi": "NOTICE FOR PE&MT OF DELHI POLICE EXAM - admit cards for candidates provisionally allowed by the Hon'ble CAT (SSC Northern Region)" },
+   "url": "https://sscnr.nic.in/newlook/downloads/2026/ImportantNotice/Notice_for_Provisionally_allowed_candidates.pdf",
+   "date": "2026-10-06",
+   "official": true
+  },
+  "P11": {
+   "title": { "en": "NOTICE FOR E-ADMISSION CERTIFICATE - PHYSICAL ENDURANCE AND MEASUREMENT TEST (PE&MT) & DOCUMENT VERIFICATION OF THE CANDIDATES PROVISIONALLY ALLOWED BY THE HON'BLE CAT FOR RECRUITMENT TO THE POSTS OF HEAD CONSTABLE (MINISTERIAL) IN DELHI POLICE EXAMINATION-2025 (Delhi Police Recruitment: Delhi)", "hi": "NOTICE FOR E-ADMISSION CERTIFICATE - PHYSICAL ENDURANCE AND MEASUREMENT TEST (PE&MT) & DOCUMENT VERIFICATION OF THE CANDIDATES PROVISIONALLY ALLOWED BY THE HON'BLE CAT FOR RECRUITMENT TO THE POSTS OF HEAD CONSTABLE (MINISTERIAL) IN DELHI POLICE EXAMINATION-2025 (Delhi Police Recruitment: Delhi)" },
+   "url": "https://delhipolice.gov.in/assets/img/21520_Notice%20for%20PEMT%20Admit%20Card%20Head%20Const%20Ministerial%20CAT%20Allowed.pdf",
+   "date": "2026-10-07",
+   "official": false,
+   "site": "delhipolice.gov.in"
+  },
+  "X1": {
+   "title": { "en": "Final Answer Key", "hi": "अंतिम आंसर की" },
+   "url": "https://sscexams.cbexams.com/DPCMpost2025FInalKeyndlandingpage/loginnew.aspx",
+   "official": false,
+   "site": "cbexams.com",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-delhi-police-hc-min-2025.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2025-09-29",
+   "raw": "29/09/2025",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2025-10-20",
+   "raw": "20/10/2025",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last Date Pay Exam Fee", "hi": "परीक्षा शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2025-10-21",
+   "raw": "21/10/2025",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2025-10-27",
+   "end": "2025-10-29",
+   "raw": "27-29 October 2025",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.other",
+   "kind": "other",
+   "label": { "en": "Self Slot Booking", "hi": "सेल्फ स्लॉट बुकिंग" },
+   "start": "2025-12-05",
+   "end": "2026-01-05",
+   "raw": "05 December 2025 to 05 January 2026",
+   "verified": true,
+   "source": "P2"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.city-slip-tier-1",
+   "kind": "city-slip",
+   "label": { "en": "Tier 1 exam city slip", "hi": "टियर 1 परीक्षा शहर पर्ची" },
+   "start": "2025-12-05",
+   "end": "2026-01-05",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "P2"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.other-duration-for-self-slot-selection-05-12-2",
+   "kind": "other",
+   "label": { "en": "Duration for Self-Slot selection: 05.12.2025 to 05.01.2026 (11.00 PM)", "hi": "सेल्फ स्लॉट चयन: 05.12.2025 से 05.01.2026 (रात 11 बजे) तक" },
+   "start": "2025-12-05",
+   "end": "2026-01-05",
+   "verified": true,
+   "source": "P2"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.exam",
+   "kind": "exam",
+   "label": { "en": "Exam Date", "hi": "परीक्षा तिथि" },
+   "start": "2026-01-07",
+   "end": "2026-01-12",
+   "raw": "07-12 January 2026",
+   "verified": true,
+   "source": "L15"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card Available", "hi": "एडमिट कार्ड उपलब्ध" },
+   "raw": "Before Exam",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available", "hi": "आंसर की उपलब्ध" },
+   "start": "2026-02-05",
+   "raw": "05/02/2026",
+   "verified": true,
+   "source": "L14"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.objection-end-tier-1",
+   "kind": "objection-end",
+   "label": { "en": "Tier 1 last date for objections", "hi": "टियर 1 आपत्ति की अंतिम तिथि" },
+   "start": "2026-02-07",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "L14"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.result",
+   "kind": "result",
+   "label": { "en": "Result Available", "hi": "परिणाम उपलब्ध" },
+   "start": "2026-06-05",
+   "raw": "05/06/2026",
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.final-answer-key-tier-1",
+   "kind": "final-answer-key",
+   "label": { "en": "Tier 1 final answer key", "hi": "टियर 1 अंतिम उत्तर कुंजी" },
+   "start": "2026-06-05",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "L8"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.final-answer-key",
+   "kind": "final-answer-key",
+   "label": { "en": "Final Answer Key & Marks Available", "hi": "फाइनल आंसर की और अंक उपलब्ध" },
+   "start": "2026-06-22",
+   "raw": "22/06/2026",
+   "verified": true,
+   "source": "L8"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.final-answer-key-tier-1-3",
+   "kind": "final-answer-key",
+   "label": { "en": "Tier 1 final answer key", "hi": "टियर 1 अंतिम उत्तर कुंजी" },
+   "start": "2026-06-22",
+   "end": "2026-07-06",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "L8"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.result-2",
+   "kind": "result",
+   "label": { "en": "Additional Result Available", "hi": "अतिरिक्त परिणाम उपलब्ध" },
+   "start": "2026-06-25",
+   "raw": "25/06/2026",
+   "verified": true,
+   "source": "L6"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.admit-card-pet",
+   "kind": "admit-card",
+   "label": { "en": "PE&MT/DV Test Admit Card Available", "hi": "PE&MT/DV एडमिट कार्ड उपलब्ध" },
+   "start": "2026-07-21",
+   "raw": "21/07/2026",
+   "tier": "pet",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.exam-tier-2",
+   "kind": "exam",
+   "label": { "en": "Tier 2 exam", "hi": "टियर 2 परीक्षा" },
+   "start": "2026-07-31",
+   "end": "2026-08-01",
+   "tier": "tier-2",
+   "verified": false,
+   "source": "P3"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.exam-tier-2-3",
+   "kind": "exam",
+   "label": { "en": "Tier 2 exam", "hi": "टियर 2 परीक्षा" },
+   "start": "2026-08-28",
+   "end": "2026-09-29",
+   "tier": "tier-2",
+   "verified": false,
+   "source": "P8"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.exam-tier-2-2",
+   "kind": "exam",
+   "label": { "en": "Tier 2 exam", "hi": "टियर 2 परीक्षा" },
+   "start": "2026-09-02",
+   "end": "2026-09-03",
+   "tier": "tier-2",
+   "verified": false,
+   "source": "P5"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.exam-tier-2-4",
+   "kind": "exam",
+   "label": { "en": "Tier 2 exam", "hi": "टियर 2 परीक्षा" },
+   "start": "2026-10-12",
+   "tier": "tier-2",
+   "verified": false,
+   "source": "P9"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-delhi-police-hc-min-2025.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "456",
+   "num": 456,
+   "verified": true,
+   "source": "L13"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST", "hi": "SC / ST" },
+   "value": "0/-",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/-",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Jul 2025", "hi": "1 जुलाई 2025" },
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "18 Years",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "25 Years",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.qualification-hc-ministerial",
+   "kind": "qualification",
+   "label": { "en": "Head Constable (Ministerial)", "hi": "हेड कांस्टेबल (मिनिस्टीरियल)" },
+   "value": "10+2 (Intermediate) pass from a recognised board in India",
+   "verified": true,
+   "source": "L16"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.typing-speed",
+   "kind": "other",
+   "label": { "en": "Typing speed", "hi": "टाइपिंग गति" },
+   "value": "English 30 words per minute, or Hindi 25 words per minute",
+   "verified": true,
+   "source": "L16"
+  }
+ ],
+ "notices": [
+  {
+   "id": "ssc-delhi-police-hc-min-2025.notice-l16",
+   "date": "2025-09-29",
+   "type": "notice",
+   "title": { "en": "Notice of Head Constable (Ministerial) in Delhi Police Exam, 2025: admission certificate and city/centre rules", "hi": "दिल्ली पुलिस परीक्षा, 2025 में हेड कॉन्स्टेबल (मिनिस्ट्रियल) की सूचना: प्रवेश पत्र एवं नगर/केन्द्र संबंधी नियम" },
+   "source": "L16"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.notice-l15",
+   "date": "2025-11-28",
+   "type": "notice",
+   "title": { "en": "Important Notice - Schedule of Examination: Delhi Police Examinations, 2025 (Head Constable (Ministerial) CBE from 07th to 12th January, 2026)", "hi": "महत्वपूर्ण सूचना - परीक्षा कार्यक्रम: दिल्ली पुलिस परीक्षा, 2025 (हेड कॉन्स्टेबल (मिनिस्ट्रियल) सीबीई 07 जनवरी से 12 जनवरी 2026 तक)" },
+   "source": "L15"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.notice-p2",
+   "date": "2025-12-04",
+   "type": "admit-card",
+   "title": { "en": "Self Slot Selection option for the 04 examinations of Delhi Police: city of examination by self-slot, City Live not to be done, Admission Certificates generated 2/3 days ahead of the examination", "hi": "दिल्ली पुलिस की 04 परीक्षाओं हेतु स्व-स्लॉट चयन का विकल्प: स्व-स्लॉट द्वारा परीक्षा नगर, सिटी लाइव नहीं, प्रवेश पत्र परीक्षा से 2/3 दिन पहले जनरेट" },
+   "source": "P2"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.notice-l14",
+   "date": "2026-02-05",
+   "type": "answer-key",
+   "title": { "en": "Head Constable (Ministerial) in Delhi Police Examination, 2025: Uploading of Tentative Answer Keys along with Question Paper(s) cum Response Sheet(s) - regarding", "hi": "दिल्ली पुलिस परीक्षा, 2025 में हेड कॉन्स्टेबल (मिनिस्ट्रियल): अनुमानित उत्तर कुंजी के साथ प्रश्न-पत्र एवं रिस्पॉन्स शीट का अपलोड" },
+   "source": "L14"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.notice-p1",
+   "date": "2026-06-05",
+   "type": "cut-off",
+   "title": { "en": "HCM Delhi Police 2025: CBE result with category-wise cut-off marks", "hi": "हेड कांस्टेबल (मिनिस्ट्रियल) दिल्ली पुलिस परीक्षा, 2025: श्रेणीवार कट-ऑफ अंकों सहित सीबीई परिणाम" },
+   "source": "P1"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.notice-l8",
+   "date": "2026-06-22",
+   "type": "answer-key",
+   "title": { "en": "Head Constable (Ministerial) in Delhi Police Examination, 2025: Uploading of Final Answer Keys along with Question Papers cum Response Sheets of CBE along with the Marks - regarding", "hi": "दिल्ली पुलिस परीक्षा, 2025 में हेड कॉन्स्टेबल (मिनिस्ट्रियल): सीबीई की अंतिम उत्तर कुंजी के साथ प्रश्न-पत्र एवं रिस्पॉन्स शीट तथा अंक का अपलोड" },
+   "source": "L8"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.notice-l6",
+   "date": "2026-06-25",
+   "type": "result",
+   "title": { "en": "HCM Delhi Police 2025: Shortlisting of additional candidates for PE&MT/DV/Trade Test", "hi": "हेड कांस्टेबल (मिनिस्ट्रियल) दिल्ली पुलिस परीक्षा, 2025: पीईएंडएमटी/डीवी/ट्रेड टेस्ट हेतु अतिरिक्त अभ्यर्थियों का शॉर्टलिस्टिंग" },
+   "source": "L6"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.notice-p3",
+   "date": "2026-07-22",
+   "type": "admit-card",
+   "title": { "en": "SSC Northern Region: Notice for conduct of PE&MT of Delhi Police, Head Constable (Ministerial) Examination-2025 from 31.07.2026 to 01.08.2026; admission certificates live on SSC NR", "hi": "एसएससी उत्तरी क्षेत्र: दिल्ली पुलिस हेड कॉन्स्टेबल (मिनिस्ट्रियल) परीक्षा-2025 का पीई&एमटी 31.07.2026 से 01.08.2026 तक; प्रवेश पत्र एसएससी उत्तरी क्षेत्र पर लाइव" },
+   "source": "P3"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.notice-p4",
+   "date": "2026-07-27",
+   "type": "admit-card",
+   "title": { "en": "IMPORTANT NOTICE - Postponement of Physical Endurance and Measurement Test (PE and MT) for various Examinations in Delhi Police Examination-2025", "hi": "महत्वपूर्ण सूचना - दिल्ली पुलिस परीक्षा-2025 की विभिन्न परीक्षाओं हेतु शारीरिक सहनशक्ति एवं माप परीक्षण (पीई एंड एमटी) का स्थगन" },
+   "source": "P4"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.notice-p5",
+   "date": "2026-08-22",
+   "type": "admit-card",
+   "title": { "en": "SSC Northern Region: Notice for conduct of PE&MT and DV of Delhi Police Head Constable (Ministerial) Examination-2022 and 2025 on 02.09.2026 and 03.09.2026; admission certificates available on the Delhi Police website", "hi": "एसएससी उत्तरी क्षेत्र: दिल्ली पुलिस हेड कॉन्स्टेबल (मिनिस्ट्रियल) परीक्षा-2022 एवं 2025 का पीई&एमटी एवं डीवी 02.09.2026 एवं 03.09.2026 को; प्रवेश पत्र दिल्ली पुलिस वेबसाइट पर उपलब्ध" },
+   "source": "P5"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.notice-p6",
+   "date": "2026-09-03",
+   "type": "admit-card",
+   "title": { "en": "Head Constable (Ministerial) in Delhi Police Examination, 2025: Corrigendum - Conduct of PE and MT (CAT-allowed candidates to follow Delhi Police for PE&MT schedule and admission certificates)", "hi": "दिल्ली पुलिस परीक्षा, 2025 में हेड कॉन्स्टेबल (मिनिस्ट्रियल): संशोधन - पीई एंड एमटी का संचालन (कैट-अनुमत अभ्यर्थियों को पीई&एमटी कार्यक्रम एवं प्रवेश पत्र हेतु दिल्ली पुलिस वेबसाइट का अनुसरण करना होगा)" },
+   "source": "P6"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.notice-p7",
+   "date": "2026-09-18",
+   "type": "admit-card",
+   "title": { "en": "SSC Northern Region: Instructions regarding print/download of admit card of Delhi Police Constable Executive Exam - 2025, with specimen Head Constable (Ministerial) e-Admission Certificate", "hi": "एसएससी उत्तरी क्षेत्र: दिल्ली पुलिस कॉन्स्टेबल (एग्जीक्यूटिव) परीक्षा - 2025 के प्रवेश पत्र के प्रिंट/डाउनलोड संबंधी निर्देश, हेड कॉन्स्टेबल (मिनिस्ट्रियल) के नमूना ई-एडमिशन सर्टिफिकेट सहित" },
+   "source": "P7"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.notice-p8",
+   "date": "2026-09-22",
+   "type": "admit-card",
+   "title": { "en": "SSC Northern Region: Notice for conduct of PE&MT of Delhi Police, Head Constable (Ministerial) Examination-2022 and 2025 from 28.08.2026 to 29.09.2026; admission certificates live on the Delhi Police website", "hi": "एसएससी उत्तरी क्षेत्र: दिल्ली पुलिस हेड कॉन्स्टेबल (मिनिस्ट्रियल) परीक्षा-2022 एवं 2025 का पीई&एमटी 28.08.2026 से 29.09.2026 तक; प्रवेश पत्र दिल्ली पुलिस वेबसाइट पर लाइव" },
+   "source": "P8"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.notice-p10",
+   "date": "2026-10-06",
+   "type": "admit-card",
+   "title": { "en": "SSC Northern Region: Notice for PE&MT of Delhi Police Exam - admit cards for candidates provisionally allowed by the Hon'ble CAT are live on the Delhi Police website", "hi": "एसएससी उत्तरी क्षेत्र: दिल्ली पुलिस परीक्षा हेतु पीई&एमटी सूचना - माननीय कैट द्वारा अस्थायी रूप से अनुमत अभ्यर्थियों के प्रवेश पत्र दिल्ली पुलिस वेबसाइट पर लाइव" },
+   "source": "P10"
+  }
+ ],
+ "tables": [
+  {
+   "id": "ssc-delhi-police-hc-min-2025.cut-offs",
+   "title": { "en": "CBE cut-off marks: Male (Open)", "hi": "सीबीई कट-ऑफ अंक: पुरुष (ओपन)" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off marks", "hi": "कट-ऑफ अंक" },
+    { "en": "Candidates available", "hi": "उपलब्ध अभ्यर्थी" }
+   ],
+   "rows": [
+    [
+     "EWS",
+     82.45562,
+     674
+    ],
+    [
+     "SC",
+     75.80478,
+     947
+    ],
+    [
+     "ST",
+     75.23629,
+     183
+    ],
+    [
+     "OBC",
+     82.23493,
+     1415
+    ],
+    [
+     "UR",
+     82.68883,
+     909
+    ],
+    [
+     "OH",
+     54.29567,
+     160
+    ],
+    [
+     "Total",
+     "",
+     4288
+    ]
+   ],
+   "note": { "en": "List-I: Male (Open) candidates qualified for PE&MT/ DV/ Trade Test (Skill Test). The board notes that candidates qualifying at UR cut-off are also shown under their respective categories (638-EWS, 107-SC, 23-ST and 1012-OBC). Total cut-off is blank on the board, shown as an empty value.", "hi": "सूची-I: पुरुष (ओपन) अभ्यर्थी, जो PE&MT/ DV/ ट्रेड टेस्ट (स्किल टेस्ट) हेतु योग्य हैं। बोर्ड के अनुसार UR कट-ऑफ पर योग्य अभ्यर्थी अपनी श्रेणियों में भी दिखाए गए हैं (638-EWS, 107-SC, 23-ST और 1012-OBC)। बोर्ड पर कुल कट-ऑफ खाली है, यहाँ खाली मान दर्शाया गया है।" },
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.cut-offs-male-esm",
+   "title": { "en": "CBE cut-off marks: Male (ESM)", "hi": "सीबीई कट-ऑफ अंक: पुरुष (ESM)" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off marks", "hi": "कट-ऑफ अंक" },
+    { "en": "Candidates available", "hi": "उपलब्ध अभ्यर्थी" }
+   ],
+   "rows": [
+    [
+     "EWS",
+     30.28231,
+     46
+    ],
+    [
+     "SC",
+     30.11386,
+     72
+    ],
+    [
+     "ST",
+     30.52567,
+     15
+    ],
+    [
+     "OBC",
+     54.24541,
+     154
+    ],
+    [
+     "UR",
+     54.24541,
+     300
+    ],
+    [
+     "Total",
+     "",
+     587
+    ]
+   ],
+   "note": { "en": "List-II: Male (ESM) candidates qualified for PE&MT/ DV/ Trade (Skill Test). Total cut-off is blank on the board, shown as an empty value.", "hi": "सूची-II: पुरुष (ESM) अभ्यर्थी, जो PE&MT/ DV/ ट्रेड टेस्ट (स्किल टेस्ट) हेतु योग्य हैं। बोर्ड पर कुल कट-ऑफ खाली है, यहाँ खाली मान दर्शाया गया है।" },
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.cut-offs-female-open",
+   "title": { "en": "CBE cut-off marks: Female (Open)", "hi": "सीबीई कट-ऑफ अंक: महिला (ओपन)" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off marks", "hi": "कट-ऑफ अंक" },
+    { "en": "Candidates available", "hi": "उपलब्ध अभ्यर्थी" }
+   ],
+   "rows": [
+    [
+     "EWS",
+     75.97928,
+     379
+    ],
+    [
+     "SC",
+     65.79382,
+     515
+    ],
+    [
+     "ST",
+     66.18663,
+     109
+    ],
+    [
+     "OBC",
+     74.78426,
+     773
+    ],
+    [
+     "UR",
+     75.97928,
+     515
+    ],
+    [
+     "OH",
+     30.70125,
+     51
+    ],
+    [
+     "Total",
+     "",
+     2342
+    ]
+   ],
+   "note": { "en": "List-III: Female (Open) candidates qualified for PE&MT/ DV/ Trade Test (Skill Test). The board notes that candidates qualifying at UR cut-off are also shown under their respective categories (379-EWS, 55-SC, 8-ST and 486-OBC). Total cut-off is blank on the board, shown as an empty value.", "hi": "सूची-III: महिला (ओपन) अभ्यर्थी, जो PE&MT/ DV/ ट्रेड टेस्ट (स्किल टेस्ट) हेतु योग्य हैं। बोर्ड के अनुसार UR कट-ऑफ पर योग्य अभ्यर्थी अपनी श्रेणियों में भी दिखाए गए हैं (379-EWS, 55-SC, 8-ST और 486-OBC)। बोर्ड पर कुल कट-ऑफ खाली है, यहाँ खाली मान दर्शाया गया है।" },
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.vacancies-category",
+   "title": { "en": "Category-wise vacancies", "hi": "श्रेणी-वार रिक्तियाँ" },
+   "head": [
+    { "en": "Post", "hi": "पद" },
+    { "en": "General", "hi": "सामान्य" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Head Constable (Ministerial), Male",
+     "149",
+     "30",
+     "71",
+     "47",
+     "9",
+     "306"
+    ],
+    [
+     "Head Constable (Ministerial), Female",
+     "72",
+     "15",
+     "35",
+     "23",
+     "5",
+     "150"
+    ]
+   ],
+   "note": { "en": "Revised vacancies reported by Delhi Police (SSC notice of 25 Feb 2026). The female row does not include one extra backlog vacancy for orthopaedically handicapped candidates that the notice shows beside the total.", "hi": "दिल्ली पुलिस द्वारा बताई गई संशोधित रिक्तियाँ (SSC की 25 फ़रवरी 2026 की सूचना)। महिला पंक्ति में अस्थि-दिव्यांग उम्मीदवारों की एक अतिरिक्त बैकलॉग रिक्ति शामिल नहीं है, जो सूचना में कुल के बगल में दिखाई गई है।" },
+   "verified": true,
+   "source": "L13"
+  },
+  {
+   "id": "ssc-delhi-police-hc-min-2025.physical-standards",
+   "title": { "en": "Physical eligibility", "hi": "शारीरिक पात्रता" },
+   "head": [
+    { "en": "Measure", "hi": "माप" },
+    { "en": "Male", "hi": "पुरुष" },
+    { "en": "Female", "hi": "महिला" }
+   ],
+   "rows": [
+    [
+     { "en": "Race", "hi": "दौड़" },
+     "1,600 m in 7 minutes",
+     "800 m in 5 minutes"
+    ],
+    [
+     { "en": "Long jump", "hi": "लंबी कूद" },
+     "12 ft 6 in",
+     "9 ft"
+    ],
+    [
+     { "en": "High jump", "hi": "ऊँची कूद" },
+     "3 ft 6 in",
+     "3 ft"
+    ],
+    [
+     { "en": "Chest", "hi": "सीना" },
+     "78–82 cm",
+     "NA"
+    ]
+   ],
+   "verified": true,
+   "source": "L16"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "Computer based exam", "hi": "कंप्यूटर आधारित परीक्षा" },
+   "rows": [
+    {
+     "section": { "en": "Part A: General Awareness", "hi": "भाग A: सामान्य जागरूकता" },
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "section": { "en": "Part B: Quantitative Aptitude (Basic Arithmetic Skill)", "hi": "भाग B: मात्रात्मक योग्यता (बुनियादी अंकगणित कौशल)" },
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "section": { "en": "Part C: General Intelligence", "hi": "भाग C: सामान्य बुद्धिमत्ता" },
+     "questions": 25,
+     "marks": 25
+    },
+    {
+     "section": { "en": "Part D: English Language (Basic Knowledge)", "hi": "भाग D: अंग्रेज़ी भाषा (बुनियादी ज्ञान)" },
+     "questions": 25,
+     "marks": 25
+    },
+    {
+     "section": { "en": "Part E: Computer Fundamentals, MS Excel, MS Word, Communication, Internet, WWW and Web Browsers, etc.", "hi": "भाग E: कंप्यूटर की बुनियादी बातें, MS Excel, MS Word, संचार, इंटरनेट, WWW और वेब ब्राउज़र आदि" },
+     "questions": 10,
+     "marks": 10
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "One objective multiple-choice paper. 0.25 mark is cut for each wrong answer.", "hi": "एक वस्तुनिष्ठ बहुविकल्पीय प्रश्नपत्र। हर गलत उत्तर पर 0.25 अंक कटेगा।" },
+    { "en": "In Hindi and English only. No scribe is provided to PwBD candidates.", "hi": "केवल हिंदी और अंग्रेज़ी में। दिव्यांग उम्मीदवारों को स्क्राइब नहीं मिलता।" },
+    { "en": "Scores from several shifts are normalised as per SSC's notice of 2 June 2025.", "hi": "कई शिफ्टों के अंक SSC की 2 जून 2025 की सूचना के अनुसार नॉर्मलाइज़ होते हैं।" },
+    { "en": "Then a qualifying PE&MT, a 25-mark typing test on computer and a qualifying computer formatting test, all by Delhi Police.", "hi": "इसके बाद क्वालीफाइंग PE&MT, कंप्यूटर पर 25 अंकों का टाइपिंग टेस्ट और क्वालीफाइंग कंप्यूटर फॉर्मेटिंग टेस्ट, सब दिल्ली पुलिस द्वारा।" }
+   ],
+   "source": "L16"
+  }
+ ],
+ "sections": [
+  {
+   "id": "physical",
+   "title": { "en": "Physical standards (PET/PST)", "hi": "शारीरिक मानक (PET/PST)" }
+  }
+ ]
+}

@@ -1,0 +1,403 @@
+{
+ "version": 1,
+ "id": "ssc-cgl-2024",
+ "exam": "ssc-cgl",
+ "year": 2024,
+ "name": { "en": "SSC CGL 2024", "hi": "SSC CGL 2024" },
+ "updatedAt": "2026-11-23",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC CGL 2024 on sarkariresult.com", "hi": "SSC CGL 2024 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-cgl-2024-new/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "L1": {
+   "title": { "en": "Final Result (List 1)", "hi": "Final Result (List 1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST-1_jso_12325.pdf",
+   "official": true
+  },
+  "L2": {
+   "title": { "en": "Final Result (List 2)", "hi": "Final Result (List 2)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST-2_ojso_12325.pdf",
+   "official": true
+  },
+  "L3": {
+   "title": { "en": "Final Result (List 3)", "hi": "Final Result (List 3)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST-3_withheld_12325.pdf",
+   "official": true
+  },
+  "L4": {
+   "title": { "en": "Final Result (List 4)", "hi": "Final Result (List 4)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST-4_rej_12325.pdf",
+   "official": true
+  },
+  "L5": {
+   "title": { "en": "Final Result Notice", "hi": "Final Result Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/CGLE%20-24%20Final%20Result%20Writeup_12325.pdf",
+   "official": true
+  },
+  "L6": {
+   "title": { "en": "Filling Option Form", "hi": "Filling Option Form" },
+   "url": "https://ssc.gov.in/login",
+   "official": true
+  },
+  "L7": {
+   "title": { "en": "Sample OPtion Form", "hi": "Sample OPtion Form" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Sample%20Option_Form_CGLE_2024.pdf",
+   "official": true
+  },
+  "L8": {
+   "title": { "en": "Option Form Notice", "hi": "Option Form Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20Notice%20-%20Option%20cum%20Preferene%20Form-CGLE-2024%20dated_22.02.2025.pdf",
+   "official": true
+  },
+  "L9": {
+   "title": { "en": "Final Vacancy Details", "hi": "Final Vacancy Details" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final%20vacacny%20cgl%2024%20pdf_2202025.pdf",
+   "official": true
+  },
+  "X1": {
+   "title": { "en": "Tier II Answer Key", "hi": "Tier II आंसर की" },
+   "url": "https://ssc.digialm.com/EForms/configuredHtml/32874/89490/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "L10": {
+   "title": { "en": "Tier II Answer Key Notice", "hi": "Tier II Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_tentative_answer_key_21012025.pdf",
+   "official": true
+  },
+  "L11": {
+   "title": { "en": "Tier I Additional Result (Result)", "hi": "Tier I Additional Result (Result)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST-4_17012025.pdf",
+   "official": true
+  },
+  "L12": {
+   "title": { "en": "Tier I Additional Result (Notice)", "hi": "Tier I Additional Result (Notice)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_Additional%20result_17012025.pdf",
+   "official": true
+  },
+  "L13": {
+   "title": { "en": "Admit Card Notice", "hi": "Admit Card Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice%20for%20clarification%20in%20e-Admission%20certificate_140124.pdf",
+   "official": true
+  },
+  "L14": {
+   "title": { "en": "Tier II Exam City Notice", "hi": "Tier II Exam City Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_reg_know_your_city_080125.pdf",
+   "official": true
+  },
+  "X2": {
+   "title": { "en": "Vacancy Details", "hi": "Vacancy Details" },
+   "url": "https://doc.sarkariresults.org.in/Tentative%20Vacancy_%20CGLE_2024_23122024.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "X3": {
+   "title": { "en": "Tier I Final Answer Key", "hi": "Tier I Final Answer Key" },
+   "url": "https://ssc.digialm.com/EForms/configuredHtml/32874/89695/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "L15": {
+   "title": { "en": "Tier I Final Answer Key Notice", "hi": "Tier I Final Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_Final_Anwerkey_CGLE_2024_T1_191224.pdf",
+   "official": true
+  },
+  "X4": {
+   "title": { "en": "Tier I Marks Notice", "hi": "Tier I Marks Notice" },
+   "url": "https://doc.sarkariresults.org.in/SSC_CGL_Marks_Writeup_CGLE_2024%20_Tier_I_161224.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "L16": {
+   "title": { "en": "Tier I Result (List 1)", "hi": "Tier I Result (List 1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST-1_51224.pdf",
+   "official": true
+  },
+  "L17": {
+   "title": { "en": "Tier I Result (List 2)", "hi": "Tier I Result (List 2)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST-2_51224.pdf",
+   "official": true
+  },
+  "L18": {
+   "title": { "en": "Tier I Result (List 3)", "hi": "Tier I Result (List 3)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST-3_51224.pdf",
+   "official": true
+  },
+  "L19": {
+   "title": { "en": "Tier I Result Notice", "hi": "Tier I Result Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Result%20Write-up%20CGLE%202024%20Tier%20I_51224.pdf",
+   "official": true
+  },
+  "L20": {
+   "title": { "en": "Tier II Exam Notice", "hi": "Tier II Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important_Notice_cgl_ctgd_191124.pdf",
+   "official": true
+  },
+  "X5": {
+   "title": { "en": "Tier I Notice", "hi": "Tier I Notice" },
+   "url": "https://doc.sarkariresults.org.in/SSC_Writeup_Answerkey_Tier_1_CGLE_2024_031024.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "L21": {
+   "title": { "en": "Correction Notice", "hi": "Correction Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20Notice%20dated%2008_08_2024_CGLE_2024_8824.pdf",
+   "official": true
+  },
+  "L22": {
+   "title": { "en": "Exam Notice", "hi": "Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20Notice.pdf",
+   "official": true
+  },
+  "L23": {
+   "title": { "en": "Apply Online", "hi": "ऑनलाइन आवेदन" },
+   "url": "https://ssc.gov.in/",
+   "official": true
+  },
+  "L24": {
+   "title": { "en": "SSC CGL Date Extended Notice", "hi": "SSC CGL Date Extended Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/IMPORTANT%20NOTICE_CGLE_2024.pdf",
+   "official": true
+  },
+  "L25": {
+   "title": { "en": "SSC CGL Notification", "hi": "SSC CGL Notification" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CGLE_2024_06_24.pdf",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-cgl-2024.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2024-06-24",
+   "raw": "24/06/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2024-07-27",
+   "raw": "27/07/2024 upto 11 PM Only",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Online Fee Payment Last Date", "hi": "ऑनलाइन शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2024-07-28",
+   "raw": "28/07/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2024-08-10",
+   "end": "2024-08-11",
+   "raw": "10-11 August 2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.exam-tier-1",
+   "kind": "exam",
+   "label": { "en": "Exam Date Tier I", "hi": "परीक्षा तिथि टियर I" },
+   "start": "2024-09-09",
+   "end": "2024-09-26",
+   "raw": "09-26 September 2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card Available", "hi": "एडमिट कार्ड उपलब्ध" },
+   "raw": "Before Exam",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.answer-key-tier-1",
+   "kind": "answer-key",
+   "label": { "en": "Tier I Answer Key Released", "hi": "Tier I Answer Key Released" },
+   "start": "2024-10-03",
+   "raw": "03/10/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.result-tier-1",
+   "kind": "result",
+   "label": { "en": "Tier I Result Available", "hi": "Tier I Result Available" },
+   "start": "2024-12-05",
+   "raw": "05/12/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.marks-tier-1",
+   "kind": "marks",
+   "label": { "en": "Tier I Marks Available", "hi": "Tier I Marks Available" },
+   "start": "2024-12-16",
+   "raw": "16/12/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.exam-tier-2",
+   "kind": "exam",
+   "label": { "en": "Tier II Exam Date", "hi": "Tier II Exam Date" },
+   "start": "2025-01-18",
+   "end": "2025-01-20",
+   "raw": "18-20 January 2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.city-slip",
+   "kind": "city-slip",
+   "label": { "en": "Exam City Available", "hi": "परीक्षा शहर की जानकारी उपलब्ध" },
+   "start": "2025-01-09",
+   "raw": "09/01/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.admit-card-2",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card Available", "hi": "एडमिट कार्ड उपलब्ध" },
+   "start": "2025-01-14",
+   "raw": "14/01/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.result-tier-1-2",
+   "kind": "result",
+   "label": { "en": "Tier I Additional Result Available", "hi": "Tier I Additional Result Available" },
+   "start": "2025-01-17",
+   "raw": "17/01/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.answer-key-tier-2",
+   "kind": "answer-key",
+   "label": { "en": "Tier II Answer Key Released", "hi": "Tier II Answer Key Released" },
+   "start": "2025-01-21",
+   "raw": "21/01/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.other",
+   "kind": "other",
+   "label": { "en": "Option Form Available", "hi": "ऑप्शन फ़ॉर्म उपलब्ध" },
+   "start": "2025-02-22",
+   "raw": "22/02/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.result",
+   "kind": "result",
+   "label": { "en": "Final Result Available", "hi": "अंतिम परिणाम उपलब्ध" },
+   "start": "2025-03-13",
+   "raw": "13/03/2025",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-cgl-2024.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "17,727",
+   "num": 17727,
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST / PH", "hi": "SC / ST / PH" },
+   "value": "0/- (Nil)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/- (Exempted)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.fee-4",
+   "kind": "fee",
+   "label": { "en": "Correction Fee First Time", "hi": "सुधार शुल्क (पहली बार)" },
+   "value": "200/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.fee-5",
+   "kind": "fee",
+   "label": { "en": "Correction Fee Second Time", "hi": "सुधार शुल्क (दूसरी बार)" },
+   "value": "500/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Aug 2024", "hi": "1 अगस्त 2024" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "18 Years .",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2024.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "27-32 Years (Post Wise)",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}
