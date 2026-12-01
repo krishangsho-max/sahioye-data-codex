@@ -1,0 +1,316 @@
+{
+ "version": 1,
+ "id": "ssc-je-2024",
+ "exam": "ssc-je",
+ "year": 2024,
+ "name": { "en": "SSC JE 2024", "hi": "SSC JE 2024" },
+ "updatedAt": "2026-11-23",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC JE 2024 on sarkariresult.com", "hi": "SSC JE 2024 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-junior-engineer-2024/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "L1": {
+   "title": { "en": "Marks", "hi": "Marks" },
+   "url": "https://ssc.gov.in/login",
+   "official": true
+  },
+  "X1": {
+   "title": { "en": "Final Answer Keys along with Question Paper cum Response Sheet", "hi": "Final Answer Keys along with Question Paper cum Response Sheet" },
+   "url": "https://ssc.digialm.com/EForms/configuredHtml/32874/89697/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "L2": {
+   "title": { "en": "Marks & Answer Key Notice", "hi": "Marks & Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_Final_Answer_Keys_JE_2024_19022025.pdf",
+   "official": true
+  },
+  "L3": {
+   "title": { "en": "Final Result", "hi": "अंतिम परिणाम" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL_JE_03022025.pdf",
+   "official": true
+  },
+  "L4": {
+   "title": { "en": "Final Result Notice / Cutoff", "hi": "Final Result Notice / Cutoff" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/Write%20up_Final%20Result%20_JE_2024_03022025.pdf",
+   "official": true
+  },
+  "X2": {
+   "title": { "en": "Option Form Notice", "hi": "Option Form Notice" },
+   "url": "https://doc.sarkariresults.org.in/SSC_JE_Option_Form_2024_Notice.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "L5": {
+   "title": { "en": "Paper II Answer Key Notice", "hi": "Paper II Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE-2024%20-Paper-II%20Tentative_Answer_Key11112024.pdf",
+   "official": true
+  },
+  "L6": {
+   "title": { "en": "Exam City Notice", "hi": "Exam City Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Citi%20live%20JE291024.pdf",
+   "official": true
+  },
+  "X3": {
+   "title": { "en": "Paper II Exam Notice", "hi": "Paper II Exam Notice" },
+   "url": "https://doc.sarkariresults.org.in/Important%20Notice-JE-Papr-II2924.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "L7": {
+   "title": { "en": "Final Answer Key Notice", "hi": "Final Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_Final_Answer_Keys_Paper_1_JE_2024_22824.pdf",
+   "official": true
+  },
+  "L8": {
+   "title": { "en": "Paper I Result (List 1)", "hi": "Paper I Result (List 1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_1_20824.pdf",
+   "official": true
+  },
+  "L9": {
+   "title": { "en": "Paper I Result (List 2)", "hi": "Paper I Result (List 2)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_2_20824.pdf",
+   "official": true
+  },
+  "L10": {
+   "title": { "en": "Cutoff Notice", "hi": "Cutoff Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_2024_P1_20.08.2024.pdf",
+   "official": true
+  },
+  "L11": {
+   "title": { "en": "Vacancy Increase Details", "hi": "Vacancy Increase Details" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/TentativeVacancy/JE-2024-tentative%20revised%20vacancy.pdf",
+   "official": true
+  },
+  "X4": {
+   "title": { "en": "Answer Key", "hi": "उत्तर कुंजी" },
+   "url": "https://ssc.digialm.com/EForms/configuredHtml/2207/87970/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "L12": {
+   "title": { "en": "Answer Key Notice", "hi": "Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup.pdf",
+   "official": true
+  },
+  "L13": {
+   "title": { "en": "Exam Notice", "hi": "Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/schedule%20exam%2008.04.2024.pdf",
+   "official": true
+  },
+  "L14": {
+   "title": { "en": "Apply Online (Registration)", "hi": "ऑनलाइन आवेदन (पंजीकरण)" },
+   "url": "https://ssc.gov.in/candidate-portal/one-time-registration/home-page",
+   "official": true
+  },
+  "L15": {
+   "title": { "en": "Notification", "hi": "अधिसूचना" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_28032024.pdf",
+   "official": true
+  },
+  "X5": {
+   "title": { "en": "Syllabus", "hi": "Syllabus" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2022/08/ssc-je-syllabus-sarkari-result-com.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "L16": {
+   "title": { "en": "Official Website (SSC Official Website)", "hi": "Official Website (SSC Official Website)" },
+   "url": "https://ssc.gov.in/",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-je-2024.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2024-03-28",
+   "raw": "28/03/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2024-04-18",
+   "raw": "18/04/2024 Upto 11:00 PM Only",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last Date for Pay Exam Fee (Online)", "hi": "परीक्षा शुल्क (ऑनलाइन) भुगतान की अंतिम तिथि" },
+   "start": "2024-04-19",
+   "raw": "19/04/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2024-04-22",
+   "end": "2024-04-23",
+   "raw": "22-23 April 2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.exam-paper-1",
+   "kind": "exam",
+   "label": { "en": "Paper I Exam Date CBT Mode", "hi": "Paper I Exam Date CBT Mode" },
+   "start": "2024-06-05",
+   "end": "2024-06-07",
+   "raw": "05-07 June 2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available", "hi": "आंसर की उपलब्ध" },
+   "start": "2024-06-12",
+   "raw": "12 June 2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.result-paper-1",
+   "kind": "result",
+   "label": { "en": "Paper I Result Available", "hi": "पेपर I परिणाम उपलब्ध" },
+   "start": "2024-08-20",
+   "raw": "20/08/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.marks-paper-1",
+   "kind": "marks",
+   "label": { "en": "Paper I Marks Available", "hi": "पेपर I अंक उपलब्ध" },
+   "start": "2024-08-22",
+   "raw": "22/08/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.exam-paper-2",
+   "kind": "exam",
+   "label": { "en": "Paper II Exam Date", "hi": "पेपर II परीक्षा तिथि" },
+   "start": "2024-11-06",
+   "raw": "06/11/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.answer-key-2",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available", "hi": "आंसर की उपलब्ध" },
+   "start": "2024-11-11",
+   "raw": "11/11/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.other",
+   "kind": "other",
+   "label": { "en": "Option Form Available", "hi": "ऑप्शन फ़ॉर्म उपलब्ध" },
+   "start": "2024-12-09",
+   "end": "2024-12-12",
+   "raw": "09-12 December 2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.result",
+   "kind": "result",
+   "label": { "en": "Final Result Available", "hi": "अंतिम परिणाम उपलब्ध" },
+   "start": "2025-02-03",
+   "raw": "03/02/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.marks",
+   "kind": "marks",
+   "label": { "en": "Marks Available", "hi": "अंक उपलब्ध" },
+   "start": "2025-02-19",
+   "raw": "19/02/2025",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-je-2024.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "1,765",
+   "num": 1765,
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST / PH", "hi": "SC / ST / PH" },
+   "value": "0/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Aug 2024", "hi": "1 अगस्त 2024" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.age-1",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "32 Years for CPWD & CWC Post Only",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-je-2024.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "30 Years . (All Other Post)",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

@@ -1,0 +1,1311 @@
+{
+ "version": 1,
+ "id": "ssc-chsl-2025",
+ "exam": "ssc-chsl",
+ "year": 2025,
+ "name": { "en": "SSC CHSL 2025", "hi": "SSC CHSL 2025" },
+ "updatedAt": "2026-11-29",
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC CHSL 2025 on sarkariresult.com", "hi": "SSC CHSL 2025 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-chsl-2025/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "Notice of Combined Higher Secondary (10+2) Level Examination, 2025 (F. No. HQ-C1102/9/2025-C-1)", "hi": "Notice of Combined Higher Secondary (10+2) Level Examination, 2025 (F. No. HQ-C1102/9/2025-C-1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2025.pdf",
+   "date": "2025-06-23",
+   "official": true
+  },
+  "L1": {
+   "title": { "en": "Final Result", "hi": "Final Result" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/List_07102026.pdf",
+   "official": true
+  },
+  "L2": {
+   "title": { "en": "Final Result Notice / Cutoff", "hi": "Final Result Notice / Cutoff" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/writeup_final_chsl_2025_07102026.pdf",
+   "official": true
+  },
+  "L3": {
+   "title": { "en": "FRTA Result (Result)", "hi": "FRTA Result (Result)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL_17082026.pdf",
+   "official": true
+  },
+  "L4": {
+   "title": { "en": "FRTA Result (Notice)", "hi": "FRTA Result (Notice)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/FRTA_CHSLE_2025_17082026.pdf",
+   "official": true
+  },
+  "L5": {
+   "title": { "en": "Fill Option Cum Preference Form", "hi": "Fill Option Cum Preference Form" },
+   "url": "https://ssc.gov.in/login",
+   "official": true
+  },
+  "L6": {
+   "title": { "en": "Sample Option Form", "hi": "Sample Option Form" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/option_preference_form_19062026.pdf",
+   "official": true
+  },
+  "L7": {
+   "title": { "en": "Option Form Date Extended Notice", "hi": "Option Form Date Extended Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_22062026.pdf",
+   "official": true
+  },
+  "L8": {
+   "title": { "en": "Option Form Notice", "hi": "Option Form Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important_Notice_19062026.pdf",
+   "official": true
+  },
+  "L9": {
+   "title": { "en": "Final Vacancy Details", "hi": "Final Vacancy Details" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/TentativeVacancy/final_vacancies_18062026.pdf",
+   "official": true
+  },
+  "L10": {
+   "title": { "en": "Tier II Answer Key Notice", "hi": "Tier II Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write%20Up%20for%20CHSLE%202025%20Tier-II.pdf",
+   "official": true
+  },
+  "L11": {
+   "title": { "en": "Re Schedule Exam Notice", "hi": "Re Schedule Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20Notice-Re-schedule%20of%20Examination_10042026.pdf",
+   "official": true
+  },
+  "L12": {
+   "title": { "en": "Tier II Exam City Notice", "hi": "Tier II Exam City Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23032026.pdf",
+   "official": true
+  },
+  "L13": {
+   "title": { "en": "Tier I Final Answer Key", "hi": "Tier I Final Answer Key" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Answer_key_19032026.pdf",
+   "official": true
+  },
+  "L14": {
+   "title": { "en": "Tier II Exam Notice", "hi": "Tier II Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice2_09032026.pdf",
+   "official": true
+  },
+  "L15": {
+   "title": { "en": "Tier-1 Result (List 1)", "hi": "Tier-1 Result (List 1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST1_27022026.pdf",
+   "official": true
+  },
+  "L16": {
+   "title": { "en": "Tier-1 Result (List 2)", "hi": "Tier-1 Result (List 2)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST2_27022026.pdf",
+   "official": true
+  },
+  "L17": {
+   "title": { "en": "Tier-1 Result (List 3)", "hi": "Tier-1 Result (List 3)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST3_27022026.pdf",
+   "official": true
+  },
+  "L18": {
+   "title": { "en": "Tier I Cutoff / Notice", "hi": "Tier I Cutoff / Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/writeup_27022026.pdf",
+   "official": true
+  },
+  "L19": {
+   "title": { "en": "Self Slot Selection Notice", "hi": "Self Slot Selection Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Self_Check_notice18102025.pdf",
+   "official": true
+  },
+  "P1": {
+   "title": { "en": "Subject – Combined Higher Secondary (10+2) Level Examination (CHSLE), 2025- Declaration of result of Tier-I to shortlist candidates for appearing in Tier-II.", "hi": "Subject – Combined Higher Secondary (10+2) Level Examination (CHSLE), 2025- Declaration of result of Tier-I to shortlist candidates for appearing in Tier-II." },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_27022026.pdf",
+   "date": "2026-02-27",
+   "official": true
+  },
+  "P2": {
+   "title": { "en": "Self-Slot Selection for Tier 1 CHSLE 2025 by the candidates", "hi": "Self-Slot Selection for Tier 1 CHSLE 2025 by the candidates" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Approved%20Notice%20Slot%20Selection%2022102025.pdf",
+   "date": "2025-10-22",
+   "official": true
+  },
+  "P3": {
+   "title": { "en": "Combined Higher Secondary (10+2) Level Examination, 2025 (Tier-I) - Information regarding City of examination and Scribe Registration (for 'Own Scribe' candidates)", "hi": "Combined Higher Secondary (10+2) Level Examination, 2025 (Tier-I) - Information regarding City of examination and Scribe Registration (for 'Own Scribe' candidates)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_for_CHSL_2025_05112025.pdf",
+   "date": "2025-11-05",
+   "official": true
+  },
+  "P4": {
+   "title": { "en": "Information regarding the City of Examination, Admission Certificate and Scribe Entry Pass for the candidates of Combined Higher Secondary (10+2) Level Examination, 2025 (Tier-II)", "hi": "Information regarding the City of Examination, Admission Certificate and Scribe Entry Pass for the candidates of Combined Higher Secondary (10+2) Level Examination, 2025 (Tier-II)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_01042026.pdf",
+   "date": "2026-04-01",
+   "official": true
+  },
+  "X1": {
+   "title": { "en": "Notification", "hi": "अधिसूचना" },
+   "url": "https://cdn.rojgarresult.com/wp-content/uploads/2025/06/23200008/SSC_CHSL_Notice_of_adv_chsl_2025.pdf",
+   "official": false,
+   "site": "rojgarresult.com",
+   "listed": true
+  },
+  "X2": {
+   "title": { "en": "Tier II Final Answer Key", "hi": "Tier II Final Answer Key" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-chsl-2025.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2025-06-23",
+   "raw": "23/06/2025",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-chsl-2025.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2025-07-18",
+   "raw": "18/07/2025",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-chsl-2025.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last Date Pay Exam Fee", "hi": "परीक्षा शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2025-07-19",
+   "raw": "19/07/2025",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-chsl-2025.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2025-07-23",
+   "end": "2025-07-24",
+   "raw": "23-24 July 2025",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-chsl-2025.other",
+   "kind": "other",
+   "label": { "en": "Self Slot Selection", "hi": "सेल्फ स्लॉट चयन" },
+   "start": "2025-10-22",
+   "end": "2025-10-28",
+   "raw": "22-28 October 2025",
+   "verified": true,
+   "source": "P2"
+  },
+  {
+   "id": "ssc-chsl-2025.city-slip-tier-1",
+   "kind": "city-slip",
+   "label": { "en": "Tier 1 exam city slip", "hi": "टियर 1 परीक्षा शहर पर्ची" },
+   "start": "2025-10-22",
+   "end": "2025-10-28",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "L19"
+  },
+  {
+   "id": "ssc-chsl-2025.city-slip-tier-1-3",
+   "kind": "city-slip",
+   "label": { "en": "Tier 1 exam city slip", "hi": "टियर 1 परीक्षा शहर पर्ची" },
+   "start": "2025-11-03",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "P2"
+  },
+  {
+   "id": "ssc-chsl-2025.city-slip-tier-1-4",
+   "kind": "city-slip",
+   "label": { "en": "Tier 1 exam city slip", "hi": "टियर 1 परीक्षा शहर पर्ची" },
+   "start": "2025-11-05",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "P3"
+  },
+  {
+   "id": "ssc-chsl-2025.city-slip-tier-1-5",
+   "kind": "city-slip",
+   "label": { "en": "Tier 1 exam city slip", "hi": "टियर 1 परीक्षा शहर पर्ची" },
+   "start": "2025-11-08",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "P3"
+  },
+  {
+   "id": "ssc-chsl-2025.admit-card-tier-1",
+   "kind": "admit-card",
+   "label": { "en": "Tier 1 admit card", "hi": "टियर 1 प्रवेश पत्र" },
+   "start": "2025-11-08",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "P3"
+  },
+  {
+   "id": "ssc-chsl-2025.exam-tier-1",
+   "kind": "exam",
+   "label": { "en": "Exam Date Tier I Start", "hi": "परीक्षा तिथि टियर I शुरू" },
+   "start": "2025-11-12",
+   "raw": "12/11/2025",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "L19"
+  },
+  {
+   "id": "ssc-chsl-2025.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card Available", "hi": "एडमिट कार्ड उपलब्ध" },
+   "raw": "Before Exam",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2025.result-tier-1",
+   "kind": "result",
+   "label": { "en": "Tier-1 Result Declared", "hi": "टियर-1 परिणाम घोषित" },
+   "start": "2026-02-27",
+   "raw": "27/02/2026",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "L4"
+  },
+  {
+   "id": "ssc-chsl-2025.marks-tier-1",
+   "kind": "marks",
+   "label": { "en": "Tier-1 Marks Available", "hi": "टियर-1 अंक उपलब्ध" },
+   "start": "2026-03-19",
+   "raw": "19/03/2026",
+   "tier": "tier-1",
+   "verified": true,
+   "source": "L13"
+  },
+  {
+   "id": "ssc-chsl-2025.city-slip-tier-2-2",
+   "kind": "city-slip",
+   "label": { "en": "Tier 2 exam city slip", "hi": "टियर 2 परीक्षा शहर पर्ची" },
+   "start": "2026-04-01",
+   "tier": "tier-2",
+   "verified": true,
+   "source": "P4"
+  },
+  {
+   "id": "ssc-chsl-2025.admit-card-tier-2-2",
+   "kind": "admit-card",
+   "label": { "en": "Tier 2 admit card", "hi": "टियर 2 प्रवेश पत्र" },
+   "start": "2026-04-05",
+   "tier": "tier-2",
+   "verified": true,
+   "source": "L12"
+  },
+  {
+   "id": "ssc-chsl-2025.admit-card-tier-2",
+   "kind": "admit-card",
+   "label": { "en": "Tier 2 admit card", "hi": "टियर 2 प्रवेश पत्र" },
+   "start": "2026-04-07",
+   "tier": "tier-2",
+   "verified": true,
+   "source": "L12"
+  },
+  {
+   "id": "ssc-chsl-2025.exam-tier-2",
+   "kind": "exam",
+   "label": { "en": "Exam Date Tier II", "hi": "परीक्षा तिथि टियर II" },
+   "start": "2026-04-10",
+   "raw": "10/04/2026",
+   "tier": "tier-2",
+   "verified": true,
+   "source": "L12"
+  },
+  {
+   "id": "ssc-chsl-2025.admit-card-tier-2-3",
+   "kind": "admit-card",
+   "label": { "en": "Tier 2 admit card", "hi": "टियर 2 प्रवेश पत्र" },
+   "start": "2026-04-17",
+   "tier": "tier-2",
+   "verified": true,
+   "source": "L11"
+  },
+  {
+   "id": "ssc-chsl-2025.exam-skill-test",
+   "kind": "exam",
+   "label": { "en": "Typing Skill Test / Date", "hi": "टाइपिंग स्किल टेस्ट / तिथि" },
+   "start": "2026-04-22",
+   "raw": "22/04/2026",
+   "tier": "skill-test",
+   "verified": true,
+   "source": "L11"
+  },
+  {
+   "id": "ssc-chsl-2025.answer-key-tier-2",
+   "kind": "answer-key",
+   "label": { "en": "Tier II Answer Key Available", "hi": "टियर II आंसर की उपलब्ध" },
+   "start": "2026-04-20",
+   "end": "2026-04-23",
+   "endNote": { "en": "6 PM", "hi": "शाम 6 बजे" },
+   "raw": "20/04/2026",
+   "tier": "tier-2",
+   "verified": true,
+   "source": "L10"
+  },
+  {
+   "id": "ssc-chsl-2025.final-answer-key-tier-2",
+   "kind": "final-answer-key",
+   "label": { "en": "Tier II Final Answer Key & Marks", "hi": "टियर II फाइनल आंसर की और अंक" },
+   "start": "2026-11-17",
+   "end": "2026-12-16",
+   "endNote": { "en": "11 PM", "hi": "रात 11 बजे" },
+   "tier": "tier-2",
+   "verified": true,
+   "source": "X2"
+  },
+  {
+   "id": "ssc-chsl-2025.marks-tier-2",
+   "kind": "marks",
+   "label": { "en": "Tier II Marks Available", "hi": "टियर II अंक उपलब्ध" },
+   "start": "2026-11-17",
+   "end": "2026-12-16",
+   "endNote": { "en": "11 PM", "hi": "रात 11 बजे" },
+   "raw": "17/11/2026",
+   "tier": "tier-2",
+   "verified": true,
+   "source": "X2"
+  },
+  {
+   "id": "ssc-chsl-2025.exam-tier-2-2",
+   "kind": "exam",
+   "label": { "en": "Tier 2 exam", "hi": "टियर 2 परीक्षा" },
+   "start": "2026-04-22",
+   "tier": "tier-2",
+   "verified": true,
+   "source": "L11"
+  },
+  {
+   "id": "ssc-chsl-2025.other-2",
+   "kind": "other",
+   "label": { "en": "Final Vacancy Details Available", "hi": "अंतिम रिक्ति विवरण उपलब्ध" },
+   "start": "2026-06-19",
+   "raw": "19/06/2026",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2025.other-3",
+   "kind": "other",
+   "label": { "en": "Option Form Available", "hi": "ऑप्शन फ़ॉर्म उपलब्ध" },
+   "start": "2026-06-19",
+   "end": "2026-06-25",
+   "raw": "19-25 June 2026",
+   "verified": true,
+   "source": "L4"
+  },
+  {
+   "id": "ssc-chsl-2025.result",
+   "kind": "result",
+   "label": { "en": "FRTA Result", "hi": "FRTA परिणाम" },
+   "start": "2026-08-17",
+   "raw": "17/08/2026",
+   "verified": true,
+   "source": "L2"
+  },
+  {
+   "id": "ssc-chsl-2025.result-2",
+   "kind": "result",
+   "label": { "en": "Final Result", "hi": "अंतिम परिणाम" },
+   "start": "2026-10-07",
+   "raw": "07/10/2026",
+   "verified": true,
+   "source": "L2"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-chsl-2025.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "3,522",
+   "num": 3522,
+   "verified": true,
+   "source": "L9"
+  },
+  {
+   "id": "ssc-chsl-2025.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-chsl-2025.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST", "hi": "SC / ST" },
+   "value": "0/-",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-chsl-2025.fee-3",
+   "kind": "fee",
+   "label": { "en": "PH (Divyang) / Female", "hi": "PH (दिव्यांग) / महिला" },
+   "value": "0/-",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-chsl-2025.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Jan 2026", "hi": "1 जनवरी 2026" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-chsl-2025.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "18 Years",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-chsl-2025.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "27 Years",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-chsl-2025.qualification-all-posts",
+   "kind": "qualification",
+   "label": { "en": "LDC / JSA and DEO / DEO Grade A posts", "hi": "LDC / JSA और DEO / DEO ग्रेड A पद" },
+   "value": "12th Standard pass from a recognised Board or University. DEO / DEO Grade A in the Ministry of Consumer Affairs, Food & Public Distribution, the Ministry of Culture and SSC need 12th pass in the Science stream with Mathematics",
+   "verified": true,
+   "source": "N1"
+  }
+ ],
+ "notices": [
+  {
+   "id": "ssc-chsl-2025.notice-l19",
+   "date": "2025-10-17",
+   "type": "notice",
+   "title": { "en": "Self-Slot Selection for examinations by the candidates - CHSLE 2025", "hi": "CHSLE 2025 के लिए परीक्षा शहर, तिथि और पाली का स्व-चयन" },
+   "source": "L19"
+  },
+  {
+   "id": "ssc-chsl-2025.notice-p2",
+   "date": "2025-10-22",
+   "type": "notice",
+   "title": { "en": "Self-Slot Selection for Tier 1 CHSLE 2025 by the candidates", "hi": "अभ्यर्थियों द्वारा CHSLE 2025 (टियर-1) हेतु स्व-स्लॉट चयन" },
+   "source": "P2"
+  },
+  {
+   "id": "ssc-chsl-2025.notice-p3",
+   "date": "2025-11-05",
+   "type": "notice",
+   "title": { "en": "Combined Higher Secondary (10+2) Level Examination, 2025 (Tier-I) - Information regarding City of examination and Scribe Registration (for 'Own Scribe' candidates)", "hi": "संयुक्त उच्चतर माध्यमिक (10+2) स्तरीय परीक्षा, 2025 (टियर-आई) - परीक्षा शहर तथा स्क्राइब पंजीकरण (स्वयं के स्क्राइब वाले अभ्यर्थियों हेतु) के संबंध में सूचना" },
+   "source": "P3"
+  },
+  {
+   "id": "ssc-chsl-2025.notice-p1",
+   "date": "2026-02-27",
+   "type": "cut-off",
+   "title": { "en": "CHSLE 2025 - Declaration of result of Tier-I to shortlist candidates for Tier-II", "hi": "CHSLE 2025 - टियर-I का परिणाम घोषित कर टियर-II हेतु उम्मीदवारों का चयन" },
+   "source": "P1"
+  },
+  {
+   "id": "ssc-chsl-2025.notice-l12",
+   "date": "2026-03-23",
+   "type": "admit-card",
+   "title": { "en": "Information regarding the City of Examination, Admission Certificate and Scribe Entry Pass for the candidates of Junior Engineer (Civil, Mechanical & Electrical) Examination, 2025 (Paper-II) and Combined Higher Secondary (10+2) Level Examination, 2025 (Tier-II)", "hi": "कनिष्ठ अभियंता परीक्षा, 2025 (Paper-II) तथा संयुक्त उच्चतर माध्यमिक (10+2) स्तरीय परीक्षा, 2025 (टियर-II) के अभ्यर्थियों हेतु परीक्षा शहर, प्रवेश पत्र तथा स्क्राइब प्रवेश पत्र के संबंध में सूचना" },
+   "source": "L12"
+  },
+  {
+   "id": "ssc-chsl-2025.notice-p4",
+   "date": "2026-04-01",
+   "type": "admit-card",
+   "title": { "en": "Information regarding the City of Examination, Admission Certificate and Scribe Entry Pass for the candidates of Combined Higher Secondary (10+2) Level Examination, 2025 (Tier-II)", "hi": "संयुक्त उच्चतर माध्यमिक (10+2) स्तरीय परीक्षा, 2025 (टियर-II) के अभ्यर्थियों हेतु परीक्षा शहर, प्रवेश पत्र तथा स्क्राइब प्रवेश पत्र के संबंध में सूचना" },
+   "source": "P4"
+  },
+  {
+   "id": "ssc-chsl-2025.notice-l11",
+   "date": "2026-04-10",
+   "type": "admit-card",
+   "title": { "en": "Important Notice - Re-schedule of Examination", "hi": "महत्वपूर्ण सूचना - परीक्षा का पुनर्निर्धारित समय-सारणी" },
+   "source": "L11"
+  },
+  {
+   "id": "ssc-chsl-2025.notice-x2",
+   "date": "2026-11-17",
+   "type": "marks",
+   "title": { "en": "Uploading of Final Answer Keys, Response Sheets and Marks of CHSLE 2025 (Tier-II)", "hi": "CHSLE 2025 (Tier-II) की फाइनल आंसर की, रिस्पॉन्स शीट और अंक अपलोड" },
+   "source": "X2"
+  }
+ ],
+ "tables": [
+  {
+   "id": "ssc-chsl-2025.cut-offs",
+   "title": { "en": "Tier-I cut-off marks, List 1 - LDC/JSA/Clerk-Cum-Typist", "hi": "टियर-I कट-ऑफ अंक, सूची 1 - LDC/JSA/क्लर्क-कम-टाइपिस्ट" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off marks", "hi": "कट-ऑफ अंक" },
+    { "en": "Candidates available", "hi": "उपलब्ध उम्मीदवार" }
+   ],
+   "rows": [
+    [
+     "UR",
+     144.25858,
+     5070
+    ],
+    [
+     "SC",
+     125.4025,
+     7098
+    ],
+    [
+     "ST",
+     115.25399,
+     3210
+    ],
+    [
+     "OBC",
+     143.83055,
+     11051
+    ],
+    [
+     "EWS",
+     141.42492,
+     5550
+    ],
+    [
+     "ESM",
+     68.26439,
+     3675
+    ],
+    [
+     "OH",
+     112.15049,
+     486
+    ],
+    [
+     "HH",
+     75.38893,
+     482
+    ],
+    [
+     "VH",
+     82.7293,
+     472
+    ],
+    [
+     "PwBD- Others",
+     55.33338,
+     426
+    ]
+   ],
+   "note": { "en": "Total candidates available: 37520. Footnotes in the file: UR 5070 includes 04 ESM candidates qualifying at OH cut-off marks; HH 482 includes 02 ESM candidates qualifying at HH cut-off marks; PwBD-Others 426 includes 10 ESM candidates qualifying at Other-PWD cut-off marks.", "hi": "कुल उपलब्ध उम्मीदवार: 37520। फ़ाइल की पाद-टिप्पणियाँ: UR 5070 में OH कट-ऑफ पर योग्य 04 ESM उम्मीदवार शामिल हैं; HH 482 में HH कट-ऑफ पर योग्य 02 ESM उम्मीदवार शामिल हैं; PwBD-Others 426 में Other-PWD कट-ऑफ पर योग्य 10 ESM उम्मीदवार शामिल हैं।" },
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-chsl-2025.cut-offs-tier-1-list-2",
+   "title": { "en": "Tier-I cut-off marks, List 2 - DEO/DEO Grade 'A' (Science Stream)", "hi": "टियर-I कट-ऑफ अंक, सूची 2 - DEO/DEO ग्रेड 'A' (विज्ञान स्ट्रीम)" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off marks", "hi": "कट-ऑफ अंक" },
+    { "en": "Candidates available", "hi": "उपलब्ध उम्मीदवार" }
+   ],
+   "rows": [
+    [
+     "UR",
+     169.54438,
+     82
+    ],
+    [
+     "SC",
+     157.72055,
+     156
+    ],
+    [
+     "ST",
+     152.78518,
+     51
+    ],
+    [
+     "OBC",
+     169.49507,
+     157
+    ],
+    [
+     "EWS",
+     169.54438,
+     68
+    ],
+    [
+     "ESM",
+     128.52723,
+     50
+    ],
+    [
+     "HH",
+     118.61338,
+     50
+    ]
+   ],
+   "note": { "en": "Total candidates available: 614. UR 82 is marked with an asterisk in the file: in addition to the UR candidates, 18 SC, 1 ST, 131 OBC, 68 EWS, 1 ESM, 1 OH and 1 VH candidates qualify at UR cut-off.", "hi": "कुल उपलब्ध उम्मीदवार: 614। फ़ाइल में UR 82 पर तारांकन है: UR उम्मीदवारों के अलावा 18 SC, 1 ST, 131 OBC, 68 EWS, 1 ESM, 1 OH और 1 VH उम्मीदवार UR कट-ऑफ पर योग्य हैं।" },
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-chsl-2025.cut-offs-tier-1-list-3",
+   "title": { "en": "Tier-I cut-off marks, List 3 - DEO/DEO Grade 'A' (other than Science Stream)", "hi": "टियर-I कट-ऑफ अंक, सूची 3 - DEO/DEO ग्रेड 'A' (विज्ञान स्ट्रीम के अलावा)" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Cut-off marks", "hi": "कट-ऑफ अंक" },
+    { "en": "Candidates available", "hi": "उपलब्ध उम्मीदवार" }
+   ],
+   "rows": [
+    [
+     "UR",
+     165.26551,
+     289
+    ],
+    [
+     "SC",
+     158.6339,
+     169
+    ],
+    [
+     "ST",
+     150.43132,
+     104
+    ],
+    [
+     "OBC",
+     165.26551,
+     483
+    ],
+    [
+     "EWS",
+     163.76792,
+     270
+    ],
+    [
+     "ESM",
+     112.53459,
+     350
+    ],
+    [
+     "HH",
+     120.21716,
+     51
+    ],
+    [
+     "PwD Others",
+     108.00288,
+     51
+    ]
+   ],
+   "note": { "en": "Total candidates available: 1767. UR 289 is marked with an asterisk in the file: in addition to the UR candidates, 33 SC, 4 ST, 419 OBC, 205 EWS, 1 ESM, 1 OH, 2 HH, 1 VH and 1 PwD Others candidates qualify at UR cut-off. PwD Others 51 includes 01 ESM candidate qualifying at Other-PWD cut-off marks.", "hi": "कुल उपलब्ध उम्मीदवार: 1767। फ़ाइल में UR 289 पर तारांकन है: UR उम्मीदवारों के अलावा 33 SC, 4 ST, 419 OBC, 205 EWS, 1 ESM, 1 OH, 2 HH, 1 VH और 1 PwD Others उम्मीदवार UR कट-ऑफ पर योग्य हैं। PwD Others 51 में Other-PWD कट-ऑफ पर योग्य 01 ESM उम्मीदवार शामिल है।" },
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-chsl-2025.cut-offs-final-posts",
+   "title": { "en": "Final cut-off marks by post (out of 360)", "hi": "पदवार अंतिम कट-ऑफ अंक (360 में से)" },
+   "head": [
+    { "en": "Post code", "hi": "पद कोड" },
+    { "en": "Post and department", "hi": "पद और विभाग" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" }
+   ],
+   "rows": [
+    [
+     "D54",
+     { "en": "DEO/DEO Grade A, Staff Selection Commission", "hi": "DEO/DEO ग्रेड A, कर्मचारी चयन आयोग" },
+     211,
+     281,
+     285,
+     { "en": "Unfilled", "hi": "खाली रही" },
+     { "en": "Unfilled", "hi": "खाली रही" }
+    ],
+    [
+     "D55",
+     { "en": "DEO/DEO Grade A, Controller General of Accounts", "hi": "DEO/DEO ग्रेड A, महालेखा नियंत्रक" },
+     317,
+     { "en": "Marks not shown", "hi": "अंक नहीं दिए" },
+     310,
+     302,
+     294
+    ],
+    [
+     "D56",
+     { "en": "DEO/DEO Grade A, Ministry of Culture", "hi": "DEO/DEO ग्रेड A, संस्कृति मंत्रालय" },
+     "–",
+     { "en": "Unfilled", "hi": "खाली रही" },
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "L01",
+     { "en": "LDC/JSA, Central Administrative Tribunal", "hi": "LDC/JSA, केंद्रीय प्रशासनिक अधिकरण" },
+     303,
+     300,
+     296,
+     287,
+     295
+    ],
+    [
+     "L02",
+     { "en": "LDC/JSA, Intelligence Bureau", "hi": "LDC/JSA, इंटेलिजेंस ब्यूरो" },
+     298,
+     296,
+     294,
+     285,
+     274
+    ],
+    [
+     "L03",
+     { "en": "LDC/JSA, Department of Science and Technology", "hi": "LDC/JSA, विज्ञान और प्रौद्योगिकी विभाग" },
+     306,
+     302,
+     301,
+     294,
+     284
+    ],
+    [
+     "L04",
+     { "en": "LDC/JSA, Canteen Stores Department", "hi": "LDC/JSA, कैंटीन स्टोर्स विभाग" },
+     296,
+     294,
+     293,
+     285,
+     271
+    ],
+    [
+     "L05",
+     { "en": "LDC/JSA, Department of Telecommunications", "hi": "LDC/JSA, दूरसंचार विभाग" },
+     297,
+     295,
+     294,
+     287,
+     279
+    ],
+    [
+     "L06",
+     { "en": "LDC/JSA, Ministry of Mines", "hi": "LDC/JSA, खान मंत्रालय" },
+     299,
+     295,
+     298,
+     298,
+     272
+    ],
+    [
+     "L07",
+     { "en": "LDC/JSA, Department of Food and Public Distribution", "hi": "LDC/JSA, खाद्य और सार्वजनिक वितरण विभाग" },
+     311,
+     "–",
+     302,
+     291,
+     "–"
+    ],
+    [
+     "L08",
+     { "en": "LDC/JSA, National Commission for Scheduled Tribes", "hi": "LDC/JSA, राष्ट्रीय अनुसूचित जनजाति आयोग" },
+     314,
+     315,
+     314,
+     "–",
+     "–"
+    ],
+    [
+     "L09",
+     { "en": "LDC/JSA, Central Forensic Science Laboratory (DFSS)", "hi": "LDC/JSA, केंद्रीय फॉरेंसिक विज्ञान प्रयोगशाला (DFSS)" },
+     301,
+     "–",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "L10",
+     { "en": "LDC/JSA, Department of Posts", "hi": "LDC/JSA, डाक विभाग" },
+     308,
+     300,
+     306,
+     293,
+     272
+    ],
+    [
+     "L11",
+     { "en": "LDC/JSA, Department of Consumer Affairs", "hi": "LDC/JSA, उपभोक्ता मामले विभाग" },
+     298,
+     296,
+     "–",
+     290,
+     286
+    ],
+    [
+     "L12",
+     { "en": "LDC/JSA, CBI", "hi": "LDC/JSA, CBI" },
+     298,
+     295,
+     295,
+     285,
+     273
+    ],
+    [
+     "L13",
+     { "en": "LDC/JSA, NITI Aayog", "hi": "LDC/JSA, नीति आयोग" },
+     318,
+     "–",
+     314,
+     "–",
+     "–"
+    ],
+    [
+     "L14",
+     { "en": "LDC/JSA, National Investigation Agency", "hi": "LDC/JSA, राष्ट्रीय जांच एजेंसी" },
+     302,
+     297,
+     298,
+     290,
+     272
+    ],
+    [
+     "L15",
+     { "en": "LDC/JSA, Department of Commerce", "hi": "LDC/JSA, वाणिज्य विभाग" },
+     314,
+     312,
+     297,
+     304,
+     281
+    ],
+    [
+     "L16",
+     { "en": "LDC/JSA, Border Roads Organisation (male only)", "hi": "LDC/JSA, सीमा सड़क संगठन (केवल पुरुष)" },
+     293,
+     293,
+     "–",
+     284,
+     269
+    ],
+    [
+     "L17",
+     { "en": "LDC/JSA, Ministry of Electronics and IT", "hi": "LDC/JSA, इलेक्ट्रॉनिक्स और आईटी मंत्रालय" },
+     314,
+     316,
+     "–",
+     "–",
+     303
+    ],
+    [
+     "L18",
+     { "en": "LDC/JSA, Election Commission of India", "hi": "LDC/JSA, भारत निर्वाचन आयोग" },
+     317,
+     317,
+     315,
+     302,
+     "–"
+    ],
+    [
+     "L19",
+     { "en": "LDC/JSA, Ministry of Statistics and Programme Implementation (Admin-III)", "hi": "LDC/JSA, सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (प्रशासन-III)" },
+     305,
+     301,
+     303,
+     296,
+     295
+    ],
+    [
+     "L20",
+     { "en": "LDC/JSA, Controller General of Accounts", "hi": "LDC/JSA, महालेखा नियंत्रक" },
+     301,
+     298,
+     297,
+     289,
+     273
+    ],
+    [
+     "L21",
+     { "en": "LDC/JSA, Directorate General of Aeronautical Quality Assurance", "hi": "LDC/JSA, वैमानिकी गुणवत्ता आश्वासन महानिदेशालय" },
+     298,
+     296,
+     296,
+     285,
+     272
+    ],
+    [
+     "L22",
+     { "en": "LDC/JSA, Ministry of Tourism", "hi": "LDC/JSA, पर्यटन मंत्रालय" },
+     301,
+     295,
+     296,
+     293,
+     "–"
+    ],
+    [
+     "L23",
+     { "en": "LDC/JSA, Department for Promotion of Industry and Internal Trade", "hi": "LDC/JSA, उद्योग और आंतरिक व्यापार संवर्धन विभाग" },
+     300,
+     297,
+     298,
+     290,
+     277
+    ],
+    [
+     "L24",
+     { "en": "LDC/JSA, Directorate of Public Relations", "hi": "LDC/JSA, जनसंपर्क निदेशालय" },
+     301,
+     "–",
+     297,
+     "–",
+     "–"
+    ],
+    [
+     "L25",
+     { "en": "LDC/JSA, Department of Agriculture Cooperation and Farmers Welfare", "hi": "LDC/JSA, कृषि सहकारिता और किसान कल्याण विभाग" },
+     298,
+     295,
+     294,
+     287,
+     280
+    ],
+    [
+     "L26",
+     { "en": "LDC/JSA, Ministry of Civil Aviation", "hi": "LDC/JSA, नागर विमानन मंत्रालय" },
+     300,
+     295,
+     298,
+     286,
+     289
+    ],
+    [
+     "L27",
+     { "en": "LDC/JSA, Ministry of Information and Broadcasting", "hi": "LDC/JSA, सूचना और प्रसारण मंत्रालय" },
+     306,
+     301,
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "L28",
+     { "en": "LDC/JSA, Central Vigilance Commission", "hi": "LDC/JSA, केंद्रीय सतर्कता आयोग" },
+     321,
+     "–",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "L29",
+     { "en": "LDC/JSA, Controller General of Communication Accounts", "hi": "LDC/JSA, संचार लेखा महानियंत्रक" },
+     297,
+     295,
+     296,
+     285,
+     275
+    ],
+    [
+     "L30",
+     { "en": "LDC/JSA, Department of Financial Services", "hi": "LDC/JSA, वित्तीय सेवा विभाग" },
+     304,
+     298,
+     300,
+     295,
+     288
+    ],
+    [
+     "L31",
+     { "en": "LDC/JSA, Ministry of Housing and Urban Affairs", "hi": "LDC/JSA, आवास और शहरी कार्य मंत्रालय" },
+     298,
+     295,
+     294,
+     286,
+     272
+    ],
+    [
+     "L32",
+     { "en": "LDC/JSA, Directorate General of Health Services", "hi": "LDC/JSA, स्वास्थ्य सेवा महानिदेशालय" },
+     297,
+     295,
+     295,
+     288,
+     271
+    ],
+    [
+     "L33",
+     { "en": "LDC/JSA, Ministry of Labour and Employment", "hi": "LDC/JSA, श्रम और रोजगार मंत्रालय" },
+     296,
+     294,
+     296,
+     285,
+     270
+    ],
+    [
+     "L34",
+     { "en": "LDC/JSA, Department of Water Resources, River Development and Ganga Rejuvenation", "hi": "LDC/JSA, जल संसाधन, नदी विकास और गंगा संरक्षण विभाग" },
+     301,
+     297,
+     296,
+     292,
+     281
+    ],
+    [
+     "L35",
+     { "en": "LDC/JSA/Clerk-cum-Typist, Controller General of Defence Accounts", "hi": "LDC/JSA/क्लर्क-कम-टाइपिस्ट, रक्षा लेखा महानियंत्रक" },
+     300,
+     295,
+     294,
+     286,
+     272
+    ],
+    [
+     "L36",
+     { "en": "LDC/JSA, Indian Coast Guard", "hi": "LDC/JSA, भारतीय तटरक्षक" },
+     298,
+     295,
+     294,
+     290,
+     270
+    ],
+    [
+     "L37",
+     { "en": "LDC/JSA, National Informatics Centre", "hi": "LDC/JSA, राष्ट्रीय सूचना विज्ञान केंद्र" },
+     300,
+     295,
+     306,
+     285,
+     272
+    ],
+    [
+     "L38",
+     { "en": "LDC/JSA, Department of Animal Husbandry and Dairying", "hi": "LDC/JSA, पशुपालन और डेयरी विभाग" },
+     296,
+     294,
+     294,
+     304,
+     "–"
+    ],
+    [
+     "L39",
+     { "en": "LDC/JSA, Ministry of Culture", "hi": "LDC/JSA, संस्कृति मंत्रालय" },
+     302,
+     296,
+     298,
+     292,
+     292
+    ],
+    [
+     "L40",
+     { "en": "LDC/JSA, Ministry of Environment, Forest and Climate Change", "hi": "LDC/JSA, पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय" },
+     301,
+     298,
+     298,
+     289,
+     278
+    ],
+    [
+     "L41",
+     { "en": "LDC/JSA, Central Translation Bureau", "hi": "LDC/JSA, केंद्रीय अनुवाद ब्यूरो" },
+     307,
+     "–",
+     "–",
+     287,
+     274
+    ],
+    [
+     "L42",
+     { "en": "LDC/JSA, Armed Forces Headquarters", "hi": "LDC/JSA, सशस्त्र बल मुख्यालय" },
+     306,
+     301,
+     302,
+     293,
+     286
+    ],
+    [
+     "L43",
+     { "en": "LDC/JSA, Central Electricity Authority", "hi": "LDC/JSA, केंद्रीय विद्युत प्राधिकरण" },
+     311,
+     309,
+     "–",
+     298,
+     291
+    ],
+    [
+     "L44",
+     { "en": "LDC/JSA, Lal Bahadur Shastri National Academy of Administration", "hi": "LDC/JSA, लाल बहादुर शास्त्री राष्ट्रीय प्रशासन अकादमी" },
+     315,
+     312,
+     312,
+     304,
+     "–"
+    ],
+    [
+     "L45",
+     { "en": "LDC/JSA, Office of the Registrar General of India", "hi": "LDC/JSA, भारत के महापंजीयक का कार्यालय" },
+     297,
+     295,
+     294,
+     287,
+     "–"
+    ],
+    [
+     "L46",
+     { "en": "LDC/JSA, National Disaster Response Force Academy", "hi": "LDC/JSA, राष्ट्रीय आपदा मोचन बल अकादमी" },
+     296,
+     "–",
+     296,
+     "–",
+     278
+    ],
+    [
+     "L47",
+     { "en": "LDC/JSA, Enforcement Directorate", "hi": "LDC/JSA, प्रवर्तन निदेशालय" },
+     305,
+     303,
+     300,
+     299,
+     298
+    ],
+    [
+     "L48",
+     { "en": "LDC/JSA, Ministry of Textiles", "hi": "LDC/JSA, वस्त्र मंत्रालय" },
+     305,
+     305,
+     "–",
+     "–",
+     283
+    ],
+    [
+     "L49",
+     { "en": "LDC/JSA, Central Hindi Training Institute", "hi": "LDC/JSA, केंद्रीय हिंदी प्रशिक्षण संस्थान" },
+     308,
+     308,
+     309,
+     293,
+     "–"
+    ],
+    [
+     "L50",
+     { "en": "LDC/JSA, Ministry of Ports, Shipping and Waterways", "hi": "LDC/JSA, पत्तन, पोत परिवहन और जलमार्ग मंत्रालय" },
+     297,
+     295,
+     296,
+     286,
+     "–"
+    ],
+    [
+     "L51",
+     { "en": "LDC/JSA, Department of Fisheries", "hi": "LDC/JSA, मत्स्य विभाग" },
+     296,
+     295,
+     295,
+     288,
+     "–"
+    ],
+    [
+     "L52",
+     { "en": "LDC/JSA, Archaeological Survey of India", "hi": "LDC/JSA, भारतीय पुरातत्व सर्वेक्षण" },
+     296,
+     294,
+     294,
+     288,
+     278
+    ],
+    [
+     "L53",
+     { "en": "JHAA, Central Government Health Scheme (HQ)", "hi": "JHAA, केंद्र सरकार स्वास्थ्य योजना (मुख्यालय)" },
+     301,
+     299,
+     297,
+     295,
+     278
+    ]
+   ],
+   "note": { "en": "These are the marks of the last selected candidate for each post and category. Tier II Sections I and II, final result of 7 Oct 2026. \"–\" means no vacancy was listed for the category. \"Unfilled\" means the seat was not filled. \"Marks not shown\" means the seat was filled but SSC prints no marks against that category. ESM, OH, HH, VH and PwD cut-offs are in SSC's write-up.", "hi": "ये हर पद और श्रेणी में अंतिम चयनित उम्मीदवार के अंक हैं। टियर II के खंड I और II, 7 अक्टूबर 2026 का अंतिम परिणाम। \"–\" का मतलब है कि उस श्रेणी के लिए कोई रिक्ति सूची में नहीं थी। \"खाली रही\" का मतलब है कि सीट नहीं भरी गई। \"अंक नहीं दिए\" का मतलब है कि सीट भरी गई, लेकिन SSC ने उस श्रेणी के अंक नहीं दिए। ESM, OH, HH, VH और PwD के कट-ऑफ SSC के परिणाम विवरण में हैं।" },
+   "verified": true,
+   "source": "L2"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "Tier 1 (computer based)", "hi": "टियर 1 (कंप्यूटर आधारित)" },
+   "rows": [
+    {
+     "section": { "en": "English Language", "hi": "अंग्रेज़ी भाषा" },
+     "questions": 25,
+     "marks": 50
+    },
+    {
+     "section": { "en": "General Intelligence", "hi": "सामान्य बुद्धि" },
+     "questions": 25,
+     "marks": 50
+    },
+    {
+     "section": { "en": "Quantitative Aptitude", "hi": "मात्रात्मक योग्यता" },
+     "questions": 25,
+     "marks": 50
+    },
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 25,
+     "marks": 50
+    }
+   ],
+   "minutes": 60,
+   "notes": [
+    { "en": "0.5 mark cut for each wrong answer.", "hi": "हर गलत उत्तर पर 0.5 अंक कटेगा।" },
+    { "en": "60 minutes for all four parts (80 minutes for candidates eligible for a scribe).", "hi": "चारों भाग के लिए 60 मिनट (स्क्राइब के पात्र उम्मीदवारों के लिए 80 मिनट)।" },
+    { "en": "Minimum qualifying marks: UR 30%, OBC and EWS 25%, others 20%.", "hi": "न्यूनतम क्वालीफाइंग अंक: UR 30%, OBC और EWS 25%, अन्य 20%।" }
+   ],
+   "source": "N1"
+  },
+  {
+   "title": { "en": "Tier 2, Session 1", "hi": "टियर 2, सत्र 1" },
+   "rows": [
+    {
+     "section": { "en": "Mathematical Abilities", "hi": "गणितीय क्षमता" },
+     "questions": 30,
+     "marks": 90
+    },
+    {
+     "section": { "en": "Reasoning and General Intelligence", "hi": "तर्कशक्ति और सामान्य बुद्धि" },
+     "questions": 30,
+     "marks": 90
+    },
+    {
+     "section": { "en": "English Language and Comprehension", "hi": "अंग्रेज़ी भाषा और बोध" },
+     "questions": 40,
+     "marks": 120
+    },
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 20,
+     "marks": 60
+    },
+    {
+     "section": { "en": "Computer Knowledge (qualifying)", "hi": "कंप्यूटर ज्ञान (क्वालीफाइंग)" },
+     "questions": 15,
+     "marks": 45
+    }
+   ],
+   "minutes": 135,
+   "notes": [
+    { "en": "1 mark cut for each wrong answer in Sections I, II and III.", "hi": "खंड I, II और III में हर गलत उत्तर पर 1 अंक कटेगा।" },
+    { "en": "Section I (Mathematical Abilities and Reasoning) is 1 hour, Section II (English and General Awareness) is 1 hour, and Section III (Computer Knowledge) is 15 minutes.", "hi": "खंड I (गणितीय क्षमता और तर्कशक्ति) 1 घंटा, खंड II (अंग्रेज़ी और सामान्य जागरूकता) 1 घंटा, और खंड III (कंप्यूटर ज्ञान) 15 मिनट का है।" },
+    { "en": "Session 2 on the same day is a qualifying skill or typing test: DEO 8,000 key depressions per hour (15,000 for the DEO posts in the departments named in Para 8.1) in 15 minutes; LDC/JSA 35 words per minute in English or 30 in Hindi in 10 minutes.", "hi": "उसी दिन सत्र 2 क्वालीफाइंग कौशल या टाइपिंग टेस्ट है: DEO के लिए 15 मिनट में 8,000 की-डिप्रेशन प्रति घंटा (पैरा 8.1 में बताए विभागों के DEO पदों के लिए 15,000); LDC/JSA के लिए 10 मिनट में अंग्रेज़ी 35 या हिंदी 30 शब्द प्रति मिनट।" },
+    { "en": "Minimum qualifying marks in Sections I, II and III: UR 30%, OBC and EWS 25%, others 20%.", "hi": "खंड I, II और III में न्यूनतम क्वालीफाइंग अंक: UR 30%, OBC और EWS 25%, अन्य 20%।" }
+   ],
+   "source": "N1"
+  }
+ ]
+}

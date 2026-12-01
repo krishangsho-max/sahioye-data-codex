@@ -1,0 +1,243 @@
+{
+ "version": 1,
+ "id": "ssc-chsl-2022",
+ "exam": "ssc-chsl",
+ "year": 2022,
+ "name": { "en": "SSC CHSL 2022", "hi": "SSC CHSL 2022" },
+ "updatedAt": "2026-11-20",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC CHSL 2022 on sarkariresult.com", "hi": "SSC CHSL 2022 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-chsl-2022/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "X1": {
+   "title": { "en": "Tier II Answer Key", "hi": "Tier II आंसर की" },
+   "url": "https://ssc.digialm.com//EForms/configuredHtml/2207/82662/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "X2": {
+   "title": { "en": "Tier I Answer Key", "hi": "Tier I Answer Key" },
+   "url": "https://ssc.digialm.com//EForms/configuredHtml/2207/79664/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "X3": {
+   "title": { "en": "Tier I & II Syllabus", "hi": "Tier I & II Syllabus" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2022/12/SSC-CHSL-2022-Tier-I-Tier-II-New-Syllabus.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-chsl-2022.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2022-12-06",
+   "raw": "06/12/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date For Registration", "hi": "Last Date For Registration" },
+   "start": "2023-01-04",
+   "raw": "04/01/2023",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Online Payment Last Date", "hi": "Online Payment Last Date" },
+   "start": "2023-01-05",
+   "raw": "05/01/2023",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.fee-end-2",
+   "kind": "fee-end",
+   "label": { "en": "Offline Payment Last Date", "hi": "Offline Payment Last Date" },
+   "start": "2023-01-06",
+   "raw": "06/01/2023",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2023-01-09",
+   "end": "2023-01-10",
+   "raw": "09-10 January 2023",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.exam-paper-1",
+   "kind": "exam",
+   "label": { "en": "Online Exam Date Paper I", "hi": "Online Exam Date Paper I" },
+   "start": "2023-03-09",
+   "end": "2023-03-21",
+   "raw": "09-21 March 2023",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.answer-key-paper-1",
+   "kind": "answer-key",
+   "label": { "en": "Paper I Answer Key Available", "hi": "Paper I Answer Key Available" },
+   "start": "2023-03-31",
+   "raw": "31 March 2023",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.result-paper-1",
+   "kind": "result",
+   "label": { "en": "Paper I Result Available", "hi": "पेपर I परिणाम उपलब्ध" },
+   "start": "2023-05-19",
+   "raw": "19 May 2023",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.result-paper-1-2",
+   "kind": "result",
+   "label": { "en": "Paper I Additional Result", "hi": "Paper I Additional Result" },
+   "start": "2023-06-02",
+   "raw": "02/06/2023",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.exam-paper-2",
+   "kind": "exam",
+   "label": { "en": "Paper II Exam Date", "hi": "पेपर II परीक्षा तिथि" },
+   "start": "2023-06-26",
+   "raw": "26/06/2023",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.answer-key-paper-2",
+   "kind": "answer-key",
+   "label": { "en": "Paper II Answer Key Available", "hi": "Paper II Answer Key Available" },
+   "start": "2023-07-04",
+   "raw": "04/07/2023",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.other",
+   "kind": "other",
+   "label": { "en": "Option Form Available", "hi": "ऑप्शन फ़ॉर्म उपलब्ध" },
+   "start": "2023-07-22",
+   "raw": "22/07/2023",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.result",
+   "kind": "result",
+   "label": { "en": "Final Result Available", "hi": "अंतिम परिणाम उपलब्ध" },
+   "start": "2023-08-07",
+   "raw": "07/08/2023",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-chsl-2022.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "4,500",
+   "num": 4500,
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST / PH", "hi": "SC / ST / PH" },
+   "value": "0/- (Nil)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/- (Exempted)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.fee-4",
+   "kind": "fee",
+   "label": { "en": "Correction Charge First Time", "hi": "Correction Charge First Time" },
+   "value": "200/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.fee-5",
+   "kind": "fee",
+   "label": { "en": "Correction Charge Second Time", "hi": "Correction Charge Second Time" },
+   "value": "500/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Jan 2022", "hi": "1 जनवरी 2022" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "18 Years",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2022.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "27 Years",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

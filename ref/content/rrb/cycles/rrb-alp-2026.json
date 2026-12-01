@@ -1,0 +1,742 @@
+{
+ "version": 1,
+ "id": "rrb-alp-2026",
+ "exam": "rrb-alp",
+ "year": 2026,
+ "name": { "en": "RRB ALP 2026 (CEN 01/2026)", "hi": "RRB असिस्टेंट लोको पायलट 2026 (CEN 01/2026)" },
+ "updatedAt": "2026-11-29",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 01/2026", "hi": "RRB पोर्टल: CEN 01/2026 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=01/2026&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 01/2026", "hi": "sarkariresult.com पेज, CEN 01/2026" },
+   "url": "https://www.sarkariresult.com/railway/rrb-alp-cen-01-2026/",
+   "date": "2026-11-12",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 01/2026 detailed notification (English)", "hi": "CEN 01/2026 detailed notification (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1780467818641detail_cen_01_2026_eng.pdf/examsDocuments",
+   "date": "2026-05-14",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 01/2026 tentative schedule of CBT-1", "hi": "CEN 01/2026 tentative schedule of CBT-1" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1789992867581ALP_NOTICE_ENGLISH.pdf/examsDocuments",
+   "date": "2026-09-21",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 01/2026 revised notice to check application status", "hi": "CEN 01/2026 revised notice to check application status" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1791961353606revised_application_status.pdf/examsDocuments",
+   "date": "2026-10-14",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 01/2026 city intimation slip and helpdesk notice for CBT-1", "hi": "CEN 01/2026 city intimation slip and helpdesk notice for CBT-1" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1792763913591City_Intimation_alp_eng.pdf/examsDocuments",
+   "date": "2026-10-23",
+   "official": true
+  },
+  "N5": {
+   "title": { "en": "CEN 01/2026 corrigendum 1: enhancement of notified vacancies", "hi": "CEN 01/2026 corrigendum 1: enhancement of notified vacancies" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1794312643076Corrigendum_1_Eng.pdf/examsDocuments",
+   "date": "2026-11-10",
+   "official": true
+  },
+  "N6": {
+   "title": { "en": "CEN 01/2026 CBT-1 questions, responses and answer keys: objection notice", "hi": "CEN 01/2026 CBT-1 questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1794486093027english_objection_notice_final.pdf/examsDocuments",
+   "date": "2026-11-12",
+   "official": true
+  },
+  "OB": {
+   "title": { "en": "Oliveboard: RRB ALP Notification 2026 (revised vacancies, pattern)", "hi": "Oliveboard: RRB ALP Notification 2026" },
+   "url": "https://www.oliveboard.in/rrb-alp-notification/",
+   "date": "2026-11-21",
+   "official": false,
+   "site": "oliveboard.in"
+  },
+  "JJ": {
+   "title": { "en": "JagranJosh: RRB ALP CBT 1 Answer Key 2026 (objection window)", "hi": "JagranJosh: RRB ALP CBT 1 Answer Key 2026" },
+   "url": "https://www.jagranjosh.com/lite/articles/rrb-alp-cbt-1-answer-key-2026-out-direct-link-to-download-response-sheet-pdf-at-rrb-digialm-com-1800019041-1",
+   "official": false,
+   "site": "jagranjosh.com"
+  },
+  "A247": {
+   "title": { "en": "Adda247: RRB ALP Exam Pattern", "hi": "Adda247: RRB ALP Exam Pattern" },
+   "url": "https://www.adda247.com/jobs/rrb-alp-exam-pattern/",
+   "official": false,
+   "site": "adda247.com"
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-alp-2026.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2026-05-14",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-alp-2026.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2026-05-15",
+   "end": "2026-06-14",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2026.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2026-06-14",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2026.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2026-06-16",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2026.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2026-06-17",
+   "end": "2026-06-26",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2026.city-slip-cbt-1",
+   "kind": "city-slip",
+   "label": { "en": "CBT-1 exam city slip", "hi": "CBT-1 परीक्षा शहर पर्ची" },
+   "start": "2026-10-23",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "N4"
+  },
+  {
+   "id": "rrb-alp-2026.admit-card-cbt-1",
+   "kind": "admit-card",
+   "label": { "en": "CBT-1 admit card", "hi": "CBT-1 प्रवेश पत्र" },
+   "start": "2026-10-30",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-alp-2026.exam-cbt-1",
+   "kind": "exam",
+   "label": { "en": "CBT-1 exam", "hi": "CBT-1 परीक्षा" },
+   "start": "2026-11-03",
+   "end": "2026-11-05",
+   "tier": "cbt-1",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2026.answer-key-cbt-1",
+   "kind": "answer-key",
+   "label": { "en": "CBT-1 answer key", "hi": "CBT-1 उत्तर कुंजी" },
+   "start": "2026-11-12",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "N6"
+  },
+  {
+   "id": "rrb-alp-2026.objection-end-cbt-1",
+   "kind": "objection-end",
+   "label": { "en": "Last date to object to CBT-1 answer key", "hi": "CBT-1 उत्तर कुंजी पर आपत्ति की अंतिम तिथि" },
+   "start": "2026-11-19",
+   "note": { "en": "Window closed 19 Nov 2026 at 11:59 PM. Objection fee ₹50 per question plus bank charges.", "hi": "विंडो 19 नवंबर 2026 रात 11:59 बजे बंद हुई। आपत्ति शुल्क ₹50 प्रति प्रश्न + बैंक शुल्क।" },
+   "tier": "cbt-1",
+   "verified": false,
+   "source": "JJ"
+  },
+  {
+    "id": "rrb-alp-2026.application-status",
+    "kind": "other",
+    "label": { "en": "Application status (revised)", "hi": "आवेदन स्थिति (संशोधित)" },
+    "start": "2026-10-14",
+    "note": { "en": "Revised application status.", "hi": "संशोधित आवेदन स्थिति।" },
+    "verified": false,
+    "source": "SR"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-alp-2026.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "14,627",
+   "short": "14,627",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 14627,
+   "verified": false,
+   "source": "OB"
+  },
+  {
+   "id": "rrb-alp-2026.vacancies-note",
+   "kind": "vacancies",
+   "label": { "en": "About the total", "hi": "कुल के बारे में" },
+   "value": { "en": "Corrigendum 1 dated 10 Nov 2026 raised the vacancies from 11,127 to 14,627, adding 3,500 posts. Category split: UR 6,032, OBC 3,662, EWS 1,365, SC 2,309, ST 1,259 (ExSM 1,461 included in the total).", "hi": "10 नवंबर 2026 के शुद्धिपत्र 1 से रिक्तियाँ 11,127 से बढ़कर 14,627 हो गईं, 3,500 पद जुड़े। श्रेणीवार: UR 6,032, OBC 3,662, EWS 1,365, SC 2,309, ST 1,259 (ExSM 1,461 कुल में शामिल)।" },
+   "verified": false,
+   "source": "OB"
+  },
+  {
+   "id": "rrb-alp-2026.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST, ex-servicemen, women, transgender, minorities and EBC.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST, पूर्व सैनिक, महिलाएँ, ट्रांसजेंडर, अल्पसंख्यक और EBC के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2026.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST, ex-servicemen, women, transgender, minorities and EBC, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST, पूर्व सैनिक, महिलाएँ, ट्रांसजेंडर, अल्पसंख्यक और EBC के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2026.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "18 to 30 years on 1 Jul 2026.", "hi": "1 जुलाई 2026 को 18 से 30 वर्ष।" },
+   "short": "18–30",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2026.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "10th (matriculation/SSLC) plus ITI (NCVT/SCVT) in a listed trade, or plus a 3-year diploma in Mechanical, Electrical, Electronics or Automobile Engineering (a degree in these is also accepted).", "hi": "सूचीबद्ध ट्रेड में 10वीं (मैट्रिक/SSLC) के साथ ITI (NCVT/SCVT), या मैकेनिकल, इलेक्ट्रिकल, इलेक्ट्रॉनिक्स या ऑटोमोबाइल इंजीनियरिंग में 3 वर्षीय डिप्लोमा (इनकी डिग्री भी मान्य)।" },
+   "short": "10th + ITI / diploma",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2026.stages",
+   "kind": "stages",
+   "label": { "en": "Selection stages", "hi": "चयन चरण" },
+   "value": { "en": "CBT 1 (screening), CBT 2 (Part A + Part B), Computer Based Aptitude Test (CBAT), document verification and medical examination.", "hi": "CBT 1 (छँटाई), CBT 2 (भाग A + भाग B), कंप्यूटर आधारित योग्यता परीक्षा (CBAT), दस्तावेज़ सत्यापन और चिकित्सा परीक्षा।" },
+   "verified": false,
+   "source": "OB"
+  },
+  {
+   "id": "rrb-alp-2026.pay",
+   "kind": "pay",
+   "label": { "en": "Pay", "hi": "वेतन" },
+   "value": { "en": "Pay Level 2, starting basic pay ₹19,900.", "hi": "वेतन स्तर 2, शुरुआती मूल वेतन ₹19,900।" },
+   "short": "₹19,900",
+   "shortLabel": { "en": "Pay", "hi": "वेतन" },
+   "verified": false,
+   "source": "OB"
+  },
+  {
+   "id": "rrb-alp-2026.qualifying-marks",
+   "kind": "other",
+   "label": { "en": "Minimum qualifying marks", "hi": "न्यूनतम क्वालिफाइंग अंक" },
+   "value": { "en": "CBT 1 and CBT 2 Part A: UR and EWS 40%, OBC-NCL and SC 30%, ST 25%.", "hi": "CBT 1 और CBT 2 के भाग A में UR और EWS के लिए 40%, OBC-NCL और SC के लिए 30%, ST के लिए 25%।" },
+   "verified": false,
+   "source": "A247"
+  },
+  {
+   "id": "rrb-alp-2026.shortlist",
+   "kind": "other",
+   "label": { "en": "Shortlisting", "hi": "उम्मीदवारों की छँटाई" },
+   "value": { "en": "Candidates equal to 8 times the ALP vacancies are shortlisted for the CBAT on CBT 2 Part A marks.", "hi": "CBT 2 के भाग A के अंकों के आधार पर CBAT के लिए ALP रिक्तियों के 8 गुना उम्मीदवार चुने जाते हैं।" },
+   "verified": false,
+   "source": "A247"
+  },
+  {
+   "id": "rrb-alp-2026.medical-standards",
+   "kind": "other",
+   "label": { "en": "Medical standards", "hi": "चिकित्सा मानक" },
+   "value": { "en": "A-1.", "hi": "A-1।" },
+   "verified": false,
+   "source": "A247"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-alp-2026.notice-n1",
+   "date": "2026-05-14",
+   "type": "notice",
+   "title": { "en": "CEN 01/2026 detailed notification (English)", "hi": "CEN 01/2026 detailed notification (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-alp-2026.notice-n2",
+   "date": "2026-09-21",
+   "type": "notice",
+   "title": { "en": "CEN 01/2026 tentative schedule of CBT-1", "hi": "CEN 01/2026 tentative schedule of CBT-1" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-alp-2026.notice-n3",
+   "date": "2026-10-14",
+   "type": "notice",
+   "title": { "en": "CEN 01/2026 revised notice to check application status", "hi": "CEN 01/2026 revised notice to check application status" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-alp-2026.notice-n4",
+   "date": "2026-10-23",
+   "type": "notice",
+   "title": { "en": "CEN 01/2026 city intimation slip and helpdesk notice for CBT-1", "hi": "CEN 01/2026 city intimation slip and helpdesk notice for CBT-1" },
+   "source": "N4"
+  },
+  {
+   "id": "rrb-alp-2026.notice-n5",
+   "date": "2026-11-10",
+   "type": "notice",
+   "title": { "en": "CEN 01/2026 corrigendum 1: enhancement of notified vacancies", "hi": "CEN 01/2026 corrigendum 1: enhancement of notified vacancies" },
+   "source": "N5"
+  },
+  {
+   "id": "rrb-alp-2026.notice-n6",
+   "date": "2026-11-12",
+   "type": "answer-key",
+   "title": { "en": "CEN 01/2026 CBT-1 questions, responses and answer keys: objection notice", "hi": "CEN 01/2026 CBT-1 questions, responses and answer keys: objection notice" },
+   "source": "N6"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-alp-2026.vacancies",
+   "title": { "en": "Vacancies by post and category", "hi": "पद और श्रेणी के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post Name", "hi": "पद" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Assistant Loco Pilot",
+     "6032",
+     "3662",
+     "1365",
+     "2309",
+     "1259",
+     "14627"
+    ]
+   ],
+   "verified": false,
+   "source": "OB"
+  },
+  {
+   "id": "rrb-alp-2026.vacancies-by-rrb",
+   "title": { "en": "Vacancies by RRB and zone", "hi": "RRB और ज़ोन के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "RRB Name", "hi": "RRB" },
+    { "en": "Zone", "hi": "ज़ोन" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "RRB Ahmedabad",
+     "WR",
+     "210",
+     "139",
+     "51",
+     "78",
+     "39",
+     "517"
+    ],
+    [
+     "RRB Ajmer",
+     "NWR",
+     "262",
+     "142",
+     "40",
+     "97",
+     "59",
+     "600"
+    ],
+    [
+     "RRB Ajmer",
+     "WCR",
+     "56",
+     "32",
+     "12",
+     "18",
+     "0",
+     "118"
+    ],
+    [
+     "RRB Prayagraj",
+     "NCR",
+     "284",
+     "65",
+     "44",
+     "37",
+     "27",
+     "457"
+    ],
+    [
+     "RRB Prayagraj",
+     "NR",
+     "62",
+     "42",
+     "15",
+     "23",
+     "11",
+     "153"
+    ],
+    [
+     "RRB Bengaluru",
+     "SWR",
+     "80",
+     "54",
+     "20",
+     "31",
+     "15",
+     "200"
+    ],
+    [
+     "RRB Bhopal",
+     "WCR",
+     "194",
+     "117",
+     "15",
+     "74",
+     "23",
+     "423"
+    ],
+    [
+     "RRB Bhopal",
+     "WR",
+     "29",
+     "14",
+     "4",
+     "13",
+     "0",
+     "60"
+    ],
+    [
+     "RRB Bhubaneswar",
+     "ECoR",
+     "545",
+     "308",
+     "129",
+     "179",
+     "90",
+     "1251"
+    ],
+    [
+     "RRB Bilaspur",
+     "CR",
+     "131",
+     "87",
+     "32",
+     "48",
+     "24",
+     "322"
+    ],
+    [
+     "RRB Bilaspur",
+     "SECR",
+     "167",
+     "105",
+     "40",
+     "59",
+     "29",
+     "400"
+    ],
+    [
+     "RRB Chandigarh",
+     "NR",
+     "56",
+     "49",
+     "20",
+     "39",
+     "23",
+     "187"
+    ],
+    [
+     "RRB Chennai",
+     "SR",
+     "93",
+     "41",
+     "14",
+     "24",
+     "14",
+     "186"
+    ],
+    [
+     "RRB Gorakhpur",
+     "NER",
+     "28",
+     "17",
+     "12",
+     "11",
+     "37",
+     "105"
+    ],
+    [
+     "RRB Guwahati",
+     "NFR",
+     "272",
+     "164",
+     "68",
+     "109",
+     "63",
+     "676"
+    ],
+    [
+     "RRB Jammu-Srinagar",
+     "NR",
+     "158",
+     "110",
+     "44",
+     "58",
+     "30",
+     "400"
+    ],
+    [
+     "RRB Kolkata",
+     "ER",
+     "282",
+     "186",
+     "68",
+     "107",
+     "61",
+     "704"
+    ],
+    [
+     "RRB Kolkata",
+     "SER",
+     "399",
+     "43",
+     "50",
+     "125",
+     "110",
+     "727"
+    ],
+    [
+     "RRB Malda",
+     "ER",
+     "109",
+     "73",
+     "27",
+     "41",
+     "20",
+     "270"
+    ],
+    [
+     "RRB Malda",
+     "SER",
+     "180",
+     "120",
+     "44",
+     "66",
+     "33",
+     "443"
+    ],
+    [
+     "RRB Mumbai",
+     "CR",
+     "290",
+     "344",
+     "138",
+     "207",
+     "99",
+     "1078"
+    ],
+    [
+     "RRB Mumbai",
+     "SCR",
+     "67",
+     "52",
+     "18",
+     "14",
+     "8",
+     "159"
+    ],
+    [
+     "RRB Mumbai",
+     "WR",
+     "54",
+     "37",
+     "15",
+     "20",
+     "11",
+     "137"
+    ],
+    [
+     "RRB Muzaffarpur",
+     "ECR",
+     "91",
+     "69",
+     "34",
+     "82",
+     "66",
+     "342"
+    ],
+    [
+     "RRB Patna",
+     "ECR",
+     "62",
+     "41",
+     "15",
+     "23",
+     "12",
+     "153"
+    ],
+    [
+     "RRB Ranchi",
+     "ECR",
+     "287",
+     "190",
+     "71",
+     "105",
+     "52",
+     "705"
+    ],
+    [
+     "RRB Ranchi",
+     "SER",
+     "434",
+     "282",
+     "109",
+     "223",
+     "103",
+     "1151"
+    ],
+    [
+     "RRB Secunderabad",
+     "ECoR",
+     "387",
+     "228",
+     "33",
+     "119",
+     "57",
+     "824"
+    ],
+    [
+     "RRB Secunderabad",
+     "SCR",
+     "492",
+     "328",
+     "122",
+     "181",
+     "92",
+     "1215"
+    ],
+    [
+     "RRB Siliguri",
+     "NFR",
+     "243",
+     "161",
+     "60",
+     "90",
+     "46",
+     "600"
+    ],
+    [
+     "RRB Thiruvananthapuram",
+     "SR",
+     "28",
+     "22",
+     "1",
+     "8",
+     "5",
+     "64"
+    ],
+    [
+     "All RRBs",
+     "",
+     "6032",
+     "3662",
+     "1365",
+     "2309",
+     "1259",
+     "14627"
+    ]
+   ],
+   "verified": false,
+   "source": "OB"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "CBT 1", "hi": "CBT 1" },
+   "rows": [
+    {
+     "section": { "en": "Mathematics, Mental Ability (General Intelligence and Reasoning), General Science", "hi": "गणित, मानसिक योग्यता (सामान्य बुद्धिमत्ता और तर्कशक्ति), सामान्य विज्ञान" },
+     "questions": 75,
+     "marks": 75
+    }
+   ],
+   "minutes": 60,
+   "notes": [
+    { "en": "75 questions, 75 marks. 1/3 mark cut for each wrong answer. CBT 1 is a screening test; its marks do not count in the final merit.", "hi": "75 प्रश्न, 75 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। CBT 1 छँटाई परीक्षा है; इसके अंक अंतिम मेरिट में नहीं गिने जाते।" },
+    { "en": "The notification does not fix a subject-wise split. General Awareness was removed from CBT 1 under CEN 01/2026.", "hi": "अधिसूचना में विषयवार बंटवारा तय नहीं है। CEN 01/2026 में CBT 1 से सामान्य जागरूकता हटा दी गई है।" }
+   ],
+   "source": "OB"
+  },
+  {
+   "title": { "en": "CBT 2 – Part A", "hi": "CBT 2 – भाग A" },
+   "rows": [
+    {
+     "section": { "en": "Mathematics, General Intelligence & Reasoning, Basic Science & Engineering", "hi": "गणित, सामान्य बुद्धि और तर्कशक्ति, बुनियादी विज्ञान और इंजीनियरिंग" },
+     "questions": 100,
+     "marks": 100
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. Part A marks shortlist candidates for CBAT and carry 50% weight in the final merit.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। भाग A के अंक CBAT के लिए छँटाई करते हैं और अंतिम मेरिट में 50% भार रखते हैं।" },
+    { "en": "No fixed subject-wise split for Part A was found in the sources checked.", "hi": "जाँची गई स्रोतों में भाग A का तय विषयवार बंटवारा नहीं मिला।" }
+   ],
+   "source": "OB"
+  },
+  {
+   "title": { "en": "CBT 2 – Part B", "hi": "CBT 2 – भाग B" },
+   "rows": [
+    {
+     "section": { "en": "Relevant trade", "hi": "संबंधित ट्रेड" },
+     "questions": 75,
+     "marks": 75
+    }
+   ],
+   "minutes": 60,
+   "notes": [
+    { "en": "75 questions, 75 marks. 1/3 mark cut for each wrong answer. Part B is qualifying only: at least 35% marks are needed.", "hi": "75 प्रश्न, 75 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। भाग B केवल क्वालिफाइंग है: कम से कम 35% अंक चाहिए।" },
+    { "en": "Final merit: 50% CBT 2 Part A + 50% CBAT. In the CBAT, a minimum T-score of 42 is needed in each test battery.", "hi": "अंतिम मेरिट: 50% CBT 2 भाग A + 50% CBAT। CBAT में हर टेस्ट बैटरी में कम से कम 42 T-स्कोर चाहिए।" }
+   ],
+   "source": "OB"
+  }
+ ],
+ "sectionState": {
+  "cutoffs": "not_announced"
+ }
+}

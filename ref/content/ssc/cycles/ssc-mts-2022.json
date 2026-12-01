@@ -1,0 +1,195 @@
+{
+ "version": 1,
+ "id": "ssc-mts-2022",
+ "exam": "ssc-mts",
+ "year": 2022,
+ "name": { "en": "SSC MTS 2022", "hi": "SSC MTS 2022" },
+ "updatedAt": "2026-11-20",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC MTS 2022 on sarkariresult.com", "hi": "SSC MTS 2022 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-mts-havaldar-2022/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "X1": {
+   "title": { "en": "Final Answer Key", "hi": "अंतिम उत्तर कुंजी" },
+   "url": "https://ssc.digialm.com/EForms/configuredHtml/2207/82672/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "X2": {
+   "title": { "en": "State Code with Format", "hi": "State Code with Format" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2023/01/SSC-MTS-State-Prefrence-Form.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "X3": {
+   "title": { "en": "Syllabus", "hi": "Syllabus" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2023/01/SSC-MTS-and-Havaldar-Syllabus.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-mts-2022.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2023-01-18",
+   "raw": "18/01/2023",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2022.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2023-02-24",
+   "raw": "24/02/2023 upto 11 PM Only",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2022.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Pay Fee Online Last Date", "hi": "ऑनलाइन शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2023-02-26",
+   "raw": "26/02/2023",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2022.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2023-03-02",
+   "end": "2023-03-03",
+   "raw": "02-03 March 2023",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2022.exam-paper-1",
+   "kind": "exam",
+   "label": { "en": "CBT Exam Date Paper I", "hi": "CBT Exam Date Paper I" },
+   "raw": "02-19 May 2023 & 13-20 June 2023",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2022.answer-key-tier-1",
+   "kind": "answer-key",
+   "label": { "en": "Tier I Answer Key Available", "hi": "Tier I Answer Key Available" },
+   "start": "2023-06-28",
+   "raw": "28/06/2023",
+   "tier": "tier-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2022.result-tier-1",
+   "kind": "result",
+   "label": { "en": "Tier I Result Available", "hi": "Tier I Result Available" },
+   "start": "2023-09-02",
+   "raw": "02/09/2023",
+   "tier": "tier-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2022.result",
+   "kind": "result",
+   "label": { "en": "Final Result Available", "hi": "अंतिम परिणाम उपलब्ध" },
+   "start": "2023-10-18",
+   "raw": "18/10/2023",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2022.final-answer-key",
+   "kind": "final-answer-key",
+   "label": { "en": "Final Answer Key Available", "hi": "फाइनल आंसर की उपलब्ध" },
+   "start": "2023-11-03",
+   "raw": "03/11/2023",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2022.marks",
+   "kind": "marks",
+   "label": { "en": "Marks Available", "hi": "अंक उपलब्ध" },
+   "start": "2023-11-07",
+   "raw": "07/11/2023",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-mts-2022.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "12,523",
+   "num": 12523,
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2022.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2022.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST", "hi": "SC / ST" },
+   "value": "0/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2022.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/- (Exempted)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2022.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Jan 2023", "hi": "1 जनवरी 2023" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2022.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "18 Years",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2022.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "25 – 27 Years (Post Wise)",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

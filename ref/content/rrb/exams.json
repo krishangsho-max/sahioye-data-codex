@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "exams": [
+    {
+      "id": "rrb-alp",
+      "name": {
+        "en": "RRB Assistant Loco Pilot",
+        "hi": "असिस्टेंट लोको पायलट"
+      },
+      "short": {
+        "en": "ALP",
+        "hi": "असिस्टेंट लोको पायलट"
+      },
+      "level": "mixed",
+      "syllabus": "rrb-alp"
+    },
+    {
+      "id": "rrb-technician",
+      "name": {
+        "en": "RRB Technician",
+        "hi": "तकनीशियन"
+      },
+      "short": {
+        "en": "Technician",
+        "hi": "तकनीशियन"
+      },
+      "level": "mixed",
+      "syllabus": "rrb-technician"
+    },
+    {
+      "id": "rrb-je",
+      "name": {
+        "en": "RRB JE, DMS and CMA",
+        "hi": "RRB JE, DMS and CMA"
+      },
+      "short": {
+        "en": "JE / DMS / CMA",
+        "hi": "JE / DMS / CMA"
+      },
+      "level": "diploma",
+      "syllabus": "rrb-je"
+    },
+    {
+      "id": "rrb-paramedical",
+      "name": {
+        "en": "RRB Paramedical Categories",
+        "hi": "पैरामेडिकल श्रेणियाँ"
+      },
+      "short": {
+        "en": "Paramedical",
+        "hi": "पैरामेडिकल"
+      },
+      "level": "mixed",
+      "syllabus": "rrb-paramedical"
+    },
+    {
+      "id": "rrb-section-controller",
+      "name": {
+        "en": "RRB Section Controller",
+        "hi": "RRB Section Controller"
+      },
+      "short": {
+        "en": "Section Controller",
+        "hi": "Section Controller"
+      },
+      "level": "graduate",
+      "syllabus": "rrb-section-controller"
+    },
+    {
+      "id": "rrb-station-master",
+      "name": {
+        "en": "RRB Station Master",
+        "hi": "RRB Station Master"
+      },
+      "short": {
+        "en": "Station Master",
+        "hi": "Station Master"
+      },
+      "level": "graduate"
+    },
+    {
+      "id": "rrb-ntpc-graduate",
+      "name": {
+        "en": "RRB NTPC (Graduate)",
+        "hi": "गैर-तकनीकी लोकप्रिय श्रेणियाँ (एनटीपीसी) – स्नातक"
+      },
+      "short": {
+        "en": "NTPC Graduate",
+        "hi": "एनटीपीसी (स्नातक)"
+      },
+      "level": "graduate",
+      "syllabus": "rrb-ntpc-graduate"
+    },
+    {
+      "id": "rrb-ntpc-undergraduate",
+      "name": {
+        "en": "RRB NTPC (Undergraduate)",
+        "hi": "गैर-तकनीकी लोकप्रिय श्रेणियाँ (एनटीपीसी) – पूर्व-स्नातक"
+      },
+      "short": {
+        "en": "NTPC Undergraduate",
+        "hi": "एनटीपीसी (पूर्व-स्नातक)"
+      },
+      "level": "12th",
+      "syllabus": "rrb-ntpc-undergraduate"
+    },
+    {
+      "id": "rrb-level1",
+      "name": {
+        "en": "RRB Level 1 (Group D)",
+        "hi": "Level 1 (Group D)"
+      },
+      "short": {
+        "en": "Level-1 / Group-D",
+        "hi": "लेवल-1 / ग्रुप-डी"
+      },
+      "level": "10th",
+      "syllabus": "rrb-level1"
+    },
+    {
+      "id": "rrb-ministerial-isolated",
+      "name": {
+        "en": "RRB Ministerial and Isolated Categories",
+        "hi": "RRB Ministerial and Isolated Categories"
+      },
+      "short": {
+        "en": "Ministerial & Isolated",
+        "hi": "Ministerial & Isolated"
+      },
+      "level": "mixed",
+      "syllabus": "rrb-ministerial-isolated"
+    },
+    {
+      "id": "rrb-rpf-si",
+      "name": {
+        "en": "RPF Sub-Inspector (Executive)",
+        "hi": "उप-निरीक्षक (कार्यकारी), आरपीएफ / आरपीएसएफ"
+      },
+      "short": {
+        "en": "RPF Sub-Inspector",
+        "hi": "उप-निरीक्षक (कार्यकारी)"
+      },
+      "level": "graduate",
+      "syllabus": "rrb-rpf-si"
+    },
+    {
+      "id": "rrb-rpf-constable",
+      "name": {
+        "en": "RPF Constable (Executive)",
+        "hi": "कांस्टेबल (कार्यकारी), आरपीएफ / आरपीएसएफ"
+      },
+      "short": {
+        "en": "RPF Constable",
+        "hi": "कांस्टेबल (कार्यकारी)"
+      },
+      "level": "10th",
+      "syllabus": "rrb-rpf-constable"
+    }
+  ]
+}

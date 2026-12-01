@@ -1,0 +1,361 @@
+{
+ "version": 1,
+ "id": "ssc-cpo-2024",
+ "exam": "ssc-cpo",
+ "year": 2024,
+ "name": { "en": "SSC CPO 2024", "hi": "SSC CPO 2024" },
+ "updatedAt": "2026-11-23",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC CPO 2024 on sarkariresult.com", "hi": "SSC CPO 2024 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-cpo-si-2024/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "L1": {
+   "title": { "en": "Final Marks", "hi": "Final Marks" },
+   "url": "https://ssc.gov.in/login",
+   "official": true
+  },
+  "L2": {
+   "title": { "en": "Final Mark Notice", "hi": "Final Mark Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write-up,%20Final%20Marks,%20SI%20CPO-2024.pdf",
+   "official": true
+  },
+  "X1": {
+   "title": { "en": "Paper II Answer Key Notice (Additional Candidate)", "hi": "Paper II Answer Key Notice (Additional Candidate)" },
+   "url": "https://doc.sarkariresults.org.in/CPO%202024%20Paper-II%2030.04.2025%20answer%20key%20write%20up.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "X2": {
+   "title": { "en": "PET/PST Revised Result (Result)", "hi": "PET/PST Revised Result (Result)" },
+   "url": "https://doc.sarkariresults.org.in/Result_22042025.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "X3": {
+   "title": { "en": "PET/PST Revised Result (Notice)", "hi": "PET/PST Revised Result (Notice)" },
+   "url": "https://doc.sarkariresults.org.in/Writeup_22042025_1.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "L3": {
+   "title": { "en": "Paper II Answer Key Notice", "hi": "Paper II Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write-up,%20Tentative%20Answer%20Key%20,%20CPO-2024%20(Paper-II)_12325.pdf",
+   "official": true
+  },
+  "L4": {
+   "title": { "en": "PET/PST Revised Result (Result)", "hi": "PET/PST Revised Result (Result)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/RR-RD02-1_5325.pdf",
+   "official": true
+  },
+  "L5": {
+   "title": { "en": "PET/PST Revised Result (Notice)", "hi": "PET/PST Revised Result (Notice)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Appd%20Write%20up_sicpo_5325.pdf",
+   "official": true
+  },
+  "X4": {
+   "title": { "en": "Paper II Exam City Notice", "hi": "Paper II Exam City Notice" },
+   "url": "https://doc.sarkariresults.org.in/sipco_ac_27_02_2025%20(1).pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "L6": {
+   "title": { "en": "PET/PST Result (List 1)", "hi": "PET/PST Result (List 1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST-1_sicpo2024_03022025.pdf",
+   "official": true
+  },
+  "L7": {
+   "title": { "en": "PET/PST Result (List 2)", "hi": "PET/PST Result (List 2)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST-2_sicpo2024_03022025.pdf",
+   "official": true
+  },
+  "L8": {
+   "title": { "en": "PET/PST Result (List 3)", "hi": "PET/PST Result (List 3)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST-3_sicpo2024_03022025.pdf",
+   "official": true
+  },
+  "L9": {
+   "title": { "en": "PET/PST Result Notice", "hi": "PET/PST Result Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeupcpopetpst2024_03022025.pdf",
+   "official": true
+  },
+  "L10": {
+   "title": { "en": "Paper I Marks Notice", "hi": "Paper I Marks Notice" },
+   "url": "https://ssc.gov.in/home",
+   "official": true
+  },
+  "L11": {
+   "title": { "en": "Paper I Result (Male)", "hi": "Paper I Result (Male)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST-22924.pdf",
+   "official": true
+  },
+  "L12": {
+   "title": { "en": "Paper I Result (Female)", "hi": "Paper I Result (Female)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST-12924.pdf",
+   "official": true
+  },
+  "X5": {
+   "title": { "en": "Paper I Notice / Cutoff", "hi": "Paper I Notice / Cutoff" },
+   "url": "https://ssc.digialm.com/EForms/configuredHtml/32874/89692/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "L13": {
+   "title": { "en": "Answer Key Notice", "hi": "Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CPO%202024%20final%20marks%20write%20up.pdf",
+   "official": true
+  },
+  "L14": {
+   "title": { "en": "Exam Notice", "hi": "Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/schedule%20exam%2008.04.2024.pdf",
+   "official": true
+  },
+  "L15": {
+   "title": { "en": "CORRIGENDUM Notice 15/03/2024", "hi": "CORRIGENDUM Notice 15/03/2024" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_15032024.pdf",
+   "official": true
+  },
+  "L16": {
+   "title": { "en": "Notification (SSC CPO SI Notification 2024)", "hi": "Notification (SSC CPO SI Notification 2024)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/final%20notice%20cpo%202024%2004.03.2024.pdf",
+   "official": true
+  },
+  "X6": {
+   "title": { "en": "Syllabus (SSC CPO SI Syllabus)", "hi": "Syllabus (SSC CPO SI Syllabus)" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2022/08/SSC-CPO-SI-Detailed-Syllabus-2022.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "L17": {
+   "title": { "en": "Official Website (SSC Gov Official Website)", "hi": "Official Website (SSC Gov Official Website)" },
+   "url": "https://ssc.gov.in/",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-cpo-2024.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2024-03-04",
+   "raw": "04/03/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2024-03-28",
+   "raw": "28/03/2024 upto 11 PM",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Fee Payment Last Date", "hi": "शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2024-03-29",
+   "raw": "29/03/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2024-03-30",
+   "end": "2024-03-31",
+   "raw": "30-31 March 2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.exam-paper-1",
+   "kind": "exam",
+   "label": { "en": "Exam Date Paper I", "hi": "परीक्षा तिथि पेपर I" },
+   "start": "2024-06-27",
+   "end": "2024-06-29",
+   "raw": "27-29 June 2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.answer-key-paper-1",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available Paper I", "hi": "Answer Key Available Paper I" },
+   "start": "2024-07-05",
+   "raw": "05/07/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.result-paper-1",
+   "kind": "result",
+   "label": { "en": "Result Available Paper I", "hi": "Result Available Paper I" },
+   "start": "2024-09-02",
+   "raw": "02/09/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.marks-paper-1",
+   "kind": "marks",
+   "label": { "en": "Marks Available Paper I", "hi": "Marks Available Paper I" },
+   "start": "2024-10-24",
+   "raw": "24/10/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.result-pet",
+   "kind": "result",
+   "label": { "en": "Result Available PET/PST", "hi": "Result Available PET/PST" },
+   "start": "2025-02-03",
+   "raw": "03/02/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.exam-paper-2",
+   "kind": "exam",
+   "label": { "en": "Exam Date Paper II", "hi": "परीक्षा तिथि पेपर II" },
+   "start": "2025-03-08",
+   "raw": "08/03/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.city-slip-paper-2",
+   "kind": "city-slip",
+   "label": { "en": "Paper II Exam City Available", "hi": "Paper II Exam City Available" },
+   "start": "2025-02-27",
+   "raw": "27/02/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.answer-key-paper-2",
+   "kind": "answer-key",
+   "label": { "en": "Paper II Answer Key Available", "hi": "Paper II Answer Key Available" },
+   "start": "2025-03-12",
+   "raw": "12/03/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.result-pet-2",
+   "kind": "result",
+   "label": { "en": "Revised Result Available PET/PST", "hi": "Revised Result Available PET/PST" },
+   "start": "2025-04-22",
+   "raw": "22/04/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.answer-key-paper-2-2",
+   "kind": "answer-key",
+   "label": { "en": "Additional Candidate Paper II Answer Key", "hi": "Additional Candidate Paper II Answer Key" },
+   "start": "2025-05-05",
+   "raw": "05/05/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.marks",
+   "kind": "marks",
+   "label": { "en": "Final Marks Available", "hi": "Final Marks Available" },
+   "start": "2026-07-24",
+   "raw": "24/07/2026",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-cpo-2024.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "4,187",
+   "num": 4187,
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST / EXs", "hi": "SC / ST / पूर्व सैनिक" },
+   "value": "0/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/- (Exempted)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.fee-4",
+   "kind": "fee",
+   "label": { "en": "Correction Charge", "hi": "सुधार शुल्क" },
+   "value": "200/- First Time",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.fee-5",
+   "kind": "fee",
+   "label": { "en": "Correction Charge", "hi": "सुधार शुल्क" },
+   "value": "500/- (Second Time)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Aug 2024", "hi": "1 अगस्त 2024" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "20 Years.",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cpo-2024.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "25 Years.",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

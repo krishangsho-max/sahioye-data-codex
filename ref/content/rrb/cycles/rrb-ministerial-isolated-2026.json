@@ -1,0 +1,435 @@
+{
+ "version": 1,
+ "id": "rrb-ministerial-isolated-2026",
+ "exam": "rrb-ministerial-isolated",
+ "year": 2026,
+ "name": { "en": "RRB Ministerial and Isolated Categories 2026 (CEN 09/2026)", "hi": "RRB Ministerial and Isolated Categories 2026 (CEN 09/2026)" },
+ "updatedAt": "2026-11-24",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 09/2026", "hi": "RRB पोर्टल: CEN 09/2026 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=09/2026&loc=ajmer&status=1",
+   "official": true
+  },
+  "A": {
+   "title": { "en": "RRB apply portal: Latest Updates", "hi": "RRB आवेदन पोर्टल: ताज़ा सूचनाएँ" },
+   "url": "https://www.rrbapply.gov.in/#/auth/landing",
+   "date": "2026-11-20",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 09/2026", "hi": "sarkariresult.com पेज, CEN 09/2026" },
+   "url": "https://www.sarkariresult.com/2026/rrb-ministerial-isolated-cen-09-2026/",
+   "date": "2026-11-05",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 09/2026 detailed notification: Isolated Categories (English)", "hi": "CEN 09/2026 detailed notification: Isolated Categories (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1793953984257Detailed_CEN_09-2026_English_Version.pdf/examsDocuments",
+   "date": "2026-11-05",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 09/2026 corrigendum 1", "hi": "CEN 09/2026 corrigendum 1" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1794293702501Notice_on_CEN_09-2026_Iso-_ENG.pdf/examsDocuments",
+   "date": "2026-11-09",
+   "official": true
+  },
+  "GJA": {
+   "title": { "en": "govtjobsalert.in page for CEN 09/2026", "hi": "govtjobsalert.in पेज, CEN 09/2026" },
+   "url": "https://govtjobsalert.in/rrb-isolated-categories-recruitment-2026/",
+   "date": "2026-11-09",
+   "official": false,
+   "site": "govtjobsalert.in"
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-ministerial-isolated-2026.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2026-11-05",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2026.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2026-11-05",
+   "end": "2026-12-04",
+   "verified": true,
+   "source": "A"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2026.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2026-12-04",
+   "verified": true,
+   "source": "A"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2026.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2026-12-06",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2026.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2026-12-07",
+   "end": "2026-12-16",
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-ministerial-isolated-2026.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "191",
+   "short": "191",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 191,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2026.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST, ex-servicemen, PwBD, women, transgender, minorities and EBC.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST, पूर्व सैनिक, दिव्यांग, महिलाएँ, ट्रांसजेंडर, अल्पसंख्यक और EBC के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2026.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST, ex-servicemen, PwBD, women, transgender, minorities and EBC, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST, पूर्व सैनिक, दिव्यांग, महिलाएँ, ट्रांसजेंडर, अल्पसंख्यक और EBC के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2026.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "As on 1 Jan 2027: 18–30 years for Lab Assistant Gr. III, 18–32 for Public Prosecutor, 18–33 for Senior Publicity Inspector, Junior Translator/Hindi and Staff and Welfare Inspector, 18–35 for Scientific Assistant (Training), 18–40 for Chief Law Assistant.", "hi": "1 जनवरी 2027 को: लैब असिस्टेंट ग्रेड III के लिए 18–30 वर्ष, लोक अभियोजक के लिए 18–32, वरिष्ठ प्रचार निरीक्षक, कनिष्ठ अनुवादक/हिंदी और स्टाफ और कल्याण निरीक्षक के लिए 18–33, वैज्ञानिक सहायक (प्रशिक्षण) के लिए 18–35, मुख्य विधि सहायक के लिए 18–40।" },
+   "short": "18–40, by post",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "GJA"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2026.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Post-wise: for example a law degree (Chief Law Assistant, Public Prosecutor), a master's degree in Hindi or English (Junior Translator/Hindi), or a degree or diploma in public relations or journalism (Senior Publicity Inspector).", "hi": "पद अनुसार: जैसे विधि की डिग्री (मुख्य विधि सहायक, लोक अभियोजक), हिंदी या अंग्रेज़ी में स्नातकोत्तर (कनिष्ठ अनुवादक/हिंदी), या जनसंपर्क या पत्रकारिता में डिग्री या डिप्लोमा (वरिष्ठ प्रचार निरीक्षक)।" },
+   "short": "By post",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2026.vacancies-by-post",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies by post", "hi": "पद के अनुसार रिक्तियाँ" },
+   "value": { "en": "Junior Translator/Hindi 79; Lab Assistant Gr. III 36; Staff and Welfare Inspector 27; Public Prosecutor 21; Chief Law Assistant 17; Senior Publicity Inspector 8; Scientific Assistant (Training) 3.", "hi": "कनिष्ठ अनुवादक/हिंदी 79; लैब असिस्टेंट ग्रेड III 36; स्टाफ और कल्याण निरीक्षक 27; लोक अभियोजक 21; मुख्य विधि सहायक 17; वरिष्ठ प्रचार निरीक्षक 8; वैज्ञानिक सहायक (प्रशिक्षण) 3।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2026.stages",
+   "kind": "stages",
+   "label": { "en": "Stages", "hi": "चरण" },
+   "value": { "en": "Single-stage CBT, then a qualifying Translation Test for Junior Translator/Hindi only, Document Verification and Medical Examination. DV calls candidates equal to the vacancies of each RRB, by CBT merit and post preference.", "hi": "एक चरण की CBT, फिर सिर्फ कनिष्ठ अनुवादक/हिंदी के लिए क्वालिफाइंग अनुवाद परीक्षा, दस्तावेज़ सत्यापन और चिकित्सा परीक्षा। दस्तावेज़ सत्यापन के लिए हर RRB की रिक्तियों के बराबर उम्मीदवार CBT मेरिट और पद वरीयता से बुलाए जाते हैं।" },
+   "verified": false,
+   "source": "GJA"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2026.pay",
+   "kind": "pay",
+   "label": { "en": "Pay", "hi": "वेतन" },
+   "value": { "en": "Pay Level 7 (₹44,900) for Chief Law Assistant and Public Prosecutor; Level 6 (₹35,400) for Senior Publicity Inspector, Junior Translator/Hindi, Staff and Welfare Inspector and Scientific Assistant (Training); Level 2 (₹19,900) for Lab Assistant Gr. III.", "hi": "मुख्य विधि सहायक और लोक अभियोजक के लिए पे लेवल 7 (₹44,900); वरिष्ठ प्रचार निरीक्षक, कनिष्ठ अनुवादक/हिंदी, स्टाफ और कल्याण निरीक्षक और वैज्ञानिक सहायक (प्रशिक्षण) के लिए लेवल 6 (₹35,400); लैब असिस्टेंट ग्रेड III के लिए लेवल 2 (₹19,900)।" },
+   "short": "₹19,900–44,900",
+   "shortLabel": { "en": "Pay", "hi": "वेतन" },
+   "verified": false,
+   "source": "GJA"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2026.fee-modification",
+   "kind": "fee",
+   "label": { "en": "Modification fee", "hi": "सुधार शुल्क" },
+   "value": { "en": "₹250 for each modification in the correction window, non-refundable.", "hi": "सुधार विंडो में हर सुधार के लिए ₹250, वापस नहीं होगा।" },
+   "verified": false,
+   "source": "GJA"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2026.horizontal-reservation",
+   "kind": "other",
+   "label": { "en": "Horizontal reservation", "hi": "क्षैतिज आरक्षण" },
+   "value": { "en": "12 Ex-Servicemen seats (including 1 added by corrigendum 1 for Lab Assistant Gr. III at RRB Mumbai) and 17 PwBD seats (10 VI, 7 LD) sit inside the post totals above.", "hi": "12 पूर्व सैनिक सीटें (लैब असिस्टेंट ग्रेड III, RRB मुंबई के लिए शुद्धिपत्र 1 से जोड़ी गई 1 सीट सहित) और 17 दिव्यांग सीटें (10 VI, 7 LD) ऊपर दिए पदवार कुल में शामिल हैं।" },
+   "verified": false,
+   "source": "GJA"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-ministerial-isolated-2026.notice-n1",
+   "date": "2026-11-05",
+   "type": "notice",
+   "title": { "en": "CEN 09/2026 detailed notification: Isolated Categories (English)", "hi": "CEN 09/2026 detailed notification: Isolated Categories (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2026.notice-n2",
+   "date": "2026-11-09",
+   "type": "notice",
+   "title": { "en": "CEN 09/2026 corrigendum 1: 1 Ex-Servicemen vacancy added for Lab Assistant Gr. III at RRB Mumbai", "hi": "CEN 09/2026 शुद्धिपत्र 1: लैब असिस्टेंट ग्रेड III, RRB मुंबई के लिए 1 पूर्व सैनिक रिक्ति जोड़ी गई" },
+   "source": "N2"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-ministerial-isolated-2026.vacancies",
+   "title": { "en": "Vacancies by post and category", "hi": "पद और श्रेणी के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post Name", "hi": "पद" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Chief Law Assistant",
+     "9",
+     "5",
+     "1",
+     "2",
+     "0",
+     "17"
+    ],
+    [
+     "Public Prosecutor",
+     "9",
+     "4",
+     "1",
+     "4",
+     "3",
+     "21"
+    ],
+    [
+     "Senior Publicity Inspector",
+     "6",
+     "2",
+     "0",
+     "0",
+     "0",
+     "8"
+    ],
+    [
+     "Junior Translator/Hindi",
+     "35",
+     "19",
+     "5",
+     "12",
+     "8",
+     "79"
+    ],
+    [
+     "Staff and Welfare Inspector",
+     "17",
+     "4",
+     "1",
+     "3",
+     "2",
+     "27"
+    ],
+    [
+     "Scientific Assistant (Training)",
+     "2",
+     "1",
+     "0",
+     "0",
+     "0",
+     "3"
+    ],
+    [
+     "Lab Assistant Gr. III (Chemist & Metallurgist)",
+     "20",
+     "6",
+     "4",
+     "5",
+     "1",
+     "36"
+    ],
+    [
+     "All posts",
+     "98",
+     "41",
+     "12",
+     "26",
+     "14",
+     "191"
+    ]
+   ],
+   "verified": false,
+   "source": "GJA"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2026.vacancies-by-rrb",
+   "title": { "en": "Vacancies by RRB", "hi": "RRB के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "RRB Name", "hi": "RRB" },
+    { "en": "Total Post", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "RRB Ajmer",
+     "2"
+    ],
+    [
+     "RRB Bengaluru",
+     "4"
+    ],
+    [
+     "RRB Bhopal",
+     "3"
+    ],
+    [
+     "RRB Bhubaneswar",
+     "6"
+    ],
+    [
+     "RRB Bilaspur",
+     "1"
+    ],
+    [
+     "RRB Chandigarh",
+     "31"
+    ],
+    [
+     "RRB Chennai",
+     "11"
+    ],
+    [
+     "RRB Gorakhpur",
+     "15"
+    ],
+    [
+     "RRB Guwahati",
+     "30"
+    ],
+    [
+     "RRB Jammu-Srinagar",
+     "8"
+    ],
+    [
+     "RRB Kolkata",
+     "31"
+    ],
+    [
+     "RRB Mumbai",
+     "12"
+    ],
+    [
+     "RRB Patna",
+     "1"
+    ],
+    [
+     "RRB Prayagraj",
+     "7"
+    ],
+    [
+     "RRB Secunderabad",
+     "21"
+    ],
+    [
+     "RRB Siliguri",
+     "8"
+    ]
+   ],
+   "verified": false,
+   "source": "GJA"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "CBT (all posts except Junior Translator/Hindi)", "hi": "CBT (कनिष्ठ अनुवादक/हिंदी को छोड़कर सभी पद)" },
+   "rows": [
+    {
+     "section": { "en": "Professional Ability", "hi": "व्यावसायिक योग्यता" },
+     "questions": 50,
+     "marks": 50
+    },
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 15,
+     "marks": 15
+    },
+    {
+     "section": { "en": "General Intelligence and Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 15,
+     "marks": 15
+    },
+    {
+     "section": { "en": "Mathematics", "hi": "गणित" },
+     "questions": 10,
+     "marks": 10
+    },
+    {
+     "section": { "en": "General Science", "hi": "सामान्य विज्ञान" },
+     "questions": 10,
+     "marks": 10
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. Scribe users get 120 minutes.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। स्क्राइब वालों को 120 मिनट मिलते हैं।" },
+    { "en": "Qualifying marks: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%. The section-wise split is indicative.", "hi": "क्वालिफाइंग अंक: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%। खंडवार बंटवारा सांकेतिक है।" }
+   ],
+   "source": "GJA"
+  },
+  {
+   "title": { "en": "CBT (Junior Translator/Hindi)", "hi": "CBT (कनिष्ठ अनुवादक/हिंदी)" },
+   "rows": [
+    {
+     "section": { "en": "Hindi Language", "hi": "हिंदी भाषा" },
+     "questions": 30,
+     "marks": 30
+    },
+    {
+     "section": { "en": "English Language", "hi": "अंग्रेज़ी भाषा" },
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "section": { "en": "General Knowledge, General Intelligence, Simple Arithmetic and Basics of Computer", "hi": "सामान्य ज्ञान, सामान्य बुद्धि, सरल अंकगणित और कंप्यूटर की मूल बातें" },
+     "questions": 50,
+     "marks": 50
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. Scribe users get 120 minutes.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। स्क्राइब वालों को 120 मिनट मिलते हैं।" },
+    { "en": "A qualifying Translation Test follows (60% pass marks); merit uses CBT marks alone.", "hi": "इसके बाद क्वालिफाइंग अनुवाद परीक्षा होती है (60% पास अंक); मेरिट सिर्फ CBT अंकों से बनती है।" }
+   ],
+   "source": "GJA"
+  }
+ ],
+ "sectionState": {
+  "cutoffs": "not_announced"
+ }
+}

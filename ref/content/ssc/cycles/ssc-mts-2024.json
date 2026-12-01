@@ -1,0 +1,307 @@
+{
+ "version": 1,
+ "id": "ssc-mts-2024",
+ "exam": "ssc-mts",
+ "year": 2024,
+ "name": { "en": "SSC MTS 2024", "hi": "SSC MTS 2024" },
+ "updatedAt": "2026-11-23",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC MTS 2024 on sarkariresult.com", "hi": "SSC MTS 2024 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-mts-2024-new/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "L1": {
+   "title": { "en": "Marks", "hi": "Marks" },
+   "url": "https://ssc.gov.in/login",
+   "official": true
+  },
+  "L2": {
+   "title": { "en": "Marks Notice", "hi": "Marks Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/MTS_marks_module_28325.pdf",
+   "official": true
+  },
+  "X1": {
+   "title": { "en": "Final Answer Key", "hi": "अंतिम उत्तर कुंजी" },
+   "url": "https://ssc.digialm.com//EForms/configuredHtml/32874/89696/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "L3": {
+   "title": { "en": "Final Answer Key Notice", "hi": "Final Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/approved_writeup_26425.pdf",
+   "official": true
+  },
+  "L4": {
+   "title": { "en": "Final Result (List 1)", "hi": "Final Result (List 1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL-MTS-LIST1_12325.pdf",
+   "official": true
+  },
+  "L5": {
+   "title": { "en": "Final Result (List 2)", "hi": "Final Result (List 2)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL-HAV-LIST2_12325.pdf",
+   "official": true
+  },
+  "L6": {
+   "title": { "en": "Final Result (List 3)", "hi": "Final Result (List 3)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ZWHELDLIST3-12325.pdf",
+   "official": true
+  },
+  "L7": {
+   "title": { "en": "Final Result (List 4)", "hi": "Final Result (List 4)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ZC-D-RLIST4_12325.pdf",
+   "official": true
+  },
+  "L8": {
+   "title": { "en": "Final Result (List 1)", "hi": "Final Result (List 1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/DEPTALOC-LIST5_12325.pdf",
+   "official": true
+  },
+  "L9": {
+   "title": { "en": "Final Result Cutoff / Notice", "hi": "Final Result Cutoff / Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write-up,%20Final%20Result-%20MTS-2024_12325.pdf",
+   "official": true
+  },
+  "X2": {
+   "title": { "en": "Final Vacancy Details", "hi": "Final Vacancy Details" },
+   "url": "https://doc.sarkariresults.org.in/final%20vacancy%20of%20MTS(NT)%20and%20Havaldar(CBIC%20CBN)2024_3325.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "L10": {
+   "title": { "en": "Tier I Result", "hi": "Tier I Result" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL-HAV21.pdf",
+   "official": true
+  },
+  "L11": {
+   "title": { "en": "Tier I Result Notice", "hi": "Tier I Result Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeuphavaldar2024_21.pdf",
+   "official": true
+  },
+  "L12": {
+   "title": { "en": "Answer Key Notice", "hi": "Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/tentative%20answer%20key%20mts%202024_291124.pdf",
+   "official": true
+  },
+  "L13": {
+   "title": { "en": "Photo and Signature Instruction Notice", "hi": "Photo and Signature Instruction Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/instructions_photo_signature_15_08_2024.pdf",
+   "official": true
+  },
+  "L14": {
+   "title": { "en": "Correction Notice", "hi": "Correction Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/IMPORTANT%20NOTICE..pdf",
+   "official": true
+  },
+  "X3": {
+   "title": { "en": "Exam Notice", "hi": "Exam Notice" },
+   "url": "https://doc.sarkariresults.org.in/SarkariResult_ExamDate_IMPORTANT%20NOTICE-MTS-2024_13824.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "L15": {
+   "title": { "en": "Apply Online", "hi": "ऑनलाइन आवेदन" },
+   "url": "https://ssc.gov.in/",
+   "official": true
+  },
+  "X4": {
+   "title": { "en": "Vacancy Increase Notice", "hi": "Vacancy Increase Notice" },
+   "url": "https://doc.sarkariresults.org.in/upload/corrigendum%20to%20MTS%202024%20pdf31724.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "X5": {
+   "title": { "en": "Date Extended Notice", "hi": "Date Extended Notice" },
+   "url": "https://doc.sarkariresults.org.in/upload/important%20notice%20to%20MTS%202024%20pdf31724.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "L16": {
+   "title": { "en": "Notification", "hi": "अधिसूचना" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/NoticeOfMTSNT_20240627.pdf",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-mts-2024.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2024-06-27",
+   "raw": "27/06/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2024-08-03",
+   "raw": "03/08/2024 upto 11 PM",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Pay Fee Online Last Date", "hi": "ऑनलाइन शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2024-08-04",
+   "raw": "04/08/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2024-08-16",
+   "end": "2024-08-17",
+   "raw": "16-17 August 2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.exam-paper-1",
+   "kind": "exam",
+   "label": { "en": "CBT Exam Date Paper I", "hi": "CBT Exam Date Paper I" },
+   "start": "2024-09-30",
+   "end": "2024-11-14",
+   "raw": "30/09/2024 to 14/11/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.answer-key-paper-1",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Paper I", "hi": "Answer Key Paper I" },
+   "start": "2024-11-29",
+   "raw": "29 November 2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.result-paper-1",
+   "kind": "result",
+   "label": { "en": "Result Paper I", "hi": "Result Paper I" },
+   "start": "2025-01-21",
+   "raw": "21/01/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.exam-pet",
+   "kind": "exam",
+   "label": { "en": "PET/PST Exam Date", "hi": "PET/PST Exam Date" },
+   "start": "2025-02-05",
+   "end": "2025-02-12",
+   "raw": "05-12 February 2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.other",
+   "kind": "other",
+   "label": { "en": "Final Vacancy Details", "hi": "Final Vacancy Details" },
+   "start": "2025-03-03",
+   "raw": "03 March 2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.result",
+   "kind": "result",
+   "label": { "en": "Final Result Available", "hi": "अंतिम परिणाम उपलब्ध" },
+   "start": "2025-03-12",
+   "raw": "12/03/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.final-answer-key",
+   "kind": "final-answer-key",
+   "label": { "en": "Final Answer Key", "hi": "अंतिम उत्तर कुंजी" },
+   "start": "2025-03-26",
+   "raw": "26 March 2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.marks",
+   "kind": "marks",
+   "label": { "en": "Marks Available", "hi": "अंक उपलब्ध" },
+   "start": "2025-03-28",
+   "raw": "28 March 2025",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-mts-2024.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "9,583",
+   "num": 9583,
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST", "hi": "SC / ST" },
+   "value": "0/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/- (Exempted)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Aug 2024", "hi": "1 अगस्त 2024" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "18 Years .",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2024.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "25 – 27 Years (Post Wise)",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

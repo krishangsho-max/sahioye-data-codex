@@ -1,0 +1,227 @@
+{
+ "version": 1,
+ "id": "ssc-selection-post-8",
+ "exam": "ssc-selection-post",
+ "year": 2020,
+ "name": { "en": "SSC Selection Post Phase 8 (2020)", "hi": "SSC Selection Post Phase 8 (2020)" },
+ "updatedAt": "2026-11-20",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC Selection Post Phase 8 (2020) on sarkariresult.com", "hi": "SSC Selection Post Phase 8 (2020) on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-selection-post-viii-2020/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "X1": {
+   "title": { "en": "Answer Key", "hi": "उत्तर कुंजी" },
+   "url": "https://ssc.digialm.com/EForms/configuredHtml/2207/64626/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "X2": {
+   "title": { "en": "Admit Card (NR Delhi Region)", "hi": "Admit Card (NR Delhi Region)" },
+   "url": "https://www.sscnr.net.in/newlook/Status_SelectionPosts_Exam_PH_VIII_2020/Instructions.aspx",
+   "official": false,
+   "site": "sscnr.net.in",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-selection-post-8.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2020-02-21",
+   "raw": "21/02/2020",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2020-03-20",
+   "raw": "20/03/2020 Upto 05:00 PM Only",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last Date Pay Exam Fee", "hi": "परीक्षा शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2020-03-23",
+   "raw": "23/03/2020",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.fee-end-2",
+   "kind": "fee-end",
+   "label": { "en": "Last Date Offline Payment", "hi": "Last Date Offline Payment" },
+   "start": "2020-03-25",
+   "raw": "25/03/2020",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.other",
+   "kind": "other",
+   "label": { "en": "Change Exam District", "hi": "Change Exam District" },
+   "start": "2020-09-26",
+   "end": "2020-09-29",
+   "raw": "26-29 September 2020",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.exam",
+   "kind": "exam",
+   "label": { "en": "CBT Exam Date", "hi": "CBT परीक्षा तिथि" },
+   "start": "2020-11-06",
+   "end": "2020-11-10",
+   "raw": "06-10 November 2020",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card Available", "hi": "एडमिट कार्ड उपलब्ध" },
+   "start": "2020-10-29",
+   "raw": "29/10/2020",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.exam-2",
+   "kind": "exam",
+   "label": { "en": "Bihar State CBT Exam Date", "hi": "Bihar State CBT Exam Date" },
+   "start": "2020-12-14",
+   "raw": "14/12/2020",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available", "hi": "आंसर की उपलब्ध" },
+   "start": "2020-12-27",
+   "end": "2020-12-31",
+   "raw": "27-31 December 2020",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.result",
+   "kind": "result",
+   "label": { "en": "Result Available", "hi": "परिणाम उपलब्ध" },
+   "start": "2021-04-12",
+   "raw": "12/04/2021",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.admit-card-dv",
+   "kind": "admit-card",
+   "label": { "en": "DV Test Admit Available", "hi": "DV Test Admit Available" },
+   "start": "2022-06-10",
+   "raw": "10/06/2022",
+   "tier": "dv",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.result-2",
+   "kind": "result",
+   "label": { "en": "Additional Result Available", "hi": "अतिरिक्त परिणाम उपलब्ध" },
+   "start": "2022-07-04",
+   "raw": "04/07/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.document-verification",
+   "kind": "document-verification",
+   "label": { "en": "Post Cat CR11720 & CR10420 DV Test Exam Date", "hi": "Post Cat CR11720 & CR10420 DV Test Exam Date" },
+   "start": "2022-08-08",
+   "end": "2022-08-10",
+   "raw": "08-10 August 2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.result-3",
+   "kind": "result",
+   "label": { "en": "Additional Result Available", "hi": "अतिरिक्त परिणाम उपलब्ध" },
+   "start": "2022-09-07",
+   "raw": "07/09/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.result-4",
+   "kind": "result",
+   "label": { "en": "New Additional Result Available", "hi": "New Additional Result Available" },
+   "start": "2022-12-15",
+   "raw": "15/12/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.result-5",
+   "kind": "result",
+   "label": { "en": "New Additional Result Available", "hi": "New Additional Result Available" },
+   "start": "2022-12-21",
+   "raw": "21/12/2022",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-selection-post-8.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "1,300+",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC", "hi": "General / OBC" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST / PH / Women", "hi": "SC / ST / PH / Women" },
+   "value": "0/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Jan 2020", "hi": "1 जनवरी 2020" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-selection-post-8.age-1",
+   "kind": "age",
+   "label": { "en": "Age Limit", "hi": "आयु सीमा" },
+   "value": "18-30 Years Post Wise",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

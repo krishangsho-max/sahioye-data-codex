@@ -1,0 +1,1346 @@
+{
+ "version": 1,
+ "id": "rrb-ntpc-undergraduate-2025",
+ "exam": "rrb-ntpc-undergraduate",
+ "year": 2025,
+ "name": { "en": "RRB NTPC Undergraduate 2025 (CEN 07/2025)", "hi": "RRB एनटीपीसी (पूर्व-स्नातक) 2025 (CEN 07/2025)" },
+ "updatedAt": "2026-11-25",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 07/2025", "hi": "RRB पोर्टल: CEN 07/2025 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=07/2025&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 07/2025", "hi": "sarkariresult.com पेज, CEN 07/2025" },
+   "url": "https://www.sarkariresult.com/railway/rrb-ntpc-ug-07-2025/",
+   "date": "2026-11-17",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 07/2025 detailed notification (English)", "hi": "CEN 07/2025 detailed notification (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1762325939510Detailed_CEN_07_2025_NTPC_Under_Graduate_English.pdf/examsDocuments",
+   "date": "2025-10-28",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 07/2025 corrigendum 1", "hi": "CEN 07/2025 corrigendum 1" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1768198728409Corrigendum-1-CEN-07-2025-NTPC-UG-combined.pdf/examsDocuments",
+   "date": "2025-11-27",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 07/2025 tentative schedule of CBT-1", "hi": "CEN 07/2025 tentative schedule of CBT-1" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1778228385113CEN_07-2025_Tentative_Schedule_%28Eng%29_%282%29-639117020879665857.pdf/examsDocuments",
+   "date": "2026-04-13",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 07/2025 revised tentative schedule of CBT-1", "hi": "CEN 07/2025 revised tentative schedule of CBT-1" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1781189407266NOTICE_REGARDING_REVISED_TENTATIVE_SCHEDULE_OF_CBT_1_CEN_07-2025_NTPC_UG.pdf/examsDocuments",
+   "date": "2026-06-01",
+   "official": true
+  },
+  "N5": {
+   "title": { "en": "CEN 07/2025 CBT-1 questions, responses and answer keys: objection notice", "hi": "CEN 07/2025 CBT-1 questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1783057181798Objection_Tracker_CBT_I_07-2025_NTPC_UnderGraduate_English-combined_removed.pdf/examsDocuments",
+   "date": "2026-06-27",
+   "official": true
+  },
+  "N6": {
+   "title": { "en": "CEN 07/2025 tentative schedule of CBT-2", "hi": "CEN 07/2025 tentative schedule of CBT-2" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1787579200472CBT_2_Schedule_07-2025.pdf/examsDocuments",
+   "date": "2026-08-24",
+   "official": true
+  },
+  "N7": {
+   "title": { "en": "CEN 07/2025 CBT-2 questions, responses and answer keys: objection notice", "hi": "CEN 07/2025 CBT-2 questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1790166849359objection_07-2025_english.pdf/examsDocuments",
+   "date": "2026-09-23",
+   "official": true
+  },
+  "N8": {
+   "title": { "en": "CEN 07/2025 tentative schedule of CBTST", "hi": "CEN 07/2025 tentative schedule of CBTST" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1793605352744CBTST_exam_notice_07_2025_-_English_%26_Hindi.pdf/examsDocuments",
+   "date": "2026-11-02",
+   "official": true
+  },
+  "TB": {
+   "title": { "en": "RRB NTPC UG CBT 2 Cut Off 2026 Out, Zone Wise and Category Wise Cut Off (CEN 07/2025), Testbook", "hi": "RRB NTPC UG CBT 2 Cut Off 2026, Testbook" },
+   "url": "https://testbook.com/news/rrb-ntpc-ug-cbt-2-cut-off-2026-out/",
+   "date": "2026-11-01",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "TBA": {
+   "title": { "en": "RRB NTPC Cut Off 2026, Check CBT 1, CBT 2, Final Cut Off Marks Zone Wise, Testbook", "hi": "RRB NTPC Cut Off 2026, Testbook" },
+   "url": "http://testbook.com/amp/rrb-ntpc/cut-off",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "JJ": {
+   "title": { "en": "RRB NTPC Eligibility 2025: Age Limit & Educational Qualification, JagranJosh", "hi": "RRB NTPC Eligibility 2025, JagranJosh" },
+   "url": "https://www.jagranjosh.com/articles/rrb-ntpc-eligibility-criteria-2025-age-limit-qualification-1800003922-1",
+   "official": false,
+   "site": "jagranjosh.com"
+  },
+  "JAI": {
+   "title": { "en": "RRB NTPC Main Result 2026 OUT: CBT 2 Merit List & Cutoff", "hi": "RRB NTPC Main Result 2026, jobsalertsindia" },
+   "url": "https://jobsalertsindia.com/rrb-ntpc-2026-main-result-cbt-2-merit-list/",
+   "date": "2026-11-22",
+   "official": false,
+   "site": "jobsalertsindia.com"
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-ntpc-undergraduate-2025.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2025-10-28",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2025-10-28",
+   "end": "2025-12-04",
+   "note": { "en": "Applications opened 28 Oct 2025; the closing date was extended from 27 Nov to 4 Dec 2025 by Corrigendum-1.", "hi": "आवेदन 28 अक्टूबर 2025 से शुरू हुए; अंतिम तिथि शुद्धिपत्र से 27 नवंबर से बढ़ाकर 4 दिसंबर 2025 की गई।" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2025-12-04",
+   "note": { "en": "The last date was extended from 27 Nov to 4 Dec 2025.", "hi": "अंतिम तिथि 27 नवंबर से बढ़ाकर 4 दिसंबर 2025 की गई।" },
+   "verified": true,
+   "source": "N2"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2025-12-06",
+   "note": { "en": "Fee last date extended from 29 Nov to 6 Dec 2025 by Corrigendum-1 (27 Nov 2025, p.1).", "hi": "शुल्क की अंतिम तिथि शुद्धिपत्र-1 (27 नवंबर 2025, पृष्ठ 1) से 29 नवंबर से बढ़ाकर 6 दिसंबर 2025 की गई।" },
+   "verified": true,
+   "source": "N2"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2025-12-07",
+   "end": "2025-12-16",
+   "note": { "en": "Modification window 7–16 Dec 2025 (Corrigendum-1, 27 Nov 2025, p.1).", "hi": "सुधार विंडो 7–16 दिसंबर 2025 (शुद्धिपत्र-1, 27 नवंबर 2025, पृष्ठ 1)।" },
+   "verified": true,
+   "source": "N2"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.application-status",
+   "kind": "other",
+   "label": { "en": "Application status", "hi": "आवेदन स्थिति" },
+   "start": "2026-02-06",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.city-slip-cbt-1",
+   "kind": "city-slip",
+   "label": { "en": "CBT-1 exam city slip", "hi": "CBT-1 परीक्षा शहर पर्ची" },
+   "start": "2026-04-27",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.admit-card-cbt-1",
+   "kind": "admit-card",
+   "label": { "en": "CBT-1 admit card", "hi": "CBT-1 प्रवेश पत्र" },
+   "start": "2026-05-03",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.exam-cbt-1",
+   "kind": "exam",
+   "label": { "en": "CBT-1 exam", "hi": "CBT-1 परीक्षा" },
+   "start": "2026-05-07",
+   "end": "2026-06-20",
+   "note": { "en": "Held in several blocks: 7 to 9 May, then 13 to 20 June 2026.", "hi": "कई चरणों में हुई: 7 से 9 मई, फिर 13 से 20 जून 2026।" },
+   "tier": "cbt-1",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.answer-key-cbt-1",
+   "kind": "answer-key",
+   "label": { "en": "CBT-1 answer key", "hi": "CBT-1 उत्तर कुंजी" },
+   "start": "2026-06-27",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "N5"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.result-cbt-1",
+   "kind": "result",
+   "label": { "en": "CBT-1 result", "hi": "CBT-1 परिणाम" },
+   "start": "2026-08-24",
+   "note": { "en": "Shortlist and cut-off for CBT-2.", "hi": "CBT-2 के लिए सूची और कट-ऑफ।" },
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.marks-cbt-1",
+   "kind": "marks",
+   "label": { "en": "CBT-1 score card", "hi": "CBT-1 स्कोर कार्ड" },
+   "start": "2026-08-26",
+   "tier": "cbt-1",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.city-slip-cbt-2",
+   "kind": "city-slip",
+   "label": { "en": "CBT-2 exam city slip", "hi": "CBT-2 परीक्षा शहर पर्ची" },
+   "start": "2026-09-07",
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.admit-card-cbt-2",
+   "kind": "admit-card",
+   "label": { "en": "CBT-2 admit card", "hi": "CBT-2 प्रवेश पत्र" },
+   "start": "2026-09-13",
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.exam-cbt-2",
+   "kind": "exam",
+   "label": { "en": "CBT-2 exam", "hi": "CBT-2 परीक्षा" },
+   "start": "2026-09-17",
+   "tier": "cbt-2",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.answer-key-cbt-2",
+   "kind": "answer-key",
+   "label": { "en": "CBT-2 answer key", "hi": "CBT-2 उत्तर कुंजी" },
+   "start": "2026-09-23",
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "N7"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.result-cbt-2",
+   "kind": "result",
+   "label": { "en": "CBT-2 result", "hi": "CBT-2 परिणाम" },
+   "start": "2026-10-30",
+   "note": { "en": "Shortlist and cut-off for the CBTST.", "hi": "CBTST के लिए सूची और कट-ऑफ।" },
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.marks-cbt-2",
+   "kind": "marks",
+   "label": { "en": "CBT-2 score card", "hi": "CBT-2 स्कोर कार्ड" },
+   "start": "2026-10-30",
+   "note": { "en": "Score cards went live at 5 PM on the result day.", "hi": "परिणाम वाले दिन शाम 5 बजे स्कोर कार्ड जारी हुए।" },
+   "tier": "cbt-2",
+   "verified": false,
+   "source": "JAI"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.city-slip-cbtst",
+   "kind": "city-slip",
+   "label": { "en": "CBTST exam city slip", "hi": "CBTST परीक्षा शहर पर्ची" },
+   "start": "2026-11-17",
+   "tier": "cbtst",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.admit-card-cbtst",
+   "kind": "admit-card",
+   "label": { "en": "CBTST admit card", "hi": "CBTST प्रवेश पत्र" },
+   "start": "2026-11-24",
+   "tier": "cbtst",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.exam-cbtst",
+   "kind": "exam",
+   "label": { "en": "CBTST exam", "hi": "CBTST परीक्षा" },
+   "start": "2026-11-27",
+   "tier": "cbtst",
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-ntpc-undergraduate-2025.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "3,058",
+   "short": "3,058",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 3058,
+   "note": { "en": "Grand total 3,058 (CEN 07/2025, p.4).", "hi": "कुल 3,058 (CEN 07/2025, पृष्ठ 4)।" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST, PwBD and women.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST, दिव्यांग और महिलाएँ के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "note": { "en": "CEN 07/2025, para 7.0 (p.10) and 7.4 (p.11).", "hi": "CEN 07/2025, पैरा 7.0 (पृष्ठ 10) और 7.4 (पृष्ठ 11)।" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST, PwBD and women, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST, दिव्यांग और महिलाएँ के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "note": { "en": "CEN 07/2025, para 7.0 (p.10) and 7.4 (p.11).", "hi": "CEN 07/2025, पैरा 7.0 (पृष्ठ 10) और 7.4 (पृष्ठ 11)।" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "18 to 30 years on 1 Jan 2026.", "hi": "1 जनवरी 2026 को 18 से 30 वर्ष।" },
+   "short": "18–30",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "note": { "en": "Age reckoned on 1 Jan 2026 (CEN 07/2025, paras 5.0–5.1, p.9; Corrigendum-1 keeps the same date).", "hi": "आयु 1 जनवरी 2026 को गिनी जाएगी (CEN 07/2025, पैरा 5.0–5.1, पृष्ठ 9; शुद्धिपत्र-1 में यही तिथि)।" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "12th (+2) pass with at least 50% aggregate marks. The 50% is not required for SC, ST, PwBD, Ex-servicemen, or candidates with a higher qualification.", "hi": "12वीं (+2) पास, कुल मिलाकर कम से कम 50% अंक। SC, ST, दिव्यांग, पूर्व सैनिक और उच्च योग्यता वाले उम्मीदवारों के लिए 50% ज़रूरी नहीं।" },
+   "short": "12th pass",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "note": { "en": "CEN 07/2025, para 6.0 (p.10) and Annexure A (p.30).", "hi": "CEN 07/2025, पैरा 6.0 (पृष्ठ 10) और अनुलग्नक A (पृष्ठ 30)।" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.stages",
+   "kind": "stages",
+   "label": { "en": "Stages", "hi": "चरण" },
+   "value": { "en": "CBT 1, CBT 2, then the typing skill test (CBTST) for Accounts Clerk cum Typist and Junior Clerk cum Typist only, then Document Verification and Medical Examination. CBTST needs 30 words a minute in English or 25 in Hindi and is qualifying only. Commercial cum Ticket Clerk and Trains Clerk go to document verification directly after CBT 2.", "hi": "CBT 1, CBT 2, फिर टाइपिंग टेस्ट (CBTST) — सिर्फ अकाउंट्स क्लर्क कम टाइपिस्ट और जूनियर क्लर्क कम टाइपिस्ट के लिए — फिर दस्तावेज़ सत्यापन और चिकित्सा परीक्षा। CBTST में अंग्रेज़ी में 30 या हिंदी में 25 शब्द प्रति मिनट चाहिए, यह केवल क्वालीफाइंग है। कमर्शियल कम टिकट क्लर्क और ट्रेन्स क्लर्क CBT 2 के बाद सीधे दस्तावेज़ सत्यापन में जाते हैं।" },
+   "note": { "en": "CEN 07/2025, paras 13.0–13.5 (pp.18–21).", "hi": "CEN 07/2025, पैरा 13.0–13.5 (पृष्ठ 18–21)।" },
+   "verified": true,
+   "source": "N1"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-ntpc-undergraduate-2025.notice-n1",
+   "date": "2025-10-28",
+   "type": "notice",
+   "title": { "en": "CEN 07/2025 detailed notification (English)", "hi": "CEN 07/2025 detailed notification (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.notice-n2",
+   "date": "2025-11-27",
+   "type": "notice",
+   "title": { "en": "CEN 07/2025 corrigendum 1", "hi": "CEN 07/2025 corrigendum 1" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.notice-n3",
+   "date": "2026-04-13",
+   "type": "notice",
+   "title": { "en": "CEN 07/2025 tentative schedule of CBT-1", "hi": "CEN 07/2025 tentative schedule of CBT-1" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.notice-n4",
+   "date": "2026-06-01",
+   "type": "notice",
+   "title": { "en": "CEN 07/2025 revised tentative schedule of CBT-1", "hi": "CEN 07/2025 revised tentative schedule of CBT-1" },
+   "source": "N4"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.notice-n5",
+   "date": "2026-06-27",
+   "type": "answer-key",
+   "title": { "en": "CEN 07/2025 CBT-1 questions, responses and answer keys: objection notice", "hi": "CEN 07/2025 CBT-1 questions, responses and answer keys: objection notice" },
+   "source": "N5"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.notice-n6",
+   "date": "2026-08-24",
+   "type": "notice",
+   "title": { "en": "CEN 07/2025 tentative schedule of CBT-2", "hi": "CEN 07/2025 tentative schedule of CBT-2" },
+   "source": "N6"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.notice-n7",
+   "date": "2026-09-23",
+   "type": "answer-key",
+   "title": { "en": "CEN 07/2025 CBT-2 questions, responses and answer keys: objection notice", "hi": "CEN 07/2025 CBT-2 questions, responses and answer keys: objection notice" },
+   "source": "N7"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.notice-n8",
+   "date": "2026-11-02",
+   "type": "notice",
+   "title": { "en": "CEN 07/2025 tentative schedule of CBTST", "hi": "CEN 07/2025 tentative schedule of CBTST" },
+   "source": "N8"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-ntpc-undergraduate-2025.vacancies",
+   "title": { "en": "Vacancies by post", "hi": "पद के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post Name", "hi": "पद" },
+    { "en": "Pay Level", "hi": "पे लेवल" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Commercial cum Ticket Clerk",
+     "Level 3 (₹21,700)",
+     "2424"
+    ],
+    [
+     "Accounts Clerk cum Typist",
+     "Level 2 (₹19,900)",
+     "394"
+    ],
+    [
+     "Junior Clerk cum Typist",
+     "Level 2 (₹19,900)",
+     "163"
+    ],
+    [
+     "Trains Clerk",
+     "Level 2 (₹19,900)",
+     "77"
+    ],
+    [
+     "Total",
+     "",
+     "3058"
+    ]
+   ],
+   "verified": false,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.cbt-1-cutoffs",
+   "title": { "en": "CBT-1 cut-off marks (for CBT-2 shortlist)", "hi": "CBT-1 कट-ऑफ अंक (CBT-2 के लिए)" },
+   "head": [
+    { "en": "RRB", "hi": "RRB" },
+    { "en": "Post code", "hi": "पद कोड" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" }
+   ],
+   "rows": [
+    [
+     "Muzaffarpur",
+     "1",
+     "82.82026",
+     "72.55518",
+     "71.03976",
+     "81.17255",
+     "79.53223"
+    ],
+    [
+     "Ahmedabad",
+     "1",
+     "75.75113",
+     "67.66388",
+     "60.51873",
+     "71.54532",
+     "71.00005"
+    ],
+    [
+     "Ahmedabad",
+     "3",
+     "75.2787",
+     "71.01936",
+     "63.13294",
+     "—",
+     "70.97273"
+    ],
+    [
+     "Ahmedabad",
+     "4",
+     "74.33275",
+     "—",
+     "—",
+     "73.2687",
+     "—"
+    ],
+    [
+     "Bilaspur",
+     "1",
+     "78.72228",
+     "70.35225",
+     "65.72214",
+     "75.80303",
+     "71.50874"
+    ],
+    [
+     "Bilaspur",
+     "2",
+     "75.8956",
+     "69.36027",
+     "64.4368",
+     "74.4456",
+     "70.70538"
+    ],
+    [
+     "Bilaspur",
+     "3",
+     "77.38513",
+     "69.60014",
+     "—",
+     "75.45273",
+     "70.36634"
+    ],
+    [
+     "Gorakhpur",
+     "1",
+     "82.61633",
+     "74.65977",
+     "69.94246",
+     "79.92547",
+     "79.06885"
+    ],
+    [
+     "Gorakhpur",
+     "2",
+     "85.55678",
+     "—",
+     "—",
+     "84.55988",
+     "—"
+    ],
+    [
+     "Gorakhpur",
+     "3",
+     "83.40928",
+     "—",
+     "—",
+     "79.98838",
+     "—"
+    ],
+    [
+     "Siliguri",
+     "2",
+     "80",
+     "74.72697",
+     "—",
+     "74.71743",
+     "74"
+    ],
+    [
+     "Siliguri",
+     "4",
+     "75.78424",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Chandigarh",
+     "2",
+     "84.94557",
+     "78.70357",
+     "71.70444",
+     "81.13210",
+     "81.90089"
+    ],
+    [
+     "Chandigarh",
+     "3",
+     "84.08904",
+     "—",
+     "68.45271",
+     "80.80808",
+     "—"
+    ],
+    [
+     "Chandigarh",
+     "4",
+     "85.80144",
+     "78.75543",
+     "70.79781",
+     "80.52545",
+     "81.58461"
+    ],
+    [
+     "Thiruvananthapuram",
+     "1",
+     "79.81842",
+     "72.84105",
+     "68.01155",
+     "76.90778",
+     "73.68247"
+    ],
+    [
+     "Thiruvananthapuram",
+     "4",
+     "80.6047",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Ranchi",
+     "1",
+     "83.10119",
+     "75.69293",
+     "72.8926",
+     "80.10702",
+     "78.22775"
+    ],
+    [
+     "Ranchi",
+     "3",
+     "83.52696",
+     "75.60628",
+     "—",
+     "80.40493",
+     "—"
+    ],
+    [
+     "Bhubaneswar",
+     "3",
+     "77.30642",
+     "72.04582",
+     "59.21306",
+     "75.48681",
+     "72.2609"
+    ],
+    [
+     "Guwahati",
+     "1",
+     "76.33286",
+     "70.19104",
+     "65.92776",
+     "73.17328",
+     "70.09584"
+    ],
+    [
+     "Guwahati",
+     "4",
+     "80.05822",
+     "73.5249",
+     "—",
+     "77.85349",
+     "75.06494"
+    ],
+    [
+     "Chennai",
+     "1",
+     "83.26467",
+     "77.42389",
+     "73.44164",
+     "81.23673",
+     "79.93023"
+    ],
+    [
+     "Chennai",
+     "2",
+     "80.33015",
+     "74.3767",
+     "65.42536",
+     "78.96111",
+     "67.55832"
+    ],
+    [
+     "Chennai",
+     "4",
+     "82.4758",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Kolkata",
+     "1",
+     "82.86602",
+     "76.40074",
+     "68.28716",
+     "80.10905",
+     "78.8768"
+    ],
+    [
+     "Kolkata",
+     "2",
+     "82.47628",
+     "76.04487",
+     "67.81669",
+     "79.90028",
+     "78.3225"
+    ],
+    [
+     "Kolkata",
+     "3",
+     "81.99876",
+     "75.85124",
+     "67.75425",
+     "79.7887",
+     "77.96875"
+    ],
+    [
+     "Kolkata",
+     "4",
+     "82.5689",
+     "76.58797",
+     "70.55554",
+     "80.09547",
+     "80.27117"
+    ],
+    [
+     "Jammu-Srinagar",
+     "1",
+     "83.62643",
+     "76.05631",
+     "74.59122",
+     "80.72895",
+     "79.47236"
+    ],
+    [
+     "Jammu-Srinagar",
+     "2",
+     "83.53444",
+     "—",
+     "74.28157",
+     "—",
+     "—"
+    ],
+    [
+     "Jammu-Srinagar",
+     "3",
+     "82.37164",
+     "75.9485",
+     "73.3786",
+     "80.40205",
+     "—"
+    ],
+    [
+     "Jammu-Srinagar",
+     "4",
+     "84.1363",
+     "78.55921",
+     "—",
+     "82.33742",
+     "82.25791"
+    ],
+    [
+     "Patna",
+     "1",
+     "81.48148",
+     "75.25892",
+     "72.89073",
+     "80.59691",
+     "80.86858"
+    ],
+    [
+     "Patna",
+     "2",
+     "80.97171",
+     "72.818",
+     "71.26705",
+     "—",
+     "79.43573"
+    ],
+    [
+     "Mumbai",
+     "1",
+     "82.4018",
+     "75.87685",
+     "70.18823",
+     "79.98559",
+     "79.25819"
+    ],
+    [
+     "Mumbai",
+     "2",
+     "79.85148",
+     "75.08778",
+     "68.82608",
+     "79.33333",
+     "78.66006"
+    ],
+    [
+     "Mumbai",
+     "3",
+     "81.11387",
+     "75.85782",
+     "68.77624",
+     "79.26822",
+     "78.62073"
+    ],
+    [
+     "Mumbai",
+     "4",
+     "81.8846",
+     "77.04128",
+     "73.98216",
+     "80.24746",
+     "80.16804"
+    ],
+    [
+     "Prayagraj",
+     "1",
+     "83.27078",
+     "77.02764",
+     "73.0082",
+     "81.22943",
+     "80.99335"
+    ],
+    [
+     "Prayagraj",
+     "2",
+     "85.44052",
+     "78.7285",
+     "—",
+     "83.73193",
+     "—"
+    ],
+    [
+     "Prayagraj",
+     "4",
+     "86.18688",
+     "80.46335",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Ajmer",
+     "1",
+     "86.20915",
+     "84.22452",
+     "—",
+     "85.36506",
+     "85.26606"
+    ],
+    [
+     "Ajmer",
+     "2",
+     "84.16683",
+     "78.64548",
+     "75.186",
+     "82.38078",
+     "81.53707"
+    ],
+    [
+     "Ajmer",
+     "3",
+     "82.71574",
+     "79.41783",
+     "74.92739",
+     "82.18453",
+     "81.38511"
+    ],
+    [
+     "Ajmer",
+     "4",
+     "85.91422",
+     "81.534",
+     "—",
+     "84.68551",
+     "—"
+    ],
+    [
+     "Bengaluru",
+     "1",
+     "77.00476",
+     "72.70601",
+     "71.03346",
+     "—",
+     "73.25749"
+    ],
+    [
+     "Bengaluru",
+     "2",
+     "75.09475",
+     "70.92889",
+     "68.18306",
+     "73.86984",
+     "73.05696"
+    ],
+    [
+     "Bengaluru",
+     "4",
+     "—",
+     "72.17265",
+     "67.25461",
+     "—",
+     "—"
+    ],
+    [
+     "Bhopal",
+     "1",
+     "83.8372",
+     "76.59151",
+     "69.31934",
+     "80.86074",
+     "80.15617"
+    ],
+    [
+     "Bhopal",
+     "2",
+     "83.03445",
+     "76.58716",
+     "69.10613",
+     "80.84093",
+     "80.61829"
+    ],
+    [
+     "Bhopal",
+     "4",
+     "84.1266",
+     "76.48832",
+     "—",
+     "81.81417",
+     "—"
+    ],
+    [
+     "Malda",
+     "1",
+     "81.94169",
+     "76.59259",
+     "69.92831",
+     "80.21157",
+     "79.05639"
+    ],
+    [
+     "Malda",
+     "3",
+     "82.49423",
+     "79.09661",
+     "69.8999",
+     "82.34824",
+     "79.5989"
+    ],
+    [
+     "Secunderabad",
+     "1",
+     "82.17356",
+     "75.46728",
+     "72.6637",
+     "80.03367",
+     "77.91432"
+    ],
+    [
+     "Secunderabad",
+     "3",
+     "83.66373",
+     "76.87723",
+     "72.27659",
+     "84.67464",
+     "78.74681"
+    ],
+    [
+     "Secunderabad",
+     "4",
+     "85.37959",
+     "—",
+     "72.60622",
+     "—",
+     "—"
+    ]
+   ],
+   "verified": false,
+   "source": "TBA"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2025.cbt-2-cutoffs",
+   "title": { "en": "CBT-2 cut-off marks (for CBTST / DV shortlist)", "hi": "CBT-2 कट-ऑफ अंक (CBTST / DV के लिए)" },
+   "head": [
+    { "en": "RRB", "hi": "RRB" },
+    { "en": "Post code", "hi": "पद कोड" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "EWS", "hi": "EWS" }
+   ],
+   "rows": [
+    [
+     "Ahmedabad",
+     "3WR",
+     "85.21739",
+     "–",
+     "80.57972",
+     "76.52174",
+     "84.05798"
+    ],
+    [
+     "Bhubaneswar",
+     "3",
+     "72.75363",
+     "72.17392",
+     "66.08696",
+     "57.68116",
+     "72.17392"
+    ],
+    [
+     "Malda",
+     "3SER",
+     "86.95653",
+     "87.24638",
+     "82.60869",
+     "75.65218",
+     "86.66667"
+    ],
+    [
+     "Prayagraj",
+     "2NCR",
+     "87.53623",
+     "87.24638",
+     "83.18841",
+     "–",
+     "–"
+    ],
+    [
+     "Kolkata",
+     "2ER",
+     "85.79711",
+     "84.63768",
+     "81.44928",
+     "72.46377",
+     "84.34783"
+    ],
+    [
+     "Kolkata",
+     "2SER",
+     "87.82608",
+     "87.24638",
+     "82.60869",
+     "–",
+     "–"
+    ],
+    [
+     "Kolkata",
+     "3CLW",
+     "84.92754",
+     "84.34783",
+     "81.15942",
+     "72.17392",
+     "84.05798"
+    ],
+    [
+     "Kolkata",
+     "3SER",
+     "84.34783",
+     "84.05798",
+     "80.86957",
+     "72.75363",
+     "83.76812"
+    ],
+    [
+     "Jammu-Srinagar",
+     "1NR",
+     "87.53623",
+     "85.79711",
+     "81.44928",
+     "78.26087",
+     "86.08696"
+    ],
+    [
+     "Jammu-Srinagar",
+     "2DMW",
+     "85.50724",
+     "–",
+     "–",
+     "75.94203",
+     "–"
+    ],
+    [
+     "Jammu-Srinagar",
+     "3DMW",
+     "84.63768",
+     "84.05798",
+     "79.71015",
+     "75.07246",
+     "–"
+    ],
+    [
+     "Jammu-Srinagar",
+     "3NR",
+     "85.79711",
+     "–",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "Jammu-Srinagar",
+     "4NR",
+     "86.66667",
+     "85.50724",
+     "–",
+     "–",
+     "88.4058"
+    ],
+    [
+     "Bhopal",
+     "2WCR",
+     "86.66667",
+     "86.08696",
+     "80.86957",
+     "78.26087",
+     "86.66667"
+    ],
+    [
+     "Ranchi",
+     "3SER",
+     "86.66667",
+     "86.08696",
+     "78.84058",
+     "–",
+     "–"
+    ],
+    [
+     "Chennai",
+     "2ICF",
+     "–",
+     "86.95653",
+     "–",
+     "–",
+     "77.97102"
+    ],
+    [
+     "Chennai",
+     "2SR",
+     "80.28985",
+     "78.84058",
+     "72.46377",
+     "63.47826",
+     "67.53623"
+    ],
+    [
+     "Gorakhpur",
+     "2NER",
+     "86.66667",
+     "85.5072",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "Gorakhpur",
+     "2RDSO",
+     "–",
+     "–",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "Gorakhpur",
+     "3MCF",
+     "86.08696",
+     "85.7971",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "Siliguri",
+     "2NFR",
+     "79.13043",
+     "71.88406",
+     "68.4058",
+     "–",
+     "74.78261"
+    ],
+    [
+     "Patna",
+     "2ECR",
+     "83.47826",
+     "–",
+     "70.72463",
+     "68.98551",
+     "79.71015"
+    ],
+    [
+     "Bilaspur",
+     "2SECR",
+     "83.18841",
+     "81.15942",
+     "75.36233",
+     "74.20289",
+     "81.44928"
+    ],
+    [
+     "Bilaspur",
+     "3SECR",
+     "82.60869",
+     "82.02898",
+     "76.52174",
+     "–",
+     "80.86957"
+    ],
+    [
+     "Bengaluru",
+     "2RWF",
+     "–",
+     "84.05798",
+     "74.49276",
+     "–",
+     "–"
+    ],
+    [
+     "Bengaluru",
+     "2SWR",
+     "80.57972",
+     "77.97102",
+     "72.46377",
+     "71.30435",
+     "80"
+    ],
+    [
+     "Ajmer",
+     "1NWR",
+     "94.49276",
+     "93.33333",
+     "90.72463",
+     "–",
+     "89.27537"
+    ],
+    [
+     "Ajmer",
+     "1WCR",
+     "89.27537",
+     "90.43478",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "Ajmer",
+     "2NWR",
+     "84.63768",
+     "82.60869",
+     "76.52174",
+     "71.30435",
+     "81.15942"
+    ],
+    [
+     "Ajmer",
+     "3NWR",
+     "83.47826",
+     "82.31884",
+     "77.10145",
+     "71.30435",
+     "80.86957"
+    ],
+    [
+     "Ajmer",
+     "4NWR",
+     "91.5942",
+     "91.01449",
+     "85.21739",
+     "–",
+     "–"
+    ],
+    [
+     "Ajmer",
+     "4WCR",
+     "90.14493",
+     "–",
+     "–",
+     "–",
+     "–"
+    ]
+   ],
+   "verified": false,
+   "source": "TB"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "CBT 1", "hi": "CBT 1" },
+   "rows": [
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 40,
+     "marks": 40
+    },
+    {
+     "section": { "en": "Mathematics", "hi": "गणित" },
+     "questions": 30,
+     "marks": 30
+    },
+    {
+     "section": { "en": "General Intelligence & Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 30,
+     "marks": 30
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. Scribe users get 120 minutes.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। स्क्राइब वालों को 120 मिनट मिलते हैं।" },
+    { "en": "Qualifying marks: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%. CBT 1 shortlists candidates for CBT 2.", "hi": "क्वालिफाइंग अंक: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%। CBT 1 से CBT 2 के लिए छँटाई होती है।" }
+   ],
+   "source": "N1"
+  },
+  {
+   "title": { "en": "CBT 2", "hi": "CBT 2" },
+   "rows": [
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 50,
+     "marks": 50
+    },
+    {
+     "section": { "en": "Mathematics", "hi": "गणित" },
+     "questions": 35,
+     "marks": 35
+    },
+    {
+     "section": { "en": "General Intelligence & Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 35,
+     "marks": 35
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "120 questions, 120 marks. 1/3 mark cut for each wrong answer. Scribe users get 120 minutes.", "hi": "120 प्रश्न, 120 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। स्क्राइब वालों को 120 मिनट मिलते हैं।" },
+    { "en": "Qualifying marks: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%. CBT 2 shortlists typist posts for the CBTST; other posts go to document verification.", "hi": "क्वालिफाइंग अंक: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%। CBT 2 से टाइपिस्ट पदों के लिए CBTST की छँटाई होती है; बाकी पद दस्तावेज़ सत्यापन में जाते हैं।" }
+   ],
+   "source": "N1"
+  }
+ ],
+ "sectionState": {}
+}

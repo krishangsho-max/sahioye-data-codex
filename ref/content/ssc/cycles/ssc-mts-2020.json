@@ -1,0 +1,243 @@
+{
+ "version": 1,
+ "id": "ssc-mts-2020",
+ "exam": "ssc-mts",
+ "year": 2020,
+ "name": { "en": "SSC MTS 2020", "hi": "SSC MTS 2020" },
+ "updatedAt": "2026-11-20",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing", "vacancies": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC MTS 2020 on sarkariresult.com", "hi": "SSC MTS 2020 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-mts-2020/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "L1": {
+   "title": { "en": "Admit Card (NR Delhi Region)", "hi": "Admit Card (NR Delhi Region)" },
+   "url": "https://sscnr.nic.in/newlook/Status_MTS_PAPER_I_2020/Instructions.aspx",
+   "official": true
+  },
+  "X1": {
+   "title": { "en": "Final Answer Key", "hi": "अंतिम उत्तर कुंजी" },
+   "url": "https://ssc.digialm.com/EForms/configuredHtml/2207/64646/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "X2": {
+   "title": { "en": "Vacancy Details", "hi": "Vacancy Details" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2022/01/SSC-MTS-Vacancy-Details.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "X3": {
+   "title": { "en": "MTS Exam Notice", "hi": "MTS Exam Notice" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2021/08/Notice_regarding_schedule_of_Examination_06082021_1-scaled.jpg",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-mts-2020.notification",
+   "kind": "notification",
+   "label": { "en": "Notification Released", "hi": "Notification Released" },
+   "start": "2021-02-05",
+   "raw": "05/02/2021",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2021-02-05",
+   "raw": "05/02/2021",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2021-03-21",
+   "raw": "21/03/2021",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Pay Fee Online Last Date", "hi": "ऑनलाइन शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2021-03-23",
+   "raw": "23/03/2021",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.fee-end-2",
+   "kind": "fee-end",
+   "label": { "en": "Last Date Pay Fee Challan", "hi": "Last Date Pay Fee Challan" },
+   "start": "2021-03-25",
+   "raw": "25/03/2021",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.exam-paper-1",
+   "kind": "exam",
+   "label": { "en": "CBT Exam Date Paper I", "hi": "CBT Exam Date Paper I" },
+   "start": "2021-10-05",
+   "end": "2021-11-02",
+   "raw": "05 October to 02 November 2021",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.city-slip-paper-1",
+   "kind": "city-slip",
+   "label": { "en": "Status Available for Paper I", "hi": "Status Available for Paper I" },
+   "start": "2021-09-24",
+   "raw": "24/09/2021",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.answer-key-paper-1",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available for Paper I", "hi": "Answer Key Available for Paper I" },
+   "start": "2021-11-12",
+   "raw": "12/11/2021",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.result-paper-1",
+   "kind": "result",
+   "label": { "en": "Result Available for Paper I", "hi": "Result Available for Paper I" },
+   "start": "2022-03-04",
+   "raw": "04/03/2022",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.final-answer-key-paper-1",
+   "kind": "final-answer-key",
+   "label": { "en": "Final Answer Key Available for Paper I", "hi": "Final Answer Key Available for Paper I" },
+   "start": "2022-03-14",
+   "raw": "14/03/2022",
+   "tier": "paper-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.exam-paper-2",
+   "kind": "exam",
+   "label": { "en": "Paper II Exam Date", "hi": "पेपर II परीक्षा तिथि" },
+   "start": "2022-05-08",
+   "raw": "08/05/2022",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.admit-card-paper-2",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card Available for Paper II", "hi": "Admit Card Available for Paper II" },
+   "start": "2022-04-30",
+   "raw": "30/04/2022",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.result-paper-2",
+   "kind": "result",
+   "label": { "en": "Result Available for Paper II", "hi": "Result Available for Paper II" },
+   "start": "2022-07-29",
+   "raw": "29/07/2022",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.document-verification",
+   "kind": "document-verification",
+   "label": { "en": "DV Test Date", "hi": "DV Test Date" },
+   "start": "2022-09-05",
+   "end": "2022-09-16",
+   "raw": "05-16 September 2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.result",
+   "kind": "result",
+   "label": { "en": "Final Result Available", "hi": "अंतिम परिणाम उपलब्ध" },
+   "start": "2022-10-15",
+   "raw": "15/10/2022",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-mts-2020.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC", "hi": "General / OBC" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST", "hi": "SC / ST" },
+   "value": "0/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/- (Exempted)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Jan 2021", "hi": "1 जनवरी 2021" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.age-1",
+   "kind": "age",
+   "label": { "en": "Age Limit", "hi": "आयु सीमा" },
+   "value": "18-25 Years",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2020.age-2",
+   "kind": "age",
+   "label": { "en": "Age Limit", "hi": "आयु सीमा" },
+   "value": "18-27 Years",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

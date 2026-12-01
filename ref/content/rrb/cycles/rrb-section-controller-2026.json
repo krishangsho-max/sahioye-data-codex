@@ -1,0 +1,650 @@
+{
+ "version": 1,
+ "id": "rrb-section-controller-2026",
+ "exam": "rrb-section-controller",
+ "year": 2026,
+ "name": { "en": "RRB Section Controller 2026 (CEN 03/2026)", "hi": "RRB Section Controller 2026 (CEN 03/2026)" },
+ "updatedAt": "2026-11-24",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 03/2026", "hi": "RRB पोर्टल: CEN 03/2026 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=03/2026&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 03/2026", "hi": "sarkariresult.com पेज, CEN 03/2026" },
+   "url": "https://www.sarkariresult.com/2026/rrb-section-controller-03-2026/",
+   "date": "2026-10-26",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 03/2026 detailed notification (English)", "hi": "CEN 03/2026 detailed notification (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1784095955568FINAL_CEN_03_2026_SECTION_CONTROLLER.pdf/examsDocuments",
+   "date": "2026-07-15",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 03/2026 corrigendum: revised suitability for PwBD", "hi": "CEN 03/2026 corrigendum: revised suitability for PwBD" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1786369629062CORRIGENDUM_CEN_03_2026_SECTION_CONTROLLER_10.08.2026_%281%29.pdf/examsDocuments",
+   "date": "2026-08-10",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 03/2026 tentative schedule of CBT", "hi": "CEN 03/2026 tentative schedule of CBT" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1789113322014Section_Controller_CBT_Tentitive_Notice_CEN_03_2026.pdf/examsDocuments",
+   "date": "2026-09-11",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 03/2026 notice to check application status", "hi": "CEN 03/2026 notice to check application status" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1789552281962ENG_HINDI_NOTICE_SC_03_2026.pdf/examsDocuments",
+   "date": "2026-09-16",
+   "official": true
+  },
+  "N5": {
+   "title": { "en": "CEN 03/2026 city intimation slip and helpdesk notice", "hi": "CEN 03/2026 city intimation slip and helpdesk notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1790959287081NOTICE_on_city_Intimation_slip_and_Help_desk_for_CEN_03_2026_Section_controller.pdf/examsDocuments",
+   "date": "2026-10-02",
+   "official": true
+  },
+  "N6": {
+   "title": { "en": "CEN 03/2026 questions, responses and answer keys: objection notice (English)", "hi": "CEN 03/2026 questions, responses and answer keys: objection notice (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/179308322342727.10.2026_ENGLISH_OBJECTION_TRACKER_NOTICE_FOR_CEN_03_2026_SC.pdf/examsDocuments",
+   "date": "2026-10-26",
+   "official": true
+  },
+  "TB": {
+   "title": { "en": "Testbook: RRB Section Controller Syllabus and Exam Pattern 2026", "hi": "Testbook: RRB Section Controller Syllabus 2026" },
+   "url": "https://testbook.com/amp/rrb-section-controller/syllabus",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "OB": {
+   "title": { "en": "RRB Section Controller Selection Process 2026, Know the Stages, Oliveboard", "hi": "RRB Section Controller Selection Process 2026, Oliveboard" },
+   "url": "https://www.oliveboard.in/rrb-section-controller-selection-process/",
+   "date": "2026-11-24",
+   "official": false,
+   "site": "oliveboard.in"
+  },
+  "PRE": {
+   "title": { "en": "Prepp: RRB Section Controller Answer Key 2026 (objection window to 3 Nov)", "hi": "Prepp: RRB Section Controller Answer Key 2026" },
+   "url": "https://prepp.in/rrb-section-controller-exam",
+   "official": false,
+   "site": "prepp.in"
+  },
+  "A247": {
+   "title": { "en": "Adda247: RRB Section Controller Notification 2026 (RRB-wise vacancies)", "hi": "Adda247: RRB Section Controller Notification 2026" },
+   "url": "https://www.adda247.com/exams/railway/rrb-section-controller-notification-2026-out/",
+   "official": false,
+   "site": "adda247.com"
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-section-controller-2026.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2026-07-15",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-section-controller-2026.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2026-07-15",
+   "end": "2026-08-14",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2026.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2026-08-14",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2026.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2026-08-16",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2026.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2026-08-17",
+   "end": "2026-08-26",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2026.city-slip",
+   "kind": "city-slip",
+   "label": { "en": "Exam city slip", "hi": "परीक्षा शहर पर्ची" },
+   "start": "2026-10-02",
+   "verified": true,
+   "source": "N5"
+  },
+  {
+   "id": "rrb-section-controller-2026.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2026-10-09",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-section-controller-2026.exam",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2026-10-12",
+   "end": "2026-10-13",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2026.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer key", "hi": "उत्तर कुंजी" },
+   "start": "2026-10-26",
+   "verified": true,
+   "source": "N6"
+  },
+  {
+   "id": "rrb-section-controller-2026.objection-end",
+   "kind": "objection-end",
+   "label": { "en": "Last date to object to answer key", "hi": "उत्तर कुंजी पर आपत्ति की अंतिम तिथि" },
+   "start": "2026-11-03",
+   "note": { "en": "Window 26 Oct 5 PM – 3 Nov 2026 5 PM. Objection fee ₹50 per question plus bank charges.", "hi": "विंडो 26 अक्टूबर शाम 5 बजे – 3 नवंबर 2026 शाम 5 बजे। आपत्ति शुल्क ₹50 प्रति प्रश्न + बैंक शुल्क।" },
+   "verified": false,
+   "source": "PRE"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-section-controller-2026.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "119",
+   "short": "119",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 119,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2026.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST and PwBD.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST और दिव्यांग के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2026.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST and PwBD, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST और दिव्यांग के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2026.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "20 to 33 years on 1 Jul 2026.", "hi": "1 जुलाई 2026 को 20 से 33 वर्ष।" },
+   "short": "20–33",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2026.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Bachelor's degree in any stream from a recognised university.", "hi": "मान्यता प्राप्त विश्वविद्यालय से किसी भी विषय में स्नातक।" },
+   "short": "Graduate",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2026.stages",
+   "kind": "stages",
+   "label": { "en": "Selection stages", "hi": "चयन चरण" },
+   "value": { "en": "CBT, Computer Based Aptitude Test (CBAT), document verification and medical examination (A-2 standard). Final merit: 70% CBT + 30% CBAT.", "hi": "CBT, कंप्यूटर आधारित योग्यता परीक्षा (CBAT), दस्तावेज़ सत्यापन और चिकित्सा परीक्षा (A-2 मानक)। अंतिम मेरिट: 70% CBT + 30% CBAT।" },
+   "verified": false,
+   "source": "OB"
+  },
+  {
+   "id": "rrb-section-controller-2026.pay",
+   "kind": "pay",
+   "label": { "en": "Pay", "hi": "वेतन" },
+   "value": { "en": "Pay Level 6, starting basic pay ₹35,400.", "hi": "वेतन स्तर 6, शुरुआती मूल वेतन ₹35,400।" },
+   "short": "₹35,400",
+   "shortLabel": { "en": "Pay", "hi": "वेतन" },
+   "verified": false,
+   "source": "A247"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-section-controller-2026.notice-n1",
+   "date": "2026-07-15",
+   "type": "notice",
+   "title": { "en": "CEN 03/2026 detailed notification (English)", "hi": "CEN 03/2026 detailed notification (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-section-controller-2026.notice-n2",
+   "date": "2026-08-10",
+   "type": "notice",
+   "title": { "en": "CEN 03/2026 corrigendum: revised suitability for PwBD", "hi": "CEN 03/2026 corrigendum: revised suitability for PwBD" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-section-controller-2026.notice-n3",
+   "date": "2026-09-11",
+   "type": "notice",
+   "title": { "en": "CEN 03/2026 tentative schedule of CBT", "hi": "CEN 03/2026 tentative schedule of CBT" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-section-controller-2026.notice-n4",
+   "date": "2026-09-16",
+   "type": "notice",
+   "title": { "en": "CEN 03/2026 notice to check application status", "hi": "CEN 03/2026 notice to check application status" },
+   "source": "N4"
+  },
+  {
+   "id": "rrb-section-controller-2026.notice-n5",
+   "date": "2026-10-02",
+   "type": "notice",
+   "title": { "en": "CEN 03/2026 city intimation slip and helpdesk notice", "hi": "CEN 03/2026 city intimation slip and helpdesk notice" },
+   "source": "N5"
+  },
+  {
+   "id": "rrb-section-controller-2026.notice-n6",
+   "date": "2026-10-26",
+   "type": "answer-key",
+   "title": { "en": "CEN 03/2026 questions, responses and answer keys: objection notice (English)", "hi": "CEN 03/2026 questions, responses and answer keys: objection notice (English)" },
+   "source": "N6"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-section-controller-2026.vacancies",
+   "title": { "en": "Vacancies by post and category", "hi": "पद और श्रेणी के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post Name", "hi": "पद" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Section Controller",
+     "50",
+     "29",
+     "9",
+     "19",
+     "12",
+     "119"
+    ]
+   ],
+   "verified": false,
+   "source": "A247"
+  },
+  {
+   "id": "rrb-section-controller-2026.vacancies-by-rrb",
+   "title": { "en": "Vacancies by RRB and zone", "hi": "RRB और ज़ोन के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "RRB Name", "hi": "RRB" },
+    { "en": "Zone", "hi": "ज़ोन" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "RRB Ahmedabad",
+     "WR",
+     "5",
+     "2",
+     "1",
+     "2",
+     "1",
+     "11"
+    ],
+    [
+     "RRB Ajmer",
+     "WCR",
+     "0",
+     "0",
+     "0",
+     "1",
+     "0",
+     "1"
+    ],
+    [
+     "RRB Prayagraj",
+     "NCR",
+     "1",
+     "0",
+     "0",
+     "0",
+     "1",
+     "2"
+    ],
+    [
+     "RRB Prayagraj",
+     "NR",
+     "1",
+     "0",
+     "0",
+     "0",
+     "1",
+     "2"
+    ],
+    [
+     "RRB Bengaluru",
+     "SWR",
+     "4",
+     "2",
+     "0",
+     "2",
+     "0",
+     "8"
+    ],
+    [
+     "RRB Bhopal",
+     "WCR",
+     "2",
+     "1",
+     "0",
+     "1",
+     "0",
+     "4"
+    ],
+    [
+     "RRB Bhopal",
+     "WR",
+     "1",
+     "1",
+     "0",
+     "0",
+     "0",
+     "2"
+    ],
+    [
+     "RRB Bhubaneswar",
+     "ECR",
+     "1",
+     "2",
+     "2",
+     "1",
+     "0",
+     "6"
+    ],
+    [
+     "RRB Bilaspur",
+     "CR",
+     "1",
+     "1",
+     "0",
+     "0",
+     "0",
+     "2"
+    ],
+    [
+     "RRB Bilaspur",
+     "SECR",
+     "1",
+     "1",
+     "0",
+     "0",
+     "0",
+     "2"
+    ],
+    [
+     "RRB Chandigarh",
+     "NR",
+     "3",
+     "2",
+     "0",
+     "0",
+     "1",
+     "6"
+    ],
+    [
+     "RRB Chennai",
+     "SR",
+     "2",
+     "2",
+     "0",
+     "3",
+     "2",
+     "9"
+    ],
+    [
+     "RRB Gorakhpur",
+     "NER",
+     "4",
+     "1",
+     "0",
+     "0",
+     "0",
+     "5"
+    ],
+    [
+     "RRB Guwahati",
+     "NFR",
+     "1",
+     "0",
+     "0",
+     "0",
+     "0",
+     "1"
+    ],
+    [
+     "RRB Jammu-Srinagar",
+     "NR",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "RRB Kolkata",
+     "ER",
+     "3",
+     "0",
+     "0",
+     "0",
+     "1",
+     "4"
+    ],
+    [
+     "RRB Kolkata",
+     "SER",
+     "1",
+     "1",
+     "1",
+     "1",
+     "0",
+     "4"
+    ],
+    [
+     "RRB Malda",
+     "ER",
+     "1",
+     "2",
+     "0",
+     "0",
+     "0",
+     "3"
+    ],
+    [
+     "RRB Malda",
+     "SER",
+     "2",
+     "1",
+     "0",
+     "1",
+     "0",
+     "4"
+    ],
+    [
+     "RRB Mumbai",
+     "CR",
+     "5",
+     "1",
+     "0",
+     "0",
+     "0",
+     "6"
+    ],
+    [
+     "RRB Mumbai",
+     "SCR",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "RRB Muzaffarpur",
+     "ECR",
+     "0",
+     "1",
+     "0",
+     "1",
+     "1",
+     "3"
+    ],
+    [
+     "RRB Patna",
+     "ECR",
+     "1",
+     "1",
+     "1",
+     "2",
+     "1",
+     "6"
+    ],
+    [
+     "RRB Ranchi",
+     "ECR",
+     "3",
+     "2",
+     "1",
+     "1",
+     "1",
+     "8"
+    ],
+    [
+     "RRB Ranchi",
+     "SER",
+     "2",
+     "1",
+     "0",
+     "2",
+     "1",
+     "6"
+    ],
+    [
+     "RRB Secunderabad",
+     "SCR",
+     "1",
+     "2",
+     "1",
+     "0",
+     "1",
+     "5"
+    ],
+    [
+     "RRB Siliguri",
+     "NFR",
+     "2",
+     "1",
+     "1",
+     "1",
+     "0",
+     "5"
+    ],
+    [
+     "RRB Thiruvananthapuram",
+     "SR",
+     "2",
+     "1",
+     "1",
+     "0",
+     "0",
+     "4"
+    ],
+    [
+     "All RRBs",
+     "",
+     "50",
+     "29",
+     "9",
+     "19",
+     "12",
+     "119"
+    ]
+   ],
+   "verified": false,
+   "source": "A247"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "CBT", "hi": "CBT" },
+   "rows": [
+    {
+     "section": { "en": "Analytical and Mathematical Capability", "hi": "विश्लेषणात्मक और गणितीय क्षमता" },
+     "questions": 60,
+     "marks": 60
+    },
+    {
+     "section": { "en": "Logical Capability", "hi": "तार्किक क्षमता" },
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "section": { "en": "Mental Reasoning", "hi": "मानसिक तर्कशक्ति" },
+     "questions": 20,
+     "marks": 20
+    }
+   ],
+   "minutes": 120,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. The section split is indicative and may vary. Marks are normalised across shifts.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। खंडवार बंटवारा सांकेतिक है, बदल सकता है। शिफ्टों के बीच अंकों का सामान्यीकरण होता है।" },
+    { "en": "Qualifying marks: UR/EWS 40%, OBC/SC 30%, ST 25%. CBT shortlists candidates for CBAT; final merit is 70% CBT + 30% CBAT.", "hi": "क्वालिफाइंग अंक: UR/EWS 40%, OBC/SC 30%, ST 25%। CBT से CBAT के लिए छँटाई होती है; अंतिम मेरिट 70% CBT + 30% CBAT है।" }
+   ],
+   "source": "TB"
+  }
+ ],
+ "sectionState": {
+  "cutoffs": "not_announced"
+ }
+}

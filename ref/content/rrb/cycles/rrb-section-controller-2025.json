@@ -1,0 +1,586 @@
+{
+ "version": 1,
+ "id": "rrb-section-controller-2025",
+ "exam": "rrb-section-controller",
+ "year": 2025,
+ "name": { "en": "RRB Section Controller 2025 (CEN 04/2025)", "hi": "RRB Section Controller 2025 (CEN 04/2025)" },
+ "updatedAt": "2026-11-24",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 04/2025", "hi": "RRB पोर्टल: CEN 04/2025 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=04/2025&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 04/2025", "hi": "sarkariresult.com पेज, CEN 04/2025" },
+   "url": "https://www.sarkariresult.com/railway/rrb-section-controller-04-2025/",
+   "date": "2026-06-30",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 04/2025 detailed notification (English)", "hi": "CEN 04/2025 detailed notification (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1762322546110Detailed_CEN_No_04_2025_Section_Controller_English.pdf/examsDocuments",
+   "date": "2025-09-15",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 04/2025 tentative exam schedule", "hi": "CEN 04/2025 tentative exam schedule" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1770116657095English_Notice_SC_23.12.2025..pdf/examsDocuments",
+   "date": "2025-12-24",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 04/2025 questions, responses and answer keys: objection notice", "hi": "CEN 04/2025 questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1786435645143OBJECTION_TRACKER__CEN_04_2025_SC_ENG_26_02_2026.pdf/examsDocuments",
+   "date": "2026-02-26",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 04/2025 notice on the date of the CBAT", "hi": "CEN 04/2025 notice on the date of the CBAT" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1783499279889ENG_Section_Controller_CBAT_Notice_1.pdf/examsDocuments",
+   "date": "2026-05-13",
+   "official": true
+  },
+  "TB": {
+   "title": { "en": "RRB Section Controller Cut Off 2026 Out, Check Zone Wise Cut Off Marks, Testbook", "hi": "RRB Section Controller Cut Off 2026, Testbook" },
+   "url": "https://testbook.com/amp/rrb-section-controller/cut-off",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "RG": {
+   "title": { "en": "RRB Section Controller Recruitment 2025 (CEN 04/2025), Rozgaro", "hi": "RRB Section Controller Recruitment 2025, Rozgaro" },
+   "url": "https://www.rozgaro.in/railway/rrb/section-controller-cen-04-2025",
+   "official": false,
+   "site": "rozgaro.in"
+  },
+  "MA": {
+   "title": { "en": "RRB Section Controller 2025 — CEN 04/2025, mintaffairs", "hi": "RRB Section Controller 2025 — CEN 04/2025, mintaffairs" },
+   "url": "https://www.mintaffairs.com/govt-jobs/rrb-section-controller-2025",
+   "official": false,
+   "site": "mintaffairs.com"
+  },
+  "TK": {
+   "title": { "en": "RRB Section Controller Cut-off RRB-wise Marks, Testkart", "hi": "RRB Section Controller Cut-off, Testkart" },
+   "url": "https://testkart.in/exams/rrb-section-controller/cutoff",
+   "official": false,
+   "site": "testkart.in"
+  },
+  "RM": {
+   "title": { "en": "RRB Section Controller 2026: Notification, Exam Date, Syllabus, Cut…, RealMocks", "hi": "RRB Section Controller 2026, RealMocks" },
+   "url": "https://realmocks.com/exams/rrb-section-controller",
+   "official": false,
+   "site": "realmocks.com"
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-section-controller-2025.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2025-09-15",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-section-controller-2025.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2025-09-15",
+   "end": "2025-10-14",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2025.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2025-10-14",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2025.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2025-10-16",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2025.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2025-10-17",
+   "end": "2025-10-26",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2025.application-status",
+   "kind": "other",
+   "label": { "en": "Application status", "hi": "आवेदन स्थिति" },
+   "start": "2025-12-12",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2025.city-slip-cbt-1",
+   "kind": "city-slip",
+   "label": { "en": "CBT-1 exam city slip", "hi": "CBT-1 परीक्षा शहर पर्ची" },
+   "start": "2026-02-03",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-section-controller-2025.exam-cbt-1",
+   "kind": "exam",
+   "label": { "en": "CBT-1 exam", "hi": "CBT-1 परीक्षा" },
+   "start": "2026-02-11",
+   "end": "2026-02-12",
+   "tier": "cbt-1",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2025.answer-key-cbt-1",
+   "kind": "answer-key",
+   "label": { "en": "CBT-1 answer key", "hi": "CBT-1 उत्तर कुंजी" },
+   "start": "2026-02-26",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "N3"
+  },
+  {
+   "id": "rrb-section-controller-2025.result-cbt-1",
+   "kind": "result",
+   "label": { "en": "CBT-1 result", "hi": "CBT-1 परिणाम" },
+   "start": "2026-05-09",
+   "note": { "en": "Shortlist and cut-off for the CBAT.", "hi": "CBAT के लिए सूची और कट-ऑफ।" },
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-section-controller-2025.marks-cbt-1",
+   "kind": "marks",
+   "label": { "en": "CBT-1 score card", "hi": "CBT-1 स्कोर कार्ड" },
+   "start": "2026-05-08",
+   "tier": "cbt-1",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2025.exam-cbat",
+   "kind": "exam",
+   "label": { "en": "CBAT exam", "hi": "CBAT परीक्षा" },
+   "start": "2026-06-06",
+   "note": { "en": "Postponed from 24 May 2026 by a notice dated 13 May 2026.", "hi": "13 मई 2026 की सूचना से 24 मई से स्थगित होकर 6 जून 2026 को हुई।" },
+   "tier": "cbat",
+   "verified": false,
+   "source": "MA"
+  },
+  {
+   "id": "rrb-section-controller-2025.marks-cbat",
+   "kind": "marks",
+   "label": { "en": "CBAT score card", "hi": "CBAT स्कोर कार्ड" },
+   "start": "2026-06-29",
+   "tier": "cbat",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2025.result-cbat",
+   "kind": "result",
+   "label": { "en": "CBAT result", "hi": "CBAT परिणाम" },
+   "start": "2026-07-01",
+   "note": { "en": "Selection list and cut-off for document verification and medical examination.", "hi": "दस्तावेज़ सत्यापन और मेडिकल जाँच के लिए चयन सूची और कट-ऑफ।" },
+   "tier": "cbat",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-section-controller-2025.document-verification",
+   "kind": "document-verification",
+   "label": { "en": "Document verification", "hi": "दस्तावेज़ सत्यापन" },
+   "start": "2026-08-05",
+   "note": { "en": "RRB-wise DV from early Aug 2026, with block dates on 7 and 19 Aug 2026. Further DV rounds (round 2 and 3) ran through Oct–Dec 2026.", "hi": "अगस्त 2026 की शुरुआत से RRB अनुसार DV, ब्लॉक तिथियाँ 7 और 19 अगस्त 2026। DV के आगे के दौर (राउंड 2 और 3) अक्टूबर–दिसंबर 2026 तक चले।" },
+   "verified": false,
+   "source": "RG"
+  },
+  {
+   "id": "rrb-section-controller-2025.panels",
+   "kind": "result",
+   "label": { "en": "Provisional panels (RRB-wise)", "hi": "अस्थायी पैनल (RRB अनुसार)" },
+   "start": "2026-09-03",
+   "note": { "en": "Provisional part panels issued RRB by RRB from 3 Sep 2026; RRB Chennai published its second and final part panel on 28 Sep 2026. Supplementary results continued through Nov 2026.", "hi": "3 सितंबर 2026 से RRB अनुसार अस्थायी पार्ट पैनल जारी हुए; RRB चेन्नई ने दूसरा और अंतिम पार्ट पैनल 28 सितंबर 2026 को जारी किया। पूरक परिणाम नवंबर 2026 तक आते रहे।" },
+   "verified": false,
+   "source": "MA"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-section-controller-2025.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "368",
+   "short": "368",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 368,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2025.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST and PwBD.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST और दिव्यांग के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2025.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST and PwBD, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST और दिव्यांग के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2025.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "20 to 33 years on 1 Jan 2026.", "hi": "1 जनवरी 2026 को 20 से 33 वर्ष।" },
+   "short": "20–33",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2025.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Bachelor's degree in any stream from a recognised university.", "hi": "मान्यता प्राप्त विश्वविद्यालय से किसी भी विषय में स्नातक।" },
+   "short": "Graduate",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2025.stages",
+   "kind": "stages",
+   "label": { "en": "Stages", "hi": "चरण" },
+   "value": { "en": "Single-stage CBT, then CBAT, Document Verification and Medical Examination. CBAT needs a T-score of 42 in each test battery. Final merit: 70% CBT + 30% CBAT. Medical standard A-2.", "hi": "एक चरण की CBT, फिर CBAT, दस्तावेज़ सत्यापन और चिकित्सा परीक्षा। CBAT में हर टेस्ट बैटरी में T-स्कोर 42 चाहिए। अंतिम मेरिट: 70% CBT + 30% CBAT। चिकित्सा मानक A-2।" },
+   "verified": false,
+   "source": "RG"
+  },
+  {
+   "id": "rrb-section-controller-2025.pay",
+   "kind": "pay",
+   "label": { "en": "Pay", "hi": "वेतन" },
+   "value": { "en": "Pay Level 6, initial basic pay ₹35,400 a month.", "hi": "पे लेवल 6, शुरुआती मूल वेतन ₹35,400 प्रति माह।" },
+   "short": "₹35,400",
+   "shortLabel": { "en": "Pay", "hi": "वेतन" },
+   "num": 35400,
+   "verified": false,
+   "source": "RG"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-section-controller-2025.notice-n1",
+   "date": "2025-09-15",
+   "type": "notice",
+   "title": { "en": "CEN 04/2025 detailed notification (English)", "hi": "CEN 04/2025 detailed notification (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-section-controller-2025.notice-n2",
+   "date": "2025-12-24",
+   "type": "notice",
+   "title": { "en": "CEN 04/2025 tentative exam schedule", "hi": "CEN 04/2025 tentative exam schedule" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-section-controller-2025.notice-n3",
+   "date": "2026-02-26",
+   "type": "answer-key",
+   "title": { "en": "CEN 04/2025 questions, responses and answer keys: objection notice", "hi": "CEN 04/2025 questions, responses and answer keys: objection notice" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-section-controller-2025.notice-n4",
+   "date": "2026-05-13",
+   "type": "notice",
+   "title": { "en": "CEN 04/2025 notice on the date of the CBAT", "hi": "CEN 04/2025 notice on the date of the CBAT" },
+   "source": "N4"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-section-controller-2025.vacancies",
+   "title": { "en": "Vacancies by post and category", "hi": "पद और श्रेणी के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post Name", "hi": "पद" },
+    { "en": "General", "hi": "General" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Railway RRB Section Controller",
+     "174",
+     "24",
+     "80",
+     "56",
+     "34",
+     "368"
+    ]
+   ],
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-section-controller-2025.cutoffs",
+   "title": { "en": "CBT cut-off marks (for CBAT shortlist)", "hi": "CBT कट-ऑफ अंक (CBAT के लिए)" },
+   "head": [
+    { "en": "RRB", "hi": "RRB" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "ESM", "hi": "ESM" }
+   ],
+   "rows": [
+    [
+     "Ahmedabad",
+     "93.43",
+     "88",
+     "76",
+     "88.87",
+     "88.85",
+     "68.28"
+    ],
+    [
+     "Bhopal",
+     "93.87",
+     "87.28",
+     "--",
+     "92.26",
+     "--",
+     "--"
+    ],
+    [
+     "Patna",
+     "92.59",
+     "75.76",
+     "--",
+     "90.26",
+     "--",
+     "--"
+    ],
+    [
+     "Mumbai",
+     "94.19",
+     "87.87",
+     "86.02",
+     "91.45",
+     "92.36",
+     "61.95"
+    ],
+    [
+     "Chennai",
+     "93.66667",
+     "--",
+     "72.00",
+     "93.27952",
+     "--",
+     "--"
+    ],
+    [
+     "Kolkata",
+     "96.29629",
+     "92.20831",
+     "75.75758",
+     "94.32637",
+     "94.87926",
+     "66.78947"
+    ],
+    [
+     "Bilaspur",
+     "93.69056",
+     "84.92405",
+     "77",
+     "91.83588",
+     "92",
+     "59.93819"
+    ],
+    [
+     "Bengaluru",
+     "95.79569",
+     "86.14888",
+     "81.14478",
+     "93.14535",
+     "93.51804",
+     "60.28822"
+    ],
+    [
+     "Siliguri",
+     "93.98006",
+     "85.52189",
+     "--",
+     "92.13588",
+     "90.36546",
+     "60.60606"
+    ],
+    [
+     "Gorakhpur",
+     "96.12152",
+     "87.66667",
+     "80.47056",
+     "93.66667",
+     "94.65604",
+     "69.34711"
+    ],
+    [
+     "Prayagraj",
+     "97.30639",
+     "90.98404",
+     "81.30976",
+     "95.28619",
+     "96.33922",
+     "74.68036"
+    ],
+    [
+     "Thiruvananthapuram",
+     "96.18175",
+     "88.80288",
+     "85.22247",
+     "95.66667",
+     "93.09053",
+     "67.77253"
+    ],
+    [
+     "Chandigarh",
+     "98.35103",
+     "92.92929",
+     "--",
+     "95.73313",
+     "96.22383",
+     "--"
+    ],
+    [
+     "Guwahati",
+     "94.64133",
+     "86.66667",
+     "82.28551",
+     "91.18975",
+     "92.29276",
+     "59.8633"
+    ],
+    [
+     "Ranchi",
+     "95.54823",
+     "84.85856",
+     "--",
+     "94.44811",
+     "93.33333",
+     "73.9445"
+    ],
+    [
+     "Bhubaneswar",
+     "91.67493",
+     "80.61812",
+     "79.43732",
+     "89.66553",
+     "--",
+     "70.54075"
+    ],
+    [
+     "Ajmer",
+     "97.30639",
+     "92.14419",
+     "91.24579",
+     "95.71007",
+     "96.26887",
+     "73.82649"
+    ],
+    [
+     "Jammu-Srinagar",
+     "93.8748",
+     "83.73871",
+     "83.5037",
+     "89.10268",
+     "--",
+     "65.75317"
+    ],
+    [
+     "Secunderabad",
+     "94.82246",
+     "86.62208",
+     "84.39983",
+     "93.10078",
+     "91.4614",
+     "60.84591"
+    ],
+    [
+     "Muzaffarpur",
+     "96.33333",
+     "86.19899",
+     "79.61445",
+     "95.47045",
+     "95.66667",
+     "76.60708"
+    ],
+    [
+     "Malda",
+     "94.6128",
+     "90.15454",
+     "80.47138",
+     "94.27609",
+     "--",
+     "60.94276"
+    ]
+   ],
+   "verified": false,
+   "source": "TB"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "CBT", "hi": "CBT" },
+   "rows": [
+    {
+     "section": { "en": "Analytical and Mathematical Capability", "hi": "विश्लेषणात्मक और गणितीय क्षमता" },
+     "questions": 60,
+     "marks": 60
+    },
+    {
+     "section": { "en": "Logical Capability", "hi": "तार्किक क्षमता" },
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "section": { "en": "Mental Reasoning", "hi": "मानसिक तर्कशक्ति" },
+     "questions": 20,
+     "marks": 20
+    }
+   ],
+   "minutes": 120,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. Section-wise distribution is indicative.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। खंडवार बंटवारा सांकेतिक है।" },
+    { "en": "Qualifying marks: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%. CBT shortlists candidates for CBAT, 8 times the vacancies.", "hi": "क्वालिफाइंग अंक: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%। CBT से CBAT के लिए रिक्तियों के 8 गुना उम्मीदवारों की छँटाई होती है।" }
+   ],
+   "source": "RG"
+  }
+ ],
+ "sectionState": {}
+}

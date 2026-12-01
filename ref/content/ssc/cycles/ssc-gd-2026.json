@@ -1,0 +1,6573 @@
+{
+ "version": 1,
+ "id": "ssc-gd-2026",
+ "exam": "ssc-gd",
+ "year": 2026,
+ "name": { "en": "SSC GD Constable 2026", "hi": "SSC GD कांस्टेबल 2026" },
+ "lead": { "en": "Constable (GD) in CAPFs and SSF, and Rifleman (GD) in Assam Rifles, 2026. The computer based exam result is out and the PET/PST admit card is out; the physical tests started on 20 November 2026 and are underway. Listed as GD 2025 on some sites.", "hi": "CAPF और SSF में कांस्टेबल (GD) तथा असम राइफल्स में राइफलमैन (GD), 2026। कंप्यूटर आधारित परीक्षा का परिणाम आ गया है और PET/PST प्रवेश पत्र भी जारी हो गया है; शारीरिक परीक्षा 20 नवंबर 2026 से शुरू हो गई है और चल रही है। कुछ साइटों पर GD 2025 के नाम से दर्ज।" },
+ "updatedAt": "2026-11-29",
+ "sources": {
+  "N1": {
+   "title": { "en": "GD 2026 notification", "hi": "GD 2026 अधिसूचना" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf",
+   "date": "2025-12-01",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "Tentative vacancies", "hi": "अस्थायी रिक्तियाँ" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative_Vacancy_08122025.pdf",
+   "date": "2025-12-08",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "Application deadline reminder", "hi": "आवेदन अंतिम तिथि अनुस्मारक" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_23122025.pdf",
+   "date": "2025-12-23",
+   "official": true
+  },
+  "N5": {
+   "title": { "en": "Correction window rescheduled", "hi": "सुधार विंडो का नया कार्यक्रम" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_090126.pdf",
+   "date": "2026-01-09",
+   "official": true
+  },
+  "N6": {
+   "title": { "en": "Exam deferred", "hi": "परीक्षा स्थगित" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_17022026.pdf",
+   "date": "2026-02-17",
+   "official": true
+  },
+  "N7": {
+   "title": { "en": "Exam schedule and week preference", "hi": "परीक्षा कार्यक्रम और सप्ताह चयन" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CTGD_2026_Notice_11042026.pdf",
+   "date": "2026-04-11",
+   "official": true
+  },
+  "N8": {
+   "title": { "en": "Exam city and admit cards", "hi": "परीक्षा शहर और प्रवेश पत्र" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/GD_26_NOTICE_19042026.pdf",
+   "date": "2026-04-19",
+   "official": true
+  },
+  "N11": {
+   "title": { "en": "Corrigendum: revised medical guidelines", "hi": "शुद्धिपत्र: संशोधित चिकित्सा दिशानिर्देश" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_29042026.pdf",
+   "date": "2026-04-29",
+   "official": true
+  },
+  "N12": {
+   "title": { "en": "Exam of 28 May moved to 27 May", "hi": "28 मई की परीक्षा 27 मई को" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_ctgd_22052026.pdf",
+   "date": "2026-05-22",
+   "official": true
+  },
+  "N13": {
+   "title": { "en": "Tentative answer key", "hi": "अस्थायी उत्तर कुंजी" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/tentative_answerkey_15062026.pdf",
+   "date": "2026-06-15",
+   "official": true
+  },
+  "N14": {
+   "title": { "en": "Exam result and PET/PST shortlist", "hi": "परीक्षा परिणाम और PET/PST सूची" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_12102026.pdf",
+   "date": "2026-10-12",
+   "official": true
+  },
+  "N15": {
+   "title": { "en": "Category status clarification", "hi": "श्रेणी स्थिति स्पष्टीकरण" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_23102026.pdf",
+   "date": "2026-10-23",
+   "official": true
+  },
+  "N16": {
+   "title": { "en": "Final answer key and marks", "hi": "अंतिम उत्तर कुंजी और अंक" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_03112026.pdf",
+   "date": "2026-11-03",
+   "official": true
+  },
+  "N17": {
+   "title": { "en": "PET/PST rescheduling notice (clash with SI exam)", "hi": "PET/PST rescheduling notice (clash with SI exam)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/noticectgd_17112026.pdf",
+   "date": "2026-11-17",
+   "official": true
+  },
+  "R1": {
+   "title": { "en": "Result List I (Female)", "hi": "परिणाम सूची I (महिला)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST1_12102026.pdf",
+   "date": "2026-10-12",
+   "official": true
+  },
+  "R2": {
+   "title": { "en": "Result List II (Male)", "hi": "परिणाम सूची II (पुरुष)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST2_12102026.pdf",
+   "date": "2026-10-12",
+   "official": true
+  },
+  "R3": {
+   "title": { "en": "Result List III (withheld candidates)", "hi": "परिणाम सूची III (रोके गए अभ्यर्थी)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST3_12102026.pdf",
+   "date": "2026-10-12",
+   "official": true
+  },
+  "R4": {
+   "title": { "en": "Result List IV (debarred candidates)", "hi": "परिणाम सूची IV (डिबार किए गए अभ्यर्थी)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST4_12102026.pdf",
+   "date": "2026-10-12",
+   "official": true
+  },
+  "B2": {
+   "title": { "en": "SSC results page", "hi": "SSC परिणाम पेज" },
+   "url": "https://ssc.gov.in/home/candidate-result",
+   "official": true
+  },
+  "A1": {
+   "title": { "en": "Tentative examination schedule", "hi": "अस्थायी परीक्षा कार्यक्रम" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_020126.pdf",
+   "date": "2026-01-02",
+   "official": true
+  },
+  "P1": {
+   "title": { "en": "Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026– Shortlisting of candidates to appear in Physical Efficiency Test (PET)/Physical Standard Test (PST).", "hi": "Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026– Shortlisting of candidates to appear in Physical Efficiency Test (PET)/Physical Standard Test (PST)." },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/writeup_12102026.pdf",
+   "date": "2026-10-12",
+   "official": true
+  },
+  "T1": {
+   "title": { "en": "Testbook: SSC GD physical exam date 2026", "hi": "Testbook: SSC GD शारीरिक परीक्षा तिथि 2026" },
+   "url": "https://testbook.com/news/ssc-gd-constable-physical-exam-date-2026/",
+   "date": "2026-11-17",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "J1": {
+   "title": { "en": "JagranJosh: SSC GD PET/PST admit card 2026 out", "hi": "JagranJosh: SSC GD PET/PST प्रवेश पत्र 2026 जारी" },
+   "url": "https://www.jagranjosh.com/lite/articles/ssc-gd-physical-admit-card-2026-out-direct-link-to-download-constable-pet-pst-call-letter-at-ssc-gov-in-1800019018-1",
+   "official": false,
+   "site": "jagranjosh.com"
+  },
+  "S1": {
+   "title": { "en": "Sarkari Job: SSC GD Constable PET/PST admit card 2026", "hi": "Sarkari Job: SSC GD कांस्टेबल PET/PST प्रवेश पत्र 2026" },
+   "url": "https://www.sarkarijob.com/ssc-gd-constable/",
+   "official": false,
+   "site": "sarkarijob.com"
+  },
+  "S2": {
+   "title": { "en": "Sarkari Job Selection: SSC GD PET/PST admit card 2026 (CRPF notice quoted)", "hi": "Sarkari Job Selection: SSC GD PET/PST प्रवेश पत्र 2026 (CRPF नोटिस उद्धृत)" },
+   "url": "https://sarkarijobselection.com/ssc-gd-pet-pst-admit-card-2026/",
+   "official": false,
+   "site": "sarkarijobselection.com"
+  },
+  "T2": {
+   "title": { "en": "Testbook: SSC GD admit card 2026", "hi": "Testbook: SSC GD प्रवेश पत्र 2026" },
+   "url": "https://testbook.com/ssc-gd-constable/admit-card",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "T3": {
+   "title": { "en": "Testbook: SSC GD result 2026 out", "hi": "Testbook: SSC GD परिणाम 2026 जारी" },
+   "url": "https://testbook.com/news/ssc-gd-result-2026-out/",
+   "official": false,
+   "site": "testbook.com"
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-gd-2026.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2025-12-01",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2025-12-01",
+   "end": "2025-12-31",
+   "note": { "en": "Closed 11 PM", "hi": "रात 11 बजे बंद" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2025-12-31",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2026-01-01",
+   "note": { "en": "11 PM", "hi": "रात 11 बजे" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window (revised)", "hi": "सुधार विंडो (संशोधित)" },
+   "start": "2026-01-10",
+   "end": "2026-01-13",
+   "note": { "en": "Closed 11 PM", "hi": "रात 11 बजे बंद" },
+   "verified": true,
+   "source": "N5"
+  },
+  {
+   "id": "ssc-gd-2026.other",
+   "kind": "other",
+   "label": { "en": "Exam week preference", "hi": "परीक्षा सप्ताह चयन" },
+   "start": "2026-04-11",
+   "end": "2026-04-15",
+   "verified": true,
+   "source": "N7"
+  },
+  {
+   "id": "ssc-gd-2026.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "CBE admit card", "hi": "CBE प्रवेश पत्र" },
+   "start": "2026-04-25",
+   "verified": false,
+   "source": "T2"
+  },
+  {
+   "id": "ssc-gd-2026.exam",
+   "kind": "exam",
+   "label": { "en": "Computer based exam", "hi": "कंप्यूटर आधारित परीक्षा" },
+   "start": "2026-04-27",
+   "end": "2026-05-30",
+   "note": { "en": "One SSC notice says it ended 31 May", "hi": "SSC की एक सूचना में 31 मई तक लिखा है" },
+   "verified": false,
+   "source": "N14"
+  },
+  {
+   "id": "ssc-gd-2026.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Tentative answer key and objections", "hi": "अस्थायी उत्तर कुंजी और आपत्ति" },
+   "start": "2026-06-15",
+   "end": "2026-06-20",
+   "note": { "en": "6 PM to 6 PM, ₹50 per question", "hi": "शाम 6 बजे से शाम 6 बजे, ₹50 प्रति प्रश्न" },
+   "verified": true,
+   "source": "N13"
+  },
+  {
+   "id": "ssc-gd-2026.result",
+   "kind": "result",
+   "label": { "en": "Exam result, PET/PST shortlist", "hi": "परीक्षा परिणाम, PET/PST सूची" },
+   "start": "2026-10-12",
+   "verified": true,
+   "source": "N14"
+  },
+  {
+   "id": "ssc-gd-2026.other-2",
+   "kind": "other",
+   "label": { "en": "Category status lists", "hi": "श्रेणी स्थिति सूचियाँ" },
+   "start": "2026-10-23",
+   "verified": true,
+   "source": "N15"
+  },
+  {
+   "id": "ssc-gd-2026.final-answer-key",
+   "kind": "final-answer-key",
+   "label": { "en": "Final answer key and marks online", "hi": "अंतिम उत्तर कुंजी और अंक ऑनलाइन" },
+   "start": "2026-11-03",
+   "end": "2026-11-17",
+   "note": { "en": "Till 5 PM", "hi": "शाम 5 बजे तक" },
+   "verified": true,
+   "source": "N16"
+  },
+  {
+   "id": "ssc-gd-2026.admit-card-pet",
+   "kind": "admit-card",
+   "label": { "en": "PET/PST admit card", "hi": "PET/PST प्रवेश पत्र" },
+   "start": "2026-11-12",
+   "note": { "en": "Released by CRPF on rect.crpf.gov.in and ssc.gov.in", "hi": "CRPF ने rect.crpf.gov.in और ssc.gov.in पर जारी किया" },
+   "tier": "pet",
+   "verified": false,
+   "source": "T1"
+  },
+  {
+   "id": "ssc-gd-2026.exam-pet",
+   "kind": "exam",
+   "label": { "en": "PET/PST", "hi": "PET/PST" },
+   "start": "2026-11-20",
+   "note": { "en": "Started 20 November 2026 (CRPF notice, 12 Nov 2026). End date not confirmed — 11 December was the end of the earlier reported schedule. Held by CRPF; your date, time and venue are on the admit card.", "hi": "20 नवंबर 2026 से शुरू (CRPF नोटिस, 12 नवंबर 2026)। समाप्ति तिथि की पुष्टि नहीं हुई — 11 दिसंबर पहले बताई गई समय-सारणी की समाप्ति थी। CRPF कराएगा; आपकी तिथि, समय और स्थान प्रवेश पत्र पर है।" },
+   "tier": "pet",
+   "verified": false,
+   "source": "S2"
+  },
+  {
+   "id": "ssc-gd-2026.document-verification",
+   "kind": "document-verification",
+   "label": { "en": "Medical exam", "hi": "चिकित्सा परीक्षा" },
+   "note": { "en": "Date not announced", "hi": "तिथि घोषित नहीं" },
+   "verified": false,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.result-2",
+   "kind": "result",
+   "label": { "en": "Final result", "hi": "अंतिम परिणाम" },
+   "note": { "en": "Not out yet", "hi": "अभी नहीं आया" },
+   "verified": false,
+   "source": "B2"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-gd-2026.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total", "hi": "कुल" },
+   "value": "25,487",
+   "short": "25,487",
+   "shortLabel": { "en": "Vacancies (tentative)", "hi": "रिक्तियाँ (अस्थायी)" },
+   "verified": true,
+   "source": "N2"
+  },
+  {
+   "id": "ssc-gd-2026.vacancies-male",
+   "kind": "vacancies",
+   "label": { "en": "Male", "hi": "पुरुष" },
+   "value": "23,467",
+   "verified": true,
+   "source": "N2"
+  },
+  {
+   "id": "ssc-gd-2026.vacancies-female",
+   "kind": "vacancies",
+   "label": { "en": "Female", "hi": "महिला" },
+   "value": "2,020",
+   "verified": true,
+   "source": "N2"
+  },
+  {
+   "id": "ssc-gd-2026.vacancies-revised-total",
+   "kind": "vacancies",
+   "label": { "en": "Revised total", "hi": "संशोधित कुल" },
+   "value": { "en": "Not published yet", "hi": "अभी जारी नहीं" },
+   "verified": false,
+   "source": "N2"
+  },
+  {
+   "id": "ssc-gd-2026.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "18 to 23 years on 1 Jan 2026 (born 2 Jan 2003 to 1 Jan 2008)", "hi": "1 जनवरी 2026 को 18 से 23 वर्ष (जन्म 2 जनवरी 2003 से 1 जनवरी 2008)" },
+   "short": "18–23",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.age-relaxation",
+   "kind": "age",
+   "label": { "en": "Age relaxation", "hi": "आयु छूट" },
+   "value": { "en": "SC/ST 5 years, OBC 3 years", "hi": "SC/ST 5 वर्ष, OBC 3 वर्ष" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "10th pass by 1 Jan 2026", "hi": "1 जनवरी 2026 तक 10वीं पास" },
+   "short": { "en": "10th pass", "hi": "10वीं पास" },
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹100. No fee for women, SC, ST and eligible ex-servicemen.", "hi": "₹100। महिलाओं, SC, ST और पात्र पूर्व सैनिकों के लिए शुल्क नहीं।" },
+   "short": "₹100",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.pay",
+   "kind": "pay",
+   "label": { "en": "Pay", "hi": "वेतन" },
+   "value": { "en": "Level 3, ₹21,700 – 69,100", "hi": "लेवल 3, ₹21,700 – 69,100" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.physical-race-male",
+   "kind": "other",
+   "label": { "en": "Race, male", "hi": "दौड़, पुरुष" },
+   "value": { "en": "5 km in 24 min (Ladakh: 1.6 km in 7 min)", "hi": "24 मिनट में 5 किमी (लद्दाख: 7 मिनट में 1.6 किमी)" },
+   "section": "physical",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.physical-race-female",
+   "kind": "other",
+   "label": { "en": "Race, female", "hi": "दौड़, महिला" },
+   "value": { "en": "1.6 km in 8 min 30 s (Ladakh: 800 m in 5 min)", "hi": "8 मिनट 30 सेकंड में 1.6 किमी (लद्दाख: 5 मिनट में 800 मीटर)" },
+   "section": "physical",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.physical-height-general",
+   "kind": "other",
+   "label": { "en": "Height, general", "hi": "ऊँचाई, सामान्य" },
+   "value": { "en": "Male 170 cm, female 157 cm", "hi": "पुरुष 170 सेमी, महिला 157 सेमी" },
+   "section": "physical",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.physical-height-scheduled-tribes",
+   "kind": "other",
+   "label": { "en": "Height, Scheduled Tribes", "hi": "ऊँचाई, अनुसूचित जनजाति" },
+   "value": { "en": "Male 162.5 cm, female 150 cm (North East ST: 157 cm and 147.5 cm)", "hi": "पुरुष 162.5 सेमी, महिला 150 सेमी (पूर्वोत्तर ST: 157 सेमी और 147.5 सेमी)" },
+   "section": "physical",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.physical-chest-male",
+   "kind": "other",
+   "label": { "en": "Chest, male", "hi": "सीना, पुरुष" },
+   "value": { "en": "80 cm unexpanded. Scheduled Tribes 76 cm. Garhwalis, Kumaonis, Dogras, Marathas and candidates of Assam, Himachal Pradesh, Jammu & Kashmir and Ladakh 78 cm. Candidates of Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura and GTA 77 cm. Minimum expansion 5 cm for all. Female chest is not measured.", "hi": "बिना फुलाए 80 सेमी। अनुसूचित जनजाति के लिए 76 सेमी। गढ़वाली, कुमाऊँनी, डोगरा, मराठा और असम, हिमाचल प्रदेश, जम्मू और कश्मीर तथा लद्दाख के उम्मीदवारों के लिए 78 सेमी। अरुणाचल प्रदेश, मणिपुर, मेघालय, मिजोरम, नागालैंड, सिक्किम, त्रिपुरा और GTA के उम्मीदवारों के लिए 77 सेमी। सभी के लिए कम से कम 5 सेमी का फुलाव। महिलाओं के सीने की माप नहीं ली जाती।" },
+   "section": "physical",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.physical-other-relaxations",
+   "kind": "other",
+   "label": { "en": "Other relaxations", "hi": "अन्य छूट" },
+   "value": { "en": "More height and chest relaxations by region are in the notification.", "hi": "क्षेत्र अनुसार ऊँचाई और सीने की और छूट अधिसूचना में है।" },
+   "section": "physical",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.stages",
+   "kind": "stages",
+   "label": { "en": "Stages", "hi": "चरण" },
+   "value": { "en": "CBE, PET/PST, medical", "hi": "CBE, PET/PST, मेडिकल" },
+   "shortLabel": { "en": "Stages", "hi": "चरण" },
+   "verified": false,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.shortlisted-pet-pst",
+   "kind": "other",
+   "label": { "en": "Shortlisted for PET/PST", "hi": "PET/PST के लिए शॉर्टलिस्ट" },
+   "value": { "en": "1,97,408 in total: 1,81,251 male, 15,782 female, 375 male for SSF posts.", "hi": "कुल 1,97,408: 1,81,251 पुरुष, 15,782 महिला, SSF पदों के लिए 375 पुरुष।" },
+   "verified": false,
+   "source": "T1"
+  },
+  {
+   "id": "ssc-gd-2026.qualifying-marks",
+   "kind": "other",
+   "label": { "en": "Minimum qualifying marks (CBE)", "hi": "न्यूनतम क्वालीफाइंग अंक (CBE)" },
+   "value": { "en": "UR 30%, OBC and EWS 25%, all other categories 20%, without NCC bonus marks.", "hi": "NCC बोनस अंक के बिना UR के लिए 30%, OBC और EWS के लिए 25%, बाकी सभी श्रेणियों के लिए 20%।" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.ncc-bonus",
+   "kind": "other",
+   "label": { "en": "NCC bonus marks", "hi": "NCC बोनस अंक" },
+   "value": { "en": "NCC C certificate 5%, B 3%, A 2% of the exam's maximum marks. The certificate must be issued on or before 1 Jan 2026. Not for ex-servicemen.", "hi": "परीक्षा के अधिकतम अंकों का NCC C प्रमाणपत्र के लिए 5%, B के लिए 3%, A के लिए 2%। प्रमाणपत्र 1 जनवरी 2026 तक जारी होना चाहिए। यह बोनस पूर्व सैनिकों के लिए नहीं है।" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.self-slot",
+   "kind": "other",
+   "label": { "en": "Choosing exam city and date", "hi": "परीक्षा का शहर और तारीख चुनना" },
+   "value": { "en": "Candidates had to choose their exam city and date online. Those who did not were not scheduled and got no admit card.", "hi": "उम्मीदवारों को परीक्षा का शहर और तारीख ऑनलाइन चुननी थी। जिन्होंने नहीं चुना, उनकी परीक्षा तय नहीं हुई और उन्हें प्रवेश पत्र नहीं मिला।" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.fee-correction",
+   "kind": "fee",
+   "label": { "en": "Correction fee", "hi": "सुधार शुल्क" },
+   "value": { "en": "₹200 for the first correction, ₹500 for the second, for all candidates.", "hi": "सभी उम्मीदवारों के लिए पहली बार सुधार का शुल्क ₹200 और दूसरी बार ₹500 है।" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.candidates-appeared",
+   "kind": "other",
+   "label": { "en": "Candidates who appeared in the CBE", "hi": "CBE में शामिल उम्मीदवार" },
+   "value": { "en": "21,56,776", "hi": "21,56,776" },
+   "verified": true,
+   "source": "N14"
+  },
+  {
+   "id": "ssc-gd-2026.candidates-applied",
+   "kind": "other",
+   "label": { "en": "Candidates who applied", "hi": "आवेदन करने वाले उम्मीदवार" },
+   "value": { "en": "48,83,309", "hi": "48,83,309" },
+   "verified": false,
+   "source": "T3"
+  }
+ ],
+ "notices": [
+  {
+   "id": "ssc-gd-2026.notice-n1",
+   "date": "2025-12-01",
+   "type": "notice",
+   "title": { "en": "GD 2026 notification", "hi": "GD 2026 अधिसूचना" },
+   "source": "N1"
+  },
+  {
+   "id": "ssc-gd-2026.notice-n2",
+   "date": "2025-12-08",
+   "type": "notice",
+   "title": { "en": "Tentative vacancies", "hi": "अस्थायी रिक्तियाँ" },
+   "source": "N2"
+  },
+  {
+   "id": "ssc-gd-2026.notice-n3",
+   "date": "2025-12-23",
+   "type": "notice",
+   "title": { "en": "Application deadline reminder", "hi": "आवेदन अंतिम तिथि अनुस्मारक" },
+   "source": "N3"
+  },
+  {
+   "id": "ssc-gd-2026.notice-a1",
+   "date": "2026-01-02",
+   "type": "notice",
+   "title": { "en": "Tentative examination schedule", "hi": "अस्थायी परीक्षा कार्यक्रम" },
+   "source": "A1"
+  },
+  {
+   "id": "ssc-gd-2026.notice-n5",
+   "date": "2026-01-09",
+   "type": "notice",
+   "title": { "en": "Correction window rescheduled", "hi": "सुधार विंडो का नया कार्यक्रम" },
+   "source": "N5"
+  },
+  {
+   "id": "ssc-gd-2026.notice-n6",
+   "date": "2026-02-17",
+   "type": "notice",
+   "title": { "en": "Exam deferred", "hi": "परीक्षा स्थगित" },
+   "source": "N6"
+  },
+  {
+   "id": "ssc-gd-2026.notice-n7",
+   "date": "2026-04-11",
+   "type": "notice",
+   "title": { "en": "Exam schedule and week preference", "hi": "परीक्षा कार्यक्रम और सप्ताह चयन" },
+   "source": "N7"
+  },
+  {
+   "id": "ssc-gd-2026.notice-n8",
+   "date": "2026-04-19",
+   "type": "admit-card",
+   "title": { "en": "Exam city and admit cards", "hi": "परीक्षा शहर और प्रवेश पत्र" },
+   "source": "N8"
+  },
+  {
+   "id": "ssc-gd-2026.notice-n11",
+   "date": "2026-04-29",
+   "type": "notice",
+   "title": { "en": "Corrigendum: revised medical guidelines", "hi": "शुद्धिपत्र: संशोधित चिकित्सा दिशानिर्देश" },
+   "source": "N11"
+  },
+  {
+   "id": "ssc-gd-2026.notice-n12",
+   "date": "2026-05-22",
+   "type": "notice",
+   "title": { "en": "Exam of 28 May moved to 27 May", "hi": "28 मई की परीक्षा 27 मई को" },
+   "source": "N12"
+  },
+  {
+   "id": "ssc-gd-2026.notice-n13",
+   "date": "2026-06-15",
+   "type": "answer-key",
+   "title": { "en": "Tentative answer key", "hi": "अस्थायी उत्तर कुंजी" },
+   "source": "N13"
+  },
+  {
+   "id": "ssc-gd-2026.notice-n14",
+   "date": "2026-10-12",
+   "type": "result",
+   "title": { "en": "Exam result and PET/PST shortlist", "hi": "परीक्षा परिणाम और PET/PST सूची" },
+   "source": "N14"
+  },
+  {
+   "id": "ssc-gd-2026.notice-p1",
+   "date": "2026-10-12",
+   "type": "cut-off",
+   "title": { "en": "GD Constable 2026 - Shortlisting for PET/PST with category-wise cut-offs", "hi": "GD कांस्टेबल 2026 - PET/PST हेतु शॉर्टलिस्टिंग और श्रेणीवार कट-ऑफ" },
+   "source": "P1"
+  },
+  {
+   "id": "ssc-gd-2026.notice-n15",
+   "date": "2026-10-23",
+   "type": "result",
+   "title": { "en": "Category status clarification", "hi": "श्रेणी स्थिति स्पष्टीकरण" },
+   "source": "N15"
+  },
+  {
+   "id": "ssc-gd-2026.notice-n16",
+   "date": "2026-11-03",
+   "type": "answer-key",
+   "title": { "en": "Final answer key and marks", "hi": "अंतिम उत्तर कुंजी और अंक" },
+   "source": "N16"
+  },
+  {
+   "id": "ssc-gd-2026.notice-n17",
+   "date": "2026-11-17",
+   "type": "notice",
+   "title": { "en": "PET/PST dates rescheduled where they clash with the SI exam", "hi": "SI परीक्षा से टकराने पर PET/PST की तिथियाँ बदली गईं" },
+   "source": "N17"
+  },
+  {
+   "id": "ssc-gd-2026.notice-r1",
+   "date": "2026-10-12",
+   "type": "result",
+   "title": { "en": "Result List I (Female)", "hi": "परिणाम सूची I (महिला)" },
+   "source": "R1"
+  },
+  {
+   "id": "ssc-gd-2026.notice-r2",
+   "date": "2026-10-12",
+   "type": "result",
+   "title": { "en": "Result List II (Male)", "hi": "परिणाम सूची II (पुरुष)" },
+   "source": "R2"
+  },
+  {
+   "id": "ssc-gd-2026.notice-r3",
+   "date": "2026-10-12",
+   "type": "result",
+   "title": { "en": "Result List III (withheld candidates)", "hi": "परिणाम सूची III (रोके गए अभ्यर्थी)" },
+   "source": "R3"
+  },
+  {
+   "id": "ssc-gd-2026.notice-r4",
+   "date": "2026-10-12",
+   "type": "result",
+   "title": { "en": "Result List IV (debarred candidates)", "hi": "परिणाम सूची IV (डिबार किए गए अभ्यर्थी)" },
+   "source": "R4"
+  }
+ ],
+ "tables": [
+  {
+   "id": "ssc-gd-2026.vacancies",
+   "title": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "head": [
+    { "en": "Force", "hi": "बल" },
+    { "en": "Male", "hi": "पुरुष" },
+    { "en": "Female", "hi": "महिला" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "BSF",
+     "524",
+     "92",
+     "616"
+    ],
+    [
+     "CISF",
+     "13,135",
+     "1,460",
+     "14,595"
+    ],
+    [
+     "CRPF",
+     "5,366",
+     "124",
+     "5,490"
+    ],
+    [
+     "SSB",
+     "1,764",
+     "0",
+     "1,764"
+    ],
+    [
+     "ITBP",
+     "1,099",
+     "194",
+     "1,293"
+    ],
+    [
+     { "en": "Assam Rifles", "hi": "असम राइफल्स" },
+     "1,556",
+     "150",
+     "1,706"
+    ],
+    [
+     "SSF",
+     "23",
+     "0",
+     "23"
+    ]
+   ],
+   "note": { "en": "Tentative vacancies as of 8 Dec 2025. State-wise numbers are in the official PDF.", "hi": "8 दिसंबर 2025 तक की अस्थायी रिक्तियाँ। राज्यवार संख्या आधिकारिक PDF में है।" },
+   "verified": true,
+   "source": "N2"
+  },
+  {
+   "id": "ssc-gd-2026.cut-offs",
+   "title": { "en": "Female candidates: cut-off marks against State/UT-wise vacancies (Annexure-I)", "hi": "महिला उम्मीदवार: राज्य/UT-वार रिक्तियों के कट-ऑफ अंक (अनुलग्नक-I)" },
+   "head": [
+    { "en": "State/UT", "hi": "राज्य/UT" },
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Area code (G/B/N)", "hi": "क्षेत्र कोड (G/B/N)" },
+    { "en": "Candidates available", "hi": "उपलब्ध उम्मीदवार" },
+    { "en": "Cut-off marks", "hi": "कट-ऑफ अंक" },
+    { "en": "Part A cut-off marks", "hi": "भाग A कट-ऑफ अंक" },
+    { "en": "Part B cut-off marks", "hi": "भाग B कट-ऑफ अंक" },
+    { "en": "Part C cut-off marks", "hi": "भाग C कट-ऑफ अंक" }
+   ],
+   "rows": [
+    [
+     "Andhra Pradesh",
+     "ESM",
+     "G",
+     1,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Andhra Pradesh",
+     "EWS",
+     "G",
+     24,
+     95.58701,
+     37.75,
+     15.75,
+     19.5
+    ],
+    [
+     "Andhra Pradesh",
+     "EWS",
+     "N",
+     1,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Andhra Pradesh",
+     "OBC",
+     "G",
+     96,
+     102.57105,
+     25,
+     12.75,
+     31.5
+    ],
+    [
+     "Andhra Pradesh",
+     "OBC",
+     "N",
+     4,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Andhra Pradesh",
+     "SC",
+     "G",
+     56,
+     90.35914,
+     33.5,
+     14.5,
+     21
+    ],
+    [
+     "Andhra Pradesh",
+     "SC",
+     "N",
+     5,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Andhra Pradesh",
+     "ST",
+     "G",
+     16,
+     92.1313,
+     29,
+     22.25,
+     14.75
+    ],
+    [
+     "Andhra Pradesh",
+     "UR",
+     "G",
+     144,
+     102.08433,
+     31,
+     10,
+     35.5
+    ],
+    [
+     "Andhra Pradesh",
+     "UR",
+     "N",
+     16,
+     54.80166,
+     8.5,
+     15.25,
+     17.5
+    ],
+    [
+     "Arunachal Pradesh",
+     "ST",
+     "B",
+     64,
+     43.32189,
+     13.5,
+     11.5,
+     0.25
+    ],
+    [
+     "Arunachal Pradesh",
+     "ST",
+     "N",
+     32,
+     49.45095,
+     19.25,
+     6.75,
+     3.75
+    ],
+    [
+     "Arunachal Pradesh",
+     "UR",
+     "B",
+     32,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Arunachal Pradesh",
+     "UR",
+     "G",
+     8,
+     48.92945,
+     8.5,
+     4,
+     10.75
+    ],
+    [
+     "Arunachal Pradesh",
+     "UR",
+     "N",
+     48,
+     51.34417,
+     10.75,
+     13,
+     10.75
+    ],
+    [
+     "Assam",
+     "ESM",
+     "N",
+     2,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Assam",
+     "EWS",
+     "B",
+     16,
+     46.94297,
+     20.75,
+     10.75,
+     1.75
+    ],
+    [
+     "Assam",
+     "EWS",
+     "G",
+     16,
+     49.7218,
+     24.25,
+     4,
+     -1
+    ],
+    [
+     "Assam",
+     "EWS",
+     "N",
+     176,
+     48.36424,
+     17.5,
+     4,
+     8.5
+    ],
+    [
+     "Assam",
+     "OBC",
+     "B",
+     56,
+     63.16113,
+     19.75,
+     5.75,
+     6.5
+    ],
+    [
+     "Assam",
+     "OBC",
+     "G",
+     64,
+     64.62515,
+     24.25,
+     1.75,
+     7
+    ],
+    [
+     "Assam",
+     "OBC",
+     "N",
+     480,
+     64.7067,
+     17.25,
+     10.75,
+     10
+    ],
+    [
+     "Assam",
+     "SC",
+     "B",
+     8,
+     64.88838,
+     36,
+     2,
+     -2.75
+    ],
+    [
+     "Assam",
+     "SC",
+     "G",
+     16,
+     65.08719,
+     23,
+     1.5,
+     5
+    ],
+    [
+     "Assam",
+     "SC",
+     "N",
+     120,
+     64.73934,
+     26.5,
+     4.5,
+     4.25
+    ],
+    [
+     "Assam",
+     "ST",
+     "B",
+     24,
+     63.8797,
+     26.75,
+     6.25,
+     0
+    ],
+    [
+     "Assam",
+     "ST",
+     "G",
+     16,
+     65.68306,
+     19.25,
+     11,
+     6.75
+    ],
+    [
+     "Assam",
+     "ST",
+     "N",
+     216,
+     64.63442,
+     8.5,
+     15.25,
+     10.75
+    ],
+    [
+     "Assam",
+     "UR",
+     "B",
+     88,
+     66.24658,
+     24.25,
+     1.75,
+     15.25
+    ],
+    [
+     "Assam",
+     "UR",
+     "G",
+     96,
+     65.70895,
+     25,
+     11,
+     10.75
+    ],
+    [
+     "Assam",
+     "UR",
+     "N",
+     776,
+     66.15927,
+     27.5,
+     11.5,
+     -0.25
+    ],
+    [
+     "Bihar",
+     "ESM",
+     "G",
+     2,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Bihar",
+     "EWS",
+     "B",
+     56,
+     90.89098,
+     24.5,
+     18,
+     17.5
+    ],
+    [
+     "Bihar",
+     "EWS",
+     "G",
+     72,
+     114.81318,
+     40,
+     11.5,
+     28.75
+    ],
+    [
+     "Bihar",
+     "OBC",
+     "B",
+     144,
+     94.17502,
+     28.75,
+     8.5,
+     28.75
+    ],
+    [
+     "Bihar",
+     "OBC",
+     "G",
+     176,
+     115.97715,
+     33.5,
+     16,
+     33.75
+    ],
+    [
+     "Bihar",
+     "SC",
+     "B",
+     88,
+     72.25164,
+     29.25,
+     13,
+     13
+    ],
+    [
+     "Bihar",
+     "SC",
+     "G",
+     112,
+     92.92466,
+     28.75,
+     13,
+     24.25
+    ],
+    [
+     "Bihar",
+     "ST",
+     "B",
+     8,
+     112.5423,
+     34,
+     12.75,
+     35.75
+    ],
+    [
+     "Bihar",
+     "ST",
+     "G",
+     8,
+     111.33291,
+     25,
+     23.25,
+     31
+    ],
+    [
+     "Bihar",
+     "UR",
+     "B",
+     240,
+     100.28478,
+     28.75,
+     15.25,
+     28.75
+    ],
+    [
+     "Bihar",
+     "UR",
+     "G",
+     320,
+     116.025,
+     37.75,
+     17.5,
+     33.25
+    ],
+    [
+     "Chandigarh",
+     "UR",
+     "G",
+     8,
+     96.83767,
+     31,
+     11.25,
+     24.25
+    ],
+    [
+     "Chhattisgarh",
+     "ESM",
+     "G",
+     1,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Chhattisgarh",
+     "ESM",
+     "N",
+     1,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Chhattisgarh",
+     "EWS",
+     "G",
+     16,
+     87.60835,
+     33.25,
+     13,
+     15.25
+    ],
+    [
+     "Chhattisgarh",
+     "EWS",
+     "N",
+     14,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Chhattisgarh",
+     "OBC",
+     "G",
+     8,
+     119.86142,
+     40,
+     10.5,
+     35.75
+    ],
+    [
+     "Chhattisgarh",
+     "OBC",
+     "N",
+     8,
+     82.76447,
+     28.75,
+     8.5,
+     19
+    ],
+    [
+     "Chhattisgarh",
+     "SC",
+     "G",
+     8,
+     105.88477,
+     26.75,
+     19.75,
+     23
+    ],
+    [
+     "Chhattisgarh",
+     "SC",
+     "N",
+     8,
+     68.1315,
+     20.25,
+     15.25,
+     4.5
+    ],
+    [
+     "Chhattisgarh",
+     "ST",
+     "G",
+     56,
+     95.27289,
+     20.75,
+     14.25,
+     13.25
+    ],
+    [
+     "Chhattisgarh",
+     "ST",
+     "N",
+     40,
+     79.15764,
+     17.5,
+     19.75,
+     13
+    ],
+    [
+     "Chhattisgarh",
+     "UR",
+     "G",
+     80,
+     104.88029,
+     25.5,
+     9.5,
+     37.75
+    ],
+    [
+     "Chhattisgarh",
+     "UR",
+     "N",
+     72,
+     77.04546,
+     9.25,
+     22.5,
+     5.5
+    ],
+    [
+     "Delhi",
+     "EWS",
+     "G",
+     8,
+     115.6711,
+     29.5,
+     16.25,
+     37.75
+    ],
+    [
+     "Delhi",
+     "OBC",
+     "G",
+     24,
+     121.49753,
+     35.5,
+     24.25,
+     28.75
+    ],
+    [
+     "Delhi",
+     "SC",
+     "G",
+     8,
+     124.13685,
+     38,
+     19.75,
+     40
+    ],
+    [
+     "Delhi",
+     "ST",
+     "G",
+     8,
+     105.48781,
+     22.5,
+     18.5,
+     27.25
+    ],
+    [
+     "Delhi",
+     "UR",
+     "G",
+     64,
+     120.90349,
+     31.25,
+     18.25,
+     35.75
+    ],
+    [
+     "Goa",
+     "UR",
+     "G",
+     8,
+     66.13083,
+     25.75,
+     16,
+     1.75
+    ],
+    [
+     "Gujarat",
+     "EWS",
+     "B",
+     16,
+     82.50767,
+     27.5,
+     13,
+     13.75
+    ],
+    [
+     "Gujarat",
+     "EWS",
+     "G",
+     32,
+     83.94161,
+     31.75,
+     10.75,
+     9.5
+    ],
+    [
+     "Gujarat",
+     "OBC",
+     "B",
+     56,
+     82.87733,
+     21,
+     10.75,
+     20.75
+    ],
+    [
+     "Gujarat",
+     "OBC",
+     "G",
+     112,
+     88.4105,
+     13,
+     17.5,
+     24.25
+    ],
+    [
+     "Gujarat",
+     "SC",
+     "B",
+     8,
+     88.02655,
+     31,
+     10.75,
+     15.25
+    ],
+    [
+     "Gujarat",
+     "SC",
+     "G",
+     24,
+     91.89941,
+     26.5,
+     17.5,
+     17.5
+    ],
+    [
+     "Gujarat",
+     "ST",
+     "B",
+     16,
+     77.58616,
+     33.25,
+     13,
+     15.25
+    ],
+    [
+     "Gujarat",
+     "ST",
+     "G",
+     56,
+     82.35756,
+     27.5,
+     10,
+     11.25
+    ],
+    [
+     "Gujarat",
+     "UR",
+     "B",
+     72,
+     89.47592,
+     31,
+     13,
+     17.5
+    ],
+    [
+     "Gujarat",
+     "UR",
+     "G",
+     176,
+     91.40023,
+     28.75,
+     -0.5,
+     33.25
+    ],
+    [
+     "Haryana",
+     "ESM",
+     "G",
+     1,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Haryana",
+     "EWS",
+     "G",
+     8,
+     129.33533,
+     37.75,
+     19.75,
+     34
+    ],
+    [
+     "Haryana",
+     "OBC",
+     "G",
+     48,
+     126.71701,
+     33.75,
+     20.25,
+     38
+    ],
+    [
+     "Haryana",
+     "SC",
+     "G",
+     32,
+     120.20506,
+     33.25,
+     19.75,
+     24.25
+    ],
+    [
+     "Haryana",
+     "UR",
+     "G",
+     88,
+     128.4207,
+     33.25,
+     22,
+     31
+    ],
+    [
+     "Himachal Pradesh",
+     "OBC",
+     "G",
+     8,
+     114.55478,
+     31,
+     17.5,
+     31
+    ],
+    [
+     "Himachal Pradesh",
+     "SC",
+     "B",
+     8,
+     64.19757,
+     19.75,
+     6.25,
+     17.5
+    ],
+    [
+     "Himachal Pradesh",
+     "SC",
+     "G",
+     8,
+     114.85414,
+     40,
+     9.25,
+     31.75
+    ],
+    [
+     "Himachal Pradesh",
+     "UR",
+     "B",
+     8,
+     80.63006,
+     27.5,
+     14.75,
+     6.75
+    ],
+    [
+     "Himachal Pradesh",
+     "UR",
+     "G",
+     16,
+     121.70263,
+     33.5,
+     14.25,
+     27.5
+    ],
+    [
+     "Jammu and Kashmir",
+     "EWS",
+     "B",
+     8,
+     60.23517,
+     19.75,
+     9,
+     7.5
+    ],
+    [
+     "Jammu and Kashmir",
+     "EWS",
+     "G",
+     8,
+     59.23696,
+     15.75,
+     11.25,
+     11.5
+    ],
+    [
+     "Jammu and Kashmir",
+     "EWS",
+     "N",
+     64,
+     56.92456,
+     19.75,
+     13.75,
+     13.25
+    ],
+    [
+     "Jammu and Kashmir",
+     "OBC",
+     "B",
+     40,
+     49.81774,
+     10.5,
+     9.25,
+     4.25
+    ],
+    [
+     "Jammu and Kashmir",
+     "OBC",
+     "G",
+     16,
+     48.58,
+     13,
+     9.5,
+     15.25
+    ],
+    [
+     "Jammu and Kashmir",
+     "OBC",
+     "N",
+     184,
+     47.88742,
+     10.75,
+     4,
+     15.25
+    ],
+    [
+     "Jammu and Kashmir",
+     "SC",
+     "B",
+     8,
+     77.77165,
+     24.25,
+     15.25,
+     4
+    ],
+    [
+     "Jammu and Kashmir",
+     "SC",
+     "N",
+     48,
+     76.78882,
+     22.25,
+     13,
+     9.75
+    ],
+    [
+     "Jammu and Kashmir",
+     "ST",
+     "B",
+     16,
+     65.0845,
+     31.5,
+     13.75,
+     11.25
+    ],
+    [
+     "Jammu and Kashmir",
+     "ST",
+     "G",
+     8,
+     63.96801,
+     24.5,
+     0,
+     3
+    ],
+    [
+     "Jammu and Kashmir",
+     "ST",
+     "N",
+     88,
+     61.77626,
+     31,
+     9.5,
+     2.75
+    ],
+    [
+     "Jammu and Kashmir",
+     "UR",
+     "B",
+     72,
+     76.03692,
+     23.75,
+     1.75,
+     22.75
+    ],
+    [
+     "Jammu and Kashmir",
+     "UR",
+     "G",
+     56,
+     73.16631,
+     20,
+     18.25,
+     2.5
+    ],
+    [
+     "Jammu and Kashmir",
+     "UR",
+     "N",
+     312,
+     73.48936,
+     22.75,
+     9,
+     12
+    ],
+    [
+     "Jharkhand",
+     "ESM",
+     "G",
+     2,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Jharkhand",
+     "EWS",
+     "G",
+     16,
+     112.70307,
+     29,
+     15.25,
+     33.25
+    ],
+    [
+     "Jharkhand",
+     "EWS",
+     "N",
+     6,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Jharkhand",
+     "OBC",
+     "G",
+     24,
+     121.67074,
+     33.5,
+     15.5,
+     31.5
+    ],
+    [
+     "Jharkhand",
+     "OBC",
+     "N",
+     8,
+     91.98934,
+     31.5,
+     10,
+     20
+    ],
+    [
+     "Jharkhand",
+     "SC",
+     "G",
+     16,
+     108.37224,
+     29.75,
+     20,
+     31.5
+    ],
+    [
+     "Jharkhand",
+     "SC",
+     "N",
+     8,
+     74.33168,
+     26.75,
+     9,
+     7
+    ],
+    [
+     "Jharkhand",
+     "ST",
+     "G",
+     64,
+     110.96337,
+     31.25,
+     15.25,
+     40
+    ],
+    [
+     "Jharkhand",
+     "ST",
+     "N",
+     24,
+     98.40979,
+     31.5,
+     14,
+     27.75
+    ],
+    [
+     "Jharkhand",
+     "UR",
+     "G",
+     96,
+     118.83919,
+     37.75,
+     20.5,
+     31
+    ],
+    [
+     "Jharkhand",
+     "UR",
+     "N",
+     72,
+     83.37033,
+     25.25,
+     14.75,
+     15.75
+    ],
+    [
+     "Karnataka",
+     "ESM",
+     "G",
+     3,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Karnataka",
+     "EWS",
+     "G",
+     32,
+     86.69128,
+     31.25,
+     6,
+     24.75
+    ],
+    [
+     "Karnataka",
+     "OBC",
+     "G",
+     112,
+     87.42946,
+     29,
+     23.25,
+     29.5
+    ],
+    [
+     "Karnataka",
+     "SC",
+     "G",
+     64,
+     84.359,
+     30,
+     11,
+     13.75
+    ],
+    [
+     "Karnataka",
+     "ST",
+     "G",
+     16,
+     93.3699,
+     32,
+     16,
+     25.75
+    ],
+    [
+     "Karnataka",
+     "UR",
+     "G",
+     176,
+     87.92081,
+     29.75,
+     13,
+     10.25
+    ],
+    [
+     "Kerala",
+     "EWS",
+     "G",
+     16,
+     84.22949,
+     35.5,
+     4.75,
+     22
+    ],
+    [
+     "Kerala",
+     "OBC",
+     "G",
+     64,
+     111.06762,
+     37.75,
+     11,
+     33.25
+    ],
+    [
+     "Kerala",
+     "SC",
+     "G",
+     16,
+     97.14358,
+     33.75,
+     6,
+     40
+    ],
+    [
+     "Kerala",
+     "UR",
+     "G",
+     128,
+     105.28489,
+     23.75,
+     22.5,
+     28
+    ],
+    [
+     "Ladakh",
+     "UR",
+     "B",
+     24,
+     57.2118,
+     6.25,
+     22,
+     -0.25
+    ],
+    [
+     "Ladakh",
+     "UR",
+     "N",
+     8,
+     65.90351,
+     18.25,
+     8.75,
+     2
+    ],
+    [
+     "Madhya Pradesh",
+     "ESM",
+     "G",
+     1,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Madhya Pradesh",
+     "EWS",
+     "G",
+     40,
+     119.55209,
+     40,
+     9,
+     40
+    ],
+    [
+     "Madhya Pradesh",
+     "EWS",
+     "N",
+     8,
+     90.57547,
+     31,
+     13,
+     13
+    ],
+    [
+     "Madhya Pradesh",
+     "OBC",
+     "G",
+     80,
+     125.84339,
+     37.75,
+     17.75,
+     35.5
+    ],
+    [
+     "Madhya Pradesh",
+     "OBC",
+     "N",
+     8,
+     118.54399,
+     33.75,
+     9.25,
+     36
+    ],
+    [
+     "Madhya Pradesh",
+     "SC",
+     "G",
+     72,
+     116.79112,
+     33.25,
+     22,
+     24.25
+    ],
+    [
+     "Madhya Pradesh",
+     "SC",
+     "N",
+     8,
+     98.4841,
+     33.75,
+     4,
+     29.25
+    ],
+    [
+     "Madhya Pradesh",
+     "ST",
+     "G",
+     104,
+     104.86982,
+     35.5,
+     11.5,
+     19
+    ],
+    [
+     "Madhya Pradesh",
+     "ST",
+     "N",
+     16,
+     98.18426,
+     31,
+     15.25,
+     15.25
+    ],
+    [
+     "Madhya Pradesh",
+     "UR",
+     "G",
+     200,
+     124.70398,
+     37.75,
+     17.5,
+     37.75
+    ],
+    [
+     "Madhya Pradesh",
+     "UR",
+     "N",
+     64,
+     106.78249,
+     35.75,
+     11.75,
+     29.25
+    ],
+    [
+     "Maharashtra",
+     "EWS",
+     "G",
+     88,
+     91.36201,
+     31.5,
+     11.25,
+     21.5
+    ],
+    [
+     "Maharashtra",
+     "EWS",
+     "N",
+     3,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Maharashtra",
+     "OBC",
+     "G",
+     208,
+     97.82046,
+     36,
+     15.5,
+     24.25
+    ],
+    [
+     "Maharashtra",
+     "OBC",
+     "N",
+     8,
+     67.22741,
+     19.75,
+     13,
+     17.5
+    ],
+    [
+     "Maharashtra",
+     "SC",
+     "G",
+     80,
+     97.59813,
+     31.25,
+     20,
+     18.5
+    ],
+    [
+     "Maharashtra",
+     "SC",
+     "N",
+     8,
+     48.87264,
+     31.25,
+     0.25,
+     6.5
+    ],
+    [
+     "Maharashtra",
+     "ST",
+     "G",
+     64,
+     88.86317,
+     16.75,
+     15.25,
+     5
+    ],
+    [
+     "Maharashtra",
+     "ST",
+     "N",
+     8,
+     71.4362,
+     20,
+     10.75,
+     10.75
+    ],
+    [
+     "Maharashtra",
+     "UR",
+     "G",
+     320,
+     98.72984,
+     26.5,
+     13.75,
+     24.5
+    ],
+    [
+     "Maharashtra",
+     "UR",
+     "N",
+     24,
+     65.24009,
+     31,
+     10.75,
+     8.5
+    ],
+    [
+     "Manipur",
+     "OBC",
+     "B",
+     1,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Manipur",
+     "OBC",
+     "N",
+     16,
+     74.54398,
+     31.5,
+     18.75,
+     11.25
+    ],
+    [
+     "Manipur",
+     "ST",
+     "B",
+     40,
+     58.4465,
+     17.75,
+     9,
+     15.5
+    ],
+    [
+     "Manipur",
+     "ST",
+     "G",
+     8,
+     68.87738,
+     15,
+     8,
+     3.75
+    ],
+    [
+     "Manipur",
+     "ST",
+     "N",
+     48,
+     67.28312,
+     23.5,
+     -0.25,
+     12
+    ],
+    [
+     "Manipur",
+     "UR",
+     "B",
+     40,
+     61.06962,
+     17,
+     8,
+     5.25
+    ],
+    [
+     "Manipur",
+     "UR",
+     "G",
+     8,
+     72.31013,
+     37.75,
+     3.75,
+     11.75
+    ],
+    [
+     "Manipur",
+     "UR",
+     "N",
+     80,
+     68.63891,
+     21.75,
+     10.5,
+     8.25
+    ],
+    [
+     "Meghalaya",
+     "OBC",
+     "N",
+     8,
+     46.91512,
+     9.25,
+     6.25,
+     1.75
+    ],
+    [
+     "Meghalaya",
+     "ST",
+     "B",
+     32,
+     44.46775,
+     15.25,
+     4,
+     6.25
+    ],
+    [
+     "Meghalaya",
+     "ST",
+     "G",
+     8,
+     47.19153,
+     10.75,
+     1.75,
+     13
+    ],
+    [
+     "Meghalaya",
+     "ST",
+     "N",
+     64,
+     46.26078,
+     19.5,
+     2.75,
+     6
+    ],
+    [
+     "Meghalaya",
+     "UR",
+     "B",
+     11,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Meghalaya",
+     "UR",
+     "G",
+     5,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Meghalaya",
+     "UR",
+     "N",
+     78,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Mizoram",
+     "ST",
+     "B",
+     46,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Mizoram",
+     "ST",
+     "N",
+     32,
+     46.78809,
+     10.75,
+     6.25,
+     8.5
+    ],
+    [
+     "Mizoram",
+     "UR",
+     "B",
+     3,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Mizoram",
+     "UR",
+     "N",
+     15,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Nagaland",
+     "ST",
+     "B",
+     48,
+     35.97132,
+     7.75,
+     11,
+     2.75
+    ],
+    [
+     "Nagaland",
+     "ST",
+     "N",
+     56,
+     45.28873,
+     13,
+     17.5,
+     10.5
+    ],
+    [
+     "Nagaland",
+     "UR",
+     "B",
+     7,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Nagaland",
+     "UR",
+     "N",
+     35,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Odisha",
+     "ESM",
+     "G",
+     1,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Odisha",
+     "EWS",
+     "G",
+     24,
+     91.52544,
+     35.75,
+     9,
+     29.75
+    ],
+    [
+     "Odisha",
+     "OBC",
+     "G",
+     24,
+     105.54829,
+     33.25,
+     13.75,
+     22
+    ],
+    [
+     "Odisha",
+     "OBC",
+     "N",
+     24,
+     54.49272,
+     16,
+     15.25,
+     13
+    ],
+    [
+     "Odisha",
+     "SC",
+     "G",
+     40,
+     87.93895,
+     31,
+     13,
+     20
+    ],
+    [
+     "Odisha",
+     "SC",
+     "N",
+     24,
+     50.35368,
+     10.25,
+     10.75,
+     9
+    ],
+    [
+     "Odisha",
+     "ST",
+     "G",
+     72,
+     83.93312,
+     29.75,
+     15.25,
+     22
+    ],
+    [
+     "Odisha",
+     "ST",
+     "N",
+     48,
+     48.33636,
+     10.75,
+     11,
+     9.25
+    ],
+    [
+     "Odisha",
+     "UR",
+     "G",
+     128,
+     100.146,
+     37.75,
+     17.5,
+     25.75
+    ],
+    [
+     "Odisha",
+     "UR",
+     "N",
+     96,
+     49.92696,
+     8.5,
+     8.5,
+     13
+    ],
+    [
+     "Puducherry",
+     "UR",
+     "G",
+     8,
+     50.36143,
+     16,
+     13.25,
+     5
+    ],
+    [
+     "Punjab",
+     "EWS",
+     "B",
+     24,
+     89.06965,
+     37.75,
+     8.5,
+     8.5
+    ],
+    [
+     "Punjab",
+     "EWS",
+     "G",
+     16,
+     91.17995,
+     33.25,
+     8.5,
+     17.5
+    ],
+    [
+     "Punjab",
+     "OBC",
+     "B",
+     32,
+     100.80298,
+     33.25,
+     13,
+     24.25
+    ],
+    [
+     "Punjab",
+     "OBC",
+     "G",
+     32,
+     99.89741,
+     31,
+     17.5,
+     17.5
+    ],
+    [
+     "Punjab",
+     "SC",
+     "B",
+     64,
+     93.67816,
+     31,
+     22,
+     9
+    ],
+    [
+     "Punjab",
+     "SC",
+     "G",
+     56,
+     99.27965,
+     29.5,
+     16.75,
+     24
+    ],
+    [
+     "Punjab",
+     "UR",
+     "B",
+     88,
+     102.29033,
+     33.5,
+     14.25,
+     23.5
+    ],
+    [
+     "Punjab",
+     "UR",
+     "G",
+     88,
+     100.30842,
+     35.5,
+     15.25,
+     26.5
+    ],
+    [
+     "Rajasthan",
+     "ESM",
+     "G",
+     1,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Rajasthan",
+     "EWS",
+     "B",
+     16,
+     107.1931,
+     33.25,
+     13.75,
+     31
+    ],
+    [
+     "Rajasthan",
+     "EWS",
+     "G",
+     40,
+     121.55966,
+     31.5,
+     25.75,
+     26
+    ],
+    [
+     "Rajasthan",
+     "OBC",
+     "B",
+     40,
+     116.86959,
+     35.5,
+     14.75,
+     29.25
+    ],
+    [
+     "Rajasthan",
+     "OBC",
+     "G",
+     96,
+     127.66288,
+     35.75,
+     24.25,
+     35.5
+    ],
+    [
+     "Rajasthan",
+     "SC",
+     "B",
+     24,
+     110.83587,
+     34,
+     18.75,
+     24.75
+    ],
+    [
+     "Rajasthan",
+     "SC",
+     "G",
+     88,
+     116.17619,
+     40,
+     22.25,
+     15.75
+    ],
+    [
+     "Rajasthan",
+     "ST",
+     "B",
+     24,
+     69.14279,
+     24.25,
+     13,
+     4
+    ],
+    [
+     "Rajasthan",
+     "ST",
+     "G",
+     48,
+     118.92393,
+     33.25,
+     14.25,
+     40
+    ],
+    [
+     "Rajasthan",
+     "UR",
+     "B",
+     88,
+     117.16038,
+     33.5,
+     18,
+     35.75
+    ],
+    [
+     "Rajasthan",
+     "UR",
+     "G",
+     184,
+     127.60868,
+     33.5,
+     12.75,
+     33.75
+    ],
+    [
+     "Sikkim",
+     "EWS",
+     "B",
+     1,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Sikkim",
+     "OBC",
+     "B",
+     8,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Sikkim",
+     "ST",
+     "B",
+     8,
+     45.76252,
+     14,
+     13.5,
+     1.25
+    ],
+    [
+     "Sikkim",
+     "UR",
+     "B",
+     13,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Tamil Nadu",
+     "ESM",
+     "G",
+     1,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Tamil Nadu",
+     "EWS",
+     "G",
+     28,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Tamil Nadu",
+     "OBC",
+     "G",
+     136,
+     86.07678,
+     24.25,
+     11,
+     24.25
+    ],
+    [
+     "Tamil Nadu",
+     "SC",
+     "G",
+     96,
+     78.30177,
+     35.5,
+     13,
+     22
+    ],
+    [
+     "Tamil Nadu",
+     "UR",
+     "G",
+     208,
+     85.89533,
+     25.75,
+     22,
+     15.25
+    ],
+    [
+     "Telangana",
+     "ESM",
+     "G",
+     2,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Telangana",
+     "ESM",
+     "N",
+     1,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Telangana",
+     "EWS",
+     "G",
+     16,
+     78.09947,
+     31,
+     20,
+     18.75
+    ],
+    [
+     "Telangana",
+     "EWS",
+     "N",
+     3,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Telangana",
+     "OBC",
+     "G",
+     72,
+     90.11734,
+     37.75,
+     17.5,
+     8.5
+    ],
+    [
+     "Telangana",
+     "OBC",
+     "N",
+     16,
+     53.87277,
+     18.75,
+     2,
+     22.5
+    ],
+    [
+     "Telangana",
+     "SC",
+     "G",
+     32,
+     84.7468,
+     25,
+     19.5,
+     19.25
+    ],
+    [
+     "Telangana",
+     "SC",
+     "N",
+     8,
+     50.43487,
+     10,
+     8.75,
+     4.25
+    ],
+    [
+     "Telangana",
+     "ST",
+     "G",
+     8,
+     104.71014,
+     31.5,
+     15.5,
+     33.75
+    ],
+    [
+     "Telangana",
+     "UR",
+     "G",
+     104,
+     91.35509,
+     31,
+     15.5,
+     8.5
+    ],
+    [
+     "Telangana",
+     "UR",
+     "N",
+     48,
+     50.95656,
+     24.5,
+     13,
+     6.25
+    ],
+    [
+     "Tripura",
+     "EWS",
+     "N",
+     16,
+     41.43646,
+     11.25,
+     6,
+     1.25
+    ],
+    [
+     "Tripura",
+     "SC",
+     "B",
+     16,
+     67.48354,
+     24.75,
+     5.25,
+     7.25
+    ],
+    [
+     "Tripura",
+     "SC",
+     "N",
+     24,
+     70.03746,
+     22.25,
+     10.75,
+     8.5
+    ],
+    [
+     "Tripura",
+     "ST",
+     "B",
+     24,
+     55.57154,
+     27.25,
+     11.25,
+     4
+    ],
+    [
+     "Tripura",
+     "ST",
+     "G",
+     8,
+     54.80166,
+     8.5,
+     13,
+     13
+    ],
+    [
+     "Tripura",
+     "ST",
+     "N",
+     72,
+     54.09119,
+     17.5,
+     8.5,
+     8.5
+    ],
+    [
+     "Tripura",
+     "UR",
+     "B",
+     48,
+     69.69573,
+     19.75,
+     8.5,
+     13
+    ],
+    [
+     "Tripura",
+     "UR",
+     "G",
+     8,
+     72.55057,
+     28.75,
+     8.75,
+     19.75
+    ],
+    [
+     "Tripura",
+     "UR",
+     "N",
+     96,
+     69.93359,
+     19.75,
+     10.75,
+     13.25
+    ],
+    [
+     "Uttar Pradesh",
+     "ESM",
+     "G",
+     3,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Uttar Pradesh",
+     "EWS",
+     "B",
+     40,
+     99.14261,
+     25.5,
+     10,
+     24.75
+    ],
+    [
+     "Uttar Pradesh",
+     "EWS",
+     "G",
+     136,
+     124.36811,
+     37.75,
+     6.25,
+     40
+    ],
+    [
+     "Uttar Pradesh",
+     "OBC",
+     "B",
+     112,
+     107.89222,
+     35.75,
+     15.25,
+     24.75
+    ],
+    [
+     "Uttar Pradesh",
+     "OBC",
+     "G",
+     360,
+     125.95963,
+     33.5,
+     14.75,
+     40
+    ],
+    [
+     "Uttar Pradesh",
+     "SC",
+     "B",
+     88,
+     96.68505,
+     25.5,
+     9,
+     22.5
+    ],
+    [
+     "Uttar Pradesh",
+     "SC",
+     "G",
+     280,
+     119.29867,
+     35.5,
+     13.25,
+     35.5
+    ],
+    [
+     "Uttar Pradesh",
+     "ST",
+     "G",
+     8,
+     116.73388,
+     40,
+     15.25,
+     35.5
+    ],
+    [
+     "Uttar Pradesh",
+     "UR",
+     "B",
+     168,
+     109.49738,
+     31.5,
+     9.5,
+     22
+    ],
+    [
+     "Uttar Pradesh",
+     "UR",
+     "G",
+     544,
+     125.99306,
+     40,
+     19.75,
+     37.75
+    ],
+    [
+     "Uttarakhand",
+     "EWS",
+     "B",
+     32,
+     103.23283,
+     35.75,
+     6.25,
+     24.25
+    ],
+    [
+     "Uttarakhand",
+     "EWS",
+     "G",
+     8,
+     114.99789,
+     33.5,
+     14.25,
+     38
+    ],
+    [
+     "Uttarakhand",
+     "OBC",
+     "B",
+     32,
+     102.92934,
+     25.25,
+     9.5,
+     31.75
+    ],
+    [
+     "Uttarakhand",
+     "OBC",
+     "G",
+     8,
+     114.5033,
+     35.5,
+     12.5,
+     37.75
+    ],
+    [
+     "Uttarakhand",
+     "SC",
+     "B",
+     48,
+     94.77273,
+     18.75,
+     17.5,
+     15.75
+    ],
+    [
+     "Uttarakhand",
+     "SC",
+     "G",
+     8,
+     110.18713,
+     33.75,
+     18.75,
+     33.75
+    ],
+    [
+     "Uttarakhand",
+     "ST",
+     "B",
+     8,
+     114.63576,
+     28,
+     29.5,
+     27.5
+    ],
+    [
+     "Uttarakhand",
+     "UR",
+     "B",
+     160,
+     107.37108,
+     37.75,
+     8.5,
+     28.75
+    ],
+    [
+     "Uttarakhand",
+     "UR",
+     "G",
+     48,
+     116.97664,
+     40,
+     19.75,
+     28.75
+    ],
+    [
+     "West Bengal",
+     "EWS",
+     "B",
+     120,
+     67.94881,
+     31,
+     10.75,
+     13
+    ],
+    [
+     "West Bengal",
+     "EWS",
+     "G",
+     80,
+     83.79206,
+     22,
+     15.25,
+     19.75
+    ],
+    [
+     "West Bengal",
+     "OBC",
+     "B",
+     264,
+     86.86285,
+     25.5,
+     7.5,
+     30
+    ],
+    [
+     "West Bengal",
+     "OBC",
+     "G",
+     136,
+     98.42491,
+     35.5,
+     16.25,
+     21
+    ],
+    [
+     "West Bengal",
+     "SC",
+     "B",
+     280,
+     92.02672,
+     32,
+     0,
+     34
+    ],
+    [
+     "West Bengal",
+     "SC",
+     "G",
+     136,
+     94.91721,
+     31.75,
+     22,
+     18.5
+    ],
+    [
+     "West Bengal",
+     "ST",
+     "B",
+     64,
+     91.93514,
+     27.5,
+     6,
+     23.5
+    ],
+    [
+     "West Bengal",
+     "ST",
+     "G",
+     32,
+     93.09288,
+     18,
+     15.5,
+     16.25
+    ],
+    [
+     "West Bengal",
+     "UR",
+     "B",
+     472,
+     95.86835,
+     31,
+     8.25,
+     29.25
+    ],
+    [
+     "West Bengal",
+     "UR",
+     "G",
+     248,
+     103.53245,
+     40,
+     10.75,
+     26.5
+    ]
+   ],
+   "note": { "en": "Area codes as printed: G, B, N. Section 8 of the write-up lists these areas as General District Area, Border District Area and Naxal/Militancy Affected District Area. Date of birth of last shortlisted candidate is omitted. Rows for nil candidates and nil vacancies are not shown in the file. A dash (–) means the value is not given.", "hi": "छपे अनुसार क्षेत्र कोड: G, B, N। write-up के खंड 8 में इन्हें सामान्य जिला क्षेत्र, सीमावर्ती जिला क्षेत्र और नक्सल/उग्रवाद प्रभावित जिला क्षेत्र के रूप में सूचीबद्ध किया गया है। अंतिम शॉर्टलिस्ट अभ्यर्थी की जन्म तिथि छोड़ी गई है। शून्य अभ्यर्थियों और शून्य रिक्तियों की पंक्तियाँ फ़ाइल में नहीं दिखाई गई हैं। डैश (–) का अर्थ है कि मान नहीं दिया गया।" },
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-gd-2026.cut-offs-male-state-ut",
+   "title": { "en": "Male candidates (other than SSF): cut-off marks against State/UT-wise vacancies (Annexure-II)", "hi": "पुरुष उम्मीदवार (SSF को छोड़कर): राज्य/UT-वार रिक्तियों के कट-ऑफ अंक (अनुलग्नक-II)" },
+   "head": [
+    { "en": "State/UT", "hi": "राज्य/UT" },
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Area code (G/B/N)", "hi": "क्षेत्र कोड (G/B/N)" },
+    { "en": "Candidates available", "hi": "उपलब्ध उम्मीदवार" },
+    { "en": "Cut-off marks", "hi": "कट-ऑफ अंक" },
+    { "en": "Part A cut-off marks", "hi": "भाग A कट-ऑफ अंक" },
+    { "en": "Part B cut-off marks", "hi": "भाग B कट-ऑफ अंक" },
+    { "en": "Part C cut-off marks", "hi": "भाग C कट-ऑफ अंक" }
+   ],
+   "rows": [
+    [
+     "Andaman and Nicobar Islands",
+     "OBC",
+     "G",
+     8,
+     48.86983,
+     1.75,
+     11.25,
+     25.25
+    ],
+    [
+     "Andaman and Nicobar Islands",
+     "UR",
+     "G",
+     16,
+     71.94604,
+     24.25,
+     11.75,
+     15.75
+    ],
+    [
+     "Andhra Pradesh",
+     "EWS",
+     "G",
+     392,
+     71.77125,
+     31,
+     15.25,
+     17
+    ],
+    [
+     "Andhra Pradesh",
+     "EWS",
+     "N",
+     1,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Andhra Pradesh",
+     "SC",
+     "G",
+     640,
+     75.24878,
+     24.25,
+     9.25,
+     17.75
+    ],
+    [
+     "Andhra Pradesh",
+     "SC",
+     "N",
+     17,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Andhra Pradesh",
+     "ST",
+     "G",
+     216,
+     78.41431,
+     33.25,
+     6.25,
+     17.5
+    ],
+    [
+     "Andhra Pradesh",
+     "ST",
+     "N",
+     40,
+     63.91715,
+     20.5,
+     9.25,
+     13
+    ],
+    [
+     "Andhra Pradesh",
+     "ESM",
+     "G",
+     86,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Andhra Pradesh",
+     "OBC",
+     "G",
+     1064,
+     93.7969,
+     29,
+     10.75,
+     33.75
+    ],
+    [
+     "Andhra Pradesh",
+     "OBC",
+     "N",
+     35,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Andhra Pradesh",
+     "UR",
+     "G",
+     1560,
+     90.76661,
+     33.5,
+     1.75,
+     27.75
+    ],
+    [
+     "Andhra Pradesh",
+     "UR",
+     "N",
+     95,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Arunachal Pradesh",
+     "EWS",
+     "N",
+     1,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Arunachal Pradesh",
+     "SC",
+     "B",
+     2,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Arunachal Pradesh",
+     "SC",
+     "N",
+     4,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Arunachal Pradesh",
+     "ST",
+     "B",
+     480,
+     33.91059,
+     9.25,
+     13.75,
+     -0.75
+    ],
+    [
+     "Arunachal Pradesh",
+     "ST",
+     "G",
+     40,
+     36.2429,
+     1.75,
+     19.75,
+     8.5
+    ],
+    [
+     "Arunachal Pradesh",
+     "ST",
+     "N",
+     328,
+     39.10119,
+     8.5,
+     8.5,
+     15.25
+    ],
+    [
+     "Arunachal Pradesh",
+     "UR",
+     "B",
+     79,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Arunachal Pradesh",
+     "UR",
+     "N",
+     302,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Assam",
+     "EWS",
+     "B",
+     99,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Assam",
+     "EWS",
+     "G",
+     151,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Assam",
+     "EWS",
+     "N",
+     2023,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Assam",
+     "SC",
+     "B",
+     168,
+     53.80328,
+     28.75,
+     8.5,
+     22
+    ],
+    [
+     "Assam",
+     "SC",
+     "G",
+     176,
+     55.87713,
+     8.5,
+     8.5,
+     19.75
+    ],
+    [
+     "Assam",
+     "SC",
+     "N",
+     1472,
+     56.29035,
+     19.75,
+     6.25,
+     10.75
+    ],
+    [
+     "Assam",
+     "ST",
+     "B",
+     224,
+     54.65781,
+     22,
+     6.25,
+     4
+    ],
+    [
+     "Assam",
+     "ST",
+     "G",
+     232,
+     57.07826,
+     16,
+     9.25,
+     3.5
+    ],
+    [
+     "Assam",
+     "ST",
+     "N",
+     1944,
+     58.18886,
+     19.75,
+     8.5,
+     1.75
+    ],
+    [
+     "Assam",
+     "ESM",
+     "N",
+     3,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Assam",
+     "OBC",
+     "B",
+     680,
+     50.90231,
+     26.5,
+     8.5,
+     5.75
+    ],
+    [
+     "Assam",
+     "OBC",
+     "G",
+     672,
+     53.46657,
+     15.5,
+     17.5,
+     3.25
+    ],
+    [
+     "Assam",
+     "OBC",
+     "N",
+     5688,
+     54.52807,
+     22.5,
+     13.75,
+     -0.5
+    ],
+    [
+     "Assam",
+     "UR",
+     "B",
+     1112,
+     57.23528,
+     9.75,
+     15,
+     6.5
+    ],
+    [
+     "Assam",
+     "UR",
+     "G",
+     1088,
+     59.86962,
+     6.25,
+     19.75,
+     13
+    ],
+    [
+     "Assam",
+     "UR",
+     "N",
+     9256,
+     61.60306,
+     29.75,
+     -2.75,
+     16
+    ],
+    [
+     "Bihar",
+     "EWS",
+     "B",
+     808,
+     76.2312,
+     22,
+     13,
+     17.5
+    ],
+    [
+     "Bihar",
+     "EWS",
+     "G",
+     840,
+     118.02061,
+     28.75,
+     13,
+     35.5
+    ],
+    [
+     "Bihar",
+     "SC",
+     "B",
+     1280,
+     70.69309,
+     22,
+     6.75,
+     13.5
+    ],
+    [
+     "Bihar",
+     "SC",
+     "G",
+     1328,
+     104.60013,
+     31.75,
+     11,
+     25.5
+    ],
+    [
+     "Bihar",
+     "ST",
+     "B",
+     64,
+     111.40437,
+     31,
+     15.25,
+     37.75
+    ],
+    [
+     "Bihar",
+     "ST",
+     "G",
+     56,
+     116.58273,
+     35.5,
+     24.25,
+     35.75
+    ],
+    [
+     "Bihar",
+     "ESM",
+     "B",
+     9,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Bihar",
+     "ESM",
+     "G",
+     153,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Bihar",
+     "OBC",
+     "B",
+     2160,
+     93.66546,
+     24.25,
+     17.5,
+     19.75
+    ],
+    [
+     "Bihar",
+     "OBC",
+     "G",
+     2224,
+     120.43806,
+     35.5,
+     17.5,
+     37.75
+    ],
+    [
+     "Bihar",
+     "UR",
+     "B",
+     3688,
+     94.65364,
+     25,
+     5.75,
+     29
+    ],
+    [
+     "Bihar",
+     "UR",
+     "G",
+     3808,
+     120.60669,
+     37.75,
+     17.5,
+     37.75
+    ],
+    [
+     "Chandigarh",
+     "EWS",
+     "G",
+     8,
+     52.63204,
+     12,
+     5,
+     19
+    ],
+    [
+     "Chandigarh",
+     "SC",
+     "G",
+     16,
+     78.32061,
+     22.5,
+     15.5,
+     9.75
+    ],
+    [
+     "Chandigarh",
+     "ESM",
+     "G",
+     1,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Chandigarh",
+     "OBC",
+     "G",
+     16,
+     79.15764,
+     35.5,
+     8.5,
+     15.25
+    ],
+    [
+     "Chandigarh",
+     "UR",
+     "G",
+     48,
+     77.89227,
+     22.5,
+     11,
+     6.75
+    ],
+    [
+     "Chhattisgarh",
+     "EWS",
+     "G",
+     208,
+     69.27251,
+     24.25,
+     10.75,
+     13.25
+    ],
+    [
+     "Chhattisgarh",
+     "EWS",
+     "N",
+     160,
+     47.44779,
+     11,
+     6.25,
+     15.25
+    ],
+    [
+     "Chhattisgarh",
+     "SC",
+     "G",
+     248,
+     90.11734,
+     33.25,
+     10.75,
+     17.5
+    ],
+    [
+     "Chhattisgarh",
+     "SC",
+     "N",
+     168,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Chhattisgarh",
+     "ST",
+     "G",
+     488,
+     88.96233,
+     22,
+     15.25,
+     28.75
+    ],
+    [
+     "Chhattisgarh",
+     "ST",
+     "N",
+     416,
+     64.95837,
+     6.25,
+     15.25,
+     10.75
+    ],
+    [
+     "Chhattisgarh",
+     "ESM",
+     "G",
+     11,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Chhattisgarh",
+     "ESM",
+     "N",
+     1,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Chhattisgarh",
+     "OBC",
+     "G",
+     120,
+     113.15067,
+     33.25,
+     8.5,
+     28.75
+    ],
+    [
+     "Chhattisgarh",
+     "OBC",
+     "N",
+     104,
+     65.37497,
+     24.25,
+     13,
+     10.75
+    ],
+    [
+     "Chhattisgarh",
+     "UR",
+     "G",
+     816,
+     96.99735,
+     26.75,
+     13,
+     24.25
+    ],
+    [
+     "Chhattisgarh",
+     "UR",
+     "N",
+     696,
+     65.95121,
+     22,
+     -0.5,
+     10.75
+    ],
+    [
+     "Dadra and Nagar Haveli and Daman and Diu",
+     "ST",
+     "G",
+     8,
+     51.79878,
+     8.5,
+     15.5,
+     6.25
+    ],
+    [
+     "Dadra and Nagar Haveli and Daman and Diu",
+     "UR",
+     "G",
+     32,
+     53.9291,
+     21.25,
+     -0.25,
+     6
+    ],
+    [
+     "Delhi",
+     "EWS",
+     "G",
+     128,
+     101.94985,
+     23.25,
+     22,
+     24.25
+    ],
+    [
+     "Delhi",
+     "SC",
+     "G",
+     208,
+     113.45056,
+     26.5,
+     22,
+     29.5
+    ],
+    [
+     "Delhi",
+     "ST",
+     "G",
+     80,
+     103.25087,
+     26.5,
+     19.75,
+     22
+    ],
+    [
+     "Delhi",
+     "ESM",
+     "G",
+     19,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Delhi",
+     "OBC",
+     "G",
+     352,
+     110.97573,
+     27.25,
+     17.5,
+     26.75
+    ],
+    [
+     "Delhi",
+     "UR",
+     "G",
+     544,
+     114.12868,
+     31,
+     18,
+     35.5
+    ],
+    [
+     "Goa",
+     "EWS",
+     "G",
+     2,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Goa",
+     "ST",
+     "G",
+     8,
+     45.23608,
+     8.5,
+     10.75,
+     4
+    ],
+    [
+     "Goa",
+     "OBC",
+     "G",
+     16,
+     55.57522,
+     8.5,
+     1.75,
+     24.25
+    ],
+    [
+     "Goa",
+     "UR",
+     "G",
+     80,
+     68.14079,
+     10.75,
+     13,
+     19.75
+    ],
+    [
+     "Gujarat",
+     "EWS",
+     "B",
+     184,
+     80.43128,
+     26.5,
+     4,
+     15.25
+    ],
+    [
+     "Gujarat",
+     "EWS",
+     "G",
+     480,
+     81.02289,
+     22.75,
+     6.25,
+     20.25
+    ],
+    [
+     "Gujarat",
+     "SC",
+     "B",
+     136,
+     82.95118,
+     17.5,
+     19.75,
+     13
+    ],
+    [
+     "Gujarat",
+     "SC",
+     "G",
+     336,
+     88.54614,
+     28.75,
+     22,
+     22
+    ],
+    [
+     "Gujarat",
+     "ST",
+     "B",
+     208,
+     66.15341,
+     27.25,
+     11.25,
+     1.25
+    ],
+    [
+     "Gujarat",
+     "ST",
+     "G",
+     552,
+     81.16218,
+     31,
+     10.75,
+     15.25
+    ],
+    [
+     "Gujarat",
+     "ESM",
+     "G",
+     31,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Gujarat",
+     "OBC",
+     "B",
+     512,
+     82.53561,
+     27.5,
+     22.25,
+     16.75
+    ],
+    [
+     "Gujarat",
+     "OBC",
+     "G",
+     1296,
+     88.18077,
+     35.5,
+     8.5,
+     15.25
+    ],
+    [
+     "Gujarat",
+     "UR",
+     "B",
+     752,
+     84.50097,
+     28.75,
+     15.25,
+     1
+    ],
+    [
+     "Gujarat",
+     "UR",
+     "G",
+     1968,
+     90.06264,
+     28.75,
+     17.5,
+     17.5
+    ],
+    [
+     "Haryana",
+     "EWS",
+     "G",
+     208,
+     121.46249,
+     31,
+     19.75,
+     40
+    ],
+    [
+     "Haryana",
+     "SC",
+     "G",
+     376,
+     116.73757,
+     35.5,
+     17.5,
+     28.75
+    ],
+    [
+     "Haryana",
+     "ESM",
+     "G",
+     57,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Haryana",
+     "OBC",
+     "G",
+     536,
+     121.94726,
+     40,
+     15.25,
+     35.5
+    ],
+    [
+     "Haryana",
+     "UR",
+     "G",
+     872,
+     122.17047,
+     33.25,
+     15.25,
+     33.25
+    ],
+    [
+     "Himachal Pradesh",
+     "EWS",
+     "G",
+     64,
+     109.53216,
+     33.5,
+     12.75,
+     25.25
+    ],
+    [
+     "Himachal Pradesh",
+     "SC",
+     "B",
+     40,
+     49.78028,
+     13,
+     1.75,
+     6.25
+    ],
+    [
+     "Himachal Pradesh",
+     "SC",
+     "G",
+     128,
+     114.01496,
+     33.75,
+     6.75,
+     31.75
+    ],
+    [
+     "Himachal Pradesh",
+     "ST",
+     "B",
+     8,
+     94.3767,
+     20.75,
+     21.75,
+     16.75
+    ],
+    [
+     "Himachal Pradesh",
+     "ST",
+     "G",
+     16,
+     119.91321,
+     37.75,
+     16.5,
+     38
+    ],
+    [
+     "Himachal Pradesh",
+     "ESM",
+     "G",
+     19,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Himachal Pradesh",
+     "OBC",
+     "G",
+     104,
+     115.96907,
+     31.25,
+     18.75,
+     29.5
+    ],
+    [
+     "Himachal Pradesh",
+     "UR",
+     "B",
+     56,
+     69.69573,
+     17.5,
+     10.75,
+     10.75
+    ],
+    [
+     "Himachal Pradesh",
+     "UR",
+     "G",
+     232,
+     116.15348,
+     38,
+     20.5,
+     33.5
+    ],
+    [
+     "Jammu and Kashmir",
+     "EWS",
+     "B",
+     168,
+     41.07044,
+     15.75,
+     4.25,
+     15.5
+    ],
+    [
+     "Jammu and Kashmir",
+     "EWS",
+     "G",
+     104,
+     40.64388,
+     4,
+     13.75,
+     9
+    ],
+    [
+     "Jammu and Kashmir",
+     "EWS",
+     "N",
+     832,
+     42.75353,
+     26.5,
+     6.5,
+     6.5
+    ],
+    [
+     "Jammu and Kashmir",
+     "SC",
+     "B",
+     136,
+     69.96901,
+     28.75,
+     6.25,
+     12
+    ],
+    [
+     "Jammu and Kashmir",
+     "SC",
+     "G",
+     80,
+     69.7844,
+     17.5,
+     8.5,
+     22
+    ],
+    [
+     "Jammu and Kashmir",
+     "SC",
+     "N",
+     672,
+     71.32853,
+     29.25,
+     7.25,
+     6.5
+    ],
+    [
+     "Jammu and Kashmir",
+     "ST",
+     "B",
+     128,
+     68.68396,
+     17.75,
+     13,
+     15.25
+    ],
+    [
+     "Jammu and Kashmir",
+     "ST",
+     "G",
+     80,
+     68.04129,
+     28.75,
+     10.75,
+     -0.5
+    ],
+    [
+     "Jammu and Kashmir",
+     "ST",
+     "N",
+     688,
+     70.73658,
+     31.25,
+     3.75,
+     22.5
+    ],
+    [
+     "Jammu and Kashmir",
+     "ESM",
+     "N",
+     26,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Jammu and Kashmir",
+     "OBC",
+     "B",
+     215,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Jammu and Kashmir",
+     "OBC",
+     "G",
+     97,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Jammu and Kashmir",
+     "OBC",
+     "N",
+     2107,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Jammu and Kashmir",
+     "UR",
+     "B",
+     736,
+     69.85926,
+     20.75,
+     3.25,
+     25.75
+    ],
+    [
+     "Jammu and Kashmir",
+     "UR",
+     "G",
+     432,
+     69.64948,
+     26.5,
+     6,
+     19.75
+    ],
+    [
+     "Jammu and Kashmir",
+     "UR",
+     "N",
+     3640,
+     71.61864,
+     24.5,
+     13,
+     10.75
+    ],
+    [
+     "Jharkhand",
+     "EWS",
+     "G",
+     256,
+     112.14924,
+     37.75,
+     24.25,
+     24.25
+    ],
+    [
+     "Jharkhand",
+     "EWS",
+     "N",
+     21,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Jharkhand",
+     "SC",
+     "G",
+     320,
+     102.12173,
+     22,
+     19,
+     18.75
+    ],
+    [
+     "Jharkhand",
+     "SC",
+     "N",
+     200,
+     33.79835,
+     0.75,
+     7.25,
+     7
+    ],
+    [
+     "Jharkhand",
+     "ST",
+     "G",
+     512,
+     105.53324,
+     33.25,
+     17.5,
+     15.25
+    ],
+    [
+     "Jharkhand",
+     "ST",
+     "N",
+     336,
+     79.04106,
+     28.75,
+     15.5,
+     8.75
+    ],
+    [
+     "Jharkhand",
+     "ESM",
+     "G",
+     31,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Jharkhand",
+     "ESM",
+     "N",
+     3,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Jharkhand",
+     "OBC",
+     "G",
+     312,
+     120.71401,
+     35.5,
+     17.5,
+     31
+    ],
+    [
+     "Jharkhand",
+     "OBC",
+     "N",
+     184,
+     62.54138,
+     23.5,
+     10.25,
+     0.75
+    ],
+    [
+     "Jharkhand",
+     "UR",
+     "G",
+     1048,
+     117.99343,
+     31,
+     12.5,
+     35.5
+    ],
+    [
+     "Jharkhand",
+     "UR",
+     "N",
+     640,
+     69.01782,
+     21.5,
+     10.75,
+     12
+    ],
+    [
+     "Karnataka",
+     "EWS",
+     "G",
+     488,
+     77.13349,
+     31.75,
+     -0.25,
+     13.5
+    ],
+    [
+     "Karnataka",
+     "SC",
+     "G",
+     768,
+     77.26092,
+     31,
+     20.25,
+     16
+    ],
+    [
+     "Karnataka",
+     "ST",
+     "G",
+     264,
+     87.24253,
+     27,
+     16.25,
+     26.5
+    ],
+    [
+     "Karnataka",
+     "ESM",
+     "G",
+     63,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Karnataka",
+     "OBC",
+     "G",
+     1304,
+     81.2069,
+     26.75,
+     11,
+     11.5
+    ],
+    [
+     "Karnataka",
+     "UR",
+     "G",
+     1936,
+     82.79297,
+     25.5,
+     14,
+     25.25
+    ],
+    [
+     "Kerala",
+     "EWS",
+     "G",
+     221,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Kerala",
+     "SC",
+     "G",
+     264,
+     53.9291,
+     17.5,
+     10.75,
+     10.75
+    ],
+    [
+     "Kerala",
+     "ST",
+     "G",
+     16,
+     55.74164,
+     14,
+     11.75,
+     17
+    ],
+    [
+     "Kerala",
+     "ESM",
+     "G",
+     16,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Kerala",
+     "OBC",
+     "G",
+     712,
+     66.68589,
+     29.25,
+     10.5,
+     6.75
+    ],
+    [
+     "Kerala",
+     "UR",
+     "G",
+     1392,
+     65.03619,
+     20.75,
+     12.25,
+     2.75
+    ],
+    [
+     "Ladakh",
+     "ST",
+     "B",
+     24,
+     51.75823,
+     20,
+     13,
+     8.5
+    ],
+    [
+     "Ladakh",
+     "ST",
+     "N",
+     8,
+     55.45585,
+     15.25,
+     6.25,
+     10.75
+    ],
+    [
+     "Ladakh",
+     "OBC",
+     "N",
+     6,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Ladakh",
+     "UR",
+     "B",
+     38,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Ladakh",
+     "UR",
+     "N",
+     33,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Madhya Pradesh",
+     "EWS",
+     "G",
+     576,
+     116.33661,
+     33.25,
+     17.5,
+     37.75
+    ],
+    [
+     "Madhya Pradesh",
+     "EWS",
+     "N",
+     120,
+     80.2281,
+     25.25,
+     0,
+     23.75
+    ],
+    [
+     "Madhya Pradesh",
+     "SC",
+     "G",
+     864,
+     115.41668,
+     33.25,
+     16,
+     28.75
+    ],
+    [
+     "Madhya Pradesh",
+     "SC",
+     "N",
+     168,
+     79.68764,
+     31.25,
+     2.75,
+     27
+    ],
+    [
+     "Madhya Pradesh",
+     "ST",
+     "G",
+     888,
+     101.04031,
+     22,
+     7.5,
+     31
+    ],
+    [
+     "Madhya Pradesh",
+     "ST",
+     "N",
+     168,
+     88.89726,
+     28.75,
+     10.75,
+     22
+    ],
+    [
+     "Madhya Pradesh",
+     "ESM",
+     "G",
+     110,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Madhya Pradesh",
+     "ESM",
+     "N",
+     2,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Madhya Pradesh",
+     "OBC",
+     "G",
+     864,
+     125.67514,
+     40,
+     15.25,
+     40
+    ],
+    [
+     "Madhya Pradesh",
+     "OBC",
+     "N",
+     168,
+     98.96919,
+     30,
+     9.75,
+     25.75
+    ],
+    [
+     "Madhya Pradesh",
+     "UR",
+     "G",
+     2320,
+     120.98517,
+     37.75,
+     10.75,
+     40
+    ],
+    [
+     "Madhya Pradesh",
+     "UR",
+     "N",
+     464,
+     93.23466,
+     33.25,
+     10.75,
+     19.75
+    ],
+    [
+     "Maharashtra",
+     "EWS",
+     "G",
+     888,
+     94.57031,
+     31,
+     17.5,
+     13.25
+    ],
+    [
+     "Maharashtra",
+     "EWS",
+     "N",
+     1,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Maharashtra",
+     "SC",
+     "G",
+     888,
+     96.54385,
+     24.75,
+     15.5,
+     27
+    ],
+    [
+     "Maharashtra",
+     "SC",
+     "N",
+     30,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Maharashtra",
+     "ST",
+     "G",
+     624,
+     90.43394,
+     33.25,
+     13,
+     24.25
+    ],
+    [
+     "Maharashtra",
+     "ST",
+     "N",
+     40,
+     57.1518,
+     13,
+     8.5,
+     13
+    ],
+    [
+     "Maharashtra",
+     "ESM",
+     "G",
+     45,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Maharashtra",
+     "OBC",
+     "G",
+     2408,
+     99.51543,
+     28.75,
+     10.75,
+     31
+    ],
+    [
+     "Maharashtra",
+     "OBC",
+     "N",
+     119,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Maharashtra",
+     "UR",
+     "G",
+     3936,
+     99.40128,
+     33.75,
+     17,
+     24.75
+    ],
+    [
+     "Maharashtra",
+     "UR",
+     "N",
+     240,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Manipur",
+     "EWS",
+     "N",
+     9,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Manipur",
+     "SC",
+     "B",
+     2,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Manipur",
+     "SC",
+     "N",
+     64,
+     68.58613,
+     29.25,
+     6.75,
+     10.5
+    ],
+    [
+     "Manipur",
+     "ST",
+     "B",
+     328,
+     49.46619,
+     16,
+     15.25,
+     4
+    ],
+    [
+     "Manipur",
+     "ST",
+     "G",
+     56,
+     61.05648,
+     35.75,
+     4,
+     4
+    ],
+    [
+     "Manipur",
+     "ST",
+     "N",
+     504,
+     60.56605,
+     14.5,
+     7,
+     22.75
+    ],
+    [
+     "Manipur",
+     "OBC",
+     "B",
+     13,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Manipur",
+     "OBC",
+     "G",
+     24,
+     64.70064,
+     27.75,
+     1.5,
+     12.25
+    ],
+    [
+     "Manipur",
+     "OBC",
+     "N",
+     248,
+     64.87378,
+     20,
+     11.25,
+     23.75
+    ],
+    [
+     "Manipur",
+     "UR",
+     "B",
+     408,
+     50.98266,
+     23,
+     5.25,
+     8.75
+    ],
+    [
+     "Manipur",
+     "UR",
+     "G",
+     104,
+     64.41945,
+     15.75,
+     8.5,
+     15.75
+    ],
+    [
+     "Manipur",
+     "UR",
+     "N",
+     768,
+     64.69639,
+     29.25,
+     6.5,
+     12
+    ],
+    [
+     "Meghalaya",
+     "EWS",
+     "N",
+     5,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Meghalaya",
+     "SC",
+     "B",
+     8,
+     38.3185,
+     19.75,
+     4.75,
+     5.5
+    ],
+    [
+     "Meghalaya",
+     "SC",
+     "N",
+     16,
+     35.11521,
+     1.75,
+     4,
+     5.25
+    ],
+    [
+     "Meghalaya",
+     "ST",
+     "B",
+     200,
+     41.34783,
+     20.75,
+     8,
+     2
+    ],
+    [
+     "Meghalaya",
+     "ST",
+     "G",
+     80,
+     42.22516,
+     16,
+     3,
+     7.5
+    ],
+    [
+     "Meghalaya",
+     "ST",
+     "N",
+     664,
+     42.85984,
+     13.5,
+     4,
+     2.5
+    ],
+    [
+     "Meghalaya",
+     "OBC",
+     "N",
+     63,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Meghalaya",
+     "UR",
+     "B",
+     8,
+     67.31305,
+     22.25,
+     11.25,
+     5.75
+    ],
+    [
+     "Meghalaya",
+     "UR",
+     "G",
+     16,
+     61.44607,
+     19.75,
+     15.25,
+     6.25
+    ],
+    [
+     "Meghalaya",
+     "UR",
+     "N",
+     577,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Mizoram",
+     "EWS",
+     "N",
+     1,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Mizoram",
+     "ST",
+     "B",
+     302,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Mizoram",
+     "ST",
+     "G",
+     40,
+     35.10692,
+     1.75,
+     17.5,
+     8.5
+    ],
+    [
+     "Mizoram",
+     "ST",
+     "N",
+     264,
+     35.49974,
+     8.5,
+     6.25,
+     10.75
+    ],
+    [
+     "Mizoram",
+     "OBC",
+     "B",
+     4,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Mizoram",
+     "OBC",
+     "N",
+     17,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Mizoram",
+     "UR",
+     "B",
+     48,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Mizoram",
+     "UR",
+     "N",
+     128,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Nagaland",
+     "EWS",
+     "N",
+     1,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Nagaland",
+     "ST",
+     "B",
+     504,
+     32.29328,
+     6.75,
+     -0.25,
+     3
+    ],
+    [
+     "Nagaland",
+     "ST",
+     "G",
+     48,
+     42.70782,
+     16,
+     10.75,
+     4.5
+    ],
+    [
+     "Nagaland",
+     "ST",
+     "N",
+     448,
+     44.10963,
+     15.25,
+     8.5,
+     6.25
+    ],
+    [
+     "Nagaland",
+     "ESM",
+     "N",
+     1,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Nagaland",
+     "UR",
+     "B",
+     55,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Nagaland",
+     "UR",
+     "N",
+     351,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Odisha",
+     "EWS",
+     "G",
+     336,
+     78.38828,
+     20.5,
+     28.75,
+     18
+    ],
+    [
+     "Odisha",
+     "EWS",
+     "N",
+     49,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Odisha",
+     "SC",
+     "G",
+     528,
+     78.60279,
+     28.75,
+     14,
+     5
+    ],
+    [
+     "Odisha",
+     "SC",
+     "N",
+     376,
+     34.42776,
+     10.75,
+     6.25,
+     -0.5
+    ],
+    [
+     "Odisha",
+     "ST",
+     "G",
+     560,
+     77.007,
+     33.75,
+     -0.25,
+     13.5
+    ],
+    [
+     "Odisha",
+     "ST",
+     "N",
+     400,
+     47.8648,
+     19.75,
+     10.75,
+     6.75
+    ],
+    [
+     "Odisha",
+     "ESM",
+     "G",
+     11,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Odisha",
+     "ESM",
+     "N",
+     2,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Odisha",
+     "OBC",
+     "G",
+     392,
+     98.5093,
+     35.5,
+     6.25,
+     24.75
+    ],
+    [
+     "Odisha",
+     "OBC",
+     "N",
+     288,
+     48.80769,
+     8.5,
+     13,
+     8.5
+    ],
+    [
+     "Odisha",
+     "UR",
+     "G",
+     1344,
+     95.0228,
+     31.25,
+     5,
+     32
+    ],
+    [
+     "Odisha",
+     "UR",
+     "N",
+     968,
+     49.70686,
+     8.5,
+     6.25,
+     10.75
+    ],
+    [
+     "Puducherry",
+     "EWS",
+     "G",
+     1,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Puducherry",
+     "SC",
+     "G",
+     8,
+     52.3163,
+     14.75,
+     11.5,
+     15.5
+    ],
+    [
+     "Puducherry",
+     "OBC",
+     "G",
+     24,
+     59.62323,
+     24.25,
+     5.75,
+     9.5
+    ],
+    [
+     "Puducherry",
+     "UR",
+     "G",
+     56,
+     49.68713,
+     29.25,
+     11.5,
+     9.5
+    ],
+    [
+     "Punjab",
+     "EWS",
+     "B",
+     248,
+     61.1931,
+     25,
+     6.25,
+     4.25
+    ],
+    [
+     "Punjab",
+     "EWS",
+     "G",
+     224,
+     66.47087,
+     20.75,
+     15.25,
+     14.25
+    ],
+    [
+     "Punjab",
+     "SC",
+     "B",
+     704,
+     77.57126,
+     22.25,
+     15.25,
+     18.5
+    ],
+    [
+     "Punjab",
+     "SC",
+     "G",
+     648,
+     83.87885,
+     26.5,
+     9,
+     16.5
+    ],
+    [
+     "Punjab",
+     "ESM",
+     "B",
+     10,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Punjab",
+     "ESM",
+     "G",
+     11,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Punjab",
+     "OBC",
+     "B",
+     512,
+     76.53087,
+     24.75,
+     5.5,
+     15.75
+    ],
+    [
+     "Punjab",
+     "OBC",
+     "G",
+     456,
+     83.82312,
+     33.5,
+     22,
+     6.25
+    ],
+    [
+     "Punjab",
+     "UR",
+     "B",
+     984,
+     79.21869,
+     33.25,
+     10.75,
+     15.25
+    ],
+    [
+     "Punjab",
+     "UR",
+     "G",
+     872,
+     86.12985,
+     33.75,
+     7,
+     16
+    ],
+    [
+     "Rajasthan",
+     "EWS",
+     "B",
+     216,
+     106.10141,
+     29.75,
+     15.75,
+     16.75
+    ],
+    [
+     "Rajasthan",
+     "EWS",
+     "G",
+     544,
+     120.81576,
+     40,
+     10.75,
+     40
+    ],
+    [
+     "Rajasthan",
+     "SC",
+     "B",
+     368,
+     104.93084,
+     31,
+     14,
+     27.25
+    ],
+    [
+     "Rajasthan",
+     "SC",
+     "G",
+     928,
+     118.36245,
+     33.25,
+     8,
+     40
+    ],
+    [
+     "Rajasthan",
+     "ST",
+     "B",
+     200,
+     76.65339,
+     19.75,
+     13,
+     9.25
+    ],
+    [
+     "Rajasthan",
+     "ST",
+     "G",
+     536,
+     119.94493,
+     33.25,
+     17.75,
+     33.25
+    ],
+    [
+     "Rajasthan",
+     "ESM",
+     "B",
+     5,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Rajasthan",
+     "ESM",
+     "G",
+     85,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Rajasthan",
+     "OBC",
+     "B",
+     432,
+     115.85098,
+     35.5,
+     15.25,
+     33.25
+    ],
+    [
+     "Rajasthan",
+     "OBC",
+     "G",
+     1096,
+     127.54869,
+     40,
+     24.25,
+     40
+    ],
+    [
+     "Rajasthan",
+     "UR",
+     "B",
+     872,
+     116.34994,
+     37.75,
+     22,
+     33.25
+    ],
+    [
+     "Rajasthan",
+     "UR",
+     "G",
+     2176,
+     126.83604,
+     40,
+     8.5,
+     38
+    ],
+    [
+     "Sikkim",
+     "EWS",
+     "B",
+     3,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Sikkim",
+     "EWS",
+     "G",
+     2,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Sikkim",
+     "SC",
+     "B",
+     16,
+     36.58034,
+     10.75,
+     13,
+     2
+    ],
+    [
+     "Sikkim",
+     "ST",
+     "B",
+     84,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Sikkim",
+     "OBC",
+     "B",
+     42,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Sikkim",
+     "OBC",
+     "G",
+     8,
+     45.25307,
+     8.5,
+     15.25,
+     1.75
+    ],
+    [
+     "Sikkim",
+     "UR",
+     "B",
+     76,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Sikkim",
+     "UR",
+     "G",
+     22,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Tamil Nadu",
+     "EWS",
+     "G",
+     159,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Tamil Nadu",
+     "SC",
+     "G",
+     1088,
+     67.63928,
+     19.75,
+     19.75,
+     17.5
+    ],
+    [
+     "Tamil Nadu",
+     "ST",
+     "G",
+     40,
+     68.95575,
+     23.25,
+     4,
+     24
+    ],
+    [
+     "Tamil Nadu",
+     "ESM",
+     "G",
+     18,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Tamil Nadu",
+     "OBC",
+     "G",
+     1544,
+     76.83562,
+     29.75,
+     6.25,
+     34
+    ],
+    [
+     "Tamil Nadu",
+     "UR",
+     "G",
+     2464,
+     72.04787,
+     22,
+     17.5,
+     6.25
+    ],
+    [
+     "Telangana",
+     "EWS",
+     "G",
+     288,
+     58.29007,
+     27.25,
+     15.25,
+     0.25
+    ],
+    [
+     "Telangana",
+     "EWS",
+     "N",
+     5,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Telangana",
+     "SC",
+     "G",
+     448,
+     70.37108,
+     26.5,
+     22,
+     18
+    ],
+    [
+     "Telangana",
+     "SC",
+     "N",
+     136,
+     36.75044,
+     10.75,
+     10.75,
+     13
+    ],
+    [
+     "Telangana",
+     "ST",
+     "G",
+     160,
+     95.49458,
+     34,
+     17.25,
+     21.25
+    ],
+    [
+     "Telangana",
+     "ST",
+     "N",
+     48,
+     78.19095,
+     26.5,
+     22,
+     17.5
+    ],
+    [
+     "Telangana",
+     "ESM",
+     "G",
+     24,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Telangana",
+     "OBC",
+     "G",
+     752,
+     80.49879,
+     27.25,
+     13.25,
+     19
+    ],
+    [
+     "Telangana",
+     "OBC",
+     "N",
+     234,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Telangana",
+     "UR",
+     "G",
+     1120,
+     79.51298,
+     21.5,
+     16.5,
+     10.5
+    ],
+    [
+     "Telangana",
+     "UR",
+     "N",
+     295,
+     48,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Tripura",
+     "EWS",
+     "N",
+     117,
+     40,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Tripura",
+     "SC",
+     "B",
+     176,
+     56.13335,
+     14.75,
+     7.25,
+     10.75
+    ],
+    [
+     "Tripura",
+     "SC",
+     "G",
+     48,
+     55.79513,
+     25,
+     15.25,
+     6
+    ],
+    [
+     "Tripura",
+     "SC",
+     "N",
+     416,
+     57.18482,
+     25,
+     2,
+     17.75
+    ],
+    [
+     "Tripura",
+     "ST",
+     "B",
+     232,
+     50.4809,
+     13.5,
+     8,
+     16
+    ],
+    [
+     "Tripura",
+     "ST",
+     "G",
+     72,
+     49.88071,
+     33.25,
+     1.75,
+     4.25
+    ],
+    [
+     "Tripura",
+     "ST",
+     "N",
+     584,
+     53.66679,
+     22.75,
+     8,
+     0
+    ],
+    [
+     "Tripura",
+     "ESM",
+     "N",
+     1,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Tripura",
+     "OBC",
+     "B",
+     24,
+     84.42279,
+     26.75,
+     8.5,
+     17.75
+    ],
+    [
+     "Tripura",
+     "OBC",
+     "G",
+     8,
+     87.75528,
+     40,
+     4,
+     11.25
+    ],
+    [
+     "Tripura",
+     "OBC",
+     "N",
+     56,
+     85.83949,
+     29.25,
+     17.5,
+     17.5
+    ],
+    [
+     "Tripura",
+     "UR",
+     "B",
+     408,
+     62.32805,
+     24.25,
+     13,
+     18.25
+    ],
+    [
+     "Tripura",
+     "UR",
+     "G",
+     120,
+     61.77626,
+     31,
+     8.5,
+     6.25
+    ],
+    [
+     "Tripura",
+     "UR",
+     "N",
+     992,
+     66.14135,
+     25.25,
+     4,
+     11.5
+    ],
+    [
+     "Uttarakhand",
+     "EWS",
+     "B",
+     208,
+     98.64157,
+     31,
+     15.25,
+     15.25
+    ],
+    [
+     "Uttarakhand",
+     "EWS",
+     "G",
+     88,
+     110.56688,
+     27.25,
+     17.25,
+     36
+    ],
+    [
+     "Uttarakhand",
+     "SC",
+     "B",
+     392,
+     94.72355,
+     28.75,
+     17.5,
+     20
+    ],
+    [
+     "Uttarakhand",
+     "SC",
+     "G",
+     152,
+     107.61471,
+     23.25,
+     23.5,
+     25.75
+    ],
+    [
+     "Uttarakhand",
+     "ST",
+     "B",
+     56,
+     109.97006,
+     35.75,
+     15.25,
+     33.25
+    ],
+    [
+     "Uttarakhand",
+     "ST",
+     "G",
+     16,
+     117.99797,
+     33.25,
+     13.5,
+     37.75
+    ],
+    [
+     "Uttarakhand",
+     "ESM",
+     "B",
+     20,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Uttarakhand",
+     "ESM",
+     "G",
+     38,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Uttarakhand",
+     "OBC",
+     "B",
+     288,
+     98.79039,
+     20.75,
+     6.25,
+     19.25
+    ],
+    [
+     "Uttarakhand",
+     "OBC",
+     "G",
+     104,
+     111.40862,
+     35.5,
+     19.75,
+     31
+    ],
+    [
+     "Uttarakhand",
+     "UR",
+     "B",
+     1232,
+     102.73957,
+     35.75,
+     11.75,
+     24.25
+    ],
+    [
+     "Uttarakhand",
+     "UR",
+     "G",
+     440,
+     116.59998,
+     37.75,
+     15.25,
+     33.25
+    ],
+    [
+     "Uttar Pradesh",
+     "EWS",
+     "B",
+     608,
+     86.01024,
+     21.75,
+     13.5,
+     15.25
+    ],
+    [
+     "Uttar Pradesh",
+     "EWS",
+     "G",
+     1584,
+     124.67454,
+     38,
+     8.5,
+     38
+    ],
+    [
+     "Uttar Pradesh",
+     "SC",
+     "B",
+     1272,
+     83.74411,
+     17.5,
+     15.25,
+     10.75
+    ],
+    [
+     "Uttar Pradesh",
+     "SC",
+     "G",
+     3336,
+     120.61968,
+     33.25,
+     26.5,
+     33.25
+    ],
+    [
+     "Uttar Pradesh",
+     "ST",
+     "B",
+     40,
+     103.7878,
+     33.5,
+     17.5,
+     26.5
+    ],
+    [
+     "Uttar Pradesh",
+     "ST",
+     "G",
+     112,
+     117.17179,
+     31.25,
+     17.5,
+     31
+    ],
+    [
+     "Uttar Pradesh",
+     "ESM",
+     "B",
+     5,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Uttar Pradesh",
+     "ESM",
+     "G",
+     392,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Uttar Pradesh",
+     "OBC",
+     "B",
+     1656,
+     97.94065,
+     35.75,
+     6.5,
+     20.75
+    ],
+    [
+     "Uttar Pradesh",
+     "OBC",
+     "G",
+     4296,
+     126.13014,
+     37.75,
+     15.25,
+     33.25
+    ],
+    [
+     "Uttar Pradesh",
+     "UR",
+     "B",
+     2512,
+     98.93657,
+     25,
+     5.75,
+     24.25
+    ],
+    [
+     "Uttar Pradesh",
+     "UR",
+     "G",
+     6496,
+     126.13865,
+     37.75,
+     13.25,
+     37.75
+    ],
+    [
+     "West Bengal",
+     "EWS",
+     "B",
+     1432,
+     50.13299,
+     17.5,
+     4.5,
+     18.25
+    ],
+    [
+     "West Bengal",
+     "EWS",
+     "G",
+     736,
+     71.70202,
+     31,
+     13,
+     10.75
+    ],
+    [
+     "West Bengal",
+     "SC",
+     "B",
+     3280,
+     84.2497,
+     16.5,
+     11.25,
+     31.75
+    ],
+    [
+     "West Bengal",
+     "SC",
+     "G",
+     1672,
+     84.14141,
+     26.5,
+     4,
+     21.25
+    ],
+    [
+     "West Bengal",
+     "ST",
+     "B",
+     512,
+     82.70567,
+     25.5,
+     11.75,
+     16
+    ],
+    [
+     "West Bengal",
+     "ST",
+     "G",
+     272,
+     92.17152,
+     27,
+     8.5,
+     16.25
+    ],
+    [
+     "West Bengal",
+     "ESM",
+     "B",
+     15,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "West Bengal",
+     "ESM",
+     "G",
+     11,
+     32,
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "West Bengal",
+     "OBC",
+     "B",
+     3136,
+     77.51978,
+     22.25,
+     13,
+     9.25
+    ],
+    [
+     "West Bengal",
+     "OBC",
+     "G",
+     1600,
+     91.07021,
+     29.25,
+     2.5,
+     37.75
+    ],
+    [
+     "West Bengal",
+     "UR",
+     "B",
+     5696,
+     85.71543,
+     38,
+     5.25,
+     19
+    ],
+    [
+     "West Bengal",
+     "UR",
+     "G",
+     2896,
+     94.19629,
+     29,
+     9.5,
+     33.5
+    ]
+   ],
+   "note": { "en": "Area codes as printed: G, B, N. Section 8 of the write-up lists these areas as General District Area, Border District Area and Naxal/Militancy Affected District Area. Date of birth of last shortlisted candidate is omitted. Rows for nil candidates and nil vacancies are not shown in the file. A dash (–) means the value is not given.", "hi": "छपे अनुसार क्षेत्र कोड: G, B, N। write-up के खंड 8 में इन्हें सामान्य जिला क्षेत्र, सीमावर्ती जिला क्षेत्र और नक्सल/उग्रवाद प्रभावित जिला क्षेत्र के रूप में सूचीबद्ध किया गया है। अंतिम शॉर्टलिस्ट अभ्यर्थी की जन्म तिथि छोड़ी गई है। शून्य अभ्यर्थियों और शून्य रिक्तियों की पंक्तियाँ फ़ाइल में नहीं दिखाई गई हैं। डैश (–) का अर्थ है कि मान नहीं दिया गया।" },
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-gd-2026.cut-offs-ssf-male",
+   "title": { "en": "Male candidates against All-India vacancies of SSF: cut-off marks", "hi": "SSF की अखिल भारतीय रिक्तियों के विरुद्ध पुरुष उम्मीदवार: कट-ऑफ अंक" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Candidates available", "hi": "उपलब्ध उम्मीदवार" },
+    { "en": "Cut-off marks", "hi": "कट-ऑफ अंक" },
+    { "en": "Part A cut-off marks", "hi": "भाग A कट-ऑफ अंक" },
+    { "en": "Part B cut-off marks", "hi": "भाग B कट-ऑफ अंक" },
+    { "en": "Part C cut-off marks", "hi": "भाग C कट-ऑफ अंक" }
+   ],
+   "rows": [
+    [
+     "EWS",
+     30,
+     144.20658,
+     40,
+     29.25,
+     40
+    ],
+    [
+     "SC",
+     45,
+     140.95414,
+     40,
+     22,
+     40
+    ],
+    [
+     "ST",
+     30,
+     135.03155,
+     40,
+     26.75,
+     33.25
+    ],
+    [
+     "ESM",
+     30,
+     100.52099,
+     24.75,
+     18,
+     31.5
+    ],
+    [
+     "OBC",
+     90,
+     145.55766,
+     40,
+     33.5,
+     40
+    ],
+    [
+     "UR",
+     150,
+     146.17817,
+     40,
+     25,
+     40
+    ]
+   ],
+   "note": { "en": "Section 7.2 of the write-up. UR entry: 150 candidates, of whom 38 EWS, 06 SC, 01 ST and 75 OBC are provisionally shortlisted at UR standard. Date of birth of last shortlisted candidate omitted.", "hi": "write-up का खंड 7.2। UR प्रविष्टि: 150 अभ्यर्थी, जिनमें से 38 EWS, 06 SC, 01 ST और 75 OBC UR मानक पर अनंतिम रूप से शॉर्टलिस्ट हैं। अंतिम शॉर्टलिस्ट अभ्यर्थी की जन्म तिथि छोड़ी गई है।" },
+   "verified": true,
+   "source": "P1"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "Computer based exam (10th level)", "hi": "कंप्यूटर आधारित परीक्षा (10वीं स्तर)" },
+   "rows": [
+    {
+     "section": { "en": "General Intelligence and Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 20,
+     "marks": 40
+    },
+    {
+     "section": { "en": "General Knowledge and General Awareness", "hi": "सामान्य ज्ञान और सामान्य जागरूकता" },
+     "questions": 20,
+     "marks": 40
+    },
+    {
+     "section": { "en": "Elementary Mathematics", "hi": "प्रारंभिक गणित" },
+     "questions": 20,
+     "marks": 40
+    },
+    {
+     "section": { "en": "English or Hindi", "hi": "अंग्रेज़ी या हिंदी" },
+     "questions": 20,
+     "marks": 40
+    }
+   ],
+   "minutes": 60,
+   "notes": [
+    { "en": "0.25 mark cut for each wrong answer.", "hi": "हर गलत उत्तर पर 0.25 अंक कटेगा।" },
+    { "en": "Paper in English, Hindi and 13 regional languages.", "hi": "पेपर अंग्रेज़ी, हिंदी और 13 क्षेत्रीय भाषाओं में।" }
+   ],
+   "source": "N1"
+  }
+ ],
+ "sections": [
+  {
+   "id": "physical",
+   "title": { "en": "Physical standards (PET/PST)", "hi": "शारीरिक मानक (PET/PST)" }
+  }
+ ]
+}

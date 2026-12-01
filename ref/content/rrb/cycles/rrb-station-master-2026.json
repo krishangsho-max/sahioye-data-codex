@@ -1,0 +1,565 @@
+{
+ "version": 1,
+ "id": "rrb-station-master-2026",
+ "exam": "rrb-station-master",
+ "year": 2026,
+ "name": { "en": "RRB Station Master 2026 (CEN 08/2026)", "hi": "RRB Station Master 2026 (CEN 08/2026)" },
+ "updatedAt": "2026-11-24",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 08/2026", "hi": "RRB पोर्टल: CEN 08/2026 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=08/2026&loc=ajmer&status=1",
+   "official": true
+  },
+  "A": {
+   "title": { "en": "RRB apply portal: Latest Updates", "hi": "RRB आवेदन पोर्टल: ताज़ा सूचनाएँ" },
+   "url": "https://www.rrbapply.gov.in/#/auth/landing",
+   "date": "2026-11-20",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 08/2026", "hi": "sarkariresult.com पेज, CEN 08/2026" },
+   "url": "https://www.sarkariresult.com/2026/rrb-station-master-08-26/",
+   "date": "2026-10-26",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 08/2026 detailed notification: Station Master (English)", "hi": "CEN 08/2026 detailed notification: Station Master (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
+   "date": "2026-10-26",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 08/2026 corrigendum 1", "hi": "CEN 08/2026 corrigendum 1" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1793076767666Corrigendum_No_1_CEN_08_2026.pdf/examsDocuments",
+   "date": "2026-10-27",
+   "official": true
+  },
+  "OBR": {
+   "title": { "en": "RRB Station Master Recruitment 2026, Oliveboard", "hi": "RRB Station Master Recruitment 2026, Oliveboard" },
+   "url": "https://www.oliveboard.in/blog/railway-station-master-recruitment/",
+   "official": false,
+   "site": "oliveboard.in"
+  },
+  "OBS": {
+   "title": { "en": "Railway Station Master Syllabus 2026, Oliveboard", "hi": "Railway Station Master Syllabus 2026, Oliveboard" },
+   "url": "https://www.oliveboard.in/blog/railway-station-master-syllabus/",
+   "official": false,
+   "site": "oliveboard.in"
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-station-master-2026.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2026-10-26",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-station-master-2026.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2026-10-26",
+   "end": "2026-11-25",
+   "verified": true,
+   "source": "A"
+  },
+  {
+   "id": "rrb-station-master-2026.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2026-11-25",
+   "verified": true,
+   "source": "A"
+  },
+  {
+   "id": "rrb-station-master-2026.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2026-11-27",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-station-master-2026.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2026-11-28",
+   "end": "2026-12-07",
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-station-master-2026.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "1,265",
+   "short": "1,265",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 1265,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-station-master-2026.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST and PwBD.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST और दिव्यांग के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-station-master-2026.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST and PwBD, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST और दिव्यांग के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-station-master-2026.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "20 to 33 years on 1 Jul 2027.", "hi": "1 जुलाई 2027 को 20 से 33 वर्ष।" },
+   "short": "20–33",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-station-master-2026.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Bachelor's degree in any stream from a recognised university.", "hi": "मान्यता प्राप्त विश्वविद्यालय से किसी भी विषय में स्नातक।" },
+   "short": "Graduate",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-station-master-2026.stages",
+   "kind": "stages",
+   "label": { "en": "Stages", "hi": "चरण" },
+   "value": { "en": "Single-stage CBT, then CBAT, Document Verification and Medical Examination. CBAT needs a T-score of 42 in each test battery. Final merit: 70% CBT + 30% CBAT. Medical standard A-2.", "hi": "एक चरण की CBT, फिर CBAT, दस्तावेज़ सत्यापन और चिकित्सा परीक्षा। CBAT में हर टेस्ट बैटरी में T-स्कोर 42 चाहिए। अंतिम मेरिट: 70% CBT + 30% CBAT। चिकित्सा मानक A-2।" },
+   "verified": false,
+   "source": "OBR"
+  },
+  {
+   "id": "rrb-station-master-2026.pay",
+   "kind": "pay",
+   "label": { "en": "Pay", "hi": "वेतन" },
+   "value": { "en": "Pay Level 6, initial basic pay ₹35,400 a month.", "hi": "पे लेवल 6, शुरुआती मूल वेतन ₹35,400 प्रति माह।" },
+   "short": "₹35,400",
+   "shortLabel": { "en": "Pay", "hi": "वेतन" },
+   "num": 35400,
+   "verified": false,
+   "source": "OBR"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-station-master-2026.notice-n1",
+   "date": "2026-10-26",
+   "type": "notice",
+   "title": { "en": "CEN 08/2026 detailed notification: Station Master (English)", "hi": "CEN 08/2026 detailed notification: Station Master (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-station-master-2026.notice-n2",
+   "date": "2026-10-27",
+   "type": "notice",
+   "title": { "en": "CEN 08/2026 corrigendum 1", "hi": "CEN 08/2026 corrigendum 1" },
+   "source": "N2"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-station-master-2026.vacancies",
+   "title": { "en": "Vacancies by post and category", "hi": "पद और श्रेणी के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post Name", "hi": "पद" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Station Master",
+     "542",
+     "297",
+     "148",
+     "175",
+     "103",
+     "1265"
+    ]
+   ],
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-station-master-2026.vacancies-by-rrb",
+   "title": { "en": "Vacancies by RRB and zone", "hi": "RRB और ज़ोन के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "RRB Name", "hi": "RRB" },
+    { "en": "Zone", "hi": "ज़ोन" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "RRB Ahmedabad",
+     "WR",
+     "13",
+     "07",
+     "04",
+     "05",
+     "02",
+     "31"
+    ],
+    [
+     "RRB Ajmer",
+     "NWR",
+     "23",
+     "07",
+     "15",
+     "03",
+     "01",
+     "49"
+    ],
+    [
+     "RRB Ajmer",
+     "WCR",
+     "06",
+     "04",
+     "01",
+     "01",
+     "0",
+     "12"
+    ],
+    [
+     "RRB Prayagraj",
+     "NCR",
+     "44",
+     "28",
+     "10",
+     "15",
+     "07",
+     "104"
+    ],
+    [
+     "RRB Prayagraj",
+     "NR",
+     "03",
+     "02",
+     "01",
+     "01",
+     "01",
+     "08"
+    ],
+    [
+     "RRB Bengaluru",
+     "SWR",
+     "52",
+     "22",
+     "06",
+     "12",
+     "10",
+     "102"
+    ],
+    [
+     "RRB Bhopal",
+     "WCR",
+     "21",
+     "13",
+     "05",
+     "08",
+     "02",
+     "49"
+    ],
+    [
+     "RRB Bhopal",
+     "WR",
+     "05",
+     "04",
+     "01",
+     "02",
+     "01",
+     "13"
+    ],
+    [
+     "RRB Bhubaneswar",
+     "ECOR",
+     "09",
+     "04",
+     "07",
+     "02",
+     "01",
+     "23"
+    ],
+    [
+     "RRB Bilaspur",
+     "CR",
+     "06",
+     "01",
+     "03",
+     "00",
+     "02",
+     "12"
+    ],
+    [
+     "RRB Bilaspur",
+     "SECR",
+     "23",
+     "13",
+     "05",
+     "07",
+     "04",
+     "52"
+    ],
+    [
+     "RRB Chandigarh",
+     "NR",
+     "19",
+     "04",
+     "01",
+     "03",
+     "01",
+     "28"
+    ],
+    [
+     "RRB Chennai",
+     "SR",
+     "47",
+     "32",
+     "13",
+     "19",
+     "08",
+     "119"
+    ],
+    [
+     "RRB Gorakhpur",
+     "NER",
+     "01",
+     "00",
+     "04",
+     "04",
+     "09",
+     "18"
+    ],
+    [
+     "RRB Guwahati",
+     "NFR",
+     "16",
+     "10",
+     "04",
+     "05",
+     "02",
+     "37"
+    ],
+    [
+     "RRB Jammu-Srinagar",
+     "NR",
+     "50",
+     "33",
+     "12",
+     "18",
+     "09",
+     "122"
+    ],
+    [
+     "RRB Kolkata",
+     "ER",
+     "11",
+     "09",
+     "04",
+     "05",
+     "03",
+     "32"
+    ],
+    [
+     "RRB Kolkata",
+     "SER",
+     "03",
+     "01",
+     "01",
+     "00",
+     "00",
+     "05"
+    ],
+    [
+     "RRB Malda",
+     "ER",
+     "00",
+     "00",
+     "00",
+     "00",
+     "04",
+     "04"
+    ],
+    [
+     "RRB Mumbai",
+     "CR",
+     "54",
+     "32",
+     "10",
+     "18",
+     "11",
+     "125"
+    ],
+    [
+     "RRB Mumbai",
+     "SCR",
+     "19",
+     "00",
+     "03",
+     "04",
+     "02",
+     "28"
+    ],
+    [
+     "RRB Mumbai",
+     "WR",
+     "10",
+     "07",
+     "02",
+     "03",
+     "02",
+     "24"
+    ],
+    [
+     "RRB Muzaffarpur",
+     "ECR",
+     "05",
+     "04",
+     "02",
+     "02",
+     "01",
+     "14"
+    ],
+    [
+     "RRB Patna",
+     "ECR",
+     "05",
+     "03",
+     "02",
+     "02",
+     "05",
+     "17"
+    ],
+    [
+     "RRB Ranchi",
+     "ECR",
+     "06",
+     "04",
+     "02",
+     "02",
+     "01",
+     "15"
+    ],
+    [
+     "RRB Ranchi",
+     "SER",
+     "04",
+     "01",
+     "00",
+     "07",
+     "00",
+     "12"
+    ],
+    [
+     "RRB Secunderabad",
+     "SCR",
+     "03",
+     "01",
+     "01",
+     "00",
+     "00",
+     "05"
+    ],
+    [
+     "RRB Secunderabad",
+     "SCOR",
+     "32",
+     "12",
+     "12",
+     "06",
+     "03",
+     "65"
+    ],
+    [
+     "RRB Siliguri",
+     "NFR",
+     "10",
+     "07",
+     "03",
+     "04",
+     "02",
+     "26"
+    ],
+    [
+     "RRB Thiruvananthapuram",
+     "SR",
+     "42",
+     "32",
+     "14",
+     "17",
+     "09",
+     "114"
+    ]
+   ],
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "CBT", "hi": "CBT" },
+   "rows": [
+    {
+     "section": { "en": "Basic Science and Mathematics", "hi": "बुनियादी विज्ञान और गणित" },
+     "questions": 30,
+     "marks": 30
+    },
+    {
+     "section": { "en": "Data Analysis and Interpretation", "hi": "डेटा विश्लेषण और व्याख्या" },
+     "questions": 30,
+     "marks": 30
+    },
+    {
+     "section": { "en": "Logical Capability, including English Reading Comprehension", "hi": "तार्किक क्षमता, अंग्रेज़ी रीडिंग कॉम्प्रिहेंशन सहित" },
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "section": { "en": "Mental Reasoning", "hi": "मानसिक तर्कशक्ति" },
+     "questions": 20,
+     "marks": 20
+    }
+   ],
+   "minutes": 120,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. Section-wise distribution is indicative.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। खंडवार बंटवारा सांकेतिक है।" },
+    { "en": "Qualifying marks: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%. CBT shortlists candidates for CBAT.", "hi": "क्वालिफाइंग अंक: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%। CBT से CBAT के लिए छँटाई होती है।" }
+   ],
+   "source": "OBS"
+  }
+ ],
+ "sectionState": {
+  "cutoffs": "not_announced"
+ }
+}

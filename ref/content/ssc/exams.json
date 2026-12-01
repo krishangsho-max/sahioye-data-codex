@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "exams": [
+    {
+      "id": "ssc-cgl",
+      "name": {
+        "en": "SSC CGL",
+        "hi": "SSC CGL"
+      },
+      "short": {
+        "en": "CGL",
+        "hi": "CGL"
+      },
+      "level": "graduate",
+      "syllabus": "ssc-cgl",
+      "answerKey": "ssc-cgl"
+    },
+    {
+      "id": "ssc-chsl",
+      "name": {
+        "en": "SSC CHSL",
+        "hi": "SSC CHSL"
+      },
+      "short": {
+        "en": "CHSL",
+        "hi": "CHSL"
+      },
+      "level": "12th",
+      "syllabus": "ssc-chsl",
+      "answerKey": "ssc-chsl"
+    },
+    {
+      "id": "ssc-cpo",
+      "name": {
+        "en": "SSC CPO",
+        "hi": "SSC CPO"
+      },
+      "short": {
+        "en": "CPO",
+        "hi": "CPO"
+      },
+      "level": "graduate",
+      "syllabus": "ssc-cpo",
+      "answerKey": "ssc-cpo"
+    },
+    {
+      "id": "ssc-gd",
+      "name": {
+        "en": "SSC GD Constable",
+        "hi": "SSC GD कांस्टेबल"
+      },
+      "short": {
+        "en": "GD",
+        "hi": "GD"
+      },
+      "level": "10th",
+      "syllabus": "ssc-gd",
+      "answerKey": "ssc-gd"
+    },
+    {
+      "id": "ssc-je",
+      "name": {
+        "en": "SSC JE",
+        "hi": "SSC JE"
+      },
+      "short": {
+        "en": "JE",
+        "hi": "JE"
+      },
+      "level": "diploma",
+      "syllabus": "ssc-je",
+      "answerKey": "ssc-je"
+    },
+    {
+      "id": "ssc-steno",
+      "name": {
+        "en": "SSC Stenographer",
+        "hi": "SSC आशुलिपिक"
+      },
+      "short": {
+        "en": "Steno",
+        "hi": "आशुलिपिक"
+      },
+      "level": "12th",
+      "syllabus": "ssc-steno",
+      "answerKey": "ssc-steno"
+    },
+    {
+      "id": "ssc-selection-post",
+      "name": {
+        "en": "SSC Selection Post",
+        "hi": "SSC सिलेक्शन पोस्ट"
+      },
+      "short": {
+        "en": "Selection Post",
+        "hi": "सिलेक्शन पोस्ट"
+      },
+      "level": "mixed",
+      "syllabus": "ssc-selection-post",
+      "answerKey": "selection-post-phase-14"
+    },
+    {
+      "id": "ssc-mts",
+      "name": {
+        "en": "SSC MTS",
+        "hi": "SSC MTS"
+      },
+      "short": {
+        "en": "MTS",
+        "hi": "MTS"
+      },
+      "level": "10th",
+      "syllabus": "ssc-mts"
+    },
+    {
+      "id": "ssc-jht",
+      "name": {
+        "en": "SSC JHT",
+        "hi": "SSC JHT"
+      },
+      "short": {
+        "en": "JHT",
+        "hi": "JHT"
+      },
+      "level": "graduate",
+      "syllabus": "ssc-jht"
+    },
+    {
+      "id": "ssc-delhi-police",
+      "name": {
+        "en": "SSC Delhi Police",
+        "hi": "SSC दिल्ली पुलिस"
+      },
+      "short": {
+        "en": "Delhi Police",
+        "hi": "दिल्ली पुलिस"
+      },
+      "level": "12th",
+      "syllabusPerPost": true,
+      "answerKey": "ssc-delhi-police"
+    }
+  ]
+}

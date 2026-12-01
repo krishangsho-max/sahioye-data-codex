@@ -1,0 +1,208 @@
+{
+ "version": 1,
+ "id": "ssc-cgl-2020",
+ "exam": "ssc-cgl",
+ "year": 2020,
+ "name": { "en": "SSC CGL 2020", "hi": "SSC CGL 2020" },
+ "updatedAt": "2026-11-20",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing", "vacancies": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC CGL 2020 on sarkariresult.com", "hi": "SSC CGL 2020 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-cgl-2020/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "L1": {
+   "title": { "en": "Tier I Admit Card (NR Region)", "hi": "Tier I Admit Card (NR Region)" },
+   "url": "https://sscnr.nic.in/newlook/Status_CGLE_TIER_I_2020/CheckRoll.aspx",
+   "official": true
+  },
+  "X1": {
+   "title": { "en": "Tier II Answer Key", "hi": "Tier II आंसर की" },
+   "url": "https://ssc.digialm.com/EForms/configuredHtml/2207/68534/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "X2": {
+   "title": { "en": "Tier I Answer Key", "hi": "Tier I Answer Key" },
+   "url": "https://ssc.digialm.com//EForms/configuredHtml/2207/64644/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "X3": {
+   "title": { "en": "Syllabus", "hi": "Syllabus" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2021/08/ssc-cgl-syllabus-for-tier-i-and-tier-ii-by-sarkariresult_com.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "X4": {
+   "title": { "en": "Exam Notice", "hi": "Exam Notice" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2021/07/Calendar_of_Examination_02072021-scaled.jpg",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-cgl-2020.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2020-12-29",
+   "raw": "29/12/2020",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2020.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2021-01-31",
+   "raw": "31/01/2021 upto 05:00 PM Only",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2020.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Fee Payment Last Date", "hi": "शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2021-02-02",
+   "raw": "02/02/2021",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2020.exam-tier-1",
+   "kind": "exam",
+   "label": { "en": "Exam Date Tier I", "hi": "परीक्षा तिथि टियर I" },
+   "start": "2021-08-13",
+   "end": "2021-08-24",
+   "raw": "13-24 August 2021",
+   "tier": "tier-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2020.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card Available", "hi": "एडमिट कार्ड उपलब्ध" },
+   "start": "2021-08-03",
+   "raw": "03/08/2021",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2020.result-tier-1",
+   "kind": "result",
+   "label": { "en": "Tier I Result Available", "hi": "Tier I Result Available" },
+   "start": "2021-11-26",
+   "raw": "26/11/2021",
+   "tier": "tier-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2020.exam-tier-2",
+   "kind": "exam",
+   "label": { "en": "Exam Date Tier II", "hi": "परीक्षा तिथि टियर II" },
+   "start": "2022-01-28",
+   "end": "2022-01-29",
+   "raw": "28-29 January 2022",
+   "tier": "tier-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2020.answer-key-tier-2",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available Tier II", "hi": "Answer Key Available Tier II" },
+   "start": "2022-02-11",
+   "raw": "11/02/2022",
+   "tier": "tier-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2020.result-tier-2",
+   "kind": "result",
+   "label": { "en": "Result Available Tier II", "hi": "Result Available Tier II" },
+   "start": "2022-04-26",
+   "raw": "26/04/2022",
+   "tier": "tier-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2020.result-tier-3",
+   "kind": "result",
+   "label": { "en": "Result Available Tier III", "hi": "Result Available Tier III" },
+   "start": "2022-07-07",
+   "raw": "07/07/2022",
+   "tier": "tier-3",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2020.exam-skill-test",
+   "kind": "exam",
+   "label": { "en": "Skill Test Date", "hi": "Skill Test Date" },
+   "start": "2022-08-04",
+   "end": "2022-08-05",
+   "raw": "04-05 August 2022",
+   "tier": "skill-test",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2020.result-tier-2-2",
+   "kind": "result",
+   "label": { "en": "Final Result Available Tier II", "hi": "Final Result Available Tier II" },
+   "start": "2022-10-31",
+   "raw": "31/10/2022",
+   "tier": "tier-2",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-cgl-2020.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC", "hi": "General / OBC" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2020.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST / PH", "hi": "SC / ST / PH" },
+   "value": "0/- (Nil)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2020.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/- (Exempted)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2020.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Jan 2021", "hi": "1 जनवरी 2021" },
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

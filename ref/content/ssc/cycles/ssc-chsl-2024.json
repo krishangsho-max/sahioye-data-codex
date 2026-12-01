@@ -1,0 +1,326 @@
+{
+ "version": 1,
+ "id": "ssc-chsl-2024",
+ "exam": "ssc-chsl",
+ "year": 2024,
+ "name": { "en": "SSC CHSL 2024", "hi": "SSC CHSL 2024" },
+ "updatedAt": "2026-11-23",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC CHSL 2024 on sarkariresult.com", "hi": "SSC CHSL 2024 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-chsl-2024/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "L1": {
+   "title": { "en": "Tier II Marks", "hi": "Tier II Marks" },
+   "url": "https://ssc.gov.in/login",
+   "official": true
+  },
+  "X1": {
+   "title": { "en": "Tier II Final Answer Key", "hi": "Tier II Final Answer Key" },
+   "url": "https://ssc.digialm.com//EForms/configuredHtml/32874/89488/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "L2": {
+   "title": { "en": "Tier II Marks and Answer Key Notice", "hi": "Tier II Marks and Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup%20for%20Marks_Final%20Answer_key_CHSLE_2024_6325.pdf",
+   "official": true
+  },
+  "L3": {
+   "title": { "en": "Final Result", "hi": "अंतिम परिणाम" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/Result_List_180225.pdf",
+   "official": true
+  },
+  "L4": {
+   "title": { "en": "Final Result Notice", "hi": "Final Result Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/CHSLE_2024_Final_Result_Write%20Up_180225.pdf",
+   "official": true
+  },
+  "L5": {
+   "title": { "en": "Sample Option Form", "hi": "Sample Option Form" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SampleOptioncumpreferenceformofCHSLE2024_4225.pdf",
+   "official": true
+  },
+  "L6": {
+   "title": { "en": "Sample Option Form Notice", "hi": "Sample Option Form Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CHSLE%202024%20Option%20cum%20preference%20notice_4225.pdf",
+   "official": true
+  },
+  "L7": {
+   "title": { "en": "Final Vacancy Details", "hi": "Final Vacancy Details" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final%20Vacancies%20for%20CHSLE%202024_4225.pdf",
+   "official": true
+  },
+  "L8": {
+   "title": { "en": "Vacancy Details", "hi": "Vacancy Details" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative%20Vacancies%20of%20CHSLE%202024.pdf",
+   "official": true
+  },
+  "X2": {
+   "title": { "en": "Tier II Answer Key", "hi": "Tier II आंसर की" },
+   "url": "https://ssc.digialm.com/EForms/configuredHtml/32874/89488/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "L9": {
+   "title": { "en": "Tier II Answer Key Notice", "hi": "Tier II Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative_Answer_Key_for_CHSLE%20Tier-II_Write-Up_261124.pdf",
+   "official": true
+  },
+  "L10": {
+   "title": { "en": "Tier II Admit Card Notice", "hi": "Tier II Admit Card Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/chsle_2024_know_y_c08112024.pdf",
+   "official": true
+  },
+  "L11": {
+   "title": { "en": "Tier I Final Answer Key and Marks Notice", "hi": "Tier I Final Answer Key and Marks Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final%20Answer%20Key%20and%20marks%20CHSLE%202024%20Tier-I161024.pdf",
+   "official": true
+  },
+  "L12": {
+   "title": { "en": "Tier II Exam Notice", "hi": "Tier II Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Imp.%20Notice-CHSLE-2024(Tier-II)26924.pdf",
+   "official": true
+  },
+  "L13": {
+   "title": { "en": "Tier I Result (List 1)", "hi": "Tier I Result (List 1)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST-1.pdf",
+   "official": true
+  },
+  "L14": {
+   "title": { "en": "Tier I Result (List 2)", "hi": "Tier I Result (List 2)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST-2.pdf",
+   "official": true
+  },
+  "L15": {
+   "title": { "en": "Tier I Result Notice / Cutoff", "hi": "Tier I Result Notice / Cutoff" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/CHSLE%202024_Tier-I_Result_Write-UP.pdf",
+   "official": true
+  },
+  "X3": {
+   "title": { "en": "Answer Key", "hi": "उत्तर कुंजी" },
+   "url": "https://ssc.digialm.com//EForms/configuredHtml/32874/89694/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "L16": {
+   "title": { "en": "Answer Key Notice", "hi": "Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/AnswerKeys/Write-Up%20for%20Tentative%20Answer%20Keys%20CHSLE%202024.pdf",
+   "official": true
+  },
+  "L17": {
+   "title": { "en": "Revised Exam Notice", "hi": "Revised Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/20240607_Reschedule%20of%20Examinations.pdf",
+   "official": true
+  },
+  "L18": {
+   "title": { "en": "Apply Online (Registration)", "hi": "ऑनलाइन आवेदन (पंजीकरण)" },
+   "url": "https://ssc.gov.in/candidate-portal/one-time-registration/home-page",
+   "official": true
+  },
+  "L19": {
+   "title": { "en": "Exam Notice", "hi": "Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/schedule%20exam%2008.04.2024.pdf",
+   "official": true
+  },
+  "L20": {
+   "title": { "en": "Notification", "hi": "अधिसूचना" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice%20of%20CHSLE%202024_05_04_24.pdf",
+   "official": true
+  },
+  "L21": {
+   "title": { "en": "Official Website (SSC GOV Website)", "hi": "Official Website (SSC GOV Website)" },
+   "url": "https://ssc.gov.in/",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-chsl-2024.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2024-04-08",
+   "raw": "08/04/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date For Registration", "hi": "Last Date For Registration" },
+   "start": "2024-05-07",
+   "raw": "07/05/2024 upto 11 PM Only",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Online Payment Last Date", "hi": "Online Payment Last Date" },
+   "start": "2024-05-08",
+   "raw": "08/05/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2024-05-10",
+   "end": "2024-05-11",
+   "raw": "10-11 May 2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.exam-paper-1",
+   "kind": "exam",
+   "label": { "en": "Online Exam Date Paper I", "hi": "Online Exam Date Paper I" },
+   "start": "2024-07-01",
+   "end": "2024-07-11",
+   "raw": "01-11 July 2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.answer-key-paper-1",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available Paper I", "hi": "Answer Key Available Paper I" },
+   "start": "2024-07-18",
+   "raw": "18 July 2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.result-paper-1",
+   "kind": "result",
+   "label": { "en": "Result Available Paper I", "hi": "Result Available Paper I" },
+   "start": "2024-09-06",
+   "raw": "06/09/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.marks-paper-1",
+   "kind": "marks",
+   "label": { "en": "Marks Available Paper I", "hi": "Marks Available Paper I" },
+   "start": "2024-10-16",
+   "raw": "16/10/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.exam-paper-2",
+   "kind": "exam",
+   "label": { "en": "Paper II Exam Date", "hi": "पेपर II परीक्षा तिथि" },
+   "start": "2024-11-18",
+   "raw": "18/11/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.answer-key-paper-2",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available Paper II", "hi": "Answer Key Available Paper II" },
+   "start": "2024-11-26",
+   "raw": "26/11/2024",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.other",
+   "kind": "other",
+   "label": { "en": "Option Form Available", "hi": "ऑप्शन फ़ॉर्म उपलब्ध" },
+   "start": "2025-02-04",
+   "raw": "04/02/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.result",
+   "kind": "result",
+   "label": { "en": "Final Result", "hi": "अंतिम परिणाम" },
+   "start": "2025-02-18",
+   "raw": "18/02/2025",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.marks-tier-2",
+   "kind": "marks",
+   "label": { "en": "Tier II Marks Available", "hi": "Tier II Marks Available" },
+   "start": "2025-03-06",
+   "raw": "06/03/2025",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-chsl-2024.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "3,712",
+   "num": 3712,
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST / PH", "hi": "SC / ST / PH" },
+   "value": "0/- (Nil)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/- (Exempted)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Aug 2024", "hi": "1 अगस्त 2024" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "18 Years",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2024.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "27 Years",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

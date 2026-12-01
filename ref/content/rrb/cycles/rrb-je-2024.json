@@ -1,0 +1,482 @@
+{
+ "version": 1,
+ "id": "rrb-je-2024",
+ "exam": "rrb-je",
+ "year": 2024,
+ "name": { "en": "RRB JE 2024 (CEN 03/2024)", "hi": "RRB JE 2024 (CEN 03/2024)" },
+ "updatedAt": "2026-11-20",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 03/2024", "hi": "RRB पोर्टल: CEN 03/2024 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=03/2024&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 03/2024", "hi": "sarkariresult.com पेज, CEN 03/2024" },
+   "url": "https://www.sarkariresult.com/railway/rrb-je-cen-03-2024/",
+   "date": "2025-06-08",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 03/2024 detailed notification: JE, DMS and CMA (English)", "hi": "CEN 03/2024 detailed notification: JE, DMS and CMA (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176225309372301_CEN_03_2024_JE_English.pdf/examsDocuments",
+   "date": "2024-07-27",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 03/2024 CBT-1 questions, responses and answer keys: objection notice", "hi": "CEN 03/2024 CBT-1 questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176225864929206_Notice_on_Objection_Tracker_CEN_03_2024_JEs_English_23_12_2024.pdf/examsDocuments",
+   "date": "2024-12-23",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 03/2024 tentative schedule of CBT-II (with CEN 01/2024)", "hi": "CEN 03/2024 tentative schedule of CBT-II (with CEN 01/2024)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176225884443707_Notice_Tentative_Schedule_for_CBT_II_CEN_01_2024_ALP_and_CEN_03_2024_JEs_English.pdf/examsDocuments",
+   "date": "2025-02-18",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 03/2024 CBT-2 questions, responses and answer keys: objection notice", "hi": "CEN 03/2024 CBT-2 questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176226021601612_Notice_on__CBT_2_Objection_Tracker_CEN_03_2024_JEs_English_24_04_2025.pdf/examsDocuments",
+   "date": "2025-04-24",
+   "official": true
+  },
+  "N5": {
+   "title": { "en": "CEN 03/2024 rescheduled CBT-2 (4 Jun 2025) objection notice", "hi": "CEN 03/2024 rescheduled CBT-2 (4 Jun 2025) objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/176226186987915_Notice_Rescheduled_CBT_2_Objection_Tracker_CEN_03_2024_JEs_English_06_06_2025.pdf/examsDocuments",
+   "date": "2025-06-06",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-je-2024.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2024-07-27",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-je-2024.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2024-07-30",
+   "end": "2024-08-29",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2024.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2024-08-29",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2024.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2024-08-29",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2024.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2024-08-30",
+   "end": "2024-09-08",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2024.city-slip-cbt-1",
+   "kind": "city-slip",
+   "label": { "en": "CBT-1 exam city slip", "hi": "CBT-1 परीक्षा शहर पर्ची" },
+   "start": "2024-12-06",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-je-2024.admit-card-cbt-1",
+   "kind": "admit-card",
+   "label": { "en": "CBT-1 admit card", "hi": "CBT-1 प्रवेश पत्र" },
+   "start": "2024-12-07",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-je-2024.exam-cbt-1",
+   "kind": "exam",
+   "label": { "en": "CBT-1 exam", "hi": "CBT-1 परीक्षा" },
+   "start": "2024-12-16",
+   "end": "2024-12-18",
+   "tier": "cbt-1",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2024.answer-key-cbt-1",
+   "kind": "answer-key",
+   "label": { "en": "CBT-1 answer key", "hi": "CBT-1 उत्तर कुंजी" },
+   "start": "2024-12-23",
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "N2"
+  },
+  {
+   "id": "rrb-je-2024.result-cbt-1",
+   "kind": "result",
+   "label": { "en": "CBT-1 result", "hi": "CBT-1 परिणाम" },
+   "start": "2025-03-05",
+   "note": { "en": "Shortlist and cut-off for CBT-2.", "hi": "CBT-2 के लिए सूची और कट-ऑफ।" },
+   "tier": "cbt-1",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-je-2024.city-slip-cbt-2",
+   "kind": "city-slip",
+   "label": { "en": "CBT-2 exam city slip", "hi": "CBT-2 परीक्षा शहर पर्ची" },
+   "start": "2025-04-11",
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-je-2024.admit-card-cbt-2",
+   "kind": "admit-card",
+   "label": { "en": "CBT-2 admit card", "hi": "CBT-2 प्रवेश पत्र" },
+   "start": "2025-04-11",
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-je-2024.exam-cbt-2",
+   "kind": "exam",
+   "label": { "en": "CBT-2 exam", "hi": "CBT-2 परीक्षा" },
+   "start": "2025-04-22",
+   "note": { "en": "The second shift was cancelled and held again on 4 Jun 2025.", "hi": "दूसरी शिफ्ट रद्द हुई और 4 जून 2025 को दोबारा हुई।" },
+   "tier": "cbt-2",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2024.answer-key-cbt-2",
+   "kind": "answer-key",
+   "label": { "en": "CBT-2 answer key", "hi": "CBT-2 उत्तर कुंजी" },
+   "start": "2025-04-24",
+   "tier": "cbt-2",
+   "verified": true,
+   "source": "N4"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-je-2024.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "7,951",
+   "short": "7,951",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 7951,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2024.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST and PwBD.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST और दिव्यांग के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2024.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST and PwBD, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST और दिव्यांग के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2024.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "18 to 36 years on 1 Jan 2025.", "hi": "1 जनवरी 2025 को 18 से 36 वर्ष।" },
+   "short": "18–36",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-je-2024.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Degree or diploma in engineering from a recognised institute (post-wise details are in the notification).", "hi": "मान्यता प्राप्त संस्थान से इंजीनियरिंग में डिग्री या डिप्लोमा (पद अनुसार ब्योरा अधिसूचना में)।" },
+   "short": "Diploma / degree",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-je-2024.notice-n1",
+   "date": "2024-07-27",
+   "type": "notice",
+   "title": { "en": "CEN 03/2024 detailed notification: JE, DMS and CMA (English)", "hi": "CEN 03/2024 detailed notification: JE, DMS and CMA (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-je-2024.notice-n2",
+   "date": "2024-12-23",
+   "type": "answer-key",
+   "title": { "en": "CEN 03/2024 CBT-1 questions, responses and answer keys: objection notice", "hi": "CEN 03/2024 CBT-1 questions, responses and answer keys: objection notice" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-je-2024.notice-n3",
+   "date": "2025-02-18",
+   "type": "notice",
+   "title": { "en": "CEN 03/2024 tentative schedule of CBT-II (with CEN 01/2024)", "hi": "CEN 03/2024 tentative schedule of CBT-II (with CEN 01/2024)" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-je-2024.notice-n4",
+   "date": "2025-04-24",
+   "type": "answer-key",
+   "title": { "en": "CEN 03/2024 CBT-2 questions, responses and answer keys: objection notice", "hi": "CEN 03/2024 CBT-2 questions, responses and answer keys: objection notice" },
+   "source": "N4"
+  },
+  {
+   "id": "rrb-je-2024.notice-n5",
+   "date": "2025-06-06",
+   "type": "answer-key",
+   "title": { "en": "CEN 03/2024 rescheduled CBT-2 (4 Jun 2025) objection notice", "hi": "CEN 03/2024 rescheduled CBT-2 (4 Jun 2025) objection notice" },
+   "source": "N5"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-je-2024.vacancies",
+   "title": { "en": "Vacancies by RRB", "hi": "RRB के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "RRB Name", "hi": "RRB" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "RRB Ahmedabad WR",
+     "149",
+     "107",
+     "49",
+     "53",
+     "24",
+     "382"
+    ],
+    [
+     "RRB Ajmer NWR",
+     "268",
+     "109",
+     "64",
+     "61",
+     "27",
+     "529"
+    ],
+    [
+     "RRB Bangalore SWR",
+     "174",
+     "89",
+     "43",
+     "58",
+     "33",
+     "397"
+    ],
+    [
+     "RRB Bhopal WR / WCR",
+     "239",
+     "98",
+     "51",
+     "62",
+     "35",
+     "485"
+    ],
+    [
+     "RRB Bhubaneswar ECOR",
+     "76",
+     "36",
+     "26",
+     "20",
+     "17",
+     "175"
+    ],
+    [
+     "RRB Bilaspur CR / SECR",
+     "238",
+     "103",
+     "41",
+     "65",
+     "25",
+     "472"
+    ],
+    [
+     "RRB Chandigarh NR",
+     "150",
+     "88",
+     "46",
+     "43",
+     "29",
+     "356"
+    ],
+    [
+     "RRB Chennai SR",
+     "273",
+     "147",
+     "87",
+     "91",
+     "54",
+     "652"
+    ],
+    [
+     "RRB Gorakhpur NER",
+     "108",
+     "55",
+     "25",
+     "46",
+     "25",
+     "259"
+    ],
+    [
+     "RRB Guwahati NFR",
+     "93",
+     "57",
+     "23",
+     "37",
+     "15",
+     "225"
+    ],
+    [
+     "RRB Jammu and Srinagar NR",
+     "125",
+     "52",
+     "35",
+     "23",
+     "16",
+     "251"
+    ],
+    [
+     "RRB Kolkata ER / SER",
+     "320",
+     "114",
+     "64",
+     "96",
+     "66",
+     "660"
+    ],
+    [
+     "RRB Malda ER / SER",
+     "74",
+     "41",
+     "19",
+     "19",
+     "10",
+     "163"
+    ],
+    [
+     "RRB Mumbai SCR / WR / CR",
+     "596",
+     "346",
+     "143",
+     "203",
+     "89",
+     "1377"
+    ],
+    [
+     "RRB Muzaffarpur ECR",
+     "04",
+     "04",
+     "01",
+     "02",
+     "0",
+     "11"
+    ],
+    [
+     "RRB Patna ECR",
+     "95",
+     "62",
+     "33",
+     "39",
+     "18",
+     "247"
+    ],
+    [
+     "RRB Prayagraj NCR / NR",
+     "213",
+     "70",
+     "34",
+     "50",
+     "37",
+     "404"
+    ],
+    [
+     "RRB Ranchi SER",
+     "70",
+     "46",
+     "18",
+     "20",
+     "13",
+     "167"
+    ],
+    [
+     "RRB Secunderabad ECOR / SCR",
+     "248",
+     "130",
+     "63",
+     "104",
+     "45",
+     "590"
+    ],
+    [
+     "RRB Siliuguri NFR",
+     "17",
+     "04",
+     "01",
+     "05",
+     "01",
+     "28"
+    ],
+    [
+     "RRB Thiruvanathapuram SR",
+     "45",
+     "32",
+     "16",
+     "18",
+     "10",
+     "121"
+    ]
+   ],
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "pattern": [],
+ "sectionState": {
+  "pattern": "missing",
+  "cutoffs": "missing"
+ }
+}

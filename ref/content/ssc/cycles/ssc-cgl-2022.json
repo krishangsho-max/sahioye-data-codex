@@ -1,0 +1,257 @@
+{
+ "version": 1,
+ "id": "ssc-cgl-2022",
+ "exam": "ssc-cgl",
+ "year": 2022,
+ "name": { "en": "SSC CGL 2022", "hi": "SSC CGL 2022" },
+ "updatedAt": "2026-11-20",
+ "sectionState": { "notices": "missing", "pattern": "missing", "cutoffs": "missing" },
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC CGL 2022 on sarkariresult.com", "hi": "SSC CGL 2022 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-cgl-2022/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "X1": {
+   "title": { "en": "Tier II Answer Key", "hi": "Tier II आंसर की" },
+   "url": "https://ssc.digialm.com//EForms/configuredHtml/2207/69594/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "X2": {
+   "title": { "en": "Result (List 3)", "hi": "Result (List 3)" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2023/02/LIST-3_09022023.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "X3": {
+   "title": { "en": "Answer Key", "hi": "उत्तर कुंजी" },
+   "url": "https://ssc.digialm.com//EForms/configuredHtml/2207/79659/login.html",
+   "official": false,
+   "site": "digialm.com",
+   "listed": true
+  },
+  "X4": {
+   "title": { "en": "CGL New Exam Pattern", "hi": "CGL New Exam Pattern" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2022/09/ssc-cgl-New-Exam-Pattern.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  },
+  "X5": {
+   "title": { "en": "CGL Tier I Syllabus", "hi": "CGL Tier I Syllabus" },
+   "url": "https://www.sarkariresults.org.in/wp-content/uploads/2022/09/SSC-CGL-Tier-I-New-Syllabus.pdf",
+   "official": false,
+   "site": "sarkariresult.com",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-cgl-2022.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2022-09-17",
+   "raw": "17/09/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2022-10-13",
+   "raw": "13/10/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Online Fee Payment Last Date", "hi": "ऑनलाइन शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2022-10-14",
+   "raw": "14/10/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.fee-end-2",
+   "kind": "fee-end",
+   "label": { "en": "Offline E Challan Payment Last Date", "hi": "Offline E Challan Payment Last Date" },
+   "start": "2022-10-15",
+   "raw": "15/10/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2022-10-19",
+   "end": "2022-10-20",
+   "raw": "19-20 October 2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.exam-tier-1",
+   "kind": "exam",
+   "label": { "en": "Exam Date Tier I", "hi": "परीक्षा तिथि टियर I" },
+   "start": "2022-12-01",
+   "end": "2022-12-13",
+   "raw": "01-13 December 2022",
+   "tier": "tier-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available", "hi": "आंसर की उपलब्ध" },
+   "start": "2022-12-17",
+   "raw": "17/12/2022",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.result-tier-1",
+   "kind": "result",
+   "label": { "en": "Tier I Result Available", "hi": "Tier I Result Available" },
+   "start": "2023-02-09",
+   "raw": "09/02/2023",
+   "tier": "tier-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.marks-tier-1",
+   "kind": "marks",
+   "label": { "en": "Tier I Marks Available", "hi": "Tier I Marks Available" },
+   "start": "2023-02-28",
+   "raw": "28/02/2023",
+   "tier": "tier-1",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.exam-tier-2",
+   "kind": "exam",
+   "label": { "en": "Exam Date Tier II", "hi": "परीक्षा तिथि टियर II" },
+   "start": "2023-03-02",
+   "end": "2023-03-07",
+   "raw": "02-07 March 2023",
+   "tier": "tier-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.answer-key-tier-2",
+   "kind": "answer-key",
+   "label": { "en": "Tier II Answer Key Available", "hi": "टियर II आंसर की उपलब्ध" },
+   "start": "2023-03-14",
+   "raw": "14/03/2023",
+   "tier": "tier-2",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.other",
+   "kind": "other",
+   "label": { "en": "Option Form Available", "hi": "ऑप्शन फ़ॉर्म उपलब्ध" },
+   "start": "2023-04-26",
+   "raw": "26/04/2023",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.result",
+   "kind": "result",
+   "label": { "en": "Final Result Available", "hi": "अंतिम परिणाम उपलब्ध" },
+   "start": "2023-05-13",
+   "raw": "13/05/2023",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-cgl-2022.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "20,000 (Approx)",
+   "num": 20000,
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST / PH", "hi": "SC / ST / PH" },
+   "value": "0/- (Nil)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/- (Exempted)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.fee-4",
+   "kind": "fee",
+   "label": { "en": "Correction Fee First Time", "hi": "सुधार शुल्क (पहली बार)" },
+   "value": "200/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.fee-5",
+   "kind": "fee",
+   "label": { "en": "Correction Fee Second Time", "hi": "सुधार शुल्क (दूसरी बार)" },
+   "value": "500/-",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Jan 2022", "hi": "1 जनवरी 2022" },
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "18 Years",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2022.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "27-32 Years (Post Wise)",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

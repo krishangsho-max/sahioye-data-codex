@@ -1,0 +1,521 @@
+{
+ "version": 1,
+ "id": "rrb-ministerial-isolated-2025",
+ "exam": "rrb-ministerial-isolated",
+ "year": 2025,
+ "name": { "en": "RRB Ministerial and Isolated Categories 2025 (CEN 08/2025)", "hi": "RRB Ministerial and Isolated Categories 2025 (CEN 08/2025)" },
+ "updatedAt": "2026-11-24",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 08/2025", "hi": "RRB पोर्टल: CEN 08/2025 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=08/2025&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 08/2025", "hi": "sarkariresult.com पेज, CEN 08/2025" },
+   "url": "https://www.sarkariresult.com/railway/rrb-isolated-cen-08-2025/",
+   "date": "2026-10-08",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 08/2025 detailed notification: Isolated Categories (English)", "hi": "CEN 08/2025 detailed notification: Isolated Categories (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1770272392656Final_CEN_08_2025_Isolated_Categories_29_12_2025_Publish_English-639026356719777631.pdf/examsDocuments",
+   "date": "2025-12-29",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 08/2025 tentative schedule of CBT", "hi": "CEN 08/2025 tentative schedule of CBT" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1782995524108Tentative_Schedule-639183319845446622.pdf/examsDocuments",
+   "date": "2026-06-29",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 08/2025 questions, responses and answer keys: objection notice", "hi": "CEN 08/2025 questions, responses and answer keys: objection notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1785733836916objection_Traker_Eng31.07.2026.pdf/examsDocuments",
+   "date": "2026-07-31",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 08/2025 tentative schedule of the Translation Test (Junior Translator/Hindi)", "hi": "CEN 08/2025 अनुवाद परीक्षा (कनिष्ठ अनुवादक/हिंदी) का अस्थायी कार्यक्रम" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1791546063653Merge_pdf_for_Tentative_notice.pdf/examsDocuments",
+   "date": "2026-10-09",
+   "official": true
+  },
+  "AG": {
+   "title": { "en": "RRB Ministerial & Isolated Result 2026: CEN 08/2025 Out, aglasem", "hi": "RRB Ministerial & Isolated Result 2026, aglasem" },
+   "url": "https://career.aglasem.com/railway/rrb-ministerial-and-isolated-categories-exam/result",
+   "official": false,
+   "site": "career.aglasem.com"
+  },
+  "AG2": {
+   "title": { "en": "RRB Ministerial & Isolated Admit Card 2026: TT E-Call Out, aglasem", "hi": "RRB Ministerial & Isolated Admit Card 2026, aglasem" },
+   "url": "https://career.aglasem.com/railway/rrb-ministerial-and-isolated-categories-exam/admit-card",
+   "official": false,
+   "site": "career.aglasem.com"
+  },
+  "UKJ": {
+   "title": { "en": "RRB Isolated Result 2026: Cut-off, Translation Test Held, uttarakhandjobs", "hi": "RRB Isolated Result 2026, uttarakhandjobs" },
+   "url": "https://uttarakhandjobs.in/post/rrb-junior-translator-hindi-translation-test-date-2026-cen-08-2025",
+   "official": false,
+   "site": "uttarakhandjobs.in"
+  },
+  "AGS": {
+   "title": { "en": "RRB Ministerial and Isolated Categories 2026 Syllabus and Exam Pattern: Subject Wise Marks, aglasem", "hi": "RRB Ministerial and Isolated Categories Syllabus and Exam Pattern, aglasem" },
+   "url": "https://career.aglasem.com/railway/rrb-ministerial-and-isolated-categories-exam/syllabus",
+   "date": "2026-11-24",
+   "official": false,
+   "site": "career.aglasem.com"
+  },
+  "TBK": {
+   "title": { "en": "RRB Junior Translator Recruitment 2026, 202 Vacancies, Notification, Apply Online, Testbook", "hi": "RRB Junior Translator Recruitment 2026, Testbook" },
+   "url": "https://testbook.com/amp/rrb-junior-translator",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "TOI": {
+   "title": { "en": "RRB CEN 08/2025 result and score card released; check marks and download link, Times of India", "hi": "RRB CEN 08/2025 result और score card, Times of India" },
+   "url": "https://timesofindia.indiatimes.com/articleshowprint/134778692.cms",
+   "official": false,
+   "site": "timesofindia.indiatimes.com"
+  },
+  "JBA": {
+   "title": { "en": "RRB Ministerial & Isolated Category Cut Off 2026 (zone-wise), 24x7jobalerts", "hi": "RRB Ministerial & Isolated Category Cut Off 2026 (zone-wise), 24x7jobalerts" },
+   "url": "https://www.24x7jobalerts.com/jobs/rrb-ministerial-isolated-category-cut-off-2026-zone-wise-11f00855-34d5-49f0-b8f9-493162e0e288",
+   "date": "2026-10-05",
+   "official": false,
+   "site": "24x7jobalerts.com"
+  },
+  "RG": {
+   "title": { "en": "RRB Isolated Categories Recruitment 2025 (CEN 08/2025), Rozgaro", "hi": "RRB Isolated Categories Recruitment 2025 (CEN 08/2025), Rozgaro" },
+   "url": "https://www.rozgaro.in/railway/rrb/isolated-categories-cen-08-2025",
+   "date": "2026-11-24",
+   "official": false,
+   "site": "rozgaro.in"
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-ministerial-isolated-2025.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2025-12-29",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2025-12-30",
+   "end": "2026-01-29",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2026-01-29",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2026-01-31",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2026-02-01",
+   "end": "2026-02-10",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.application-status",
+   "kind": "other",
+   "label": { "en": "Application status", "hi": "आवेदन स्थिति" },
+   "start": "2026-05-11",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.city-slip",
+   "kind": "city-slip",
+   "label": { "en": "Exam city slip", "hi": "परीक्षा शहर पर्ची" },
+   "start": "2026-07-04",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2026-07-10",
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.exam",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2026-07-14",
+   "end": "2026-07-15",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer key", "hi": "उत्तर कुंजी" },
+   "start": "2026-07-31",
+   "verified": true,
+   "source": "N3"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.result",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "start": "2026-10-05",
+   "note": { "en": "Lists and cut-offs for document verification (Chief Law Assistant, Staff and Welfare Inspector, Lab Assistant Grade III) and for the translation test (Junior Translator/Hindi).", "hi": "दस्तावेज़ सत्यापन (मुख्य विधि सहायक, स्टाफ और कल्याण निरीक्षक, लैब सहायक ग्रेड III) और अनुवाद परीक्षा (कनिष्ठ अनुवादक/हिंदी) की सूचियाँ और कट-ऑफ।" },
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.marks",
+   "kind": "marks",
+   "label": { "en": "Score card", "hi": "स्कोर कार्ड" },
+   "start": "2026-10-08",
+   "note": { "en": "The score card link stayed open for 15 days from the result notice.", "hi": "स्कोर कार्ड लिंक परिणाम सूचना से 15 दिन तक खुला रहा।" },
+   "verified": false,
+   "source": "TOI"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.final-answer-key",
+   "kind": "final-answer-key",
+   "label": { "en": "Final answer key", "hi": "अंतिम उत्तर कुंजी" },
+   "start": "2026-10-08",
+   "note": { "en": "Released with the score card, through the candidate login.", "hi": "स्कोर कार्ड के साथ उम्मीदवार लॉगिन से जारी हुई।" },
+   "verified": false,
+   "source": "AG"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.document-verification",
+   "kind": "document-verification",
+   "label": { "en": "Document verification", "hi": "दस्तावेज़ सत्यापन" },
+   "start": "2026-10-09",
+   "note": { "en": "RRB-wise DV schedules began appearing 9 Oct 2026; DV dates vary by RRB. For posts other than Junior Translator, the CBT result is the DV shortlist.", "hi": "9 अक्टूबर 2026 से RRB अनुसार DV कार्यक्रम आने लगे; DV तिथियाँ RRB के अनुसार अलग हैं। जूनियर ट्रांसलेटर के अलावा बाकी पदों के लिए CBT परिणाम ही DV सूची है।" },
+   "verified": false,
+   "source": "AG"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.city-slip-tt",
+   "kind": "city-slip",
+   "label": { "en": "Translation Test exam city slip", "hi": "अनुवाद परीक्षा शहर पर्ची" },
+   "start": "2026-10-20",
+   "tier": "translation-test",
+   "verified": false,
+   "source": "AG2"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.admit-card-tt",
+   "kind": "admit-card",
+   "label": { "en": "Translation Test e-call letter", "hi": "अनुवाद परीक्षा ई-कॉल लेटर" },
+   "start": "2026-10-26",
+   "tier": "translation-test",
+   "verified": false,
+   "source": "AG2"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.exam-tt",
+   "kind": "exam",
+   "label": { "en": "Translation Test (Junior Translator/Hindi)", "hi": "अनुवाद परीक्षा (कनिष्ठ अनुवादक/हिंदी)" },
+   "start": "2026-10-30",
+   "note": { "en": "Qualifying only: 60% to pass. Final merit is on CBT marks alone.", "hi": "केवल क्वालीफाइंग: पास के लिए 60% चाहिए। अंतिम मेरिट सिर्फ CBT अंकों पर बनती है।" },
+   "tier": "translation-test",
+   "verified": false,
+   "source": "UKJ"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.document-verification-2",
+   "kind": "document-verification",
+   "label": { "en": "Document verification (round 1)", "hi": "दस्तावेज़ सत्यापन (राउंड 1)" },
+   "start": "2026-10-27",
+   "end": "2026-11-30",
+   "note": { "en": "Round-1 DV across RRBs: Bilaspur 27 Oct, Chennai 28 Oct, Ajmer 29 Oct, Mumbai and Bhubaneswar 2 Nov, Bengaluru 6 Nov, Bhopal 12 Nov, Gorakhpur 19 Nov, Kolkata 27 Nov, Guwahati 30 Nov (medical 1 Dec). Block dates for absentees ran to 11 Dec (Kolkata).", "hi": "RRB अनुसार राउंड-1 DV: बिलासपुर 27 अक्टूबर, चेन्नई 28 अक्टूबर, अजमेर 29 अक्टूबर, मुंबई और भुवनेश्वर 2 नवंबर, बेंगलुरु 6 नवंबर, भोपाल 12 नवंबर, गोरखपुर 19 नवंबर, कोलकाता 27 नवंबर, गुवाहाटी 30 नवंबर (मेडिकल 1 दिसंबर)। अनुपस्थित अभ्यर्थियों की ब्लॉक तिथियाँ 11 दिसंबर (कोलकाता) तक थीं।" },
+   "verified": false,
+   "source": "RG"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.result-panel",
+   "kind": "result",
+   "label": { "en": "Selection list (panel)", "hi": "चयन सूची (पैनल)" },
+   "start": "2026-11-19",
+   "note": { "en": "RRB Bhopal published its selection list (panel) on 19 Nov 2026; other RRBs' panels follow as DV rounds finish.", "hi": "RRB भोपाल ने 19 नवंबर 2026 को अपनी चयन सूची (पैनल) जारी की; अन्य RRB के पैनल DV राउंड खत्म होने पर आएँगे।" },
+   "verified": false,
+   "source": "RG"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-ministerial-isolated-2025.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "312",
+   "short": "312",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 312,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST, PwBD and women.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST, दिव्यांग और महिलाएँ के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST, PwBD and women, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST, दिव्यांग और महिलाएँ के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "On 1 Jan 2026: minimum 18 years; maximum 30 to 40 years, depending on the post.", "hi": "1 जनवरी 2026 को: न्यूनतम 18 वर्ष; पद के अनुसार अधिकतम 30 से 40 वर्ष।" },
+   "short": "18–40, by post",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Post-wise: for example a law degree with experience (Chief Law Assistant), a master's degree in Hindi or English (Junior Translator/Hindi), or a degree or diploma in public relations or journalism (Senior Publicity Inspector).", "hi": "पद अनुसार: जैसे अनुभव के साथ विधि की डिग्री (मुख्य विधि सहायक), हिंदी या अंग्रेज़ी में स्नातकोत्तर (कनिष्ठ अनुवादक/हिंदी), या जनसंपर्क या पत्रकारिता में डिग्री या डिप्लोमा (वरिष्ठ प्रचार निरीक्षक)।" },
+   "short": "By post",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.stages",
+   "kind": "stages",
+   "label": { "en": "Stages", "hi": "चरण" },
+   "value": { "en": "Single-stage CBT, then a Translation Test for Junior Translator (Hindi) only, then Document Verification and Medical Examination. The Translation Test is qualifying only (60% to pass); final merit is on CBT marks alone.", "hi": "एक चरण की CBT, फिर सिर्फ कनिष्ठ अनुवादक (हिंदी) के लिए अनुवाद परीक्षा, फिर दस्तावेज़ सत्यापन और चिकित्सा परीक्षा। अनुवाद परीक्षा केवल क्वालीफाइंग है (पास के लिए 60%); अंतिम मेरिट सिर्फ CBT अंकों पर बनती है।" },
+   "verified": false,
+   "source": "AG"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-ministerial-isolated-2025.notice-n1",
+   "date": "2025-12-29",
+   "type": "notice",
+   "title": { "en": "CEN 08/2025 detailed notification: Isolated Categories (English)", "hi": "CEN 08/2025 detailed notification: Isolated Categories (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.notice-n2",
+   "date": "2026-06-29",
+   "type": "notice",
+   "title": { "en": "CEN 08/2025 tentative schedule of CBT", "hi": "CEN 08/2025 tentative schedule of CBT" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.notice-n3",
+   "date": "2026-07-31",
+   "type": "answer-key",
+   "title": { "en": "CEN 08/2025 questions, responses and answer keys: objection notice", "hi": "CEN 08/2025 questions, responses and answer keys: objection notice" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.notice-n4",
+   "date": "2026-10-09",
+   "type": "notice",
+   "title": { "en": "CEN 08/2025 tentative schedule of the Translation Test (Junior Translator/Hindi)", "hi": "CEN 08/2025 अनुवाद परीक्षा (कनिष्ठ अनुवादक/हिंदी) का अस्थायी कार्यक्रम" },
+   "source": "N4"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-ministerial-isolated-2025.vacancies",
+   "title": { "en": "Vacancies by post", "hi": "पद के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post Name", "hi": "पद" },
+    { "en": "Pay Level", "hi": "पे लेवल" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Junior Translator (Hindi)",
+     "Level 6 (₹35,400)",
+     "202"
+    ],
+    [
+     "Lab Assistant Grade III (Chemist & Metallurgist)",
+     "Level 2 (₹19,900)",
+     "39"
+    ],
+    [
+     "Staff & Welfare Inspector",
+     "Level 6 (₹35,400)",
+     "24"
+    ],
+    [
+     "Chief Law Assistant",
+     "Level 7 (₹44,900)",
+     "22"
+    ],
+    [
+     "Senior Publicity Inspector",
+     "Level 6 (₹35,400)",
+     "15"
+    ],
+    [
+     "Public Prosecutor",
+     "Level 7 (₹44,900)",
+     "7"
+    ],
+    [
+     "Scientific Assistant (Training)",
+     "Level 6 (₹35,400)",
+     "2"
+    ],
+    [
+     "Scientific Supervisor (Ergonomics & Training)",
+     "Level 7 (₹44,900)",
+     "1"
+    ],
+    [
+     "Total",
+     "",
+     "312"
+    ]
+   ],
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-ministerial-isolated-2025.cut-off-ajmer",
+   "title": { "en": "Cut-off for DV — RRB Ajmer (Oct 2026)", "hi": "DV के लिए कट-ऑफ — RRB अजमेर (अक्टूबर 2026)" },
+   "head": [
+    { "en": "Post", "hi": "पद" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" }
+   ],
+   "rows": [
+    [
+     "Chief Law Assistant",
+     "77.66667",
+     "—",
+     "—",
+     "—",
+     "70"
+    ],
+    [
+     "Lab Assistant Grade III (Chemist and Metallurgist)",
+     "78",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Staff and Welfare Inspector",
+     "85",
+     "—",
+     "—",
+     "—",
+     "—"
+    ]
+   ],
+   "note": { "en": "Cut-offs for document verification, RRB Ajmer only (5 Oct 2026). A dash means no figure was published for that community. Other RRBs publish their cut-offs separately and are not in the sources checked.", "hi": "दस्तावेज़ सत्यापन के लिए कट-ऑफ, केवल RRB अजमेर (5 अक्टूबर 2026)। डैश का अर्थ है कि उस समुदाय का अंक प्रकाशित नहीं हुआ है। अन्य RRB अपने कट-ऑफ अलग से प्रकाशित करते हैं और जाँचे गए स्रोतों में नहीं हैं।" },
+   "verified": false,
+   "source": "JBA"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "CBT (other posts)", "hi": "CBT (अन्य पद)" },
+   "rows": [
+    {
+     "section": { "en": "Professional Ability", "hi": "व्यावसायिक योग्यता" },
+     "questions": 50,
+     "marks": 50
+    },
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 15,
+     "marks": 15
+    },
+    {
+     "section": { "en": "General Intelligence & Reasoning", "hi": "सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 15,
+     "marks": 15
+    },
+    {
+     "section": { "en": "Mathematics", "hi": "गणित" },
+     "questions": 10,
+     "marks": 10
+    },
+    {
+     "section": { "en": "General Science", "hi": "सामान्य विज्ञान" },
+     "questions": 10,
+     "marks": 10
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. Scribe users get 120 minutes.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। स्क्राइब वालों को 120 मिनट मिलते हैं।" },
+    { "en": "Qualifying marks: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%. The professional-ability paper differs by post.", "hi": "क्वालिफाइंग अंक: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%। व्यावसायिक योग्यता का पेपर पद के अनुसार अलग होता है।" }
+   ],
+   "source": "AGS"
+  },
+  {
+   "title": { "en": "CBT — Junior Translator (Hindi)", "hi": "CBT — कनिष्ठ अनुवादक (हिंदी)" },
+   "rows": [
+    {
+     "section": { "en": "General Portion (GK, General Intelligence, Simple Arithmetic, Computer Basics)", "hi": "सामान्य भाग (सामान्य ज्ञान, सामान्य बुद्धि, सरल अंकगणित, कंप्यूटर मूल बातें)" },
+     "questions": 50,
+     "marks": 50
+    },
+    {
+     "section": { "en": "Hindi Language", "hi": "हिंदी भाषा" },
+     "questions": 30,
+     "marks": 30
+    },
+    {
+     "section": { "en": "English Language", "hi": "अंग्रेज़ी भाषा" },
+     "questions": 20,
+     "marks": 20
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. Scribe users get 120 minutes.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। स्क्राइब वालों को 120 मिनट मिलते हैं।" },
+    { "en": "Qualifying marks: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%. Shortlisted candidates take the qualifying Translation Test.", "hi": "क्वालिफाइंग अंक: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%। चुने गए उम्मीदवार क्वालीफाइंग अनुवाद परीक्षा देते हैं।" }
+   ],
+   "source": "TBK"
+  }
+ ],
+ "sectionState": {}
+}

@@ -1,0 +1,1484 @@
+{
+ "version": 1,
+ "id": "ssc-mts-2025",
+ "exam": "ssc-mts",
+ "year": 2025,
+ "name": { "en": "SSC MTS and Havaldar 2025", "hi": "SSC MTS and Havaldar 2025" },
+ "updatedAt": "2026-11-20",
+ "sources": {
+  "S1": {
+   "title": { "en": "SSC MTS and Havaldar 2025 on sarkariresult.com", "hi": "SSC MTS and Havaldar 2025 on sarkariresult.com" },
+   "url": "https://www.sarkariresult.com/ssc/ssc-mts-2025/",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "Notice of Multi-Tasking (Non-Technical) Staff and Havaldar (CBIC & CBN) Examination, 2025 (F. No. E/15/2025-C-2)", "hi": "Notice of Multi-Tasking (Non-Technical) Staff and Havaldar (CBIC & CBN) Examination, 2025 (F. No. E/15/2025-C-2)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf",
+   "date": "2025-06-26",
+   "official": true
+  },
+  "L1": {
+   "title": { "en": "Additional Result (Result)", "hi": "Additional Result (Result)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/result_07102026.pdf",
+   "official": true
+  },
+  "L2": {
+   "title": { "en": "Additional Result (Cutoff)", "hi": "Additional Result (Cutoff)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_07102026.pdf",
+   "official": true
+  },
+  "L3": {
+   "title": { "en": "PET/PST Exam Notice", "hi": "PET/PST Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_20082026.pdf",
+   "official": true
+  },
+  "L4": {
+   "title": { "en": "Result (List I)", "hi": "Result (List I)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/List1_03082026.pdf",
+   "official": true
+  },
+  "L5": {
+   "title": { "en": "Result (List II)", "hi": "Result (List II)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/List2_03082026.pdf",
+   "official": true
+  },
+  "L6": {
+   "title": { "en": "Result (List III)", "hi": "Result (List III)" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/List3_03082026.pdf",
+   "official": true
+  },
+  "L7": {
+   "title": { "en": "Cutoff", "hi": "Cutoff" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/writeup_mts_03082026.pdf",
+   "official": true
+  },
+  "L8": {
+   "title": { "en": "Answer Key", "hi": "Answer Key" },
+   "url": "https://ssc.gov.in/login",
+   "official": true
+  },
+  "L9": {
+   "title": { "en": "Answer Key Notice", "hi": "Answer Key Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeupMTS2025_03032026.pdf",
+   "official": true
+  },
+  "L10": {
+   "title": { "en": "Exam Notice", "hi": "Exam Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_020126.pdf",
+   "official": true
+  },
+  "L11": {
+   "title": { "en": "Vacancy Details", "hi": "Vacancy Details" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/tentative_vacancy_09092025.pdf",
+   "official": true
+  },
+  "L12": {
+   "title": { "en": "Correction Notice", "hi": "Correction Notice" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_29072025.pdf",
+   "official": true
+  },
+  "P1": {
+   "title": { "en": "Multi Tasking (Non-Technical) Staff, and Havaldar (CBIC & CBN) Examination, 2025 – Declaration of result of Computer Based Examination to shortlist candidates for PET/ PST for the post of Havaldar", "hi": "Multi Tasking (Non-Technical) Staff, and Havaldar (CBIC & CBN) Examination, 2025 – Declaration of result of Computer Based Examination to shortlist candidates for PET/ PST for the post of Havaldar" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_mts_03082026.pdf",
+   "date": "2026-08-03",
+   "official": true
+  },
+  "X1": {
+   "title": { "en": "Notification", "hi": "अधिसूचना" },
+   "url": "https://cdn.rojgarresult.com/wp-content/uploads/2025/06/26223222/RojgarResult.Com_SSC_MTS_Notice_of_adv_mts_2025.pdf",
+   "official": false,
+   "site": "rojgarresult.com",
+   "listed": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ssc-mts-2025.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Application Begin", "hi": "आवेदन शुरू" },
+   "start": "2025-06-26",
+   "raw": "26/06/2025",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-mts-2025.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last Date for Apply Online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि" },
+   "start": "2025-07-24",
+   "raw": "24/07/2025 upto 11 PM",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-mts-2025.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Pay Fee Online Last Date", "hi": "ऑनलाइन शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2025-07-25",
+   "raw": "25/07/2025",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-mts-2025.correction",
+   "kind": "correction",
+   "label": { "en": "Correction Date", "hi": "सुधार की तिथि" },
+   "start": "2025-08-04",
+   "end": "2025-08-06",
+   "raw": "04-06 August 2025",
+   "verified": true,
+   "source": "L12"
+  },
+  {
+   "id": "ssc-mts-2025.other",
+   "kind": "other",
+   "label": { "en": "Slot Booking", "hi": "स्लॉट बुकिंग" },
+   "start": "2026-01-16",
+   "end": "2026-01-25",
+   "raw": "16/01/2026 to 25/01/2026 (11:00 pm)",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2025.exam-paper-1",
+   "kind": "exam",
+   "label": { "en": "CBT Exam Date Paper I Start", "hi": "CBT परीक्षा पेपर I शुरू" },
+   "start": "2026-02-04",
+   "raw": "04/02/2026",
+   "tier": "paper-1",
+   "verified": true,
+   "source": "L9"
+  },
+  {
+   "id": "ssc-mts-2025.city-slip",
+   "kind": "city-slip",
+   "label": { "en": "Exam City Available", "hi": "परीक्षा शहर की जानकारी उपलब्ध" },
+   "raw": "Before Exam",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2025.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card Available", "hi": "एडमिट कार्ड उपलब्ध" },
+   "start": "2026-02-02",
+   "raw": "02/02/2026",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-mts-2025.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key Available", "hi": "आंसर की उपलब्ध" },
+   "start": "2026-03-03",
+   "end": "2026-03-06",
+   "endNote": { "en": "6 PM", "hi": "शाम 6 बजे" },
+   "raw": "03/03/2026",
+   "verified": true,
+   "source": "L9"
+  },
+  {
+   "id": "ssc-mts-2025.result-paper-1",
+   "kind": "result",
+   "label": { "en": "Paper I Result Available", "hi": "पेपर I परिणाम उपलब्ध" },
+   "start": "2026-08-03",
+   "raw": "03/08/2026",
+   "tier": "paper-1",
+   "verified": true,
+   "source": "L2"
+  },
+  {
+   "id": "ssc-mts-2025.exam-pet",
+   "kind": "exam",
+   "label": { "en": "PET / PST Exam Date", "hi": "PET / PST तिथि" },
+   "start": "2026-08-24",
+   "end": "2026-08-31",
+   "raw": "24-31 August 2026",
+   "tier": "pet",
+   "verified": true,
+   "source": "L3"
+  },
+  {
+   "id": "ssc-mts-2025.result",
+   "kind": "result",
+   "label": { "en": "Additional Result", "hi": "अतिरिक्त परिणाम" },
+   "start": "2026-10-07",
+   "raw": "07/10/2026",
+   "verified": true,
+   "source": "L2"
+  },
+  {
+   "id": "ssc-mts-2025.exam-paper-2",
+   "kind": "exam",
+   "label": { "en": "Paper II Exam Date", "hi": "पेपर II परीक्षा तिथि" },
+   "raw": "Notified Soon",
+   "tier": "paper-2",
+   "verified": false,
+   "source": "S1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ssc-mts-2025.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "value": "8,021",
+   "num": 8021,
+   "verified": true,
+   "source": "L11"
+  },
+  {
+   "id": "ssc-mts-2025.fee-1",
+   "kind": "fee",
+   "label": { "en": "General / OBC / EWS", "hi": "सामान्य / OBC / EWS" },
+   "value": "100/-",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-mts-2025.fee-2",
+   "kind": "fee",
+   "label": { "en": "SC / ST", "hi": "SC / ST" },
+   "value": "0/-",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-mts-2025.fee-3",
+   "kind": "fee",
+   "label": { "en": "All Category Female", "hi": "सभी वर्ग की महिलाएँ" },
+   "value": "0/- (Exempted)",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-mts-2025.age-as-on",
+   "kind": "age",
+   "label": { "en": "Age counted on", "hi": "आयु की गणना तिथि" },
+   "value": { "en": "1 Aug 2025", "hi": "1 अगस्त 2025" },
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-mts-2025.age-1",
+   "kind": "age",
+   "label": { "en": "Minimum Age", "hi": "न्यूनतम आयु" },
+   "value": "18 Years .",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-mts-2025.age-2",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "25 for Multi Tasking MTS Post",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-mts-2025.age-3",
+   "kind": "age",
+   "label": { "en": "Maximum Age", "hi": "अधिकतम आयु" },
+   "value": "27 Years for Havaldar Post",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-mts-2025.qualification-mts",
+   "kind": "qualification",
+   "label": { "en": "Multi-Tasking (Non-Technical) Staff (MTS)", "hi": "मल्टी-टास्किंग (नॉन-टेक्निकल) स्टाफ (MTS)" },
+   "value": "Class 10 pass from a recognised board in India",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-mts-2025.qualification-havaldar",
+   "kind": "qualification",
+   "label": { "en": "Havaldar", "hi": "हवलदार" },
+   "value": "Class 10 pass from a recognised board in India, plus the physical standards below",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-mts-2025.physical-walking",
+   "kind": "other",
+   "label": { "en": "Walking test, Havaldar", "hi": "वॉकिंग टेस्ट, हवलदार" },
+   "value": "Male 1,600 m in 15 min; female 1 km in 20 min",
+   "section": "physical",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-mts-2025.physical-height",
+   "kind": "other",
+   "label": { "en": "Height, Havaldar", "hi": "ऊँचाई, हवलदार" },
+   "value": "Male 157.5 cm; female 152 cm",
+   "section": "physical",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "ssc-mts-2025.physical-chest",
+   "kind": "other",
+   "label": { "en": "Chest, Havaldar", "hi": "छाती, हवलदार" },
+   "value": "Male 81 cm fully expanded, with at least 5 cm expansion",
+   "section": "physical",
+   "verified": true,
+   "source": "N1"
+  }
+ ],
+ "notices": [
+  {
+   "id": "ssc-mts-2025.notice-p1",
+   "date": "2026-08-03",
+   "type": "cut-off",
+   "title": { "en": "MTS & Havaldar 2025 – CBE result to shortlist for Havaldar PET/PST, with CCA-wise cut-off details", "hi": "MTS और हवलदार 2025 – हवलदार के PET/PST हेतु CBE परिणाम और CCA-वार कट-ऑफ विवरण" },
+   "source": "P1"
+  }
+ ],
+ "tables": [
+  {
+   "id": "ssc-mts-2025.cut-offs",
+   "title": { "en": "Havaldar (CBIC & CBN) CBE cut-off marks, CCA-wise and category-wise", "hi": "हवलदार (CBIC और CBN) CBE कट-ऑफ अंक, CCA और श्रेणी-वार" },
+   "head": [
+    { "en": "CCA code", "hi": "CCA कोड" },
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Candidates available", "hi": "उपलब्ध उम्मीदवार" },
+    { "en": "Marks in Session-II", "hi": "सत्र-II अंक" },
+    { "en": "Marks in Session-I", "hi": "सत्र-I अंक" },
+    { "en": "General Awareness marks", "hi": "सामान्य जागरूकता अंक" }
+   ],
+   "rows": [
+    [
+     "11",
+     "ESM",
+     42,
+     70.47594,
+     35.11993,
+     81.75729
+    ],
+    [
+     "11",
+     "HH",
+     7,
+     85.95825,
+     38.05053,
+     82.28065
+    ],
+    [
+     "11",
+     "OBC",
+     56,
+     136.06373,
+     74.72222,
+     120
+    ],
+    [
+     "11",
+     "OH",
+     7,
+     105.84581,
+     68.85077,
+     89.64424
+    ],
+    [
+     "11",
+     "Others",
+     7,
+     64.96361,
+     24.44215,
+     68.42871
+    ],
+    [
+     "11",
+     "SC",
+     28,
+     133.12688,
+     70.65009,
+     95.73967
+    ],
+    [
+     "11",
+     "ST",
+     56,
+     121.0619,
+     64.44205,
+     103.59771
+    ],
+    [
+     "11",
+     "UR",
+     287,
+     137.8406,
+     59.93459,
+     105.4797
+    ],
+    [
+     "18",
+     "ESM",
+     14,
+     82.35511,
+     30.1523,
+     85.95873
+    ],
+    [
+     "18",
+     "EWS",
+     14,
+     137.71603,
+     68.4001,
+     115.60114
+    ],
+    [
+     "18",
+     "OBC",
+     42,
+     138.25192,
+     59.69448,
+     83.54068
+    ],
+    [
+     "18",
+     "OH",
+     7,
+     100.50264,
+     51.69102,
+     67.41918
+    ],
+    [
+     "18",
+     "SC",
+     28,
+     132.03692,
+     63.57736,
+     97.91918
+    ],
+    [
+     "18",
+     "ST",
+     14,
+     132.15876,
+     63.67127,
+     83.34009
+    ],
+    [
+     "18",
+     "UR",
+     77,
+     142.35543,
+     74.08046,
+     115.02463
+    ],
+    [
+     "19",
+     "ESM",
+     7,
+     74.18865,
+     38.10947,
+     115.6828
+    ],
+    [
+     "19",
+     "EWS",
+     14,
+     135.15567,
+     74.72222,
+     106.49415
+    ],
+    [
+     "19",
+     "OBC",
+     7,
+     143.5277,
+     68.76054,
+     98.3849
+    ],
+    [
+     "19",
+     "OH",
+     7,
+     98.80565,
+     47.59327,
+     100.67005
+    ],
+    [
+     "19",
+     "Others",
+     7,
+     59.39522,
+     11.11252,
+     61.02159
+    ],
+    [
+     "19",
+     "ST",
+     14,
+     135.67147,
+     74.72222,
+     111.69751
+    ],
+    [
+     "19",
+     "UR",
+     42,
+     139.36881,
+     62.62982,
+     96.08941
+    ],
+    [
+     "23",
+     "ESM",
+     14,
+     82.8688,
+     35.92431,
+     53.73453
+    ],
+    [
+     "23",
+     "EWS",
+     14,
+     134.78075,
+     54.082,
+     115.51973
+    ],
+    [
+     "23",
+     "OBC",
+     35,
+     138.20806,
+     64.15853,
+     92.46906
+    ],
+    [
+     "23",
+     "SC",
+     14,
+     134.63302,
+     68.76054,
+     107.91063
+    ],
+    [
+     "23",
+     "ST",
+     7,
+     127.40809,
+     61.64031,
+     110.90411
+    ],
+    [
+     "23",
+     "UR",
+     42,
+     141.03921,
+     65.60406,
+     116.79994
+    ],
+    [
+     "26",
+     "ESM",
+     7,
+     78.17908,
+     38.64038,
+     68.42871
+    ],
+    [
+     "26",
+     "EWS",
+     7,
+     133.95191,
+     71.75162,
+     117.06919
+    ],
+    [
+     "26",
+     "OBC",
+     21,
+     135.80456,
+     74.72222,
+     101.1042
+    ],
+    [
+     "26",
+     "SC",
+     14,
+     130.3315,
+     74.72222,
+     116.2816
+    ],
+    [
+     "26",
+     "ST",
+     7,
+     120.06625,
+     59.30677,
+     64.02768
+    ],
+    [
+     "26",
+     "UR",
+     21,
+     137.73532,
+     71.75162,
+     113.64151
+    ],
+    [
+     "28",
+     "ESM",
+     21,
+     76.76146,
+     28.66946,
+     90.38196
+    ],
+    [
+     "28",
+     "EWS",
+     21,
+     130.17485,
+     59.59945,
+     111.09454
+    ],
+    [
+     "28",
+     "HH",
+     7,
+     83.03695,
+     37.08125,
+     101.39456
+    ],
+    [
+     "28",
+     "OBC",
+     49,
+     134.45627,
+     74.72222,
+     112.48507
+    ],
+    [
+     "28",
+     "SC",
+     21,
+     127.97427,
+     74.72222,
+     96.4353
+    ],
+    [
+     "28",
+     "UR",
+     91,
+     135.67147,
+     57.44815,
+     105.4797
+    ],
+    [
+     "29",
+     "ESM",
+     7,
+     82.9967,
+     42.37128,
+     68.42991
+    ],
+    [
+     "29",
+     "ST",
+     14,
+     116.70423,
+     54.91652,
+     95.82899
+    ],
+    [
+     "29",
+     "UR",
+     77,
+     133.71082,
+     62.98458,
+     120
+    ],
+    [
+     "35",
+     "ESM",
+     28,
+     67.19619,
+     27.60082,
+     59.19288
+    ],
+    [
+     "35",
+     "EWS",
+     7,
+     129.07137,
+     62.95456,
+     115.98602
+    ],
+    [
+     "35",
+     "OBC",
+     49,
+     130.47417,
+     63.64921,
+     101.3412
+    ],
+    [
+     "35",
+     "SC",
+     14,
+     124.70085,
+     61.26102,
+     87.06275
+    ],
+    [
+     "35",
+     "ST",
+     49,
+     101.19233,
+     41.93518,
+     99.82528
+    ],
+    [
+     "35",
+     "UR",
+     42,
+     132.74849,
+     70.87826,
+     104.86377
+    ],
+    [
+     "43",
+     "ESM",
+     7,
+     76.94445,
+     22.94497,
+     80.80846
+    ],
+    [
+     "43",
+     "EWS",
+     28,
+     128.52918,
+     57.30578,
+     114.91025
+    ],
+    [
+     "43",
+     "OBC",
+     21,
+     132.91945,
+     74.72222,
+     110.06865
+    ],
+    [
+     "43",
+     "UR",
+     35,
+     134.63302,
+     68.76054,
+     101.54632
+    ],
+    [
+     "46",
+     "SC",
+     7,
+     123.56458,
+     57.53916,
+     119.05762
+    ],
+    [
+     "46",
+     "UR",
+     42,
+     131.33155,
+     74.72222,
+     106.4946
+    ],
+    [
+     "47",
+     "ESM",
+     21,
+     59.86116,
+     29.23859,
+     37.87903
+    ],
+    [
+     "47",
+     "EWS",
+     126,
+     114.91371,
+     41.43164,
+     111.90999
+    ],
+    [
+     "47",
+     "HH",
+     7,
+     79.27177,
+     57.42435,
+     89.68634
+    ],
+    [
+     "47",
+     "OH",
+     7,
+     96.65735,
+     46.45247,
+     89.58971
+    ],
+    [
+     "47",
+     "SC",
+     28,
+     119.78595,
+     74.72222,
+     113.05547
+    ],
+    [
+     "47",
+     "ST",
+     35,
+     98.31282,
+     33.66439,
+     98.64884
+    ],
+    [
+     "47",
+     "UR",
+     28,
+     133.12688,
+     65.79998,
+     95.73967
+    ],
+    [
+     "48",
+     "EWS",
+     7,
+     115.82415,
+     39.55626,
+     107.06443
+    ],
+    [
+     "48",
+     "SC",
+     14,
+     115.03928,
+     44.84721,
+     92.168
+    ],
+    [
+     "48",
+     "ST",
+     21,
+     95.61335,
+     35.39594,
+     111.82946
+    ],
+    [
+     "48",
+     "UR",
+     91,
+     127.97427,
+     62.95129,
+     105.83066
+    ],
+    [
+     "49",
+     "ESM",
+     42,
+     63.45177,
+     14.74994,
+     63.46501
+    ],
+    [
+     "49",
+     "EWS",
+     28,
+     113.05651,
+     57.44815,
+     105.4797
+    ],
+    [
+     "49",
+     "OBC",
+     98,
+     117.74461,
+     47.93425,
+     103.90365
+    ],
+    [
+     "49",
+     "Others",
+     7,
+     61.70968,
+     35.04776,
+     77.89611
+    ],
+    [
+     "49",
+     "SC",
+     14,
+     113.52796,
+     65.97494,
+     114.56147
+    ],
+    [
+     "49",
+     "UR",
+     301,
+     120.79228,
+     54.01881,
+     114.74714
+    ],
+    [
+     "50",
+     "ESM",
+     35,
+     63.53387,
+     16.68683,
+     103.50012
+    ],
+    [
+     "50",
+     "EWS",
+     28,
+     112.62209,
+     57.66925,
+     84.12892
+    ],
+    [
+     "50",
+     "OBC",
+     77,
+     115.67233,
+     65.00021,
+     108.36673
+    ],
+    [
+     "50",
+     "Others",
+     7,
+     55.92789,
+     25.25295,
+     93.14201
+    ],
+    [
+     "50",
+     "SC",
+     21,
+     110.56273,
+     45.09524,
+     115.98602
+    ],
+    [
+     "50",
+     "ST",
+     49,
+     94.78715,
+     31.31338,
+     114.94703
+    ],
+    [
+     "50",
+     "UR",
+     147,
+     117.74461,
+     68.85077,
+     111.77556
+    ],
+    [
+     "51",
+     "OBC",
+     7,
+     132.16201,
+     65.00021,
+     90.59677
+    ],
+    [
+     "51",
+     "UR",
+     7,
+     135.64854,
+     74.72222,
+     118.32144
+    ],
+    [
+     "52",
+     "ESM",
+     343,
+     50.87098,
+     17.96766,
+     78.43219
+    ],
+    [
+     "52",
+     "EWS",
+     350,
+     103.6061,
+     40.01006,
+     107.91063
+    ],
+    [
+     "52",
+     "HH",
+     42,
+     63.53387,
+     18.95458,
+     77.89611
+    ],
+    [
+     "52",
+     "OBC",
+     882,
+     104.56092,
+     56.81164,
+     94.19274
+    ],
+    [
+     "52",
+     "OH",
+     49,
+     82.9967,
+     35.34353,
+     98.05154
+    ],
+    [
+     "52",
+     "Others",
+     49,
+     41.46794,
+     2.18865,
+     79.55128
+    ],
+    [
+     "52",
+     "SC",
+     546,
+     98.25897,
+     45.93581,
+     97.11392
+    ],
+    [
+     "52",
+     "ST",
+     266,
+     88.77828,
+     39.07477,
+     102.81119
+    ],
+    [
+     "52",
+     "UR",
+     1393,
+     107.97604,
+     61.27614,
+     111.39964
+    ],
+    [
+     "57",
+     "ESM",
+     21,
+     71.48856,
+     31.14907,
+     55.04882
+    ],
+    [
+     "57",
+     "EWS",
+     21,
+     106.73478,
+     49.76806,
+     74.5323
+    ],
+    [
+     "57",
+     "OBC",
+     63,
+     113.47934,
+     49.32324,
+     116.2816
+    ],
+    [
+     "57",
+     "Others",
+     7,
+     55.71375,
+     32.5113,
+     91.8887
+    ],
+    [
+     "57",
+     "SC",
+     35,
+     106.50102,
+     47.21706,
+     109.46339
+    ],
+    [
+     "57",
+     "ST",
+     14,
+     100.18658,
+     34.73796,
+     73.58088
+    ],
+    [
+     "57",
+     "UR",
+     91,
+     118.99961,
+     45.2345,
+     96.97047
+    ],
+    [
+     "58",
+     "ESM",
+     14,
+     74.94142,
+     25.52023,
+     84.64422
+    ],
+    [
+     "58",
+     "EWS",
+     63,
+     104.21198,
+     45.78257,
+     110.72352
+    ],
+    [
+     "58",
+     "OH",
+     7,
+     93.43747,
+     51.99984,
+     46.91818
+    ],
+    [
+     "58",
+     "UR",
+     84,
+     119.94219,
+     45.49834,
+     113.67031
+    ],
+    [
+     "59",
+     "OBC",
+     7,
+     129.88058,
+     44.52279,
+     97.46627
+    ],
+    [
+     "59",
+     "SC",
+     7,
+     109.80211,
+     54.082,
+     64.7262
+    ],
+    [
+     "59",
+     "UR",
+     14,
+     128.41794,
+     46.77215,
+     118.38129
+    ],
+    [
+     "60",
+     "UR",
+     21,
+     131.79218,
+     63.8991,
+     103.66568
+    ],
+    [
+     "64",
+     "ESM",
+     7,
+     74.50619,
+     20.46847,
+     39.35072
+    ],
+    [
+     "64",
+     "EWS",
+     7,
+     114.95216,
+     54.08066,
+     93.4622
+    ],
+    [
+     "64",
+     "OBC",
+     21,
+     120.17292,
+     39.29304,
+     106.05345
+    ],
+    [
+     "64",
+     "SC",
+     7,
+     113.40754,
+     65.8363,
+     110.59153
+    ],
+    [
+     "64",
+     "UR",
+     21,
+     128.61633,
+     43.51322,
+     111.77556
+    ],
+    [
+     "65",
+     "ESM",
+     7,
+     80.74829,
+     29.89141,
+     96.05233
+    ],
+    [
+     "65",
+     "EWS",
+     7,
+     110.34018,
+     44.87614,
+     92.46906
+    ],
+    [
+     "65",
+     "OBC",
+     28,
+     118.08384,
+     54.87285,
+     63.78467
+    ],
+    [
+     "65",
+     "SC",
+     14,
+     105.53008,
+     47.08656,
+     104.47161
+    ],
+    [
+     "65",
+     "ST",
+     28,
+     94.22687,
+     33.09241,
+     56.82418
+    ],
+    [
+     "65",
+     "UR",
+     7,
+     129.4836,
+     59.2627,
+     103.85727
+    ],
+    [
+     "66",
+     "ESM",
+     14,
+     78.44967,
+     19.18254,
+     81.04822
+    ],
+    [
+     "66",
+     "EWS",
+     7,
+     107.39055,
+     45.2149,
+     84.01228
+    ],
+    [
+     "66",
+     "OBC",
+     42,
+     112.98944,
+     45.43103,
+     110.67138
+    ],
+    [
+     "66",
+     "UR",
+     42,
+     120.40709,
+     61.83684,
+     113.96746
+    ],
+    [
+     "70",
+     "ESM",
+     21,
+     70.83349,
+     28.14183,
+     68.36231
+    ],
+    [
+     "70",
+     "EWS",
+     28,
+     113.80611,
+     57.52232,
+     86.62688
+    ],
+    [
+     "70",
+     "HH",
+     14,
+     62.99602,
+     26.50211,
+     50.68652
+    ],
+    [
+     "70",
+     "OBC",
+     70,
+     113.47934,
+     53.06643,
+     116.2816
+    ],
+    [
+     "70",
+     "SC",
+     28,
+     108.42535,
+     39.23776,
+     118.32144
+    ],
+    [
+     "70",
+     "ST",
+     21,
+     96.92175,
+     43.52261,
+     94.41912
+    ],
+    [
+     "70",
+     "UR",
+     133,
+     121.55781,
+     47.72594,
+     107.13308
+    ],
+    [
+     "71",
+     "ESM",
+     21,
+     62.20018,
+     15.87097,
+     99.82528
+    ],
+    [
+     "71",
+     "EWS",
+     63,
+     107.97604,
+     53.75775,
+     96.84138
+    ],
+    [
+     "71",
+     "OBC",
+     84,
+     110.63179,
+     40.92871,
+     58.55773
+    ],
+    [
+     "71",
+     "OH",
+     7,
+     84.38416,
+     35.11993,
+     98.77715
+    ],
+    [
+     "71",
+     "SC",
+     42,
+     104.62224,
+     50.1844,
+     86.59587
+    ],
+    [
+     "71",
+     "ST",
+     14,
+     94.73242,
+     43.27318,
+     90.34111
+    ]
+   ],
+   "note": { "en": "Cut-off details of vacancies for the posts of Havaldar, as printed in Annexure-I. Office/post names and the date-of-birth column of the last selected candidate are not reproduced here; see the source file.", "hi": "अनुलग्नक-I में छपे अनुसार हवलदार पदों के लिए कट-ऑफ विवरण। कार्यालय/पद के नाम और अंतिम चयनित उम्मीदवार का जन्मतिथि कॉलम यहाँ शामिल नहीं हैं; स्रोत फ़ाइल देखें।" },
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-mts-2025.vacancies-by-post",
+   "title": { "en": "Vacancies by post", "hi": "पद अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post", "hi": "पद" },
+    { "en": "Total post", "hi": "कुल पद" }
+   ],
+   "rows": [
+    [
+     "Multi-Tasking (Non-Technical) Staff (MTS)",
+     "6810"
+    ],
+    [
+     "Havaldar",
+     "1211"
+    ]
+   ],
+   "verified": true,
+   "source": "L11"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "Computer based exam", "hi": "कंप्यूटर आधारित परीक्षा" },
+   "rows": [
+    {
+     "section": { "en": "Session I, Part I: Numerical and Mathematical Ability", "hi": "सत्र I, भाग I: संख्यात्मक और गणितीय योग्यता" },
+     "questions": 20,
+     "marks": 60
+    },
+    {
+     "section": { "en": "Session I, Part II: Reasoning Ability and Problem Solving", "hi": "सत्र I, भाग II: तर्कशक्ति और समस्या समाधान" },
+     "questions": 20,
+     "marks": 60
+    },
+    {
+     "section": { "en": "Session II, Part I: General Awareness", "hi": "सत्र II, भाग I: सामान्य जागरूकता" },
+     "questions": 25,
+     "marks": 75
+    },
+    {
+     "section": { "en": "Session II, Part II: English Language and Comprehension", "hi": "सत्र II, भाग II: अंग्रेज़ी भाषा और बोध" },
+     "questions": 25,
+     "marks": 75
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "Two sessions on the same day, both mandatory. 45 minutes each (60 minutes each for scribe-eligible candidates).", "hi": "एक ही दिन दो सत्र, दोनों अनिवार्य। हर सत्र 45 मिनट (स्क्राइब के पात्र उम्मीदवारों के लिए 60 मिनट)।" },
+    { "en": "No negative marking in Session I. One mark is cut for each wrong answer in Session II.", "hi": "सत्र I में नकारात्मक अंकन नहीं। सत्र II में हर गलत उत्तर पर एक अंक कटेगा।" },
+    { "en": "Objective multiple choice, in English, Hindi and 13 regional languages for Session I and the General Awareness section of Session II.", "hi": "वस्तुनिष्ठ बहुविकल्पीय; सत्र I और सत्र II के सामान्य जागरूकता खंड के लिए अंग्रेज़ी, हिंदी और 13 क्षेत्रीय भाषाओं में।" },
+    { "en": "Havaldar candidates then take a Physical Efficiency Test and Physical Standard Test (PET/PST). MTS has no PET/PST.", "hi": "हवलदार के उम्मीदवारों को इसके बाद शारीरिक दक्षता परीक्षा और शारीरिक मानक परीक्षा (PET/PST) देनी होती है। MTS में PET/PST नहीं है।" }
+   ],
+   "source": "N1"
+  }
+ ],
+ "sections": [
+  {
+   "id": "physical",
+   "title": { "en": "Physical standards (Havaldar)", "hi": "शारीरिक मानक (हवलदार)" }
+  }
+ ]
+}

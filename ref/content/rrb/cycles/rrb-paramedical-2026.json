@@ -1,0 +1,557 @@
+{
+ "version": 1,
+ "id": "rrb-paramedical-2026",
+ "exam": "rrb-paramedical",
+ "year": 2026,
+ "name": { "en": "RRB Paramedical 2026 (CEN 05/2026)", "hi": "RRB पैरामेडिकल 2026 (CEN 05/2026)" },
+ "updatedAt": "2026-11-29",
+ "sources": {
+  "P": {
+   "title": { "en": "RRB portal: notices of CEN 05/2026", "hi": "RRB पोर्टल: CEN 05/2026 की सूचनाएँ" },
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=05/2026&loc=ajmer&status=1",
+   "official": true
+  },
+  "SR": {
+   "title": { "en": "sarkariresult.com page for CEN 05/2026", "hi": "sarkariresult.com पेज, CEN 05/2026" },
+   "url": "https://www.sarkariresult.com/2026/railway-rrb-paramedical-cen-05-2026/",
+   "date": "2026-11-18",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "N1": {
+   "title": { "en": "CEN 05/2026 detailed notification (English)", "hi": "CEN 05/2026 detailed notification (English)" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1789382253677CEN_05_2026_Paramedical_Categories_English.pdf/examsDocuments",
+   "date": "2026-09-14",
+   "official": true
+  },
+  "N2": {
+   "title": { "en": "CEN 05/2026 tentative schedule of CBT", "hi": "CEN 05/2026 tentative schedule of CBT" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1792295036161English_TS_Notice.pdf/examsDocuments",
+   "date": "2026-10-18",
+   "official": true
+  },
+  "N3": {
+   "title": { "en": "CEN 05/2026 notice to check application status", "hi": "CEN 05/2026 notice to check application status" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/179450102303305_2026_App_Status_Notice.pdf/examsDocuments",
+   "date": "2026-11-12",
+   "official": true
+  },
+  "N4": {
+   "title": { "en": "CEN 05/2026 city intimation slip and helpdesk notice", "hi": "CEN 05/2026 city intimation slip and helpdesk notice" },
+   "url": "https://rrb.indianrailways.gov.in/-/image/1794634614350City_Intimation_Notice_05_2026_Hindi-merged.pdf/examsDocuments",
+   "date": "2026-11-13",
+   "official": true
+  },
+  "OB": {
+   "title": { "en": "Oliveboard: RRB Paramedical Exam Pattern", "hi": "Oliveboard: RRB Paramedical Exam Pattern" },
+   "url": "https://www.oliveboard.in/rrb-paramedical-exam-pattern/?ref=examinfo-rrb-paramedical-exam-date",
+   "official": false,
+   "site": "oliveboard.in"
+  },
+  "GD": {
+   "title": { "en": "Guidely: RRB Paramedical Notification 2026", "hi": "Guidely: RRB Paramedical Notification 2026" },
+   "url": "https://guidely.in/exams/railway/rrb-paramedical",
+   "official": false,
+   "site": "guidely.in"
+  }
+ },
+ "dates": [
+  {
+   "id": "rrb-paramedical-2026.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2026-09-14",
+   "verified": true,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-paramedical-2026.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Apply online", "hi": "ऑनलाइन आवेदन" },
+   "start": "2026-09-15",
+   "end": "2026-10-14",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2026.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2026-10-14",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2026.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date for online fee", "hi": "ऑनलाइन शुल्क की अंतिम तिथि" },
+   "start": "2026-10-16",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2026.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2026-10-17",
+   "end": "2026-10-26",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2026.application-status",
+   "kind": "other",
+   "label": { "en": "Application status", "hi": "आवेदन स्थिति" },
+   "start": "2026-11-12",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2026.city-slip",
+   "kind": "city-slip",
+   "label": { "en": "Exam city slip", "hi": "परीक्षा शहर पर्ची" },
+   "start": "2026-11-13",
+   "verified": true,
+   "source": "N4"
+  },
+  {
+   "id": "rrb-paramedical-2026.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2026-11-19",
+   "note": { "en": "E-call letters for the 23 November exam from 19 November; for the 25 November exam from 21 November.", "hi": "23 नवंबर की परीक्षा के ई-कॉल लेटर 19 नवंबर से; 25 नवंबर की परीक्षा के 21 नवंबर से।" },
+   "verified": true,
+   "source": "P"
+  },
+  {
+   "id": "rrb-paramedical-2026.exam",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2026-11-23",
+   "end": "2026-11-25",
+   "note": { "en": "CBT held on 23 and 25 November 2026 (not 24 November), in three shifts each day. The 23 November exam has concluded.", "hi": "CBT 23 और 25 नवंबर 2026 को हुई (24 नवंबर को नहीं), हर दिन तीन शिफ्ट में। 23 नवंबर की परीक्षा हो चुकी है।" },
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "facts": [
+  {
+   "id": "rrb-paramedical-2026.vacancies-total",
+   "kind": "vacancies",
+   "label": { "en": "Total vacancies", "hi": "कुल रिक्तियाँ" },
+   "value": "590",
+   "short": "590",
+   "shortLabel": { "en": "Vacancies", "hi": "रिक्तियाँ" },
+   "num": 590,
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2026.fee",
+   "kind": "fee",
+   "label": { "en": "Fee", "hi": "शुल्क" },
+   "value": { "en": "₹500 for General, OBC and EWS. ₹250 for SC, ST, ex-servicemen, PwBD, women, transgender, minorities and EBC.", "hi": "सामान्य, OBC और EWS के लिए ₹500। SC, ST, पूर्व सैनिक, दिव्यांग, महिलाएँ, ट्रांसजेंडर, अल्पसंख्यक और EBC के लिए ₹250।" },
+   "short": "₹500",
+   "shortLabel": { "en": "Fee", "hi": "शुल्क" },
+   "num": 500,
+   "verified": false,
+   "source": "GD"
+  },
+  {
+   "id": "rrb-paramedical-2026.fee-refund",
+   "kind": "fee",
+   "label": { "en": "Fee refund after Stage I", "hi": "पहले चरण के बाद शुल्क वापसी" },
+   "value": { "en": "₹400 for General, OBC and EWS; ₹250 for SC, ST, ex-servicemen, PwBD, women, transgender, minorities and EBC, after you appear in the first-stage exam.", "hi": "सामान्य, OBC और EWS के लिए ₹400; SC, ST, पूर्व सैनिक, दिव्यांग, महिलाएँ, ट्रांसजेंडर, अल्पसंख्यक और EBC के लिए ₹250, पहले चरण की परीक्षा में बैठने के बाद।" },
+   "verified": false,
+   "source": "GD"
+  },
+  {
+   "id": "rrb-paramedical-2026.age",
+   "kind": "age",
+   "label": { "en": "Age", "hi": "आयु" },
+   "value": { "en": "On 1 Jan 2027: minimum 18 to 21 years and maximum 30 to 40 years, depending on the post.", "hi": "1 जनवरी 2027 को: पद के अनुसार न्यूनतम 18 से 21 वर्ष और अधिकतम 30 से 40 वर्ष।" },
+   "short": "18–40, by post",
+   "shortLabel": { "en": "Age limit", "hi": "आयु सीमा" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2026.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Post-wise: a nursing, pharmacy, radiography, laboratory, optometry or other health qualification (for example B.Sc Nursing or GNM for Nursing Superintendent).", "hi": "पद अनुसार: नर्सिंग, फार्मेसी, रेडियोग्राफी, प्रयोगशाला, ऑप्टोमेट्री या अन्य स्वास्थ्य योग्यता (जैसे नर्सिंग सुपरिंटेंडेंट के लिए B.Sc नर्सिंग या GNM)।" },
+   "short": "Health qualification, by post",
+   "shortLabel": { "en": "Qualification", "hi": "योग्यता" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2026.vacancies-by-post-list",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies by post", "hi": "पद के अनुसार रिक्तियाँ" },
+   "value": { "en": "Nursing Superintendent 365; Pharmacist (Entry Grade) 118; Health and Malaria Inspector Gr. II 43; Lab Assistant Gr. II 31; Radiographer X-Ray Technician 25; ECG Technician 4; Optometrist 2; Dialysis Technician 1; Audiologist and Speech Therapist 1.", "hi": "नर्सिंग सुपरिंटेंडेंट 365; फार्मासिस्ट (एंट्री ग्रेड) 118; स्वास्थ्य और मलेरिया निरीक्षक ग्रेड II 43; लैब असिस्टेंट ग्रेड II 31; रेडियोग्राफर एक्स-रे तकनीशियन 25; ECG तकनीशियन 4; ऑप्टोमेट्रिस्ट 2; डायलिसिस तकनीशियन 1; ऑडियोलॉजिस्ट और स्पीच थेरेपिस्ट 1।" },
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2026.stages",
+   "kind": "stages",
+   "label": { "en": "Stages", "hi": "चरण" },
+   "value": { "en": "Single-stage CBT, then Document Verification and Medical Examination. DV shortlists RRB-wise on CBT merit, up to the number of notified vacancies.", "hi": "एक चरण की CBT, फिर दस्तावेज़ सत्यापन और चिकित्सा परीक्षा। दस्तावेज़ सत्यापन के लिए CBT मेरिट से RRB-वार, अधिसूचित रिक्तियों तक छँटाई होती है।" },
+   "verified": false,
+   "source": "GD"
+  },
+  {
+   "id": "rrb-paramedical-2026.pay",
+   "kind": "pay",
+   "label": { "en": "Pay", "hi": "वेतन" },
+   "value": { "en": "Pay Level 7 (₹44,900) for Nursing Superintendent; Level 6 (₹35,400) for Dialysis Technician, Health and Malaria Inspector Gr. II and Audiologist and Speech Therapist; Level 5 (₹29,200) for Pharmacist (Entry Grade) and Radiographer X-Ray Technician; Level 4 (₹25,500) for ECG Technician and Optometrist; Level 3 (₹21,700) for Lab Assistant Gr. II.", "hi": "नर्सिंग सुपरिंटेंडेंट के लिए पे लेवल 7 (₹44,900); डायलिसिस तकनीशियन, स्वास्थ्य और मलेरिया निरीक्षक ग्रेड II और ऑडियोलॉजिस्ट और स्पीच थेरेपिस्ट के लिए लेवल 6 (₹35,400); फार्मासिस्ट (एंट्री ग्रेड) और रेडियोग्राफर एक्स-रे तकनीशियन के लिए लेवल 5 (₹29,200); ECG तकनीशियन और ऑप्टोमेट्रिस्ट के लिए लेवल 4 (₹25,500); लैब असिस्टेंट ग्रेड II के लिए लेवल 3 (₹21,700)।" },
+   "short": "₹21,700–44,900",
+   "shortLabel": { "en": "Pay", "hi": "वेतन" },
+   "verified": false,
+   "source": "GD"
+  },
+  {
+   "id": "rrb-paramedical-2026.fee-modification",
+   "kind": "fee",
+   "label": { "en": "Modification fee", "hi": "सुधार शुल्क" },
+   "value": { "en": "₹250 for each modification in the correction window, non-refundable.", "hi": "सुधार विंडो में हर सुधार के लिए ₹250, वापस नहीं होगा।" },
+   "verified": false,
+   "source": "GD"
+  },
+  {
+   "id": "rrb-paramedical-2026.medical-standards",
+   "kind": "other",
+   "label": { "en": "Medical standards", "hi": "चिकित्सा मानक" },
+   "value": { "en": "Nursing Superintendent C-1; Dialysis Technician B-1; Health and Malaria Inspector Gr. II C-1; Audiologist and Speech Therapist B-1; Pharmacist (Entry Grade) C-2; Radiographer X-Ray Technician B-1; ECG Technician C-1; Optometrist B-1; Lab Assistant Gr. II B-1.", "hi": "नर्सिंग अधीक्षक C-1, डायलिसिस तकनीशियन B-1, स्वास्थ्य और मलेरिया निरीक्षक ग्रेड II C-1, ऑडियोलॉजिस्ट और स्पीच थेरेपिस्ट B-1, फार्मासिस्ट (प्रवेश ग्रेड) C-2, रेडियोग्राफर एक्स-रे तकनीशियन B-1, ECG तकनीशियन C-1, ऑप्टोमेट्रिस्ट B-1 और लैब सहायक ग्रेड II B-1।" },
+   "verified": false,
+   "source": "GD"
+  }
+ ],
+ "notices": [
+  {
+   "id": "rrb-paramedical-2026.notice-n1",
+   "date": "2026-09-14",
+   "type": "notice",
+   "title": { "en": "CEN 05/2026 detailed notification (English)", "hi": "CEN 05/2026 detailed notification (English)" },
+   "source": "N1"
+  },
+  {
+   "id": "rrb-paramedical-2026.notice-n2",
+   "date": "2026-10-18",
+   "type": "notice",
+   "title": { "en": "CEN 05/2026 tentative schedule of CBT", "hi": "CEN 05/2026 tentative schedule of CBT" },
+   "source": "N2"
+  },
+  {
+   "id": "rrb-paramedical-2026.notice-n3",
+   "date": "2026-11-12",
+   "type": "notice",
+   "title": { "en": "CEN 05/2026 notice to check application status", "hi": "CEN 05/2026 notice to check application status" },
+   "source": "N3"
+  },
+  {
+   "id": "rrb-paramedical-2026.notice-n4",
+   "date": "2026-11-13",
+   "type": "notice",
+   "title": { "en": "CEN 05/2026 city intimation slip and helpdesk notice", "hi": "CEN 05/2026 city intimation slip and helpdesk notice" },
+   "source": "N4"
+  }
+ ],
+ "tables": [
+  {
+   "id": "rrb-paramedical-2026.vacancies",
+   "title": { "en": "Vacancies by RRB", "hi": "RRB के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "RRB Name", "hi": "RRB" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "RRB Ahmedabad",
+     "06",
+     "0",
+     "0",
+     "0",
+     "01",
+     "07"
+    ],
+    [
+     "RRB Ajmer",
+     "06",
+     "0",
+     "02",
+     "01",
+     "02",
+     "11"
+    ],
+    [
+     "RRB Bengaluru",
+     "07",
+     "01",
+     "05",
+     "04",
+     "01",
+     "18"
+    ],
+    [
+     "RRB Bhopal",
+     "11",
+     "02",
+     "03",
+     "05",
+     "0",
+     "21"
+    ],
+    [
+     "RRB Bhubaneswar",
+     "03",
+     "0",
+     "01",
+     "0",
+     "01",
+     "05"
+    ],
+    [
+     "RRB Bilaspur",
+     "12",
+     "02",
+     "02",
+     "02",
+     "0",
+     "18"
+    ],
+    [
+     "RRB Chandigarh",
+     "03",
+     "0",
+     "0",
+     "02",
+     "01",
+     "06"
+    ],
+    [
+     "RRB Chennai",
+     "19",
+     "05",
+     "19",
+     "13",
+     "09",
+     "65"
+    ],
+    [
+     "RRB Gorakhpur",
+     "15",
+     "03",
+     "04",
+     "06",
+     "05",
+     "33"
+    ],
+    [
+     "RRB Guwahati",
+     "12",
+     "02",
+     "07",
+     "04",
+     "04",
+     "29"
+    ],
+    [
+     "RRB Jammu-Srinagar",
+     "01",
+     "0",
+     "01",
+     "02",
+     "02",
+     "06"
+    ],
+    [
+     "RRB Kolkata",
+     "40",
+     "10",
+     "12",
+     "20",
+     "16",
+     "98"
+    ],
+    [
+     "RRB Malda",
+     "13",
+     "02",
+     "04",
+     "07",
+     "02",
+     "28"
+    ],
+    [
+     "RRB Mumbai",
+     "29",
+     "03",
+     "12",
+     "13",
+     "04",
+     "61"
+    ],
+    [
+     "RRB Muzaffarpur",
+     "09",
+     "02",
+     "04",
+     "01",
+     "03",
+     "19"
+    ],
+    [
+     "RRB Patna",
+     "05",
+     "01",
+     "04",
+     "07",
+     "04",
+     "21"
+    ],
+    [
+     "RRB Prayagraj",
+     "17",
+     "03",
+     "05",
+     "06",
+     "02",
+     "33"
+    ],
+    [
+     "RRB Ranchi",
+     "10",
+     "0",
+     "05",
+     "03",
+     "02",
+     "21"
+    ],
+    [
+     "RRB Secunderabad",
+     "28",
+     "08",
+     "18",
+     "08",
+     "09",
+     "71"
+    ],
+    [
+     "RRB Siliguri",
+     "09",
+     "02",
+     "05",
+     "02",
+     "01",
+     "19"
+    ],
+    [
+     "RRB Thiruvananthapuram",
+     "NA",
+     "NA",
+     "NA",
+     "NA",
+     "NA",
+     "NA"
+    ]
+   ],
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2026.vacancies-by-post",
+   "title": { "en": "Vacancies by post", "hi": "पद के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post Name", "hi": "पद" },
+    { "en": "Total Post", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Nursing Superintendent",
+     "365"
+    ],
+    [
+     "Pharmacist (Entry Grade)",
+     "118"
+    ],
+    [
+     "Health and Malaria Inspector Gr. II",
+     "43"
+    ],
+    [
+     "Lab Assistant Gr. II",
+     "31"
+    ],
+    [
+     "Radiographer X-Ray Technician",
+     "25"
+    ],
+    [
+     "ECG Technician",
+     "4"
+    ],
+    [
+     "Optometrist",
+     "2"
+    ],
+    [
+     "Dialysis Technician",
+     "1"
+    ],
+    [
+     "Audiologist and Speech Therapist",
+     "1"
+    ],
+    [
+     "Total",
+     "590"
+    ]
+   ],
+   "verified": false,
+   "source": "SR"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "CBT", "hi": "CBT" },
+   "rows": [
+    {
+     "section": { "en": "Professional Ability", "hi": "व्यावसायिक योग्यता" },
+     "questions": 70,
+     "marks": 70
+    },
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 10,
+     "marks": 10
+    },
+    {
+     "section": { "en": "General Arithmetic, General Intelligence and Reasoning", "hi": "सामान्य अंकगणित, सामान्य बुद्धि और तर्कशक्ति" },
+     "questions": 10,
+     "marks": 10
+    },
+    {
+     "section": { "en": "General Science", "hi": "सामान्य विज्ञान" },
+     "questions": 10,
+     "marks": 10
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "100 questions, 100 marks. 1/3 mark cut for each wrong answer. Scribe users get 120 minutes.", "hi": "100 प्रश्न, 100 अंक। हर गलत उत्तर पर 1/3 अंक कटेगा। स्क्राइब वालों को 120 मिनट मिलते हैं।" },
+    { "en": "Qualifying marks: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%. Single-stage CBT; merit is based on CBT marks. The section-wise split is indicative.", "hi": "क्वालिफाइंग अंक: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%। एक चरण की CBT; मेरिट CBT अंकों से बनती है। खंडवार बंटवारा सांकेतिक है।" }
+   ],
+   "source": "OB"
+  }
+ ],
+ "sectionState": {
+  "cutoffs": "not_announced"
+ }
+}
