@@ -7,11 +7,14 @@ import { pathToFileURL } from "node:url";
 
 export const MAX_BYTES = 300_000;
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+const SYNC_REF = /^sync\/g1-[0-9a-f]{7,40}$/;
+const SYNC_PATH = /^(?:AGENTS\.md|docs\/format\.md|(?:checks|scripts)\/.+|ref\/content\/(?:ssc|rrb)\/(?:exams\.json|cycles\/[^/]+\.json))$/;
 
-export function checkChanges(changes, read, { dir = "cycles" } = {}) {
+export function checkChanges(changes, read, { dir = "cycles", sync = false } = {}) {
   const folder = dir.replace(/\/+$/, "");
   const problems = [];
   for (const { status, path } of changes) {
+    if (sync && SYNC_PATH.test(path) && (status === "A" || status === "M")) continue;
     if (!path.startsWith(`${folder}/`) || !path.endsWith(".json")) {
       problems.push(`${path}: a data PR may only change JSON files under ${folder}/`);
       continue;
@@ -44,6 +47,16 @@ export function checkChanges(changes, read, { dir = "cycles" } = {}) {
   return problems;
 }
 
+function isSyncBranch() {
+  // Actions checks out a merge commit. Use the PR head only for same-repository PRs.
+  if (process.env.GITHUB_EVENT_NAME === "pull_request") {
+    const { pull_request: pr } = JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH, "utf8"));
+    return pr?.head?.repo?.full_name === process.env.GITHUB_REPOSITORY && SYNC_REF.test(pr?.head?.ref);
+  }
+  const branch = execFileSync("git", ["branch", "--show-current"], { encoding: "utf8" }).trim();
+  return SYNC_REF.test(branch);
+}
+
 function gitChanges(base) {
   const git = (...args) => execFileSync("git", args, { encoding: "utf8" });
   const mergeBase = git("merge-base", base, "HEAD").trim();
@@ -62,7 +75,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const problems = checkChanges(changes, (path) => {
     if (!lstatSync(path).isFile()) throw new Error("expected a regular file");
     return readFileSync(path, "utf8");
-  }, { dir: arg("--dir") });
+  }, { dir: arg("--dir"), sync: isSyncBranch() });
   for (const problem of problems) console.error(problem);
   if (problems.length) process.exitCode = 1;
   else console.log(`G1 scope: ${changes.length} changed files. Layout OK.`);
