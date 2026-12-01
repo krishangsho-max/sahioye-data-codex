@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-selection-post-11",
+    "exam": "ssc-selection-post",
+    "year": 2023,
+    "name_en": "SSC Selection Post Phase 11 (2023)",
+    "name_hi": "एसएससी चयन पद चरण 11 (2023)"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/blog/web-stories/ssc-selection-post-phase-11-notification-2023-released-on-6th-march-2023/",
+      "pdf_title": "SSC Selection Post Phase 11 application details",
+      "pdf_date": "2023-03-06",
+      "dates": [
+        {
+          "label_en": "Application start",
+          "kind": "apply-start",
+          "start": "2023-03-06"
+        },
+        {
+          "label_en": "Application deadline",
+          "kind": "apply-end",
+          "start": "2023-03-27"
+        }
+      ],
+      "vacancies": {
+        "total": 5369
+      },
+      "fee": {
+        "general": 100
+      }
+    }
+  ]
+}
