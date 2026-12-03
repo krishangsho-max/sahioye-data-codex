@@ -4,7 +4,7 @@
  "exam": "rrb-ntpc-undergraduate",
  "year": 2026,
  "name": { "en": "RRB NTPC Undergraduate 2026 (CEN 07/2026)", "hi": "RRB एनटीपीसी (पूर्व-स्नातक) 2026 (CEN 07/2026)" },
- "updatedAt": "2026-11-29",
+ "updatedAt": "2026-12-04",
  "sources": {
   "P": {
    "title": { "en": "RRB portal: notices of CEN 07/2026", "hi": "RRB पोर्टल: CEN 07/2026 की सूचनाएँ" },
@@ -71,6 +71,13 @@
    "url": "https://www.oliveboard.in/blog/rrb-ntpc-undergraduate-notification/?ref=contmklatestrrbntpc",
    "official": false,
    "site": "oliveboard.in"
+  },
+  "P1": {
+   "title": { "en": "RRB NTPC UG Exam Date 2026", "hi": "RRB NTPC UG Exam Date 2026" },
+   "url": "https://testbook.com/news/rrb-ntpc-ug-exam-date-2026-kab-hogi/",
+   "date": "2026-12-01",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -539,6 +546,34 @@
    ],
    "verified": false,
    "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2026.vacancy-totals-by-post",
+   "title": { "en": "Vacancies by post", "hi": "पदवार रिक्तियां" },
+   "head": [
+    { "en": "Post", "hi": "पद" },
+    { "en": "Vacancies", "hi": "रिक्तियाँ" }
+   ],
+   "rows": [
+    [
+     "Commercial cum Ticket Clerk",
+     700
+    ],
+    [
+     "Accounts Clerk cum Typist",
+     200
+    ],
+    [
+     "Junior Clerk cum Typist",
+     600
+    ],
+    [
+     "Trains Clerk",
+     188
+    ]
+   ],
+   "verified": false,
+   "source": "P1"
   }
  ],
  "pattern": [
@@ -594,6 +629,31 @@
     { "en": "No typing skill test and no CBAT under CEN 07/2026.", "hi": "CEN 07/2026 में टाइपिंग टेस्ट और CBAT नहीं है।" }
    ],
    "source": "OB"
+  },
+  {
+   "title": { "en": "CBT-1", "hi": "सीबीटी-1" },
+   "rows": [
+    {
+     "section": { "en": "Mathematics", "hi": "गणित" },
+     "questions": 30,
+     "marks": 30
+    },
+    {
+     "section": { "en": "General Intelligence and Reasoning", "hi": "सामान्य बुद्धिमत्ता और तर्कशक्ति" },
+     "questions": 30,
+     "marks": 30
+    },
+    {
+     "section": { "en": "General Awareness", "hi": "सामान्य जागरूकता" },
+     "questions": 40,
+     "marks": 40
+    }
+   ],
+   "minutes": 90,
+   "notes": [
+    { "en": "Negative marking: 1/3 per wrong answer", "hi": "गलत उत्तर पर 1/3 अंक कटेंगे" }
+   ],
+   "source": "P1"
   }
  ],
  "sectionState": {

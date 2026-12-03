@@ -4,7 +4,7 @@
  "exam": "rrb-alp",
  "year": 2026,
  "name": { "en": "RRB ALP 2026 (CEN 01/2026)", "hi": "RRB असिस्टेंट लोको पायलट 2026 (CEN 01/2026)" },
- "updatedAt": "2026-11-29",
+ "updatedAt": "2026-12-04",
  "sources": {
   "P": {
    "title": { "en": "RRB portal: notices of CEN 01/2026", "hi": "RRB पोर्टल: CEN 01/2026 की सूचनाएँ" },
@@ -72,6 +72,34 @@
    "url": "https://www.adda247.com/jobs/rrb-alp-exam-pattern/",
    "official": false,
    "site": "adda247.com"
+  },
+  "P1": {
+   "title": { "en": "RRB ALP New Vacancy 2026 Increased", "hi": "RRB ALP New Vacancy 2026 Increased" },
+   "url": "https://testbook.com/news/rrb-alp-new-vacancy-2026-increased/",
+   "date": "2026-11-11",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "P3": {
+   "title": { "en": "RRB ALP CBT-1 Hall Ticket 2026", "hi": "RRB ALP CBT-1 Hall Ticket 2026" },
+   "url": "https://testbook.com/news/rrb-alp-cbt-1-hall-ticket-2026/",
+   "date": "2026-11-03",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "P4": {
+   "title": { "en": "RRB ALP Answer Key 2026 CBT-1", "hi": "RRB ALP Answer Key 2026 CBT-1" },
+   "url": "https://testbook.com/news/rrb-alp-answer-key-2026-cbt-1/",
+   "date": "2026-11-15",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "P5": {
+   "title": { "en": "RRB ALP Notification 2026 (CEN 01/2026)", "hi": "RRB ALP Notification 2026 (CEN 01/2026)" },
+   "url": "https://testbook.com/news/rrb-alp-notification-2026-pdf-out/",
+   "date": "2026-11-10",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -127,6 +155,14 @@
    "source": "N4"
   },
   {
+   "id": "rrb-alp-2026.city-slip",
+   "kind": "city-slip",
+   "label": { "en": "Exam city slip", "hi": "परीक्षा शहर पर्ची" },
+   "start": "2026-10-24",
+   "verified": false,
+   "source": "P3"
+  },
+  {
    "id": "rrb-alp-2026.admit-card-cbt-1",
    "kind": "admit-card",
    "label": { "en": "CBT-1 admit card", "hi": "CBT-1 प्रवेश पत्र" },
@@ -134,6 +170,14 @@
    "tier": "cbt-1",
    "verified": true,
    "source": "P"
+  },
+  {
+   "id": "rrb-alp-2026.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2026-10-30",
+   "verified": false,
+   "source": "P3"
   },
   {
    "id": "rrb-alp-2026.exam-cbt-1",
@@ -146,6 +190,15 @@
    "source": "SR"
   },
   {
+   "id": "rrb-alp-2026.exam",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2026-11-03",
+   "end": "2026-11-05",
+   "verified": false,
+   "source": "P5"
+  },
+  {
    "id": "rrb-alp-2026.answer-key-cbt-1",
    "kind": "answer-key",
    "label": { "en": "CBT-1 answer key", "hi": "CBT-1 उत्तर कुंजी" },
@@ -153,6 +206,23 @@
    "tier": "cbt-1",
    "verified": true,
    "source": "N6"
+  },
+  {
+   "id": "rrb-alp-2026.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer key", "hi": "उत्तर कुंजी" },
+   "start": "2026-11-12",
+   "verified": false,
+   "source": "P4"
+  },
+  {
+   "id": "rrb-alp-2026.objection-end",
+   "kind": "objection-end",
+   "label": { "en": "Last date for objections", "hi": "आपत्ति की अंतिम तिथि" },
+   "start": "2026-11-12",
+   "end": "2026-11-19",
+   "verified": false,
+   "source": "P4"
   },
   {
    "id": "rrb-alp-2026.objection-end-cbt-1",
@@ -165,13 +235,13 @@
    "source": "JJ"
   },
   {
-    "id": "rrb-alp-2026.application-status",
-    "kind": "other",
-    "label": { "en": "Application status (revised)", "hi": "आवेदन स्थिति (संशोधित)" },
-    "start": "2026-10-14",
-    "note": { "en": "Revised application status.", "hi": "संशोधित आवेदन स्थिति।" },
-    "verified": false,
-    "source": "SR"
+   "id": "rrb-alp-2026.application-status",
+   "kind": "other",
+   "label": { "en": "Application status (revised)", "hi": "आवेदन स्थिति (संशोधित)" },
+   "start": "2026-10-14",
+   "note": { "en": "Revised application status.", "hi": "संशोधित आवेदन स्थिति।" },
+   "verified": false,
+   "source": "SR"
   },
   {
    "id": "rrb-alp-2026.result",
@@ -281,6 +351,14 @@
    "value": { "en": "A-1.", "hi": "A-1।" },
    "verified": false,
    "source": "A247"
+  },
+  {
+   "id": "rrb-alp-2026.objection-fee",
+   "kind": "fee",
+   "label": { "en": "Objection fee", "hi": "आपत्ति शुल्क" },
+   "value": "Rs 50 per question + bank charges (refundable if objection accepted)",
+   "verified": false,
+   "source": "P4"
   }
  ],
  "notices": [
@@ -691,6 +769,38 @@
    ],
    "verified": false,
    "source": "OB"
+  },
+  {
+   "id": "rrb-alp-2026.vacancies-by-category",
+   "title": { "en": "Vacancies by category", "hi": "श्रेणीवार रिक्तियां" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Vacancies", "hi": "रिक्तियाँ" }
+   ],
+   "rows": [
+    [
+     "UR",
+     6032
+    ],
+    [
+     "SC",
+     2309
+    ],
+    [
+     "ST",
+     1259
+    ],
+    [
+     "OBC",
+     3662
+    ],
+    [
+     "EWS",
+     1365
+    ]
+   ],
+   "verified": false,
+   "source": "P1"
   }
  ],
  "pattern": [

@@ -4,7 +4,7 @@
  "exam": "rrb-ntpc-graduate",
  "year": 2026,
  "name": { "en": "RRB NTPC Graduate 2026 (CEN 06/2026)", "hi": "RRB एनटीपीसी (स्नातक) 2026 (CEN 06/2026)" },
- "updatedAt": "2026-11-29",
+ "updatedAt": "2026-12-04",
  "sources": {
   "P": {
    "title": { "en": "RRB portal: notices of CEN 06/2026", "hi": "RRB पोर्टल: CEN 06/2026 की सूचनाएँ" },
@@ -49,6 +49,13 @@
    "date": "2026-10-07",
    "official": false,
    "site": "jagranjosh.com"
+  },
+  "P1": {
+   "title": { "en": "RRB NTPC Graduate Level Vacancy 2026", "hi": "RRB NTPC Graduate Level Vacancy 2026" },
+   "url": "https://testbook.com/news/rrb-ntpc-graduate-level-vacancy-2026/",
+   "date": "2026-12-01",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -105,12 +112,12 @@
    "source": "SR"
   },
   {
-    "id": "rrb-ntpc-graduate-2026.application-status",
-    "kind": "other",
-    "label": { "en": "Application status", "hi": "आवेदन स्थिति" },
-    "start": "2026-11-26",
-    "verified": false,
-    "source": "SR"
+   "id": "rrb-ntpc-graduate-2026.application-status",
+   "kind": "other",
+   "label": { "en": "Application status", "hi": "आवेदन स्थिति" },
+   "start": "2026-11-26",
+   "verified": false,
+   "source": "SR"
   },
   {
    "id": "rrb-ntpc-graduate-2026.admit-card",
@@ -509,6 +516,66 @@
    ],
    "verified": false,
    "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.vacancies-by-post",
+   "title": { "en": "Vacancies by post", "hi": "पदवार रिक्तियां" },
+   "head": [
+    { "en": "Post", "hi": "पद" },
+    { "en": "Vacancies", "hi": "रिक्तियाँ" }
+   ],
+   "rows": [
+    [
+     "Goods Train Manager",
+     2750
+    ],
+    [
+     "Senior Clerk cum Typist",
+     371
+    ],
+    [
+     "Junior Accounts Assistant cum Typist",
+     300
+    ],
+    [
+     "Chief Commercial cum Ticket Supervisor",
+     127
+    ]
+   ],
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "rrb-ntpc-graduate-2026.vacancies-by-category",
+   "title": { "en": "Vacancies by category", "hi": "श्रेणीवार रिक्तियां" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Vacancies", "hi": "रिक्तियाँ" }
+   ],
+   "rows": [
+    [
+     "UR",
+     1517
+    ],
+    [
+     "SC",
+     553
+    ],
+    [
+     "ST",
+     300
+    ],
+    [
+     "OBC-NCL",
+     873
+    ],
+    [
+     "EWS",
+     305
+    ]
+   ],
+   "verified": false,
+   "source": "P1"
   }
  ],
  "pattern": [

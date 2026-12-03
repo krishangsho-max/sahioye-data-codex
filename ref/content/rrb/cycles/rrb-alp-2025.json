@@ -4,7 +4,7 @@
  "exam": "rrb-alp",
  "year": 2025,
  "name": { "en": "RRB ALP 2025 (CEN 01/2025)", "hi": "RRB असिस्टेंट लोको पायलट 2025 (CEN 01/2025)" },
- "updatedAt": "2026-11-25",
+ "updatedAt": "2026-12-04",
  "sources": {
   "P": {
    "title": { "en": "RRB portal: notices of CEN 01/2025", "hi": "RRB पोर्टल: CEN 01/2025 की सूचनाएँ" },
@@ -173,6 +173,15 @@
    "source": "SR"
   },
   {
+   "id": "rrb-alp-2025.exam",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2026-02-13",
+   "end": "2026-02-18",
+   "verified": false,
+   "source": "SR"
+  },
+  {
    "id": "rrb-alp-2025.answer-key-cbt-1",
    "kind": "answer-key",
    "label": { "en": "CBT-1 answer key", "hi": "CBT-1 उत्तर कुंजी" },
@@ -189,6 +198,14 @@
    "tier": "cbt-1",
    "verified": true,
    "source": "P"
+  },
+  {
+   "id": "rrb-alp-2025.result",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "start": "2026-06-12",
+   "verified": false,
+   "source": "SR"
   },
   {
    "id": "rrb-alp-2025.city-slip-cbt-2",
@@ -209,11 +226,27 @@
    "source": "P"
   },
   {
+   "id": "rrb-alp-2025.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2026-07-24",
+   "verified": false,
+   "source": "SR"
+  },
+  {
    "id": "rrb-alp-2025.exam-cbt-2",
    "kind": "exam",
    "label": { "en": "CBT-2 exam", "hi": "CBT-2 परीक्षा" },
    "start": "2026-07-28",
    "tier": "cbt-2",
+   "verified": false,
+   "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2025.exam-2",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2026-07-28",
    "verified": false,
    "source": "SR"
   },
@@ -235,6 +268,14 @@
    "tier": "cbt-2",
    "verified": true,
    "source": "P"
+  },
+  {
+   "id": "rrb-alp-2025.result-2",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "start": "2026-10-01",
+   "verified": false,
+   "source": "SR"
   },
   {
    "id": "rrb-alp-2025.city-slip-cbat",
@@ -264,7 +305,15 @@
    "verified": false,
    "source": "SR"
   },
-{
+  {
+   "id": "rrb-alp-2025.exam-3",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2026-10-30",
+   "verified": false,
+   "source": "SR"
+  },
+  {
    "id": "rrb-alp-2025.city-slip-cbat-reexam",
    "kind": "city-slip",
    "label": { "en": "CBAT re-exam city slip", "hi": "CBAT पुन: परीक्षा शहर पर्ची" },
@@ -274,7 +323,7 @@
    "verified": false,
    "source": "SJ"
   },
-{
+  {
    "id": "rrb-alp-2025.exam-cbat-reexam",
    "kind": "exam",
    "label": { "en": "CBAT re-exam (third shift)", "hi": "CBAT पुन: परीक्षा (तीसरी पाली)" },
@@ -283,6 +332,14 @@
    "tier": "cbat",
    "verified": false,
    "source": "SJ"
+  },
+  {
+   "id": "rrb-alp-2025.exam-4",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2026-11-12",
+   "verified": false,
+   "source": "SR"
   }
  ],
  "facts": [
@@ -349,7 +406,7 @@
    "verified": true,
    "source": "N1"
   },
-{
+  {
    "id": "rrb-alp-2025.vacancies-corrigendum",
    "kind": "vacancies",
    "label": { "en": "Vacancy enhancement", "hi": "रिक्तियों में बढ़ोतरी" },
@@ -357,7 +414,7 @@
    "verified": true,
    "source": "N1"
   },
-{
+  {
    "id": "rrb-alp-2025.stages",
    "kind": "stages",
    "label": { "en": "Stages", "hi": "चरण" },
@@ -365,7 +422,7 @@
    "verified": true,
    "source": "N1"
   },
-{
+  {
    "id": "rrb-alp-2025.pay",
    "kind": "pay",
    "label": { "en": "Pay", "hi": "वेतन" },
@@ -376,7 +433,7 @@
    "verified": true,
    "source": "N1"
   },
-{
+  {
    "id": "rrb-alp-2025.appeared-cbt-2",
    "kind": "other",
    "label": { "en": "Appeared in CBT-2", "hi": "CBT-2 में बैठे" },
@@ -386,6 +443,14 @@
    "num": 160014,
    "verified": false,
    "source": "TB"
+  },
+  {
+   "id": "rrb-alp-2025.fee-exempt",
+   "kind": "fee",
+   "label": { "en": "Fee exempt for", "hi": "इनके लिए शुल्क माफ़" },
+   "value": { "en": "SC/ST/PH/female: Rs 250 (Rs 400 / Rs 250 refunded after CBT-1)", "hi": "SC/ST/PH/female: Rs 250 (Rs 400 / Rs 250 refunded after CBT-1)" },
+   "verified": false,
+   "source": "SR"
   }
  ],
  "notices": [
@@ -735,7 +800,7 @@
    "verified": false,
    "source": "SR"
   },
-{
+  {
    "id": "rrb-alp-2025.cbt-1.cut-off",
    "title": { "en": "CBT-1 cut-off (12 Jun 2026)", "hi": "CBT-1 कट-ऑफ (12 जून 2026)" },
    "head": [
@@ -933,7 +998,7 @@
    "verified": false,
    "source": "PX"
   },
-{
+  {
    "id": "rrb-alp-2025.cbt-2.cut-off",
    "title": { "en": "CBT-2 cut-off for CBAT (1 Oct 2026)", "hi": "CBAT के लिए CBT-2 कट-ऑफ (1 अक्टूबर 2026)" },
    "head": [

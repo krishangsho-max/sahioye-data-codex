@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "exams": [
+    {
+      "id": "ibps-po",
+      "name": { "en": "IBPS CRP PO/MT", "hi": "आईबीपीएस सीआरपी पीओ/एमटी" },
+      "short": { "en": "IBPS PO", "hi": "आईबीपीएस पीओ" },
+      "level": "graduate"
+    }
+  ]
+}

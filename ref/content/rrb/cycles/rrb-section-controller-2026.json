@@ -4,7 +4,7 @@
  "exam": "rrb-section-controller",
  "year": 2026,
  "name": { "en": "RRB Section Controller 2026 (CEN 03/2026)", "hi": "RRB Section Controller 2026 (CEN 03/2026)" },
- "updatedAt": "2026-11-24",
+ "updatedAt": "2026-12-04",
  "sources": {
   "P": {
    "title": { "en": "RRB portal: notices of CEN 03/2026", "hi": "RRB पोर्टल: CEN 03/2026 की सूचनाएँ" },
@@ -78,6 +78,20 @@
    "url": "https://www.adda247.com/exams/railway/rrb-section-controller-notification-2026-out/",
    "official": false,
    "site": "adda247.com"
+  },
+  "P1": {
+   "title": { "en": "RRB Section Controller Answer Key 2026", "hi": "RRB Section Controller Answer Key 2026" },
+   "url": "https://testbook.com/news/rrb-section-controller-answer-key-2026-link-active/",
+   "date": "2026-10-27",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "A1": {
+   "title": { "en": "RRB Section Controller CEN 03/2026 exam schedule notice", "hi": "आरआरबी सेक्शन कंट्रोलर CEN 03/2026 परीक्षा कार्यक्रम सूचना" },
+   "url": "https://testbook.com/news/rrb-section-controller-exam-analysis-2026/",
+   "date": "2026-09-11",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -241,6 +255,14 @@
    "shortLabel": { "en": "Pay", "hi": "वेतन" },
    "verified": false,
    "source": "A247"
+  },
+  {
+   "id": "rrb-section-controller-2026.objection-fee",
+   "kind": "fee",
+   "label": { "en": "Objection fee", "hi": "आपत्ति शुल्क" },
+   "value": "Rs 50 per question",
+   "verified": false,
+   "source": "P1"
   }
  ],
  "notices": [
@@ -621,6 +643,38 @@
    ],
    "verified": false,
    "source": "A247"
+  },
+  {
+   "id": "rrb-section-controller-2026.vacancies-by-category",
+   "title": { "en": "Vacancies by category", "hi": "श्रेणीवार रिक्तियां" },
+   "head": [
+    { "en": "Category", "hi": "श्रेणी" },
+    { "en": "Vacancies", "hi": "रिक्तियाँ" }
+   ],
+   "rows": [
+    [
+     "UR",
+     50
+    ],
+    [
+     "SC",
+     19
+    ],
+    [
+     "ST",
+     12
+    ],
+    [
+     "OBC",
+     29
+    ],
+    [
+     "EWS",
+     9
+    ]
+   ],
+   "verified": false,
+   "source": "A1"
   }
  ],
  "pattern": [
