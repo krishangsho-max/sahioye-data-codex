@@ -22,7 +22,7 @@
   "extra_facts": [
     {
       "id": "official-link",
-      "kind": "link",
+      "kind": "other",
       "label_en": "Official link",
       "label_hi": "आधिकारिक लिंक",
       "value_en": "rrb.indianrailways.gov.in; apply portal rrbapply.gov.in",
@@ -34,61 +34,69 @@
       "id": "vacancies-by-post",
       "title_en": "Vacancies by post",
       "title_hi": "पदवार रिक्तियां",
-      "columns_en": [
+      "rows": [
+        [
+          "Goods Train Manager",
+          2750
+        ],
+        [
+          "Senior Clerk cum Typist",
+          371
+        ],
+        [
+          "Junior Accounts Assistant cum Typist",
+          300
+        ],
+        [
+          "Chief Commercial cum Ticket Supervisor",
+          127
+        ]
+      ],
+      "source_url": "https://testbook.com/news/rrb-ntpc-graduate-level-vacancy-2026/",
+      "head_en": [
         "Post",
         "Vacancies"
       ],
-      "rows": [
-        {
-          "post_en": "Goods Train Manager",
-          "vacancies": 2750
-        },
-        {
-          "post_en": "Senior Clerk cum Typist",
-          "vacancies": 371
-        },
-        {
-          "post_en": "Junior Accounts Assistant cum Typist",
-          "vacancies": 300
-        },
-        {
-          "post_en": "Chief Commercial cum Ticket Supervisor",
-          "vacancies": 127
-        }
-      ],
-      "source_url": "https://testbook.com/news/rrb-ntpc-graduate-level-vacancy-2026/"
+      "head_hi": [
+        "पद",
+        "रिक्तियाँ"
+      ]
     },
     {
       "id": "vacancies-by-category",
       "title_en": "Vacancies by category",
       "title_hi": "श्रेणीवार रिक्तियां",
-      "columns_en": [
+      "rows": [
+        [
+          "UR",
+          1517
+        ],
+        [
+          "SC",
+          553
+        ],
+        [
+          "ST",
+          300
+        ],
+        [
+          "OBC-NCL",
+          873
+        ],
+        [
+          "EWS",
+          305
+        ]
+      ],
+      "source_url": "https://testbook.com/news/rrb-ntpc-graduate-level-vacancy-2026/",
+      "head_en": [
         "Category",
         "Vacancies"
       ],
-      "rows": [
-        {
-          "category_en": "UR",
-          "vacancies": 1517
-        },
-        {
-          "category_en": "SC",
-          "vacancies": 553
-        },
-        {
-          "category_en": "ST",
-          "vacancies": 300
-        },
-        {
-          "category_en": "OBC-NCL",
-          "vacancies": 873
-        },
-        {
-          "category_en": "EWS",
-          "vacancies": 305
-        }
-      ],
-      "source_url": "https://testbook.com/news/rrb-ntpc-graduate-level-vacancy-2026/"
+      "head_hi": [
+        "श्रेणी",
+        "रिक्तियाँ"
+      ]
     }
   ],
   "pattern": [],
