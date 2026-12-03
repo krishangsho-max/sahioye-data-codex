@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-jht-2025",
+    "exam": "ssc-jht",
+    "year": 2025,
+    "name_en": "SSC JHT 2025",
+    "name_hi": "SSC JHT 2025"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/ssc-jht-frta-result-2025-26-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "result-date-frta",
+      "kind": "other",
+      "label_en": "Result date frta",
+      "label_hi": "Result date frta",
+      "value_en": "5 Nov 2026",
+      "source_url": "https://testbook.com/news/ssc-jht-frta-result-2025-26-out/"
+    },
+    {
+      "id": "candidates-recommended",
+      "kind": "other",
+      "label_en": "Candidates recommended",
+      "label_hi": "Candidates recommended",
+      "value_en": "532 (UR 228, SC 82, ST 38, OBC 137, EWS 47)",
+      "source_url": "https://testbook.com/news/ssc-jht-frta-result-2025-26-out/"
+    },
+    {
+      "id": "verification-date",
+      "kind": "other",
+      "label_en": "Verification date",
+      "label_hi": "Verification date",
+      "value_en": "18 Nov 2026, at SSC Regional Offices",
+      "source_url": "https://testbook.com/news/ssc-jht-frta-result-2025-26-out/"
+    },
+    {
+      "id": "verification-slip-release",
+      "kind": "other",
+      "label_en": "Verification slip release",
+      "label_hi": "Verification slip release",
+      "value_en": "13 Nov 2026 (5:00 PM onwards)",
+      "source_url": "https://testbook.com/news/ssc-jht-frta-result-2025-26-out/"
+    },
+    {
+      "id": "selection-basis",
+      "kind": "other",
+      "label_en": "Selection basis",
+      "label_hi": "Selection basis",
+      "value_en": "Paper 1 + Paper 2 performance and online post preferences",
+      "source_url": "https://testbook.com/news/ssc-jht-frta-result-2025-26-out/"
+    },
+    {
+      "id": "final-result-date",
+      "kind": "other",
+      "label_en": "Final result date",
+      "label_hi": "Final result date",
+      "value_en": "not_announced (FRTA is tentative only)",
+      "source_url": "https://testbook.com/news/ssc-jht-frta-result-2025-26-out/"
+    },
+    {
+      "id": "official-link",
+      "kind": "other",
+      "label_en": "Official link",
+      "label_hi": "Official link",
+      "value_en": "ssc.gov.in",
+      "source_url": "https://testbook.com/news/ssc-jht-frta-result-2025-26-out/"
+    }
+  ]
+}
