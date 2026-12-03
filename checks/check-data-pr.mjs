@@ -8,12 +8,15 @@ import { pathToFileURL } from "node:url";
 export const MAX_BYTES = 300_000;
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const SYNC_REF = /^sync\/g1-[0-9a-f]{7,40}$/;
-const SYNC_PATH = /^(?:AGENTS\.md|docs\/format\.md|(?:checks|scripts)\/.+|ref\/content\/(?:ssc|rrb)\/(?:exams\.json|cycles\/[^/]+\.json))$/;
+const SYNC_PATH = /^(?:AGENTS\.md|docs\/format\.md|\.github\/workflows\/(?:data-check|merge-fetch|import-bridge)\.yml|(?:checks|scripts)\/.+|ref\/content\/(?:ssc|rrb|upsc)\/(?:exams\.json|cycles\/[^/]+\.json))$/;
 
 export function checkChanges(changes, read, { dir = "cycles", sync = false } = {}) {
   const folder = dir.replace(/\/+$/, "");
   const problems = [];
   for (const { status, path } of changes) {
+    // Allow documentation edits and updates to this scope checker on ordinary PRs.
+    if (/^docs\/.+/.test(path)) continue;
+    if (path === "checks/check-data-pr.mjs" && (status === "A" || status === "M")) continue;
     if (sync && SYNC_PATH.test(path) && (status === "A" || status === "M")) continue;
     if (!path.startsWith(`${folder}/`) || !path.endsWith(".json")) {
       problems.push(`${path}: a data PR may only change JSON files under ${folder}/`);

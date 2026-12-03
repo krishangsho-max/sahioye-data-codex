@@ -1,0 +1,73 @@
+# Synced from sahioye. workflow_run uses the default branch's workflow.
+name: Merge green fetch PR
+on:
+  workflow_run:
+    workflows: [Data check]
+    types: [completed]
+
+permissions:
+  actions: read
+  contents: read
+  pull-requests: read
+
+jobs:
+  merge:
+    if: >-
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.path == '.github/workflows/data-check.yml' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      startsWith(github.event.workflow_run.head_branch, 'fetcher/task-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Match the green run to an eligible PR
+        id: eligible
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          RUN_ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+          BRANCH: ${{ github.event.workflow_run.head_branch }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          [[ "$BRANCH" =~ ^fetcher/task-[a-zA-Z0-9_-]+$ && "$HEAD_SHA" =~ ^[a-f0-9]{40}$ ]] || exit 0
+          gh api "repos/$GH_REPO/actions/runs/$RUN_ID/attempts/$RUN_ATTEMPT/jobs" |
+            jq -e '.jobs | any(.name == "Data check" and .conclusion == "success" and
+              (.steps | any(.name == "G1 scope" and .conclusion == "success")) and
+              (.steps | any(.name == "G1 import dry run" and .conclusion == "success")))' >/dev/null
+          pr=$(gh api --method GET "repos/$GH_REPO/pulls" -f state=open -f base=main \
+            -f head="${GH_REPO%%/*}:$BRANCH" | jq -c --arg sha "$HEAD_SHA" --arg repo "$GH_REPO" '
+              [.[] | select(.head.sha == $sha and .head.repo.full_name == $repo and
+                .head.repo.fork == false and .draft == false)][0] // empty')
+          [[ -n "$pr" ]] || exit 0
+          number=$(jq -r '.number' <<<"$pr")
+          [[ $(jq -r '.labels | any(.name == "hold")' <<<"$pr") == false ]] || exit 0
+          [[ $(gh api "repos/$GH_REPO/pulls/$number" --jq .changed_files) == 1 ]] || exit 0
+          file=$(gh api "repos/$GH_REPO/pulls/$number/files" | jq -r '
+            select(length == 1) | .[0] | select(.status == "added" or .status == "modified") |
+            .filename | select(test("^cycles/[a-z0-9]+(-[a-z0-9]+)*\\.json$"))')
+          [[ -n "$file" ]] || exit 0
+          cycle=$(gh api -H 'Accept: application/vnd.github.raw+json' \
+            "repos/$GH_REPO/contents/$file?ref=$HEAD_SHA" | jq -er '.cycle.id')
+          [[ $(jq -r '.title' <<<"$pr") == "Fetch $cycle" ]] || exit 0
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/create-github-app-token@v2
+        if: steps.eligible.outputs.number != ''
+        id: app
+        with:
+          app-id: ${{ vars.PIPELINE_APP_ID }}
+          private-key: ${{ secrets.PIPELINE_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+
+      - name: Merge the checked commit
+        if: steps.eligible.outputs.number != ''
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          GH_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ steps.eligible.outputs.number }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: gh pr merge "$PR_NUMBER" --merge --match-head-commit "$HEAD_SHA"

@@ -7,7 +7,7 @@
  "name": { "en": "SSC Selection Post Phase-XIV 2026", "hi": "SSC चयन पद चरण-XIV 2026" },
  "lead": { "en": "Dates, exam pattern, vacancies and every post, taken from SSC's own notices. The exam is over; the result is awaited.", "hi": "तिथियाँ, परीक्षा पैटर्न, रिक्तियाँ और हर पद, SSC की अपनी सूचनाओं से। परीक्षा हो चुकी है; परिणाम का इंतज़ार है।" },
  "datesNote": { "en": "Result, final answer key and cut-offs: not released yet (checked on 24 Nov 2026).", "hi": "परिणाम, अंतिम उत्तर कुंजी और कट-ऑफ: अभी जारी नहीं (24 नवंबर 2026 को देखा)।" },
- "updatedAt": "2026-11-24",
+ "updatedAt": "2026-12-03",
  "sources": {
   "N1": {
    "title": { "en": "Notification, Phase-XIV/2026", "hi": "अधिसूचना, चरण-XIV/2026" },
@@ -94,6 +94,19 @@
    "date": "2026-11-17",
    "official": false,
    "site": "skillupbihar.in"
+  },
+  "P1": {
+   "title": { "en": "SSC Selection Post Phase-XIV 2026 notice, Annexure III", "hi": "SSC Selection Post Phase-XIV 2026 notice, Annexure III" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_RHQ_2026_phase_xiv.pdf#page=129",
+   "date": "2026-04-13",
+   "official": true
+  },
+  "P2": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-phase-14-answer-key-2026-out/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -265,6 +278,23 @@
    "section": "advertisement",
    "verified": true,
    "source": "N1"
+  },
+  {
+   "id": "ssc-selection-post-14.reported-vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Originally announced vacancies", "hi": "मूल रूप से घोषित रिक्तियाँ" },
+   "value": "3003",
+   "num": 3003,
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-selection-post-14.objection-fee",
+   "kind": "fee",
+   "label": { "en": "Objection fee", "hi": "Objection fee" },
+   "value": "Rs 50 per question",
+   "verified": false,
+   "source": "P2"
   }
  ],
  "notices": [

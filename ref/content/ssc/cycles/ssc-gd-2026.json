@@ -5,7 +5,7 @@
  "year": 2026,
  "name": { "en": "SSC GD Constable 2026", "hi": "SSC GD कांस्टेबल 2026" },
  "lead": { "en": "Constable (GD) in CAPFs and SSF, and Rifleman (GD) in Assam Rifles, 2026. The computer based exam result is out and the PET/PST admit card is out; the physical tests started on 20 November 2026 and are underway. Listed as GD 2025 on some sites.", "hi": "CAPF और SSF में कांस्टेबल (GD) तथा असम राइफल्स में राइफलमैन (GD), 2026। कंप्यूटर आधारित परीक्षा का परिणाम आ गया है और PET/PST प्रवेश पत्र भी जारी हो गया है; शारीरिक परीक्षा 20 नवंबर 2026 से शुरू हो गई है और चल रही है। कुछ साइटों पर GD 2025 के नाम से दर्ज।" },
- "updatedAt": "2026-11-29",
+ "updatedAt": "2026-12-03",
  "sources": {
   "N1": {
    "title": { "en": "GD 2026 notification", "hi": "GD 2026 अधिसूचना" },
@@ -166,6 +166,13 @@
   "T3": {
    "title": { "en": "Testbook: SSC GD result 2026 out", "hi": "Testbook: SSC GD परिणाम 2026 जारी" },
    "url": "https://testbook.com/news/ssc-gd-result-2026-out/",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "P2": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-gd-answer-key-2026-link-active/",
+   "date": "2026-12-03",
    "official": false,
    "site": "testbook.com"
   }
@@ -515,6 +522,22 @@
    "value": { "en": "48,83,309", "hi": "48,83,309" },
    "verified": false,
    "source": "T3"
+  },
+  {
+   "id": "ssc-gd-2026.reported-vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "Vacancies" },
+   "value": "25,487 (23,467 male, 2,020 female)",
+   "verified": false,
+   "source": "P2"
+  },
+  {
+   "id": "ssc-gd-2026.objection-fee",
+   "kind": "fee",
+   "label": { "en": "Objection fee", "hi": "Objection fee" },
+   "value": "Rs 50 per question",
+   "verified": false,
+   "source": "P2"
   }
  ],
  "notices": [

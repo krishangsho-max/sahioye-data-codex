@@ -5,8 +5,10 @@
  "year": 2026,
  "name": { "en": "SSC CGL 2026", "hi": "SSC CGL 2026" },
  "lead": { "en": "Combined Graduate Level Examination, 2026. Tier 1 is over (30 Sep–28 Oct); the tentative answer key came out on 4 Nov and objections closed on 7 Nov. The Tier 1 result is awaited, and Tier 2 is due in December 2026 (tentative).", "hi": "संयुक्त स्नातक स्तर परीक्षा, 2026। टियर 1 समाप्त (30 सितंबर–28 अक्टूबर); अस्थायी उत्तर कुंजी 4 नवंबर को आई और आपत्तियाँ 7 नवंबर को बंद हुईं। टियर 1 परिणाम का इंतज़ार है, और टियर 2 दिसंबर 2026 (अस्थायी) में होगा।" },
- "updatedAt": "2026-11-29",
- "sectionState": { "cutoffs": "not_announced" },
+ "updatedAt": "2026-12-03",
+ "sectionState": {
+  "cutoffs": "not_announced"
+ },
  "sources": {
   "N1": {
    "title": { "en": "CGL 2026 notification", "hi": "CGL 2026 अधिसूचना" },
@@ -61,6 +63,20 @@
    "url": "https://sakori.in/jobs/ssc-cgl-result-2026-tier-i-answer-key-out-check-result-status",
    "official": false,
    "site": "sakori.in"
+  },
+  "P1": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-cgl-bharti-2026-out/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "P2": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-cgl-exam-vacancy-2026-post-wise/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -220,6 +236,46 @@
    "kind": "other",
    "label": { "en": "Candidates in Tier 1", "hi": "टियर 1 में अभ्यर्थी" },
    "value": "28,52,665",
+   "verified": false,
+   "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2026.application-fee",
+   "kind": "fee",
+   "label": { "en": "Application fee", "hi": "Application fee" },
+   "value": "Rs 100 (General/OBC); free for SC, ST, women, PwBD",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-cgl-2026.age-limit",
+   "kind": "age",
+   "label": { "en": "Age limit", "hi": "Age limit" },
+   "value": "18–32 years depending on post",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-cgl-2026.eligibility",
+   "kind": "qualification",
+   "label": { "en": "Eligibility", "hi": "Eligibility" },
+   "value": "Graduation from a recognised university",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-cgl-2026.reported-vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "Vacancies" },
+   "value": "10,731 (revised 24 Sep 2026, from 12,256)",
+   "verified": false,
+   "source": "P2"
+  },
+  {
+   "id": "ssc-cgl-2026.objection-fee",
+   "kind": "fee",
+   "label": { "en": "Objection fee", "hi": "Objection fee" },
+   "value": "Rs 50 per question",
    "verified": false,
    "source": "S1"
   }

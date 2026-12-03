@@ -164,6 +164,13 @@
    "note": { "en": "Window 26 Oct 5 PM – 3 Nov 2026 5 PM. Objection fee ₹50 per question plus bank charges.", "hi": "विंडो 26 अक्टूबर शाम 5 बजे – 3 नवंबर 2026 शाम 5 बजे। आपत्ति शुल्क ₹50 प्रति प्रश्न + बैंक शुल्क।" },
    "verified": false,
    "source": "PRE"
+  },
+  {
+   "id": "rrb-section-controller-2026.result",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "verified": false,
+   "source": "N1"
   }
  ],
  "facts": [

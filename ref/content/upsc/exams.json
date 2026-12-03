@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "exams": [
+    {
+      "id": "upsc-cse",
+      "name": { "en": "UPSC Civil Services Examination", "hi": "संघ लोक सेवा आयोग सिविल सेवा परीक्षा" },
+      "short": { "en": "CSE", "hi": "सिविल सेवा" },
+      "level": "graduate"
+    }
+  ]
+}

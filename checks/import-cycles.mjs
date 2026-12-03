@@ -17,6 +17,7 @@ const DERIVED_FACT_IDS = ["vacancies", "vacancies-in-the-notification", "age", "
 export const BOARDS = {
   ssc: { name: "SSC", hosts: [/(^|\.)ssc\.gov\.in$/, /(^|\.)nic\.in$/] },
   rrb: { name: "RRB", hosts: [/(^|\.)rrbcdg\.gov\.in$/, /(^|\.)rrbapply\.gov\.in$/, /(^|\.)indianrailways\.gov\.in$/, /(^|\.)rrb[a-z0-9-]*\.gov\.in$/, /(^|\.)nic\.in$/] },
+  upsc: { name: "UPSC", hosts: [/(^|\.)upsc\.gov\.in$/, /^upsconline\.nic\.in$/] },
 };
 /** The board part of an exam or cycle id ("rrb-ntpc-2099" -> "rrb"), or null. */
 export const boardOf = (id) => {
@@ -68,6 +69,7 @@ const SOURCE_TYPES = ["competitor", "official"];
 const VERIFIED_SITE = {
   ssc: /^https?:\/\/([a-z0-9-]+\.)*ssc\.gov\.in(\/|$)/i,
   rrb: /^https?:\/\/(([a-z0-9-]+\.)*rrb[a-z0-9-]*\.gov\.in|rrb\.indianrailways\.gov\.in)(\/|$)/i,
+  upsc: /^https?:\/\/([a-z0-9-]+\.)*upsc\.gov\.in(\/|$)/i,
 };
 
 function allowedUrl(url, sourceType, board) {
@@ -95,8 +97,7 @@ export function validate(f, knownExams = new Set(), g = defaultGlossary) {
     return false;
   };
   const applicationDates = new Map();
-  const collectApplicationDate = (date) => {
-    const { kind, tier } = dateKind(g, date);
+  const collectApplicationDate = (date, { kind, tier }) => {
     if (kind !== "apply-start" && kind !== "apply-end") return;
     const window = applicationDates.get(tier) ?? { starts: [], ends: [] };
     if (kind === "apply-start") {
@@ -159,7 +160,11 @@ export function validate(f, knownExams = new Set(), g = defaultGlossary) {
           continue;
         }
         if (!str(x.label_en)) out.push(`${w}.label_en: missing`);
-        else if (isDay(x.start) && (x.end == null || isDay(x.end))) collectApplicationDate(x);
+        else {
+          const classification = dateKind(g, x);
+          if (classification.kind === "other") out.push(`${w}.label_en: unmapped date label "${x.label_en}"`);
+          if (isDay(x.start) && (x.end == null || isDay(x.end))) collectApplicationDate(x, classification);
+        }
         if (x?.start !== null && x?.start !== undefined && !isDay(x.start)) out.push(`${w}.start: "${x.start}" is not YYYY-MM-DD or null`);
         if (x?.end !== null && x?.end !== undefined && !isDay(x.end)) out.push(`${w}.end: "${x.end}" is not YYYY-MM-DD or null`);
         if (x?.end && !x?.start) out.push(`${w}: end without start`);
@@ -222,7 +227,7 @@ export function validate(f, knownExams = new Set(), g = defaultGlossary) {
       else if (DERIVED_FACT_IDS.includes(x.id)) out.push(`${at}.id: "${x.id}" is made from "documents"; pick another id`);
       else if (ids.has(x.id)) out.push(`${at}.id: duplicate "${x.id}"`);
       else ids.add(x.id);
-      if (!FACT_KINDS.includes(x.kind)) out.push(`${at}.kind: "${x.kind}" is not one of ${FACT_KINDS.join(", ")}`);
+      if (x.kind === "other" || !FACT_KINDS.includes(x.kind)) out.push(`${at}.kind: "${x.kind}" is not one of ${FACT_KINDS.join(", ")}`);
       if (!str(x.label_en) || !str(x.label_hi)) out.push(`${at}: label_en and label_hi are both needed`);
       if (!str(x.value_en)) out.push(`${at}.value_en: missing`);
       if (x.num !== undefined && x.num !== null && typeof x.num !== "number") out.push(`${at}.num: must be a number`);
@@ -266,7 +271,7 @@ export function validate(f, knownExams = new Set(), g = defaultGlossary) {
       else
         p.rows.forEach((r, j) => {
           if (!str(r?.section_en) || !str(r?.section_hi)) out.push(`${at}.rows[${j}]: section_en and section_hi are both needed`);
-          if (!isInt(r?.questions) || r.questions < 0) out.push(`${at}.rows[${j}].questions: whole number`);
+          if (r?.questions !== undefined && (!isInt(r.questions) || r.questions < 0)) out.push(`${at}.rows[${j}].questions: whole number`);
           if (typeof r?.marks !== "number" || r.marks < 0) out.push(`${at}.rows[${j}].marks: number`);
           if (r?.minutes !== undefined && r.minutes !== null && !isInt(r.minutes)) out.push(`${at}.rows[${j}].minutes: whole number or null`);
         });
@@ -313,6 +318,7 @@ export function dateKind(g, d) {
 }
 
 function dateLabel(g, kind, tier, d) {
+  if (kind === "exam" && tier === "interview") return bi("Interview", "साक्षात्कार");
   const base = g.glossary.dateKinds[kind];
   const t = tier ? g.glossary.tiers[tier] : undefined;
   if (kind === "other" || !base) return bi(d.label_en, d.label_hi);
@@ -516,7 +522,7 @@ export function mergeCycle(base, f, g = defaultGlossary, today = istToday()) {
     const s = sourceFor(p.source_url);
     const rec = {
       title: bi(p.title_en, p.title_hi),
-      rows: p.rows.map((r) => ({ section: bi(r.section_en, r.section_hi), questions: r.questions, marks: r.marks, ...(r.minutes ? { minutes: r.minutes } : {}) })),
+      rows: p.rows.map((r) => ({ section: bi(r.section_en, r.section_hi), ...(r.questions !== undefined ? { questions: r.questions } : {}), marks: r.marks, ...(r.minutes ? { minutes: r.minutes } : {}) })),
       ...(p.minutes ? { minutes: p.minutes } : {}),
       notes: (p.notes_en ?? []).map((n, i) => bi(n, p.notes_hi[i])),
       source: s.id,

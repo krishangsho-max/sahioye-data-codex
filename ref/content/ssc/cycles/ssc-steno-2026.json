@@ -5,7 +5,7 @@
  "year": 2026,
  "name": { "en": "SSC Stenographer 2026", "hi": "SSC आशुलिपिक 2026" },
  "lead": { "en": "Stenographer Grade C and Grade D Examination, 2026. The computer based exam is over; SSC has put up its tentative answer key and the challenge window has closed. The result is awaited.", "hi": "आशुलिपिक श्रेणी ग और श्रेणी घ परीक्षा, 2026। कंप्यूटर आधारित परीक्षा हो चुकी है; SSC ने अस्थायी उत्तर कुंजी जारी की और आपत्ति विंडो बंद हो चुकी है। परिणाम का इंतज़ार है।" },
- "updatedAt": "2026-11-24",
+ "updatedAt": "2026-12-03",
  "sources": {
   "N1": {
    "title": { "en": "Stenographer 2026 notification (English)", "hi": "आशुलिपिक 2026 अधिसूचना (अंग्रेज़ी)" },
@@ -87,6 +87,13 @@
    "date": "2026-11-20",
    "official": false,
    "site": "timesofindia.indiatimes.com"
+  },
+  "P4": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-stenographer-answer-key-2026-out/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -405,6 +412,22 @@
    "num": 731,
    "verified": true,
    "source": "N1"
+  },
+  {
+   "id": "ssc-steno-2026.reported-vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "Vacancies" },
+   "value": "1,275 (Grade C 146, Grade D 1,129; revised from 1,170)",
+   "verified": false,
+   "source": "P4"
+  },
+  {
+   "id": "ssc-steno-2026.objection-fee",
+   "kind": "fee",
+   "label": { "en": "Objection fee", "hi": "Objection fee" },
+   "value": "Rs 50 per question",
+   "verified": false,
+   "source": "P4"
   }
  ],
  "notices": [

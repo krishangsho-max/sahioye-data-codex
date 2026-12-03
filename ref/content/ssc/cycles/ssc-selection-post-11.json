@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "ssc-selection-post-11",
+  "exam": "ssc-selection-post",
+  "year": 2023,
+  "name": {
+    "en": "SSC Selection Post Phase 11 (2023)",
+    "hi": "एसएससी चयन पद चरण 11 (2023)"
+  },
+  "updatedAt": "2026-12-01",
+  "sources": {
+    "P1": {
+      "title": {
+        "en": "SSC Selection Post Phase 11 application details",
+        "hi": "SSC Selection Post Phase 11 application details"
+      },
+      "url": "https://testbook.com/blog/web-stories/ssc-selection-post-phase-11-notification-2023-released-on-6th-march-2023/",
+      "date": "2023-03-06",
+      "official": false,
+      "site": "testbook.com"
+    }
+  },
+  "dates": [
+    {
+      "id": "ssc-selection-post-11.apply-start",
+      "kind": "apply-start",
+      "label": {
+        "en": "Online application starts",
+        "hi": "ऑनलाइन आवेदन शुरू"
+      },
+      "start": "2023-03-06",
+      "verified": false,
+      "source": "P1"
+    },
+    {
+      "id": "ssc-selection-post-11.apply-end",
+      "kind": "apply-end",
+      "label": {
+        "en": "Last date to apply",
+        "hi": "आवेदन की अंतिम तिथि"
+      },
+      "start": "2023-03-27",
+      "verified": false,
+      "source": "P1"
+    }
+  ],
+  "facts": [
+    {
+      "id": "ssc-selection-post-11.vacancies",
+      "kind": "vacancies",
+      "label": {
+        "en": "Vacancies (tentative)",
+        "hi": "रिक्तियाँ (अस्थायी)"
+      },
+      "value": "5,369",
+      "num": 5369,
+      "verified": false,
+      "source": "P1"
+    },
+    {
+      "id": "ssc-selection-post-11.fee",
+      "kind": "fee",
+      "label": {
+        "en": "Application fee",
+        "hi": "आवेदन शुल्क"
+      },
+      "value": "₹100",
+      "num": 100,
+      "verified": false,
+      "source": "P1"
+    }
+  ],
+  "notices": [],
+  "tables": [],
+  "pattern": []
+}

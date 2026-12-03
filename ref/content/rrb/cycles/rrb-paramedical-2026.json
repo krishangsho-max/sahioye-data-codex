@@ -132,6 +132,20 @@
    "note": { "en": "CBT held on 23 and 25 November 2026 (not 24 November), in three shifts each day. The 23 November exam has concluded.", "hi": "CBT 23 और 25 नवंबर 2026 को हुई (24 नवंबर को नहीं), हर दिन तीन शिफ्ट में। 23 नवंबर की परीक्षा हो चुकी है।" },
    "verified": false,
    "source": "SR"
+  },
+  {
+   "id": "rrb-paramedical-2026.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key", "hi": "आंसर की" },
+   "verified": false,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-paramedical-2026.result",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "verified": false,
+   "source": "N1"
   }
  ],
  "facts": [

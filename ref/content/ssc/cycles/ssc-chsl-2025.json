@@ -4,7 +4,7 @@
  "exam": "ssc-chsl",
  "year": 2025,
  "name": { "en": "SSC CHSL 2025", "hi": "SSC CHSL 2025" },
- "updatedAt": "2026-11-29",
+ "updatedAt": "2026-12-03",
  "sources": {
   "S1": {
    "title": { "en": "SSC CHSL 2025 on sarkariresult.com", "hi": "SSC CHSL 2025 on sarkariresult.com" },
@@ -148,6 +148,13 @@
    "title": { "en": "Tier II Final Answer Key", "hi": "Tier II Final Answer Key" },
    "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf",
    "official": true
+  },
+  "P6": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-chsl-final-result-2025-26-out/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -485,6 +492,14 @@
    "value": "12th Standard pass from a recognised Board or University. DEO / DEO Grade A in the Ministry of Consumer Affairs, Food & Public Distribution, the Ministry of Culture and SSC need 12th pass in the Science stream with Mathematics",
    "verified": true,
    "source": "N1"
+  },
+  {
+   "id": "ssc-chsl-2025.reported-vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "Vacancies" },
+   "value": "3,522 (LDC, JSA, DEO posts)",
+   "verified": false,
+   "source": "P6"
   }
  ],
  "notices": [

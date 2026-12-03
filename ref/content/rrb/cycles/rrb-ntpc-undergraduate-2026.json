@@ -116,6 +116,34 @@
    "end": "2026-11-25",
    "verified": false,
    "source": "SR"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2026.exam",
+   "kind": "exam",
+   "label": { "en": "Exam Date", "hi": "परीक्षा की तिथि" },
+   "verified": false,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2026.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card", "hi": "एडमिट कार्ड" },
+   "verified": false,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2026.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer Key", "hi": "आंसर की" },
+   "verified": false,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-ntpc-undergraduate-2026.result",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "verified": false,
+   "source": "N1"
   }
  ],
  "facts": [

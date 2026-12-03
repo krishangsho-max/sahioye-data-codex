@@ -1,7 +1,7 @@
 # Cycle file format v1
 
 A data PR adds or edits JSON under `cycles/`. Each file contains one cycle object and is named
-`<cycle-id>.json` or `<cycle-id>-<part>.json` for a partial update. Both SSC and RRB use this format.
+`<cycle-id>.json` or `<cycle-id>-<part>.json` for a partial update. SSC, RRB and UPSC use this format.
 A partial update carries the cycle metadata and just the blocks it supplies. Omitted values leave existing data in place.
 
 ## Fields
@@ -16,7 +16,7 @@ A partial update carries the cycle metadata and just the blocks it supplies. Omi
 | `notices[]` | Date, type, EN/HI titles and URL. In a competitor file these can declare a source for other blocks. The site notice list uses official links. |
 | `extra_facts[]` | Id, kind, EN/HI labels, EN value, optional HI value, number and group, and `source_url`. |
 | `tables[]` | Id, EN/HI titles and column labels, rows, optional EN/HI notes, and `source_url`. |
-| `pattern[]` | EN/HI titles, rows with EN/HI section names, question counts and marks, optional minutes, EN/HI notes, and `source_url`. |
+| `pattern[]` | EN/HI titles, rows with EN/HI section names, marks, optional question counts and minutes, EN/HI notes, and `source_url`. |
 | `syllabus` | An object or null. The cycle preview leaves syllabus data to its separate mapping. |
 
 Every `source_url` must be declared by a document or notice in the same file. Use HTTP(S) URLs.
@@ -27,6 +27,30 @@ Allowed domains include their subdomains. Each URL must match the allowlist for 
 | Competitor | `sarkariresult.com`, `sarkariresults.org.in`, `testbook.com` |
 | Official, SSC | `ssc.gov.in`, `nic.in` |
 | Official, RRB | `rrb*.gov.in`, `indianrailways.gov.in`, `nic.in` |
+| Official, UPSC | `upsc.gov.in`, `upsconline.nic.in` |
+
+For `upsc-cse`, use `kind: "exam"` and `tier: "interview"` for interview dates.
+List descriptive Mains papers as pattern rows with marks and omit `questions` when the source
+provides no fixed count. Record qualifying-paper treatment in the bilingual pattern notes.
+For vacancy splits, use `kind: "vacancies"` and groups of the form `service: <service>`
+or `post: <post>`. Keep the overall vacancy total ungrouped.
+
+## Format v1 validator rules
+
+The importer enforces these rules in [`checks/import-cycles.mjs`](../checks/import-cycles.mjs).
+
+- **Exam.** Use `exam: null` for an existing exam. An exam object requires non-blank strings for
+  `name_en`, `name_hi`, `short_en`, and `short_hi`. Its `level` must be one of `10th`, `12th`,
+  `graduate`, `diploma`, or `mixed`.
+- **Documents.** Every `documents[]` entry requires a real publication date in `pdf_date`, as a
+  `YYYY-MM-DD` string. Omitting the field or setting it to `null` fails validation.
+- **Notices.** Every `notices[]` entry requires both `title_en` and `title_hi` as non-blank strings.
+- **Extra facts.** Every `extra_facts[]` entry must use a `kind` from `FACT_KINDS` — `vacancies`,
+  `fee`, `age`, `qualification`, `stages`, or `pay`. Unmapped labels stay unpublished until code supports them.
+- **Tables.** Each table requires non-blank `title_en` and `title_hi`. The `head_en` and `head_hi`
+  properties must be non-empty arrays of non-blank strings with the same number of columns.
+  The `rows` array must contain at least one row. Each row is an array with one cell per column,
+  in header order. Cells may be strings or numbers.
 
 ## G1 checks
 

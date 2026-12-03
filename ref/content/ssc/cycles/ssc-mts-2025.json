@@ -4,7 +4,7 @@
  "exam": "ssc-mts",
  "year": 2025,
  "name": { "en": "SSC MTS and Havaldar 2025", "hi": "SSC MTS and Havaldar 2025" },
- "updatedAt": "2026-11-20",
+ "updatedAt": "2026-12-03",
  "sources": {
   "S1": {
    "title": { "en": "SSC MTS and Havaldar 2025 on sarkariresult.com", "hi": "SSC MTS and Havaldar 2025 on sarkariresult.com" },
@@ -90,6 +90,13 @@
    "official": false,
    "site": "rojgarresult.com",
    "listed": true
+  },
+  "P2": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-mts-havaldar-vacancy-2025-26-out/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -326,6 +333,14 @@
    "section": "physical",
    "verified": true,
    "source": "N1"
+  },
+  {
+   "id": "ssc-mts-2025.final-vacancy-total",
+   "kind": "vacancies",
+   "label": { "en": "Final vacancy total", "hi": "Final vacancy total" },
+   "value": "8,859 (MTS 7,841 + Havaldar 1,018), up from 7,948 tentative",
+   "verified": false,
+   "source": "P2"
   }
  ],
  "notices": [
