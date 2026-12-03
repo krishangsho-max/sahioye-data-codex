@@ -26,7 +26,8 @@
           "end": null,
           "kind": "exam"
         }
-      ]
+      ],
+      "pdf_date": "2026-11-11"
     },
     {
       "pdf_url": "https://testbook.com/news/rrb-je-admit-card-2026-out-hall-ticket-download-link-active/",
@@ -45,13 +46,14 @@
       "date": "2026-11-04",
       "type": "corrigendum",
       "title_en": "RRB JE CEN 04/2026 Corrigendum No. 2 — vacancies 4,487",
-      "url": "https://testbook.com/news/rrb-je-form-fill-up-2026/"
+      "url": "https://testbook.com/news/rrb-je-form-fill-up-2026/",
+      "title_hi": "आरआरबी जेई CEN 04/2026 शुद्धिपत्र संख्या 2 — 4,487 रिक्तियाँ"
     }
   ],
   "extra_facts": [
     {
       "id": "exam-postponement",
-      "kind": "notice",
+      "kind": "other",
       "label_en": "Exam postponement",
       "label_hi": "परीक्षा स्थगन",
       "value_en": "28 Oct exam postponed at Srikakulam, Visakhapatnam, Rajahmundry, Vijayawada (Andhra Pradesh)",
@@ -59,7 +61,7 @@
     },
     {
       "id": "city-slip-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "City intimation slip date",
       "label_hi": "शहर सूचना पर्ची तिथि",
       "value_en": "17 Oct 2026",
@@ -67,7 +69,7 @@
     },
     {
       "id": "admit-card-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Admit card date",
       "label_hi": "प्रवेश पत्र तिथि",
       "value_en": "23 Oct 2026 (27 Oct exam); 24 Oct 2026 (28 Oct exam)",
@@ -75,7 +77,7 @@
     },
     {
       "id": "revised-admit-card-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Revised admit card date",
       "label_hi": "संशोधित प्रवेश पत्र तिथि",
       "value_en": "30 Oct 2026 (for rescheduled 2 Nov exam)",
@@ -83,7 +85,7 @@
     },
     {
       "id": "answer-key-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Answer key date",
       "label_hi": "उत्तर कुंजी तिथि",
       "value_en": "11 Nov 2026 (link active; notice 10 Nov)",
@@ -91,7 +93,7 @@
     },
     {
       "id": "objection-window",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Objection window",
       "label_hi": "आपत्ति अवधि",
       "value_en": "11-20 Nov 2026, closing 11:59 PM (extended from 17 Nov by notice 18 Nov)",
@@ -107,7 +109,7 @@
     },
     {
       "id": "total-applications",
-      "kind": "count",
+      "kind": "other",
       "label_en": "Total applications",
       "label_hi": "कुल आवेदन",
       "value_en": "564350 (most: Kolkata 66275; fewest: Muzaffarpur 1426)",
@@ -115,7 +117,7 @@
     },
     {
       "id": "minimum-qualifying-marks",
-      "kind": "marking",
+      "kind": "other",
       "label_en": "Minimum qualifying marks",
       "label_hi": "न्यूनतम अर्हता अंक",
       "value_en": "UR/EWS 40%, OBC-NCL/SC 30%, ST 25%",
@@ -123,7 +125,7 @@
     },
     {
       "id": "official-link",
-      "kind": "link",
+      "kind": "other",
       "label_en": "Official link",
       "label_hi": "आधिकारिक लिंक",
       "value_en": "https://rrb.digialm.com/ (answer-key portal); regional RRB sites",
