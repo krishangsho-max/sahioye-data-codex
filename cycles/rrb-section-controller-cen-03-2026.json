@@ -62,7 +62,8 @@
     },
     {
       "pdf_url": "https://testbook.com/news/rrb-section-controller-admit-card-2026-link-active/",
-      "pdf_title": "RRB Section Controller Admit Card 2026"
+      "pdf_title": "RRB Section Controller Admit Card 2026",
+      "pdf_date": "2026-10-08"
     },
     {
       "pdf_url": "https://testbook.com/news/rrb-section-controller-answer-key-2026-link-active/",
@@ -75,13 +76,14 @@
       "date": "2026-09-11",
       "type": "notice",
       "title_en": "RRB Section Controller CEN 03/2026 exam schedule notice",
-      "url": "https://testbook.com/news/rrb-section-controller-exam-analysis-2026/"
+      "url": "https://testbook.com/news/rrb-section-controller-exam-analysis-2026/",
+      "title_hi": "आरआरबी सेक्शन कंट्रोलर CEN 03/2026 परीक्षा कार्यक्रम की सूचना"
     }
   ],
   "extra_facts": [
     {
       "id": "notification-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Notification date",
       "label_hi": "अधिसूचना तिथि",
       "value_en": "14 Jul 2026",
@@ -89,7 +91,7 @@
     },
     {
       "id": "short-notice-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Short notice date",
       "label_hi": "संक्षिप्त सूचना तिथि",
       "value_en": "23 Jun 2026",
@@ -97,7 +99,7 @@
     },
     {
       "id": "admit-card-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Admit card date",
       "label_hi": "प्रवेश पत्र तिथि",
       "value_en": "8 Oct 2026",
@@ -105,7 +107,7 @@
     },
     {
       "id": "admit-card-link",
-      "kind": "link",
+      "kind": "other",
       "label_en": "Admit card link",
       "label_hi": "प्रवेश पत्र लिंक",
       "value_en": "rrb.digialm.com (Registration Number + Password / Date of Birth)",
@@ -113,7 +115,7 @@
     },
     {
       "id": "answer-key-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Answer key date",
       "label_hi": "उत्तर कुंजी तिथि",
       "value_en": "26 Oct 2026 (released)",
@@ -121,7 +123,7 @@
     },
     {
       "id": "objection-window",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Objection window",
       "label_hi": "आपत्ति अवधि",
       "value_en": "26 Oct-3 Nov 2026 (till 5:00 PM)",
@@ -137,7 +139,7 @@
     },
     {
       "id": "candidates-appeared",
-      "kind": "count",
+      "kind": "other",
       "label_en": "Candidates appeared",
       "label_hi": "परीक्षा में बैठे अभ्यर्थी",
       "value_en": "~400000",
@@ -145,7 +147,7 @@
     },
     {
       "id": "result-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Result date",
       "label_hi": "परिणाम तिथि",
       "value_en": "4th week of Nov 2026 (expected; exact date not_announced)",
@@ -153,7 +155,7 @@
     },
     {
       "id": "official-link",
-      "kind": "link",
+      "kind": "other",
       "label_en": "Official link",
       "label_hi": "आधिकारिक लिंक",
       "value_en": "Apply: rrbapply.gov.in; info: indianrailways.gov.in / regional RRB sites",
@@ -165,33 +167,37 @@
       "id": "vacancies-by-category",
       "title_en": "Vacancies by category",
       "title_hi": "श्रेणीवार रिक्तियां",
-      "columns_en": [
+      "rows": [
+        [
+          "UR",
+          50
+        ],
+        [
+          "SC",
+          19
+        ],
+        [
+          "ST",
+          12
+        ],
+        [
+          "OBC",
+          29
+        ],
+        [
+          "EWS",
+          9
+        ]
+      ],
+      "source_url": "https://testbook.com/news/rrb-section-controller-exam-analysis-2026/",
+      "head_en": [
         "Category",
         "Vacancies"
       ],
-      "rows": [
-        {
-          "category_en": "UR",
-          "vacancies": 50
-        },
-        {
-          "category_en": "SC",
-          "vacancies": 19
-        },
-        {
-          "category_en": "ST",
-          "vacancies": 12
-        },
-        {
-          "category_en": "OBC",
-          "vacancies": 29
-        },
-        {
-          "category_en": "EWS",
-          "vacancies": 9
-        }
-      ],
-      "source_url": "https://testbook.com/news/rrb-section-controller-exam-analysis-2026/"
+      "head_hi": [
+        "श्रेणी",
+        "रिक्तियाँ"
+      ]
     }
   ],
   "pattern": [],
