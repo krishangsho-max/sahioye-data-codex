@@ -1,0 +1,74 @@
+{
+ "version": 1,
+ "source_type": "competitor",
+ "exam": null,
+ "cycle": {
+  "id": "rrb-alp-cen-01-2026",
+  "exam": "rrb-alp",
+  "year": 2026,
+  "name_en": "RRB Assistant Loco Pilot CEN 01/2026",
+  "name_hi": "आरआरबी सहायक लोको पायलट CEN 01/2026"
+ },
+ "documents": [
+  {
+   "pdf_url": "https://testbook.com/news/rrb-alp-new-vacancy-2026-increased/",
+   "pdf_title": "RRB ALP New Vacancy 2026 Increased",
+   "pdf_date": "2026-11-11"
+  },
+  {
+   "pdf_url": "https://testbook.com/news/rrb-alp-total-form-fill-up-2026/",
+   "pdf_title": "RRB ALP Total Form Fill Up 2026",
+   "pdf_date": "2026-11-10"
+  }
+ ],
+ "notices": [
+  {
+   "date": "2026-11-10",
+   "type": "notice",
+   "title_en": "RRB ALP CEN 01/2026 Corrigendum No. 1 — vacancies revised to 14,627",
+   "url": "https://testbook.com/news/rrb-alp-new-vacancy-2026-increased/",
+   "title_hi": "आरआरबी एएलपी CEN 01/2026 शुद्धिपत्र सं. 1 — रिक्तियाँ बढ़कर 14,627"
+  }
+ ],
+ "extra_facts": [],
+ "tables": [
+  {
+   "id": "vacancies-by-category",
+   "title_en": "Vacancies by category",
+   "title_hi": "श्रेणीवार रिक्तियां",
+   "source_url": "https://testbook.com/news/rrb-alp-new-vacancy-2026-increased/",
+   "head_en": [
+    "Category",
+    "Vacancies"
+   ],
+   "head_hi": [
+    "श्रेणी",
+    "रिक्तियाँ"
+   ],
+   "rows": [
+    [
+     "UR",
+     6032
+    ],
+    [
+     "SC",
+     2309
+    ],
+    [
+     "ST",
+     1259
+    ],
+    [
+     "OBC",
+     3662
+    ],
+    [
+     "EWS",
+     1365
+    ]
+   ]
+  }
+ ],
+ "pattern": [],
+ "syllabus": null
+}
