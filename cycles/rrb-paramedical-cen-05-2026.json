@@ -81,51 +81,11 @@
    "date": "2026-10-18",
    "type": "notice",
    "title_en": "RRB Paramedical CEN 05/2026 exam schedule notice",
-   "url": "https://testbook.com/news/rrb-paramedical-new-exam-date-2026-out/"
+   "url": "https://testbook.com/news/rrb-paramedical-new-exam-date-2026-out/",
+   "title_hi": "आरआरबी पैरामेडिकल CEN 05/2026 परीक्षा कार्यक्रम सूचना"
   }
  ],
- "extra_facts": [
-  {
-   "id": "answer-key-status",
-   "kind": "status",
-   "label_en": "Answer key status",
-   "label_hi": "उत्तर कुंजी स्थिति",
-   "value_en": "Awaited (link inactive)",
-   "source_url": "https://testbook.com/news/rrb-paramedical-answer-key-2026-out/"
-  },
-  {
-   "id": "answer-key-date",
-   "kind": "status",
-   "label_en": "Answer key date",
-   "label_hi": "उत्तर कुंजी तिथि",
-   "value_en": "2nd week of Dec 2026 (expected; exact date not_announced)",
-   "source_url": "https://testbook.com/news/rrb-paramedical-answer-key-2026-out/"
-  },
-  {
-   "id": "marking",
-   "kind": "marking",
-   "label_en": "Marking scheme",
-   "label_hi": "अंकन योजना",
-   "value_en": "+1 correct, -1/3 wrong, 0 unattempted; 100 questions / 100 marks",
-   "source_url": "https://testbook.com/news/rrb-paramedical-answer-key-2026-out/"
-  },
-  {
-   "id": "result-date",
-   "kind": "status",
-   "label_en": "Result date",
-   "label_hi": "परिणाम तिथि",
-   "value_en": "January 2027 (expected; exact date not_announced)",
-   "source_url": "https://testbook.com/news/rrb-paramedical-answer-key-2026-out/"
-  },
-  {
-   "id": "official-link",
-   "kind": "link",
-   "label_en": "Official link",
-   "label_hi": "आधिकारिक लिंक",
-   "value_en": "rrb.indianrailways.gov.in; answer-key portal rrb.digialm.com",
-   "source_url": "https://testbook.com/news/rrb-paramedical-answer-key-2026-out/"
-  }
- ],
+ "extra_facts": [],
  "tables": [],
  "pattern": [],
  "syllabus": null
