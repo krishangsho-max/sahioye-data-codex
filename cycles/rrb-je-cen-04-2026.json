@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "rrb-je-cen-04-2026",
+    "exam": "rrb-je",
+    "year": 2026,
+    "name_en": "RRB Junior Engineer / DMS / CMA CEN 04/2026",
+    "name_hi": "आरआरबी जूनियर इंजीनियर / डीएमएस / सीएमए CEN 04/2026"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/rrb-je-answer-key-2026-out/",
+      "pdf_title": "RRB JE Answer Key 2026 Out",
+      "dates": [
+        {
+          "label_en": "Computer Based Examination (CBT-1)",
+          "start": "2026-10-27",
+          "end": "2026-10-28",
+          "kind": "exam"
+        },
+        {
+          "label_en": "Computer Based Examination (CBT-1, rescheduled)",
+          "start": "2026-11-02",
+          "end": null,
+          "kind": "exam"
+        }
+      ]
+    },
+    {
+      "pdf_url": "https://testbook.com/news/rrb-je-admit-card-2026-out-hall-ticket-download-link-active/",
+      "pdf_title": "RRB JE Admit Card 2026 Out"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/rrb-je-form-fill-up-2026/",
+      "pdf_title": "RRB JE Form Fill Up 2026",
+      "vacancies": {
+        "total": 4487
+      }
+    }
+  ],
+  "notices": [
+    {
+      "date": "2026-11-04",
+      "type": "corrigendum",
+      "title_en": "RRB JE CEN 04/2026 Corrigendum No. 2 — vacancies 4,487",
+      "url": "https://testbook.com/news/rrb-je-form-fill-up-2026/"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "exam-postponement",
+      "kind": "notice",
+      "label_en": "Exam postponement",
+      "label_hi": "परीक्षा स्थगन",
+      "value_en": "28 Oct exam postponed at Srikakulam, Visakhapatnam, Rajahmundry, Vijayawada (Andhra Pradesh)",
+      "source_url": "https://testbook.com/news/rrb-je-admit-card-2026-out-hall-ticket-download-link-active/"
+    },
+    {
+      "id": "city-slip-date",
+      "kind": "date",
+      "label_en": "City intimation slip date",
+      "label_hi": "शहर सूचना पर्ची तिथि",
+      "value_en": "17 Oct 2026",
+      "source_url": "https://testbook.com/news/rrb-je-admit-card-2026-out-hall-ticket-download-link-active/"
+    },
+    {
+      "id": "admit-card-date",
+      "kind": "date",
+      "label_en": "Admit card date",
+      "label_hi": "प्रवेश पत्र तिथि",
+      "value_en": "23 Oct 2026 (27 Oct exam); 24 Oct 2026 (28 Oct exam)",
+      "source_url": "https://testbook.com/news/rrb-je-admit-card-2026-out-hall-ticket-download-link-active/"
+    },
+    {
+      "id": "revised-admit-card-date",
+      "kind": "date",
+      "label_en": "Revised admit card date",
+      "label_hi": "संशोधित प्रवेश पत्र तिथि",
+      "value_en": "30 Oct 2026 (for rescheduled 2 Nov exam)",
+      "source_url": "https://testbook.com/news/rrb-je-admit-card-2026-out-hall-ticket-download-link-active/"
+    },
+    {
+      "id": "answer-key-date",
+      "kind": "date",
+      "label_en": "Answer key date",
+      "label_hi": "उत्तर कुंजी तिथि",
+      "value_en": "11 Nov 2026 (link active; notice 10 Nov)",
+      "source_url": "https://testbook.com/news/rrb-je-answer-key-2026-out/"
+    },
+    {
+      "id": "objection-window",
+      "kind": "date",
+      "label_en": "Objection window",
+      "label_hi": "आपत्ति अवधि",
+      "value_en": "11-20 Nov 2026, closing 11:59 PM (extended from 17 Nov by notice 18 Nov)",
+      "source_url": "https://testbook.com/news/rrb-je-answer-key-2026-out/"
+    },
+    {
+      "id": "objection-fee",
+      "kind": "fee",
+      "label_en": "Objection fee",
+      "label_hi": "आपत्ति शुल्क",
+      "value_en": "Rs 50 per question + bank charges (refundable if accepted)",
+      "source_url": "https://testbook.com/news/rrb-je-answer-key-2026-out/"
+    },
+    {
+      "id": "total-applications",
+      "kind": "count",
+      "label_en": "Total applications",
+      "label_hi": "कुल आवेदन",
+      "value_en": "564350 (most: Kolkata 66275; fewest: Muzaffarpur 1426)",
+      "source_url": "https://testbook.com/news/rrb-je-form-fill-up-2026/"
+    },
+    {
+      "id": "minimum-qualifying-marks",
+      "kind": "marking",
+      "label_en": "Minimum qualifying marks",
+      "label_hi": "न्यूनतम अर्हता अंक",
+      "value_en": "UR/EWS 40%, OBC-NCL/SC 30%, ST 25%",
+      "source_url": "https://testbook.com/news/rrb-je-answer-key-2026-out/"
+    },
+    {
+      "id": "official-link",
+      "kind": "link",
+      "label_en": "Official link",
+      "label_hi": "आधिकारिक लिंक",
+      "value_en": "https://rrb.digialm.com/ (answer-key portal); regional RRB sites",
+      "source_url": "https://testbook.com/news/rrb-je-answer-key-2026-out/"
+    }
+  ],
+  "tables": [],
+  "pattern": [],
+  "syllabus": null
+}
