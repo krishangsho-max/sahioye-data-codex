@@ -19,6 +19,78 @@
    "pdf_url": "https://testbook.com/news/rrb-alp-total-form-fill-up-2026/",
    "pdf_title": "RRB ALP Total Form Fill Up 2026",
    "pdf_date": "2026-11-10"
+  },
+  {
+   "pdf_url": "https://testbook.com/news/rrb-alp-cbt-1-hall-ticket-2026/",
+   "pdf_title": "RRB ALP CBT-1 Hall Ticket 2026",
+   "pdf_date": "2026-11-03",
+   "dates": [
+    {
+     "label_en": "Admit card",
+     "start": "2026-10-30",
+     "end": null,
+     "kind": "admit-card"
+    },
+    {
+     "label_en": "City intimation slip",
+     "start": "2026-10-24",
+     "end": null,
+     "kind": "city-slip"
+    }
+   ]
+  },
+  {
+   "pdf_url": "https://testbook.com/news/rrb-alp-answer-key-2026-cbt-1/",
+   "pdf_title": "RRB ALP Answer Key 2026 CBT-1",
+   "pdf_date": "2026-11-15",
+   "dates": [
+    {
+     "label_en": "Answer key",
+     "start": "2026-11-12",
+     "end": null,
+     "kind": "answer-key"
+    },
+    {
+     "label_en": "Objection window",
+     "start": "2026-11-12",
+     "end": "2026-11-19",
+     "kind": "objection-end"
+    }
+   ]
+  },
+  {
+   "pdf_url": "https://testbook.com/news/rrb-alp-notification-2026-pdf-out/",
+   "pdf_title": "RRB ALP Notification 2026 (CEN 01/2026)",
+   "pdf_date": "2026-11-10",
+   "dates": [
+    {
+     "label_en": "Dates for submission of online applications",
+     "start": "2026-05-15",
+     "end": "2026-06-14"
+    },
+    {
+     "label_en": "Last date for fee payment",
+     "start": "2026-06-16",
+     "end": null
+    },
+    {
+     "label_en": "Correction window",
+     "start": "2026-06-17",
+     "end": "2026-06-26"
+    },
+    {
+     "label_en": "Computer Based Examination (CBT-1)",
+     "start": "2026-11-03",
+     "end": "2026-11-05",
+     "kind": "exam"
+    },
+    {
+     "label_en": "Notification",
+     "start": "2026-05-14",
+     "end": null,
+     "kind": "notification"
+    }
+   ]
   }
  ],
  "notices": [
@@ -30,7 +102,16 @@
    "title_hi": "आरआरबी एएलपी CEN 01/2026 शुद्धिपत्र सं. 1 — रिक्तियाँ बढ़कर 14,627"
   }
  ],
- "extra_facts": [],
+ "extra_facts": [
+  {
+   "id": "objection-fee",
+   "kind": "fee",
+   "label_en": "Objection fee",
+   "label_hi": "आपत्ति शुल्क",
+   "value_en": "Rs 50 per question + bank charges (refundable if objection accepted)",
+   "source_url": "https://testbook.com/news/rrb-alp-answer-key-2026-cbt-1/"
+  }
+ ],
  "tables": [
   {
    "id": "vacancies-by-category",
