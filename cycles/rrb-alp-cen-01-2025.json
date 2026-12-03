@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "rrb-alp-cen-01-2025",
+    "exam": "rrb-alp",
+    "year": 2025,
+    "name_en": "RRB Assistant Loco Pilot CEN 01/2025",
+    "name_hi": "आरआरबी सहायक लोको पायलट CEN 01/2025"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://www.sarkariresult.com/railway/rrb-alp-cen-01-2025/",
+      "pdf_title": "RRB ALP CEN 01/2025",
+      "dates": [
+        {
+          "label_en": "Dates for submission of online applications",
+          "start": "2025-04-12",
+          "end": "2025-05-19"
+        },
+        {
+          "label_en": "Last date for fee payment",
+          "start": "2025-05-21",
+          "end": null
+        },
+        {
+          "label_en": "Computer Based Examination (CBT-1)",
+          "start": "2026-02-13",
+          "end": "2026-02-18",
+          "kind": "exam"
+        },
+        {
+          "label_en": "Computer Based Examination (CBT-2)",
+          "start": "2026-07-28",
+          "end": null,
+          "kind": "exam"
+        },
+        {
+          "label_en": "Computer Based Aptitude Test (CBAT)",
+          "start": "2026-10-30",
+          "end": null,
+          "kind": "exam"
+        }
+      ],
+      "vacancies": {
+        "total": 10970
+      },
+      "age": {
+        "min": 18,
+        "max": 30,
+        "as_on": "2025-07-01"
+      },
+      "fee": {
+        "general": 500,
+        "exempt": "SC/ST/PH/female: Rs 250 (Rs 400 / Rs 250 refunded after CBT-1)"
+      },
+      "qualification_en": "Class 10th + ITI (NCVT/SCVT) in listed trades, OR Class 10th + Diploma in Mechanical/Electrical/Electronics/Automobile, OR BE/B.Tech in those disciplines.",
+      "stages": [
+        {
+          "name_en": "CBT-1"
+        },
+        {
+          "name_en": "CBT-2"
+        },
+        {
+          "name_en": "CBAT"
+        },
+        {
+          "name_en": "Document Verification"
+        },
+        {
+          "name_en": "Medical Examination"
+        }
+      ]
+    }
+  ],
+  "notices": [],
+  "extra_facts": [
+    {
+      "id": "cbt1-result-date",
+      "kind": "date",
+      "label_en": "CBT-1 result date",
+      "label_hi": "सीबीटी-1 परिणाम तिथि",
+      "value_en": "12 Jun 2026",
+      "source_url": "https://www.sarkariresult.com/railway/rrb-alp-cen-01-2025/"
+    },
+    {
+      "id": "admit-card-date",
+      "kind": "date",
+      "label_en": "Admit card date",
+      "label_hi": "प्रवेश पत्र तिथि",
+      "value_en": "4 days before exam (CBT-1); CBT-2 admit card 24 Jul 2026",
+      "source_url": "https://www.sarkariresult.com/railway/rrb-alp-cen-01-2025/"
+    },
+    {
+      "id": "result-date-cbt2",
+      "kind": "date",
+      "label_en": "CBT-2 result date",
+      "label_hi": "सीबीटी-2 परिणाम तिथि",
+      "value_en": "1 Oct 2026",
+      "source_url": "https://www.sarkariresult.com/railway/rrb-alp-cen-01-2025/"
+    },
+    {
+      "id": "cbat-re-exam-date",
+      "kind": "date",
+      "label_en": "CBAT re-exam date",
+      "label_hi": "सीबीएटी पुनः परीक्षा तिथि",
+      "value_en": "12 Nov 2026 (4 postponed centres + technical cases)",
+      "source_url": "https://www.sarkariresult.com/railway/rrb-alp-cen-01-2025/"
+    },
+    {
+      "id": "final-result-date",
+      "kind": "date",
+      "label_en": "Final result date",
+      "label_hi": "अंतिम परिणाम तिथि",
+      "value_en": "not_announced (CBAT result awaited as of late Nov 2026)",
+      "source_url": "https://www.sarkariresult.com/railway/rrb-alp-cen-01-2025/"
+    },
+    {
+      "id": "official-link",
+      "kind": "link",
+      "label_en": "Official link",
+      "label_hi": "आधिकारिक लिंक",
+      "value_en": "Results on regional RRB sites, e.g. rrbcdg.gov.in",
+      "source_url": "https://www.sarkariresult.com/railway/rrb-alp-cen-01-2025/"
+    }
+  ],
+  "tables": [],
+  "pattern": [],
+  "syllabus": null
+}
