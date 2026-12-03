@@ -104,7 +104,9 @@ jobs:
         run: |
           set -euo pipefail
           node scripts/import-cycles.mjs --write --inbox "$INBOX"
-          git add -- data/ssc/cycles data/rrb/cycles app/lib/data/cycles.ts app/lib/data/rrb.ts
+          git add -- \
+            data/ssc/cycles data/rrb/cycles data/ibps/cycles data/uppolice/cycles \
+            app/lib/data/cycles.ts app/lib/data/rrb.ts app/lib/data/ibps.ts app/lib/data/uppolice.ts
           if git diff --cached --quiet; then
             echo 'The merged data makes no changes to the site.'
             exit 0
