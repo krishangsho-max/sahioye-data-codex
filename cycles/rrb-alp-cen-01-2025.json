@@ -1,0 +1,108 @@
+{
+ "version": 1,
+ "source_type": "competitor",
+ "exam": null,
+ "cycle": {
+  "id": "rrb-alp-cen-01-2025",
+  "exam": "rrb-alp",
+  "year": 2025,
+  "name_en": "RRB Assistant Loco Pilot CEN 01/2025",
+  "name_hi": "आरआरबी सहायक लोको पायलट CEN 01/2025"
+ },
+ "documents": [
+  {
+   "pdf_url": "https://www.sarkariresult.com/railway/rrb-alp-cen-01-2025/",
+   "pdf_title": "RRB ALP CEN 01/2025",
+   "dates": [
+    {
+     "label_en": "Dates for submission of online applications",
+     "start": "2025-04-12",
+     "end": "2025-05-19"
+    },
+    {
+     "label_en": "Last date for fee payment",
+     "start": "2025-05-21",
+     "end": null
+    },
+    {
+     "label_en": "Computer Based Examination (CBT-1)",
+     "start": "2026-02-13",
+     "end": "2026-02-18",
+     "kind": "exam"
+    },
+    {
+     "label_en": "Computer Based Examination (CBT-2)",
+     "start": "2026-07-28",
+     "end": null,
+     "kind": "exam"
+    },
+    {
+     "label_en": "Computer Based Aptitude Test (CBAT)",
+     "start": "2026-10-30",
+     "end": null,
+     "kind": "exam"
+    },
+    {
+     "label_en": "CBT-1 result",
+     "start": "2026-06-12",
+     "end": null,
+     "kind": "result"
+    },
+    {
+     "label_en": "CBT-2 result",
+     "start": "2026-10-01",
+     "end": null,
+     "kind": "result"
+    },
+    {
+     "label_en": "CBAT re-exam (postponed centres)",
+     "start": "2026-11-12",
+     "end": null,
+     "kind": "exam"
+    },
+    {
+     "label_en": "CBT-2 admit card",
+     "start": "2026-07-24",
+     "end": null,
+     "kind": "admit-card"
+    }
+   ],
+   "vacancies": {
+    "total": 10970
+   },
+   "age": {
+    "min": 18,
+    "max": 30,
+    "as_on": "2025-07-01"
+   },
+   "fee": {
+    "general": 500,
+    "exempt": "SC/ST/PH/female: Rs 250 (Rs 400 / Rs 250 refunded after CBT-1)"
+   },
+   "qualification_en": "Class 10th + ITI (NCVT/SCVT) in listed trades, OR Class 10th + Diploma in Mechanical/Electrical/Electronics/Automobile, OR BE/B.Tech in those disciplines.",
+   "stages": [
+    {
+     "name_en": "CBT-1"
+    },
+    {
+     "name_en": "CBT-2"
+    },
+    {
+     "name_en": "CBAT"
+    },
+    {
+     "name_en": "Document Verification"
+    },
+    {
+     "name_en": "Medical Examination"
+    }
+   ],
+   "pdf_date": "2026-10-20"
+  }
+ ],
+ "notices": [],
+ "extra_facts": [],
+ "tables": [],
+ "pattern": [],
+ "syllabus": null
+}
