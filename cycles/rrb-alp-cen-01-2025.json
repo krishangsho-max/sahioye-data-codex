@@ -101,32 +101,7 @@
   }
  ],
  "notices": [],
- "extra_facts": [
-  {
-   "id": "admit-card-date",
-   "kind": "status",
-   "label_en": "Admit card date",
-   "label_hi": "प्रवेश पत्र तिथि",
-   "value_en": "CBT-1 admit card 4 days before exam (exact date not shown on page)",
-   "source_url": "https://www.sarkariresult.com/railway/rrb-alp-cen-01-2025/"
-  },
-  {
-   "id": "final-result-date",
-   "kind": "status",
-   "label_en": "Final result date",
-   "label_hi": "अंतिम परिणाम तिथि",
-   "value_en": "not_announced (CBAT result awaited as of late Nov 2026)",
-   "source_url": "https://www.sarkariresult.com/railway/rrb-alp-cen-01-2025/"
-  },
-  {
-   "id": "official-link",
-   "kind": "link",
-   "label_en": "Official link",
-   "label_hi": "आधिकारिक लिंक",
-   "value_en": "Results on regional RRB sites, e.g. rrbcdg.gov.in",
-   "source_url": "https://www.sarkariresult.com/railway/rrb-alp-cen-01-2025/"
-  }
- ],
+ "extra_facts": [],
  "tables": [],
  "pattern": [],
  "syllabus": null
