@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "source_type": "official",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-selection-post-14",
+    "exam": "ssc-selection-post",
+    "year": 2026,
+    "name_en": "SSC Selection Post Phase-XIV 2026",
+    "name_hi": "SSC चयन पद चरण-XIV 2026"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_RHQ_2026_phase_xiv.pdf#page=129",
+      "pdf_title": "SSC Selection Post Phase-XIV 2026 notice, Annexure III",
+      "pdf_date": "2026-04-13"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "reported-vacancies",
+      "kind": "vacancies",
+      "label_en": "Originally announced vacancies",
+      "label_hi": "मूल रूप से घोषित रिक्तियाँ",
+      "value_en": "3003",
+      "num": 3003,
+      "source_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_RHQ_2026_phase_xiv.pdf#page=129"
+    }
+  ]
+}
