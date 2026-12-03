@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-cpo-2026",
+    "exam": "ssc-cpo",
+    "year": 2026,
+    "name_en": "SSC CPO 2026",
+    "name_hi": "SSC CPO 2026"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/ssc-cpo-notification-2026-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-cpo-paper-1-admit-card-2026/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "notification-date",
+      "kind": "other",
+      "label_en": "Notification date",
+      "label_hi": "Notification date",
+      "value_en": "10 Sep 2026",
+      "source_url": "https://testbook.com/news/ssc-cpo-notification-2026-out/"
+    },
+    {
+      "id": "reported-vacancies",
+      "kind": "vacancies",
+      "label_en": "Vacancies",
+      "label_hi": "Vacancies",
+      "value_en": "1,871 (tentative): Delhi Police SI 317 (205 male, 112 female), SI (GD) CAPFs 1,320 (BSF 457, CISF 250, CRPF 254, ITBP 187, SSB 172), SI (Fire) CISF 234; male 1,612, female 259",
+      "source_url": "https://testbook.com/news/ssc-cpo-notification-2026-out/"
+    },
+    {
+      "id": "apply-start",
+      "kind": "other",
+      "label_en": "Apply start",
+      "label_hi": "Apply start",
+      "value_en": "10 Sep 2026",
+      "source_url": "https://testbook.com/news/ssc-cpo-notification-2026-out/"
+    },
+    {
+      "id": "apply-end",
+      "kind": "other",
+      "label_en": "Apply end",
+      "label_hi": "Apply end",
+      "value_en": "30 Sep 2026",
+      "source_url": "https://testbook.com/news/ssc-cpo-notification-2026-out/"
+    },
+    {
+      "id": "fee-payment-last-date",
+      "kind": "other",
+      "label_en": "Fee payment last date",
+      "label_hi": "Fee payment last date",
+      "value_en": "1 Oct 2026",
+      "source_url": "https://testbook.com/news/ssc-cpo-notification-2026-out/"
+    },
+    {
+      "id": "correction-window",
+      "kind": "other",
+      "label_en": "Correction window",
+      "label_hi": "Correction window",
+      "value_en": "8–10 Oct 2026",
+      "source_url": "https://testbook.com/news/ssc-cpo-notification-2026-out/"
+    },
+    {
+      "id": "exam-date-paper1",
+      "kind": "other",
+      "label_en": "Exam date paper1",
+      "label_hi": "Exam date paper1",
+      "value_en": "23–28 Nov 2026 (CBT)",
+      "source_url": "https://testbook.com/news/ssc-cpo-notification-2026-out/"
+    },
+    {
+      "id": "paper1-reexam",
+      "kind": "other",
+      "label_en": "Paper1 reexam",
+      "label_hi": "Paper1 reexam",
+      "value_en": "2 Dec 2026 (cancelled 26 Nov Shift 1 only; revised admit card from 28 Nov 2026)",
+      "source_url": "https://testbook.com/news/ssc-cpo-notification-2026-out/"
+    },
+    {
+      "id": "admit-card-date-paper1",
+      "kind": "other",
+      "label_en": "Admit card date paper1",
+      "label_hi": "Admit card date paper1",
+      "value_en": "20 Nov 2026 onwards, phased (2-3 days before each exam date)",
+      "source_url": "https://testbook.com/news/ssc-cpo-paper-1-admit-card-2026/"
+    },
+    {
+      "id": "city-slip-date-paper1",
+      "kind": "other",
+      "label_en": "City slip date paper1",
+      "label_hi": "City slip date paper1",
+      "value_en": "13 Nov 2026",
+      "source_url": "https://testbook.com/news/ssc-cpo-paper-1-admit-card-2026/"
+    },
+    {
+      "id": "eligibility",
+      "kind": "qualification",
+      "label_en": "Eligibility",
+      "label_hi": "Eligibility",
+      "value_en": "Bachelor's degree in any discipline",
+      "source_url": "https://testbook.com/news/ssc-cpo-notification-2026-out/"
+    },
+    {
+      "id": "age-limit",
+      "kind": "age",
+      "label_en": "Age limit",
+      "label_hi": "Age limit",
+      "value_en": "20–25 years (SI Fire: 18–30 years)",
+      "source_url": "https://testbook.com/news/ssc-cpo-notification-2026-out/"
+    },
+    {
+      "id": "selection-process",
+      "kind": "stages",
+      "label_en": "Selection process",
+      "label_hi": "Selection process",
+      "value_en": "Paper 1, PET/PST, Paper 2, medical exam, document verification",
+      "source_url": "https://testbook.com/news/ssc-cpo-notification-2026-out/"
+    },
+    {
+      "id": "applications-received",
+      "kind": "other",
+      "label_en": "Applications received",
+      "label_hi": "Applications received",
+      "value_en": "4,22,917 (RTI-based figure quoted on page)",
+      "source_url": "https://testbook.com/news/ssc-cpo-notification-2026-out/"
+    },
+    {
+      "id": "official-link",
+      "kind": "other",
+      "label_en": "Official link",
+      "label_hi": "Official link",
+      "value_en": "ssc.gov.in",
+      "source_url": "https://testbook.com/news/ssc-cpo-notification-2026-out/"
+    }
+  ]
+}
