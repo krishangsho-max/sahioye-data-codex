@@ -1,0 +1,633 @@
+{
+ "version": 1,
+ "source_type": "competitor",
+ "exam": null,
+ "cycle": {
+  "advertisement_no": "PRPB-B (Constable PAC and Other Cadres)-07/2025",
+  "exam": "uppolice-constable",
+  "id": "uppolice-constable-2025",
+  "name_en": "UP Police Constable Civil Police and Equivalent Posts Direct Recruitment 2025 (Advt. 07/2025)",
+  "name_hi": "उत्तर प्रदेश पुलिस आरक्षी नागरिक पुलिस एवं समकक्ष पद सीधी भर्ती-2025 (विज्ञापन 07/2025)",
+  "organisation_en": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
+  "organisation_hi": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड",
+  "status_en": "Complete - final result declared 14 October 2026; score card available 16 November 2026",
+  "status_hi": "पूर्ण - अंतिम परिणाम 14 अक्टूबर 2026 को घोषित; स्कोर कार्ड 16 नवंबर 2026 से उपलब्ध",
+  "verification_note_en": "Re-fetch for task 224 from allowlisted sources ONLY (sarkariresult.com, testbook.com, sarkariresults.org.in). No value from the rejected task 218/219 hosts was reused. Vacancy total 32,679, notification 31 Dec 2025, application window 31 Dec 2025-30 Jan 2026, exam 8-10 June 2026 and pattern totals 150 questions/300 marks match on both sarkariresult.com and testbook.com. No official uppbpb.gov.in PDF text could be read in this run, so every value is verified:false. Negative marking is an unresolved conflict on Testbook's own page (-0.5 vs -0.25) and is recorded as such, not as a value. The DV/PST shortlist PDF mirrored on doc.sarkariresults.org.in was readable; the cutoff notice PDF returned no extractable text, so cut-off values are missing.",
+  "verification_note_hi": "कार्य 224 के लिए केवल अनुमत स्रोतों (sarkariresult.com, testbook.com, sarkariresults.org.in) से दोबारा लिया गया। कार्य 218/219 के अस्वीकृत स्रोतों का कोई मान दोबारा इस्तेमाल नहीं किया गया। इस रन में uppbpb.gov.in का कोई आधिकारिक PDF पढ़ा नहीं जा सका, इसलिए हर मान असत्यापित (verified:false) है।",
+  "verified": false,
+  "year": 2025,
+  "lead_en": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB). Complete - final result declared 14 October 2026; score card available 16 November 2026.",
+  "lead_hi": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड। पूर्ण - अंतिम परिणाम 14 अक्टूबर 2026 को घोषित; स्कोर कार्ड 16 नवंबर 2026 से उपलब्ध।"
+ },
+ "documents": [
+  {
+   "pdf_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "pdf_title": "SarkariResult recruitment and updates (notification date)",
+   "pdf_date": "2025-12-31",
+   "verified": false,
+   "dates": [
+    {
+     "end": null,
+     "kind": "notification",
+     "label_en": "Notification (Advt. 07/2025) and start of online applications",
+     "label_hi": "विज्ञप्ति एवं ऑनलाइन आवेदन प्रारंभ",
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "start": "2025-12-31",
+     "verified": false
+    },
+    {
+     "end": null,
+     "kind": "apply-start",
+     "label_en": "Online application start",
+     "label_hi": "ऑनलाइन आवेदन प्रारंभ",
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "start": "2025-12-31",
+     "verified": false
+    },
+    {
+     "end": null,
+     "kind": "apply-end",
+     "label_en": "Online application end",
+     "label_hi": "ऑनलाइन आवेदन अंतिम तिथि",
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "start": "2026-01-30",
+     "verified": false
+    },
+    {
+     "end": null,
+     "kind": "fee-end",
+     "label_en": "Last date to pay exam fee",
+     "label_hi": "परीक्षा शुल्क भुगतान अंतिम तिथि",
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "start": "2026-01-30",
+     "verified": false
+    },
+    {
+     "end": "2026-02-03",
+     "kind": "correction",
+     "label_en": "Correction window",
+     "label_hi": "संशोधन विंडो",
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "start": "2026-01-31",
+     "verified": false
+    },
+    {
+     "end": null,
+     "kind": "admit-card",
+     "label_en": "Admit card (written exam)",
+     "label_hi": "प्रवेश पत्र (लिखित परीक्षा)",
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "start": "2026-06-05",
+     "verified": false
+    },
+    {
+     "end": "2026-06-10",
+     "kind": "exam",
+     "label_en": "Written exam (OMR)",
+     "label_hi": "लिखित परीक्षा",
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "start": "2026-06-08",
+     "verified": false
+    },
+    {
+     "end": null,
+     "kind": "answer-key",
+     "label_en": "Provisional answer key",
+     "label_hi": "प्रोविजनल उत्तर कुंजी",
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "start": "2026-06-20",
+     "verified": false
+    },
+    {
+     "end": null,
+     "kind": "result",
+     "label_en": "Written result (DV/PST shortlist)",
+     "label_hi": "लिखित परिणाम",
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "start": "2026-07-31",
+     "verified": false,
+     "tier": "written"
+    },
+    {
+     "end": null,
+     "kind": "admit-card",
+     "label_en": "DV / PST admit card",
+     "label_hi": "DV / PST प्रवेश पत्र",
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "start": "2026-08-10",
+     "verified": false,
+     "tier": "dv-pst"
+    },
+    {
+     "end": null,
+     "kind": "admit-card",
+     "label_en": "PET admit card",
+     "label_hi": "PET प्रवेश पत्र",
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "start": "2026-09-24",
+     "verified": false,
+     "tier": "pet"
+    },
+    {
+     "end": null,
+     "kind": "exam",
+     "label_en": "PET start",
+     "label_hi": "PET प्रारंभ",
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "start": "2026-10-01",
+     "verified": false,
+     "tier": "pet"
+    },
+    {
+     "end": null,
+     "kind": "result",
+     "label_en": "Final result",
+     "label_hi": "अंतिम परिणाम",
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "start": "2026-10-14",
+     "verified": false,
+     "tier": "final"
+    },
+    {
+     "end": null,
+     "kind": "marks",
+     "label_en": "Score card / normalised marks",
+     "label_hi": "स्कोर कार्ड",
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "start": "2026-11-16",
+     "verified": false
+    }
+   ],
+   "vacancies": {
+    "total": 32679,
+    "verified": false
+   },
+   "fee": {
+    "general": 500,
+    "category": "General / EWS / OBC",
+    "verified": false
+   },
+   "qualification_en": "10+2 (Intermediate) pass from a recognised board",
+   "qualification_hi": "मान्यता प्राप्त बोर्ड से 10+2 (इंटरमीडिएट) उत्तीर्ण",
+   "stages": [
+    {
+     "end": "2026-06-10",
+     "scored": true,
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "stage_en": "Written examination (OMR)",
+     "stage_hi": "लिखित परीक्षा",
+     "start": "2026-06-08",
+     "tier": "written",
+     "verified": false,
+     "name_en": "Written examination (OMR)",
+     "name_hi": "लिखित परीक्षा"
+    },
+    {
+     "end": null,
+     "scored": false,
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "stage_en": "Document verification",
+     "stage_hi": "अभिलेख संवीक्षा",
+     "start": "not_announced",
+     "tier": "dv",
+     "verified": false,
+     "name_en": "Document verification",
+     "name_hi": "अभिलेख संवीक्षा"
+    },
+    {
+     "end": null,
+     "scored": false,
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "stage_en": "Physical Standard Test (height/chest)",
+     "stage_hi": "शारीरिक मानक परीक्षण",
+     "start": "not_announced",
+     "tier": "pst",
+     "verified": false,
+     "name_en": "Physical Standard Test (height/chest)",
+     "name_hi": "शारीरिक मानक परीक्षण"
+    },
+    {
+     "end": null,
+     "scored": false,
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "stage_en": "Physical Efficiency Test (qualifying run: male 4.8 km/25 min, female 2.4 km/14 min)",
+     "stage_hi": "शारीरिक दक्षता परीक्षा (पुरुष 4.8 किमी/25 मिनट, महिला 2.4 किमी/14 मिनट)",
+     "start": "2026-10-01",
+     "tier": "pet",
+     "verified": false,
+     "name_en": "Physical Efficiency Test (qualifying run: male 4.8 km/25 min, female 2.4 km/14 min)",
+     "name_hi": "शारीरिक दक्षता परीक्षा (पुरुष 4.8 किमी/25 मिनट, महिला 2.4 किमी/14 मिनट)"
+    },
+    {
+     "end": null,
+     "scored": false,
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "stage_en": "Medical examination",
+     "stage_hi": "चिकित्सा परीक्षण",
+     "start": "not_announced",
+     "tier": "medical",
+     "verified": false,
+     "name_en": "Medical examination",
+     "name_hi": "चिकित्सा परीक्षण"
+    },
+    {
+     "end": null,
+     "scored": false,
+     "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+     "stage_en": "Final result",
+     "stage_hi": "अंतिम परिणाम",
+     "start": "2026-10-14",
+     "tier": "final-result",
+     "verified": false,
+     "name_en": "Final result",
+     "name_hi": "अंतिम परिणाम"
+    }
+   ],
+   "missing_pay": {
+    "level": "missing",
+    "note_en": "Pay level/range is not stated on the allowlisted source pages checked in this run, so it stays missing rather than reusing a value from a rejected host.",
+    "range_inr": "missing",
+    "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+    "verified": false
+   }
+  },
+  {
+   "note_en": "Mirror of the official result PDF hosted on doc.sarkariresults.org.in (allowlisted host). Text was readable in this run: 565-page shortlist of registration numbers (not reproduced here). pdf_date 2026-07-31 is the 'Result Available' date shown on the SarkariResult source page. Kept verified:false because the official uppbpb.gov.in PDF text was not read.",
+   "pdf_date": "2026-07-31",
+   "pdf_title": "UP Police Constable 2025 - candidates shortlisted for DV/PST (written result)",
+   "pdf_url": "https://doc.sarkariresults.org.in/Result%20PDFShortlisted_for_DVPST_M5D7P3JX9K-merged.pdf",
+   "verified": false
+  },
+  {
+   "note_en": "Listed on the sarkariresults.org.in notice portal (get-pdf/notice-1) with upload date 31-07-2026, which is used as pdf_date. The PDF itself returned no extractable text in this run, so no cut-off values are included.",
+   "pdf_date": "2026-07-31",
+   "pdf_title": "UP Police Constable Cutoff Notice 2026",
+   "pdf_url": "https://doc.sarkariresults.org.in/Cutoff_Notice.pdf",
+   "verified": false,
+   "basis_en": "Normalised written-exam marks out of 300",
+   "cutoff_note_en": "Cut-off values are MISSING in this re-fetch: the cutoff notice PDF linked from the allowlisted pages (doc.sarkariresults.org.in/Cutoff_Notice.pdf, portal upload date 31-07-2026) returned no extractable text in this run, so no cut-off figures are included rather than reusing values from rejected hosts."
+  }
+ ],
+ "notices": [
+  {
+   "date": "2025-12-31",
+   "title_en": "Notification Advt. 07/2025 and start of online applications (32,679 posts)",
+   "type": "notice",
+   "url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "title_hi": "विज्ञापन 07/2025 और ऑनलाइन आवेदन प्रारंभ (32,679 पद)",
+   "verified": false
+  },
+  {
+   "date": "2026-01-30",
+   "title_en": "Last date to apply online and pay the exam fee",
+   "type": "notice",
+   "url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "title_hi": "ऑनलाइन आवेदन और परीक्षा शुल्क भुगतान की अंतिम तिथि",
+   "verified": false
+  },
+  {
+   "date": "2026-01-31",
+   "title_en": "Correction window opens (runs to 03/02/2026, 06 AM)",
+   "type": "notice",
+   "url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "title_hi": "संशोधन विंडो खुली (3 फरवरी 2026 सुबह 6 बजे तक)",
+   "verified": false
+  },
+  {
+   "date": "2026-06-08",
+   "title_en": "Written examination begins (8, 9 and 10 June 2026, OMR)",
+   "type": "notice",
+   "url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "title_hi": "लिखित परीक्षा प्रारंभ (8, 9 और 10 जून 2026, OMR)",
+   "verified": false
+  },
+  {
+   "date": "2026-06-20",
+   "title_en": "Provisional answer key released",
+   "type": "notice",
+   "url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "title_hi": "प्रोविजनल उत्तर कुंजी जारी",
+   "verified": false
+  },
+  {
+   "date": "2026-07-31",
+   "title_en": "Written result and cut-off notice; DV/PST shortlist published",
+   "type": "notice",
+   "url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "title_hi": "लिखित परिणाम और कट-ऑफ सूचना, DV/PST के लिए चयनित अभ्यर्थियों की सूची जारी",
+   "verified": false
+  },
+  {
+   "date": "2026-08-10",
+   "title_en": "DV/PST admit cards available",
+   "type": "notice",
+   "url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "title_hi": "DV/PST प्रवेश पत्र उपलब्ध",
+   "verified": false
+  },
+  {
+   "date": "2026-09-24",
+   "title_en": "PET admit cards available",
+   "type": "notice",
+   "url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "title_hi": "PET प्रवेश पत्र उपलब्ध",
+   "verified": false
+  },
+  {
+   "date": "2026-10-01",
+   "title_en": "PET begins",
+   "type": "notice",
+   "url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "title_hi": "PET प्रारंभ",
+   "verified": false
+  },
+  {
+   "date": "2026-10-14",
+   "title_en": "Final result declared",
+   "type": "notice",
+   "url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "title_hi": "अंतिम परिणाम घोषित",
+   "verified": false
+  },
+  {
+   "date": "2026-11-16",
+   "title_en": "Score card / normalised marks available",
+   "type": "notice",
+   "url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "title_hi": "स्कोर कार्ड और सामान्यीकृत अंक उपलब्ध",
+   "verified": false
+  },
+  {
+   "date": "2026-06-08",
+   "type": "notice",
+   "title_en": "Testbook exam pattern (written exam start date)",
+   "title_hi": "Testbook परीक्षा पैटर्न (लिखित परीक्षा की प्रारंभ तिथि)",
+   "url": "https://testbook.com/up-police-constable/syllabus-exam-pattern",
+   "verified": false
+  }
+ ],
+ "extra_facts": [
+  {
+   "id": "age-male",
+   "kind": "age",
+   "label_en": "Male age limit as on 1 July 2025",
+   "label_hi": "1 जुलाई 2025 को पुरुष आयु सीमा",
+   "value_en": "18–25",
+   "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "verified": false
+  },
+  {
+   "id": "age-female",
+   "kind": "age",
+   "label_en": "Female age limit as on 1 July 2025",
+   "label_hi": "1 जुलाई 2025 को महिला आयु सीमा",
+   "value_en": "18–28",
+   "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "verified": false
+  },
+  {
+   "id": "additional-age-relaxation",
+   "kind": "age",
+   "label_en": "Age relaxation",
+   "label_hi": "आयु में छूट",
+   "value_en": "Age relaxation extra as per UP Police PRPB Constable Recruitment Rules 2026 (as stated on the source page; the underlying relaxation notice PDF was not re-verified from the official site in this run)",
+   "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "verified": false,
+   "value_hi": "उत्तर प्रदेश पुलिस भर्ती बोर्ड के आरक्षी भर्ती नियम 2026 के अनुसार अतिरिक्त आयु छूट (स्रोत पृष्ठ पर जैसा लिखा है)"
+  },
+  {
+   "id": "fee-sc-st",
+   "kind": "fee",
+   "label_en": "SC/ST application fee",
+   "label_hi": "SC/ST आवेदन शुल्क",
+   "value_en": "₹400",
+   "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "verified": false,
+   "num": 400
+  },
+  {
+   "id": "fee-payment-mode",
+   "kind": "fee",
+   "label_en": "Payment mode",
+   "label_hi": "भुगतान का तरीका",
+   "value_en": "Cash through e-challan, debit card, credit card, net banking",
+   "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "verified": false,
+   "value_hi": "ई-चालान के माध्यम से नकद, डेबिट कार्ड, क्रेडिट कार्ड, नेट बैंकिंग"
+  },
+  {
+   "id": "vacancies-post-1",
+   "kind": "vacancies",
+   "label_en": "Constable Civil Police (Male/Female)",
+   "label_hi": "आरक्षी नागरिक पुलिस",
+   "value_en": "10,469",
+   "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "verified": false,
+   "num": 10469,
+   "group": "post: Constable Civil Police (Male/Female)"
+  },
+  {
+   "id": "vacancies-post-2",
+   "kind": "vacancies",
+   "label_en": "Constable PAC / Armed Police (Male)",
+   "label_hi": "आरक्षी पीएसी / सशस्त्र पुलिस",
+   "value_en": "15,131",
+   "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "verified": false,
+   "num": 15131,
+   "group": "post: Constable PAC / Armed Police (Male)"
+  },
+  {
+   "id": "vacancies-post-3",
+   "kind": "vacancies",
+   "label_en": "Constable Special Security Force (Male)",
+   "label_hi": "आरक्षी विशेष सुरक्षा बल",
+   "value_en": "1,341",
+   "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "verified": false,
+   "num": 1341,
+   "group": "post: Constable Special Security Force (Male)"
+  },
+  {
+   "id": "vacancies-post-4",
+   "kind": "vacancies",
+   "label_en": "Women Battalion Constable (Female)",
+   "label_hi": "महिला बटालियन आरक्षी",
+   "value_en": "2,282",
+   "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "verified": false,
+   "num": 2282,
+   "group": "post: Women Battalion Constable (Female)"
+  },
+  {
+   "id": "vacancies-post-5",
+   "kind": "vacancies",
+   "label_en": "Constable Mounted Police (Male)",
+   "label_hi": "आरक्षी घुड़सवार पुलिस",
+   "value_en": "71",
+   "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "verified": false,
+   "num": 71,
+   "group": "post: Constable Mounted Police (Male)"
+  },
+  {
+   "id": "vacancies-post-6",
+   "kind": "vacancies",
+   "label_en": "Jail Warder (Male)",
+   "label_hi": "जेल वार्डर (पुरुष)",
+   "value_en": "3,279",
+   "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "verified": false,
+   "num": 3279,
+   "group": "post: Jail Warder (Male)"
+  },
+  {
+   "id": "vacancies-post-7",
+   "kind": "vacancies",
+   "label_en": "Jail Warder (Female)",
+   "label_hi": "जेल वार्डर (महिला)",
+   "value_en": "106",
+   "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "verified": false,
+   "num": 106,
+   "group": "post: Jail Warder (Female)"
+  }
+ ],
+ "tables": [
+  {
+   "id": "vacancies-by-post-and-category",
+   "title_en": "Vacancies by post and category",
+   "title_hi": "पद और श्रेणी के अनुसार रिक्तियाँ",
+   "head_en": [
+    "Post",
+    "UR",
+    "EWS",
+    "OBC",
+    "SC",
+    "ST",
+    "Total"
+   ],
+   "head_hi": [
+    "पद",
+    "UR",
+    "EWS",
+    "OBC",
+    "SC",
+    "ST",
+    "कुल"
+   ],
+   "rows": [
+    [
+     "Constable Civil Police (Male/Female)",
+     4191,
+     1046,
+     2826,
+     2198,
+     208,
+     10469
+    ],
+    [
+     "Constable PAC / Armed Police (Male)",
+     6060,
+     1512,
+     4083,
+     3176,
+     300,
+     15131
+    ],
+    [
+     "Constable Special Security Force (Male)",
+     538,
+     134,
+     362,
+     281,
+     26,
+     1341
+    ],
+    [
+     "Women Battalion Constable (Female)",
+     916,
+     228,
+     615,
+     478,
+     45,
+     2282
+    ],
+    [
+     "Constable Mounted Police (Male)",
+     30,
+     7,
+     19,
+     14,
+     1,
+     71
+    ],
+    [
+     "Jail Warder (Male)",
+     1314,
+     327,
+     885,
+     688,
+     65,
+     3279
+    ],
+    [
+     "Jail Warder (Female)",
+     44,
+     10,
+     28,
+     22,
+     2,
+     106
+    ],
+    [
+     "Total",
+     13093,
+     3264,
+     8818,
+     6857,
+     647,
+     32679
+    ]
+   ],
+   "source_url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "verified": false
+  }
+ ],
+ "pattern": [
+  {
+   "title_en": "Written examination (OMR)",
+   "title_hi": "लिखित परीक्षा (OMR)",
+   "rows": [
+    {
+     "section_en": "All subjects",
+     "section_hi": "सभी विषय",
+     "questions": 150,
+     "marks": 300
+    }
+   ],
+   "minutes": 120,
+   "notes_en": [
+    "Offline, OMR-based, objective",
+    "Subjects: General Knowledge, General Hindi, Numerical and Mental Ability, Mental Aptitude / Intelligence / Reasoning",
+    "2 marks per correct answer",
+    "CONFLICT, unresolved from allowlisted sources: Testbook's pattern sections say 0.5 mark deducted per wrong answer, its FAQ on the same page says 0.25, and no second allowlisted source carries the figure. Task 218 had found the 2025 notification/procedure notice provides no deduction, but that reading came from a now-rejected host and was not re-verified here. No single value is used.",
+    "Testbook's own page contradicts itself on mode: its Highlights table says Online, but the note under its pattern table says objective-based OMR written exam. Offline OMR is used here because the SarkariResult source page links a Sample OMR Sheet and the exam ran on OMR.",
+    "Subject split per Testbook only (not on the SarkariResult page): the page's main table labels the first subject 'General Science' 38 questions/76 marks, while its FAQ and pattern note call the same row 'General Knowledge'. Totals 150 questions/300 marks are confirmed on both allowlisted sources.",
+    "Normalisation method and qualifying marks: missing"
+   ],
+   "notes_hi": [
+    "ऑफलाइन, OMR आधारित, वस्तुनिष्ठ",
+    "विषय: सामान्य ज्ञान, सामान्य हिंदी, संख्यात्मक एवं मानसिक योग्यता, मानसिक अभिरुचि / बुद्धि / तर्कशक्ति",
+    "प्रत्येक सही उत्तर के लिए 2 अंक",
+    "विरोधाभास — Testbook के एक ही पृष्ठ पर -0.5 और -0.25 दोनों दिए गए हैं; कोई एक मान इस्तेमाल नहीं किया गया।",
+    "Testbook की मुख्य तालिका में ऑनलाइन लिखा है और पैटर्न के नीचे OMR परीक्षा का उल्लेख है। SarkariResult पर नमूना OMR शीट उपलब्ध है।",
+    "Testbook की मुख्य तालिका में पहले विषय को सामान्य विज्ञान (38 प्रश्न, 76 अंक) कहा गया है, जबकि FAQ और पैटर्न नोट में सामान्य ज्ञान लिखा है।",
+    "सामान्यीकरण पद्धति और अर्हक अंक उपलब्ध नहीं हैं।"
+   ],
+   "source_url": "https://testbook.com/up-police-constable/syllabus-exam-pattern",
+   "verified": false
+  }
+ ],
+ "syllabus": null
+}
