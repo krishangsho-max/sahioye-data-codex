@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-cgl-2026",
+    "exam": "ssc-cgl",
+    "year": 2026,
+    "name_en": "SSC CGL 2026",
+    "name_hi": "SSC CGL 2026"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/ssc-cgl-bharti-2026-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-cgl-exam-vacancy-2026-post-wise/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-cgl-tier-1-exam-date-2026-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-cgl-exam-city-intimation-slip-2026-date/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-cgl-admit-card-2026/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-cgl-2026-answer-key-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "notification-date",
+      "kind": "other",
+      "label_en": "Notification date",
+      "label_hi": "Notification date",
+      "value_en": "21 May 2026",
+      "source_url": "https://testbook.com/news/ssc-cgl-bharti-2026-out/"
+    },
+    {
+      "id": "apply-start",
+      "kind": "other",
+      "label_en": "Apply start",
+      "label_hi": "Apply start",
+      "value_en": "21 May 2026",
+      "source_url": "https://testbook.com/news/ssc-cgl-bharti-2026-out/"
+    },
+    {
+      "id": "apply-end",
+      "kind": "other",
+      "label_en": "Apply end",
+      "label_hi": "Apply end",
+      "value_en": "22 Jun 2026 (till 11 PM)",
+      "source_url": "https://testbook.com/news/ssc-cgl-bharti-2026-out/"
+    },
+    {
+      "id": "fee-payment-last-date",
+      "kind": "other",
+      "label_en": "Fee payment last date",
+      "label_hi": "Fee payment last date",
+      "value_en": "23 Jun 2026 (till 11 PM)",
+      "source_url": "https://testbook.com/news/ssc-cgl-bharti-2026-out/"
+    },
+    {
+      "id": "correction-window",
+      "kind": "other",
+      "label_en": "Correction window",
+      "label_hi": "Correction window",
+      "value_en": "29 Jun–1 Jul 2026 (till 11 PM)",
+      "source_url": "https://testbook.com/news/ssc-cgl-bharti-2026-out/"
+    },
+    {
+      "id": "application-fee",
+      "kind": "fee",
+      "label_en": "Application fee",
+      "label_hi": "Application fee",
+      "value_en": "Rs 100 (General/OBC); free for SC, ST, women, PwBD",
+      "source_url": "https://testbook.com/news/ssc-cgl-bharti-2026-out/"
+    },
+    {
+      "id": "age-limit",
+      "kind": "age",
+      "label_en": "Age limit",
+      "label_hi": "Age limit",
+      "value_en": "18–32 years depending on post",
+      "source_url": "https://testbook.com/news/ssc-cgl-bharti-2026-out/"
+    },
+    {
+      "id": "eligibility",
+      "kind": "qualification",
+      "label_en": "Eligibility",
+      "label_hi": "Eligibility",
+      "value_en": "Graduation from a recognised university",
+      "source_url": "https://testbook.com/news/ssc-cgl-bharti-2026-out/"
+    },
+    {
+      "id": "reported-vacancies",
+      "kind": "vacancies",
+      "label_en": "Vacancies",
+      "label_hi": "Vacancies",
+      "value_en": "10,731 (revised 24 Sep 2026, from 12,256)",
+      "source_url": "https://testbook.com/news/ssc-cgl-exam-vacancy-2026-post-wise/"
+    },
+    {
+      "id": "exam-date-notice",
+      "kind": "other",
+      "label_en": "Exam date notice",
+      "label_hi": "Exam date notice",
+      "value_en": "12 Sep 2026",
+      "source_url": "https://testbook.com/news/ssc-cgl-tier-1-exam-date-2026-out/"
+    },
+    {
+      "id": "exam-date-tier1",
+      "kind": "other",
+      "label_en": "Exam date tier1",
+      "label_hi": "Exam date tier1",
+      "value_en": "30 Sep–28 Oct 2026 (exam days: 30 Sep; 1, 5–10, 12–16, 22–24, 27, 28 Oct), CBT",
+      "source_url": "https://testbook.com/news/ssc-cgl-tier-1-exam-date-2026-out/"
+    },
+    {
+      "id": "city-slip-date",
+      "kind": "other",
+      "label_en": "City slip date",
+      "label_hi": "City slip date",
+      "value_en": "21 Sep 2026",
+      "source_url": "https://testbook.com/news/ssc-cgl-exam-city-intimation-slip-2026-date/"
+    },
+    {
+      "id": "admit-card-date",
+      "kind": "other",
+      "label_en": "Admit card date",
+      "label_hi": "Admit card date",
+      "value_en": "27 Sep 2026 onwards, phased (2–3 days before each exam)",
+      "source_url": "https://testbook.com/news/ssc-cgl-admit-card-2026/"
+    },
+    {
+      "id": "answer-key-date",
+      "kind": "other",
+      "label_en": "Answer key date",
+      "label_hi": "Answer key date",
+      "value_en": "4 Nov 2026 (provisional + response sheet)",
+      "source_url": "https://testbook.com/news/ssc-cgl-2026-answer-key-out/"
+    },
+    {
+      "id": "objection-window",
+      "kind": "other",
+      "label_en": "Objection window",
+      "label_hi": "Objection window",
+      "value_en": "4 Nov 2026 (9 PM)–7 Nov 2026 (9 PM)",
+      "source_url": "https://testbook.com/news/ssc-cgl-2026-answer-key-out/"
+    },
+    {
+      "id": "objection-fee",
+      "kind": "fee",
+      "label_en": "Objection fee",
+      "label_hi": "Objection fee",
+      "value_en": "Rs 50 per question",
+      "source_url": "https://testbook.com/news/ssc-cgl-2026-answer-key-out/"
+    },
+    {
+      "id": "candidates-appeared",
+      "kind": "other",
+      "label_en": "Candidates appeared",
+      "label_hi": "Candidates appeared",
+      "value_en": "28,52,665",
+      "source_url": "https://testbook.com/news/ssc-cgl-2026-answer-key-out/"
+    },
+    {
+      "id": "marking-scheme",
+      "kind": "other",
+      "label_en": "Marking scheme",
+      "label_hi": "Marking scheme",
+      "value_en": "+2 correct, −0.50 wrong; 100 questions, 200 marks",
+      "source_url": "https://testbook.com/news/ssc-cgl-2026-answer-key-out/"
+    },
+    {
+      "id": "tier2-exam-date",
+      "kind": "other",
+      "label_en": "Tier2 exam date",
+      "label_hi": "Tier2 exam date",
+      "value_en": "December 2026 (tentative, per notification); exact date not_announced",
+      "source_url": "https://testbook.com/news/ssc-cgl-tier-1-exam-date-2026-out/"
+    },
+    {
+      "id": "result-date",
+      "kind": "other",
+      "label_en": "Result date",
+      "label_hi": "Result date",
+      "value_en": "not_announced",
+      "source_url": "https://testbook.com/news/ssc-cgl-2026-answer-key-out/"
+    },
+    {
+      "id": "final-answer-key-date",
+      "kind": "other",
+      "label_en": "Final answer key date",
+      "label_hi": "Final answer key date",
+      "value_en": "not_announced",
+      "source_url": "https://testbook.com/news/ssc-cgl-2026-answer-key-out/"
+    },
+    {
+      "id": "official-link",
+      "kind": "other",
+      "label_en": "Official link",
+      "label_hi": "Official link",
+      "value_en": "ssc.gov.in",
+      "source_url": "https://testbook.com/news/ssc-cgl-2026-answer-key-out/"
+    }
+  ]
+}
