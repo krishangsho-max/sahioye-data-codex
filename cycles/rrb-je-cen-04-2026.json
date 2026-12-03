@@ -48,6 +48,37 @@
     "total": 4487
    },
    "pdf_date": "2026-11-13"
+  },
+  {
+   "pdf_url": "https://testbook.com/news/rrb-je-answer-key-2026-out/",
+   "pdf_title": "RRB JE Answer Key 2026 Out",
+   "pdf_date": "2026-11-18",
+   "dates": [
+    {
+     "label_en": "Computer Based Examination (CBT-1)",
+     "start": "2026-10-27",
+     "end": "2026-10-28",
+     "kind": "exam"
+    },
+    {
+     "label_en": "Computer Based Examination (CBT-1, rescheduled)",
+     "start": "2026-11-02",
+     "end": null,
+     "kind": "exam"
+    },
+    {
+     "label_en": "Answer key",
+     "start": "2026-11-11",
+     "end": null,
+     "kind": "answer-key"
+    },
+    {
+     "label_en": "Objection window",
+     "start": "2026-11-11",
+     "end": "2026-11-20",
+     "kind": "objection-end"
+    }
+   ]
   }
  ],
  "notices": [
@@ -59,7 +90,16 @@
    "title_hi": "आरआरबी जेई CEN 04/2026 शुद्धिपत्र सं. 2 — रिक्तियाँ 4,487"
   }
  ],
- "extra_facts": [],
+ "extra_facts": [
+  {
+   "id": "objection-fee",
+   "kind": "fee",
+   "label_en": "Objection fee",
+   "label_hi": "आपत्ति शुल्क",
+   "value_en": "Rs 50 per question + bank charges (refundable if accepted)",
+   "source_url": "https://testbook.com/news/rrb-je-answer-key-2026-out/"
+  }
+ ],
  "tables": [],
  "pattern": [],
  "syllabus": null
