@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-steno-2026",
+    "exam": "ssc-steno",
+    "year": 2026,
+    "name_en": "SSC Stenographer 2026",
+    "name_hi": "SSC आशुलिपिक 2026"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/ssc-stenographer-revised-vacancy-2026-27-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-stenographer-answer-key-2026-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-stenographer-admit-card-2026-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "notification-date",
+      "kind": "other",
+      "label_en": "Notification date",
+      "label_hi": "Notification date",
+      "value_en": "24 Apr 2026",
+      "source_url": "https://testbook.com/news/ssc-stenographer-revised-vacancy-2026-27-out/"
+    },
+    {
+      "id": "apply-start",
+      "kind": "other",
+      "label_en": "Apply start",
+      "label_hi": "Apply start",
+      "value_en": "24 Apr 2026",
+      "source_url": "https://testbook.com/news/ssc-stenographer-revised-vacancy-2026-27-out/"
+    },
+    {
+      "id": "apply-end",
+      "kind": "other",
+      "label_en": "Apply end",
+      "label_hi": "Apply end",
+      "value_en": "15 May 2026",
+      "source_url": "https://testbook.com/news/ssc-stenographer-revised-vacancy-2026-27-out/"
+    },
+    {
+      "id": "reported-vacancies",
+      "kind": "vacancies",
+      "label_en": "Vacancies",
+      "label_hi": "Vacancies",
+      "value_en": "1,275 (Grade C 146, Grade D 1,129; revised from 1,170)",
+      "source_url": "https://testbook.com/news/ssc-stenographer-answer-key-2026-out/"
+    },
+    {
+      "id": "revised-vacancy-date",
+      "kind": "other",
+      "label_en": "Revised vacancy date",
+      "label_hi": "Revised vacancy date",
+      "value_en": "11 Aug 2026",
+      "source_url": "https://testbook.com/news/ssc-stenographer-revised-vacancy-2026-27-out/"
+    },
+    {
+      "id": "exam-date",
+      "kind": "other",
+      "label_en": "Exam date",
+      "label_hi": "Exam date",
+      "value_en": "9–15 Sep 2026 (CBT; revised, earlier 9–12 Sep)",
+      "source_url": "https://testbook.com/news/ssc-stenographer-admit-card-2026-out/"
+    },
+    {
+      "id": "city-slip-date",
+      "kind": "other",
+      "label_en": "City slip date",
+      "label_hi": "City slip date",
+      "value_en": "31 Aug 2026",
+      "source_url": "https://testbook.com/news/ssc-stenographer-admit-card-2026-out/"
+    },
+    {
+      "id": "admit-card-date",
+      "kind": "other",
+      "label_en": "Admit card date",
+      "label_hi": "Admit card date",
+      "value_en": "6 Sep 2026 onwards, per exam date",
+      "source_url": "https://testbook.com/news/ssc-stenographer-admit-card-2026-out/"
+    },
+    {
+      "id": "answer-key-date",
+      "kind": "other",
+      "label_en": "Answer key date",
+      "label_hi": "Answer key date",
+      "value_en": "23 Sep 2026 (provisional)",
+      "source_url": "https://testbook.com/news/ssc-stenographer-answer-key-2026-out/"
+    },
+    {
+      "id": "objection-window",
+      "kind": "other",
+      "label_en": "Objection window",
+      "label_hi": "Objection window",
+      "value_en": "23–26 Sep 2026 (till 11 PM on 26 Sep)",
+      "source_url": "https://testbook.com/news/ssc-stenographer-answer-key-2026-out/"
+    },
+    {
+      "id": "objection-fee",
+      "kind": "fee",
+      "label_en": "Objection fee",
+      "label_hi": "Objection fee",
+      "value_en": "Rs 50 per question",
+      "source_url": "https://testbook.com/news/ssc-stenographer-answer-key-2026-out/"
+    },
+    {
+      "id": "official-link",
+      "kind": "other",
+      "label_en": "Official link",
+      "label_hi": "Official link",
+      "value_en": "ssc.gov.in",
+      "source_url": "https://testbook.com/news/ssc-stenographer-answer-key-2026-out/"
+    }
+  ]
+}
