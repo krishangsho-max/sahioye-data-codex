@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-chsl-2025",
+    "exam": "ssc-chsl",
+    "year": 2025,
+    "name_en": "SSC CHSL 2025",
+    "name_hi": "SSC CHSL 2025"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/ssc-chsl/scorecard",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-chsl-final-result-2025-26-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "exam-date-tier2",
+      "kind": "other",
+      "label_en": "Exam date tier2",
+      "label_hi": "Exam date tier2",
+      "value_en": "10 Apr 2026",
+      "source_url": "https://testbook.com/ssc-chsl/scorecard"
+    },
+    {
+      "id": "reported-vacancies",
+      "kind": "vacancies",
+      "label_en": "Vacancies",
+      "label_hi": "Vacancies",
+      "value_en": "3,522 (LDC, JSA, DEO posts)",
+      "source_url": "https://testbook.com/news/ssc-chsl-final-result-2025-26-out/"
+    },
+    {
+      "id": "candidates-recommended",
+      "kind": "other",
+      "label_en": "Candidates recommended",
+      "label_hi": "Candidates recommended",
+      "value_en": "3,515 provisionally recommended (UR 1,674, OBC 766, SC 487, EWS 337, ST 251)",
+      "source_url": "https://testbook.com/news/ssc-chsl-final-result-2025-26-out/"
+    },
+    {
+      "id": "tier2-result-date",
+      "kind": "other",
+      "label_en": "Tier2 result date",
+      "label_hi": "Tier2 result date",
+      "value_en": "17 Aug 2026",
+      "source_url": "https://testbook.com/news/ssc-chsl-final-result-2025-26-out/"
+    },
+    {
+      "id": "sliding-process",
+      "kind": "other",
+      "label_en": "Sliding process",
+      "label_hi": "Sliding process",
+      "value_en": "1-3 Sep 2026 (venue/date/slot selection 20-22 Aug 2026)",
+      "source_url": "https://testbook.com/news/ssc-chsl-final-result-2025-26-out/"
+    }
+  ]
+}

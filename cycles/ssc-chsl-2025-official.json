@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "source_type": "official",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-chsl-2025",
+    "exam": "ssc-chsl",
+    "year": 2025,
+    "name_en": "SSC CHSL 2025",
+    "name_hi": "SSC CHSL 2025"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf",
+      "pdf_title": "SSC official PDF for SSC CHSL 2025",
+      "pdf_date": "2026-11-17"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "final-result-date",
+      "kind": "other",
+      "label_en": "Final result date",
+      "label_hi": "Final result date",
+      "value_en": "7 Oct 2026",
+      "source_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf"
+    },
+    {
+      "id": "scorecard-release-date",
+      "kind": "other",
+      "label_en": "Scorecard release date",
+      "label_hi": "Scorecard release date",
+      "value_en": "17 Nov 2026",
+      "source_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf"
+    },
+    {
+      "id": "final-answer-key-date",
+      "kind": "other",
+      "label_en": "Final answer key date",
+      "label_hi": "Final answer key date",
+      "value_en": "17 Nov 2026",
+      "source_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf"
+    },
+    {
+      "id": "download-window",
+      "kind": "other",
+      "label_en": "Download window",
+      "label_hi": "Download window",
+      "value_en": "17 Nov 2026 (11:00 PM)–16 Dec 2026 (11:00 PM)",
+      "source_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf"
+    },
+    {
+      "id": "marks-available-for",
+      "kind": "other",
+      "label_en": "Marks available for",
+      "label_hi": "Marks available for",
+      "value_en": "Both qualified and non-qualified candidates",
+      "source_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf"
+    },
+    {
+      "id": "official-notice-pdf",
+      "kind": "other",
+      "label_en": "Official notice pdf",
+      "label_hi": "Official notice pdf",
+      "value_en": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf",
+      "source_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf"
+    },
+    {
+      "id": "official-link",
+      "kind": "other",
+      "label_en": "Official link",
+      "label_hi": "Official link",
+      "value_en": "ssc.gov.in",
+      "source_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf"
+    }
+  ]
+}
