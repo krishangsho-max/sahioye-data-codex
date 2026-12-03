@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-jht-2026",
+    "exam": "ssc-jht",
+    "year": 2026,
+    "name_en": "SSC JHT 2026",
+    "name_hi": "SSC JHT 2026"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/ssc-jht-revised-vacancy-2026-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-jht-answer-key-2026/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "notification-date",
+      "kind": "other",
+      "label_en": "Notification date",
+      "label_hi": "Notification date",
+      "value_en": "23 Apr 2026",
+      "source_url": "https://testbook.com/news/ssc-jht-revised-vacancy-2026-out/"
+    },
+    {
+      "id": "apply-end",
+      "kind": "other",
+      "label_en": "Apply end",
+      "label_hi": "Apply end",
+      "value_en": "14 May 2026",
+      "source_url": "https://testbook.com/news/ssc-jht-revised-vacancy-2026-out/"
+    },
+    {
+      "id": "reported-vacancies",
+      "kind": "vacancies",
+      "label_en": "Vacancies",
+      "label_hi": "Vacancies",
+      "value_en": "318 (303 + 15 reserved for PwBD); earlier 84",
+      "source_url": "https://testbook.com/news/ssc-jht-revised-vacancy-2026-out/"
+    },
+    {
+      "id": "revised-vacancy-date",
+      "kind": "other",
+      "label_en": "Revised vacancy date",
+      "label_hi": "Revised vacancy date",
+      "value_en": "9 Jul 2026",
+      "source_url": "https://testbook.com/news/ssc-jht-revised-vacancy-2026-out/"
+    },
+    {
+      "id": "posts",
+      "kind": "other",
+      "label_en": "Posts",
+      "label_hi": "Posts",
+      "value_en": "Junior Translator, Junior Hindi Translator, Senior Translator (Pay Level 6–7)",
+      "source_url": "https://testbook.com/news/ssc-jht-revised-vacancy-2026-out/"
+    },
+    {
+      "id": "exam-date-paper1",
+      "kind": "other",
+      "label_en": "Exam date paper1",
+      "label_hi": "Exam date paper1",
+      "value_en": "8 and 13 Sep 2026",
+      "source_url": "https://testbook.com/news/ssc-jht-answer-key-2026/"
+    },
+    {
+      "id": "answer-key-date",
+      "kind": "other",
+      "label_en": "Answer key date",
+      "label_hi": "Answer key date",
+      "value_en": "21 Sep 2026 (Testbook, PW) — CONFLICT: CareerPower and Prepp say 22 Sep 2026",
+      "source_url": "https://testbook.com/news/ssc-jht-answer-key-2026/"
+    },
+    {
+      "id": "objection-window",
+      "kind": "other",
+      "label_en": "Objection window",
+      "label_hi": "Objection window",
+      "value_en": "21/22 Sep–24 Sep 2026 (closes 11 PM on 24 Sep)",
+      "source_url": "https://testbook.com/news/ssc-jht-answer-key-2026/"
+    },
+    {
+      "id": "objection-fee",
+      "kind": "fee",
+      "label_en": "Objection fee",
+      "label_hi": "Objection fee",
+      "value_en": "Rs 50 per question",
+      "source_url": "https://testbook.com/news/ssc-jht-answer-key-2026/"
+    },
+    {
+      "id": "result-date",
+      "kind": "other",
+      "label_en": "Result date",
+      "label_hi": "Result date",
+      "value_en": "not_announced",
+      "source_url": "https://testbook.com/news/ssc-jht-answer-key-2026/"
+    },
+    {
+      "id": "official-link",
+      "kind": "other",
+      "label_en": "Official link",
+      "label_hi": "Official link",
+      "value_en": "ssc.gov.in",
+      "source_url": "https://testbook.com/news/ssc-jht-answer-key-2026/"
+    }
+  ]
+}
