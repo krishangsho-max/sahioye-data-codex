@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-cgl-2025",
+    "exam": "ssc-cgl",
+    "year": 2025,
+    "name_en": "SSC CGL 2025",
+    "name_hi": "SSC CGL 2025"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/ssc-cgl-tier-2-answer-key-2025-26-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "exam-date-tier2",
+      "kind": "other",
+      "label_en": "Exam date tier2",
+      "label_hi": "Exam date tier2",
+      "value_en": "18–19 Jan 2026",
+      "source_url": "https://testbook.com/news/ssc-cgl-tier-2-answer-key-2025-26-out/"
+    },
+    {
+      "id": "final-answer-key-date",
+      "kind": "other",
+      "label_en": "Final answer key date",
+      "label_hi": "Final answer key date",
+      "value_en": "17 Jun 2026",
+      "source_url": "https://testbook.com/news/ssc-cgl-tier-2-answer-key-2025-26-out/"
+    },
+    {
+      "id": "availability-window",
+      "kind": "other",
+      "label_en": "Availability window",
+      "label_hi": "Availability window",
+      "value_en": "17 Jun 2026 (9:00 PM)–16 Jul 2026 (9:00 PM)",
+      "source_url": "https://testbook.com/news/ssc-cgl-tier-2-answer-key-2025-26-out/"
+    },
+    {
+      "id": "reported-vacancies",
+      "kind": "vacancies",
+      "label_en": "Vacancies",
+      "label_hi": "Vacancies",
+      "value_en": "14,582 Group B and Group C posts",
+      "source_url": "https://testbook.com/news/ssc-cgl-tier-2-answer-key-2025-26-out/"
+    },
+    {
+      "id": "marks-available-for",
+      "kind": "other",
+      "label_en": "Marks available for",
+      "label_hi": "Marks available for",
+      "value_en": "Both qualified and non-qualified candidates",
+      "source_url": "https://testbook.com/news/ssc-cgl-tier-2-answer-key-2025-26-out/"
+    },
+    {
+      "id": "official-link",
+      "kind": "other",
+      "label_en": "Official link",
+      "label_hi": "Official link",
+      "value_en": "ssc.gov.in",
+      "source_url": "https://testbook.com/news/ssc-cgl-tier-2-answer-key-2025-26-out/"
+    }
+  ]
+}
