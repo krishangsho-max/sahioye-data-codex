@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "source_type": "official",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-steno-ldce-2026",
+    "exam": "ssc-steno",
+    "year": 2026,
+    "name_en": "SSC Stenographer LDCE 2026",
+    "name_hi": "SSC आशुलिपिक विभागीय प्रतियोगी परीक्षा 2026"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
+      "pdf_title": "SSC official PDF for SSC Stenographer LDCE 2026",
+      "pdf_date": "2026-11-17"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "official-link",
+      "kind": "other",
+      "label_en": "Official link",
+      "label_hi": "Official link",
+      "value_en": "ssc.gov.in; notification PDF https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
+      "source_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf"
+    }
+  ]
+}
