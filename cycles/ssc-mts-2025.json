@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-mts-2025",
+    "exam": "ssc-mts",
+    "year": 2025,
+    "name_en": "SSC MTS and Havaldar 2025",
+    "name_hi": "SSC MTS and Havaldar 2025"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/ssc-mts-havaldar-vacancy-2025-26-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "final-vacancy-total",
+      "kind": "vacancies",
+      "label_en": "Final vacancy total",
+      "label_hi": "Final vacancy total",
+      "value_en": "8,859 (MTS 7,841 + Havaldar 1,018), up from 7,948 tentative",
+      "source_url": "https://testbook.com/news/ssc-mts-havaldar-vacancy-2025-26-out/"
+    },
+    {
+      "id": "final-vacancy-release",
+      "kind": "other",
+      "label_en": "Final vacancy release",
+      "label_hi": "Final vacancy release",
+      "value_en": "27 Nov 2026 (Telegraph India, Prepp) — CONFLICT: Testbook page says 30 Nov 2026",
+      "source_url": "https://testbook.com/news/ssc-mts-havaldar-vacancy-2025-26-out/"
+    },
+    {
+      "id": "mts-vacancies",
+      "kind": "other",
+      "label_en": "Mts vacancies",
+      "label_hi": "Mts vacancies",
+      "value_en": "7,841: 6,863 (age 18–25) + 978 (age 18–27)",
+      "source_url": "https://testbook.com/news/ssc-mts-havaldar-vacancy-2025-26-out/"
+    },
+    {
+      "id": "havaldar-vacancies",
+      "kind": "other",
+      "label_en": "Havaldar vacancies",
+      "label_hi": "Havaldar vacancies",
+      "value_en": "1,018 across 26 zones/commissionerates/directorates; highest Mumbai Customs 491, then Pune 63, Chandigarh 61",
+      "source_url": "https://testbook.com/news/ssc-mts-havaldar-vacancy-2025-26-out/"
+    },
+    {
+      "id": "category-split",
+      "kind": "other",
+      "label_en": "Category split",
+      "label_hi": "Category split",
+      "value_en": "UR 4,066, OBC 2,203, EWS 947, SC 950, ST 693",
+      "source_url": "https://testbook.com/news/ssc-mts-havaldar-vacancy-2025-26-out/"
+    },
+    {
+      "id": "esm-pwd",
+      "kind": "other",
+      "label_en": "Esm pwd",
+      "label_hi": "Esm pwd",
+      "value_en": "ESM 822; OH 93, HH 99, VH 74, other PwD 73",
+      "source_url": "https://testbook.com/news/ssc-mts-havaldar-vacancy-2025-26-out/"
+    },
+    {
+      "id": "state-most-vacancies",
+      "kind": "other",
+      "label_en": "State most vacancies",
+      "label_hi": "State most vacancies",
+      "value_en": "Delhi, 3,684 across both age groups (3,130 in 18–25 + 554 in 18–27)",
+      "source_url": "https://testbook.com/news/ssc-mts-havaldar-vacancy-2025-26-out/"
+    },
+    {
+      "id": "official-link",
+      "kind": "other",
+      "label_en": "Official link",
+      "label_hi": "Official link",
+      "value_en": "ssc.gov.in",
+      "source_url": "https://testbook.com/news/ssc-mts-havaldar-vacancy-2025-26-out/"
+    }
+  ]
+}
