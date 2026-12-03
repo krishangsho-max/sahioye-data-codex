@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-steno-2025",
+    "exam": "ssc-steno",
+    "year": 2025,
+    "name_en": "SSC Stenographer 2025",
+    "name_hi": "SSC Stenographer 2025"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/ssc-stenographer-score-card-2026-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "scorecard-release",
+      "kind": "other",
+      "label_en": "Scorecard release",
+      "label_hi": "Scorecard release",
+      "value_en": "7 Oct 2026 (6:00 PM)",
+      "source_url": "https://testbook.com/news/ssc-stenographer-score-card-2026-out/"
+    },
+    {
+      "id": "scorecard-last-date",
+      "kind": "other",
+      "label_en": "Scorecard last date",
+      "label_hi": "Scorecard last date",
+      "value_en": "6 Nov 2026 (6:00 PM)",
+      "source_url": "https://testbook.com/news/ssc-stenographer-score-card-2026-out/"
+    },
+    {
+      "id": "final-result-date",
+      "kind": "other",
+      "label_en": "Final result date",
+      "label_hi": "Final result date",
+      "value_en": "25 Aug 2026",
+      "source_url": "https://testbook.com/news/ssc-stenographer-score-card-2026-out/"
+    },
+    {
+      "id": "candidates-recommended",
+      "kind": "other",
+      "label_en": "Candidates recommended",
+      "label_hi": "Candidates recommended",
+      "value_en": "1,715 (Grade C 232, Grade D 1,483)",
+      "source_url": "https://testbook.com/news/ssc-stenographer-score-card-2026-out/"
+    },
+    {
+      "id": "official-link",
+      "kind": "other",
+      "label_en": "Official link",
+      "label_hi": "Official link",
+      "value_en": "ssc.gov.in (login with Registered ID + Password)",
+      "source_url": "https://testbook.com/news/ssc-stenographer-score-card-2026-out/"
+    }
+  ]
+}
