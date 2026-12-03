@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-selection-post-14",
+    "exam": "ssc-selection-post",
+    "year": 2026,
+    "name_en": "SSC Selection Post Phase-XIV 2026",
+    "name_hi": "SSC चयन पद चरण-XIV 2026"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/ssc-phase-14-answer-key-2026-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "exam-date",
+      "kind": "other",
+      "label_en": "Exam date",
+      "label_hi": "Exam date",
+      "value_en": "16–26 Sep 2026 (Matriculation, Higher Secondary, Graduation levels)",
+      "source_url": "https://testbook.com/news/ssc-phase-14-answer-key-2026-out/"
+    },
+    {
+      "id": "answer-key-provisional-date",
+      "kind": "other",
+      "label_en": "Answer key provisional date",
+      "label_hi": "Answer key provisional date",
+      "value_en": "9 Oct 2026",
+      "source_url": "https://testbook.com/news/ssc-phase-14-answer-key-2026-out/"
+    },
+    {
+      "id": "objection-window",
+      "kind": "other",
+      "label_en": "Objection window",
+      "label_hi": "Objection window",
+      "value_en": "9 Oct 2026 (4:00 PM)–12 Oct 2026 (4:00 PM)",
+      "source_url": "https://testbook.com/news/ssc-phase-14-answer-key-2026-out/"
+    },
+    {
+      "id": "objection-fee",
+      "kind": "fee",
+      "label_en": "Objection fee",
+      "label_hi": "Objection fee",
+      "value_en": "Rs 50 per question",
+      "source_url": "https://testbook.com/news/ssc-phase-14-answer-key-2026-out/"
+    },
+    {
+      "id": "candidates-appeared",
+      "kind": "other",
+      "label_en": "Candidates appeared",
+      "label_hi": "Candidates appeared",
+      "value_en": "4.5 lakh",
+      "source_url": "https://testbook.com/news/ssc-phase-14-answer-key-2026-out/"
+    },
+    {
+      "id": "result-date",
+      "kind": "other",
+      "label_en": "Result date",
+      "label_hi": "Result date",
+      "value_en": "not_announced (page says result expected November 2026 — no announced date)",
+      "source_url": "https://testbook.com/news/ssc-phase-14-answer-key-2026-out/"
+    },
+    {
+      "id": "official-link",
+      "kind": "other",
+      "label_en": "Official link",
+      "label_hi": "Official link",
+      "value_en": "ssc.gov.in",
+      "source_url": "https://testbook.com/news/ssc-phase-14-answer-key-2026-out/"
+    }
+  ]
+}
