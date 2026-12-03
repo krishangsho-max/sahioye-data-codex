@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "rrb-alp-cen-01-2026",
+    "exam": "rrb-alp",
+    "year": 2026,
+    "name_en": "RRB Assistant Loco Pilot CEN 01/2026",
+    "name_hi": "आरआरबी सहायक लोको पायलट CEN 01/2026"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/rrb-alp-notification-2026-pdf-out/",
+      "pdf_title": "RRB ALP Notification 2026 (CEN 01/2026)",
+      "dates": [
+        {
+          "label_en": "Dates for submission of online applications",
+          "start": "2026-05-15",
+          "end": "2026-06-14"
+        },
+        {
+          "label_en": "Last date for fee payment",
+          "start": "2026-06-16",
+          "end": null
+        },
+        {
+          "label_en": "Correction window",
+          "start": "2026-06-17",
+          "end": "2026-06-26"
+        },
+        {
+          "label_en": "Computer Based Examination (CBT-1)",
+          "start": "2026-11-03",
+          "end": "2026-11-05",
+          "kind": "exam"
+        }
+      ],
+      "vacancies": {
+        "total": 14627
+      },
+      "age": {
+        "min": 18,
+        "max": 30
+      },
+      "fee": {
+        "general": 500,
+        "exempt": "SC/ST/Ex-Servicemen/Female/Transgender/Minorities/EBC: Rs 250 (Rs 400 / Rs 250 refunded after CBT-1)"
+      },
+      "qualification_en": "Matriculation (10th) + ITI (NCVT/SCVT) in relevant trades, or 3-year Engineering Diploma, or Engineering Degree.",
+      "stages": [
+        {
+          "name_en": "CBT-1"
+        },
+        {
+          "name_en": "CBT-2"
+        },
+        {
+          "name_en": "CBAT"
+        },
+        {
+          "name_en": "Document Verification"
+        },
+        {
+          "name_en": "Medical Examination"
+        }
+      ]
+    },
+    {
+      "pdf_url": "https://testbook.com/news/rrb-alp-new-vacancy-2026-increased/",
+      "pdf_title": "RRB ALP New Vacancy 2026 Increased",
+      "pdf_date": "2026-11-11"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/rrb-alp-total-form-fill-up-2026/",
+      "pdf_title": "RRB ALP Total Form Fill Up 2026",
+      "pdf_date": "2026-11-10"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/rrb-alp-answer-key-2026-cbt-1/",
+      "pdf_title": "RRB ALP Answer Key 2026 CBT-1"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/rrb-alp-cbt-1-hall-ticket-2026/",
+      "pdf_title": "RRB ALP CBT-1 Hall Ticket 2026"
+    }
+  ],
+  "notices": [
+    {
+      "date": "2026-11-10",
+      "type": "corrigendum",
+      "title_en": "RRB ALP CEN 01/2026 Corrigendum No. 1 — vacancies revised to 14,627",
+      "url": "https://testbook.com/news/rrb-alp-new-vacancy-2026-increased/"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "notification-date",
+      "kind": "date",
+      "label_en": "Notification date",
+      "label_hi": "अधिसूचना तिथि",
+      "value_en": "14 May 2026",
+      "source_url": "https://testbook.com/news/rrb-alp-notification-2026-pdf-out/"
+    },
+    {
+      "id": "total-applications",
+      "kind": "count",
+      "label_en": "Total applications",
+      "label_hi": "कुल आवेदन",
+      "value_en": "840944 (paid applications)",
+      "source_url": "https://testbook.com/news/rrb-alp-total-form-fill-up-2026/"
+    },
+    {
+      "id": "admit-card-date",
+      "kind": "date",
+      "label_en": "Admit card date",
+      "label_hi": "प्रवेश पत्र तिथि",
+      "value_en": "30 Oct 2026 onwards (staggered per exam date)",
+      "source_url": "https://testbook.com/news/rrb-alp-cbt-1-hall-ticket-2026/"
+    },
+    {
+      "id": "city-slip-date",
+      "kind": "date",
+      "label_en": "City intimation slip date",
+      "label_hi": "शहर सूचना पर्ची तिथि",
+      "value_en": "From 24 Oct 2026 onwards",
+      "source_url": "https://testbook.com/news/rrb-alp-cbt-1-hall-ticket-2026/"
+    },
+    {
+      "id": "answer-key-date",
+      "kind": "date",
+      "label_en": "Answer key date",
+      "label_hi": "उत्तर कुंजी तिथि",
+      "value_en": "12 Nov 2026 (link active from 7:00 PM)",
+      "source_url": "https://testbook.com/news/rrb-alp-answer-key-2026-cbt-1/"
+    },
+    {
+      "id": "objection-window",
+      "kind": "date",
+      "label_en": "Objection window",
+      "label_hi": "आपत्ति अवधि",
+      "value_en": "12-19 Nov 2026, closing 11:59 PM",
+      "source_url": "https://testbook.com/news/rrb-alp-answer-key-2026-cbt-1/"
+    },
+    {
+      "id": "objection-fee",
+      "kind": "fee",
+      "label_en": "Objection fee",
+      "label_hi": "आपत्ति शुल्क",
+      "value_en": "Rs 50 per question + bank charges (refundable if objection accepted)",
+      "source_url": "https://testbook.com/news/rrb-alp-answer-key-2026-cbt-1/"
+    },
+    {
+      "id": "marking",
+      "kind": "marking",
+      "label_en": "Marking scheme",
+      "label_hi": "अंकन योजना",
+      "value_en": "CBT-1: +1 correct, -1/3 wrong; 75 questions, 75 marks, 60 min",
+      "source_url": "https://testbook.com/news/rrb-alp-cbt-1-hall-ticket-2026/"
+    },
+    {
+      "id": "result-date",
+      "kind": "date",
+      "label_en": "Result date",
+      "label_hi": "परिणाम तिथि",
+      "value_en": "December 2026 (expected; exact date not_announced)",
+      "source_url": "https://testbook.com/news/rrb-alp-answer-key-2026-cbt-1/"
+    },
+    {
+      "id": "application-status-date",
+      "kind": "date",
+      "label_en": "Application status date",
+      "label_hi": "आवेदन स्थिति तिथि",
+      "value_en": "22 Aug 2026",
+      "source_url": "https://testbook.com/news/rrb-alp-notification-2026-pdf-out/"
+    },
+    {
+      "id": "official-link",
+      "kind": "link",
+      "label_en": "Official link",
+      "label_hi": "आधिकारिक लिंक",
+      "value_en": "rrb.indianrailways.gov.in; answer-key portal https://rrb.digialm.com/",
+      "source_url": "https://testbook.com/news/rrb-alp-answer-key-2026-cbt-1/"
+    }
+  ],
+  "tables": [
+    {
+      "id": "vacancies-by-category",
+      "title_en": "Vacancies by category",
+      "title_hi": "श्रेणीवार रिक्तियां",
+      "columns_en": [
+        "Category",
+        "Vacancies"
+      ],
+      "rows": [
+        {
+          "category_en": "UR",
+          "vacancies": 6032
+        },
+        {
+          "category_en": "SC",
+          "vacancies": 2309
+        },
+        {
+          "category_en": "ST",
+          "vacancies": 1259
+        },
+        {
+          "category_en": "OBC",
+          "vacancies": 3662
+        },
+        {
+          "category_en": "EWS",
+          "vacancies": 1365
+        }
+      ],
+      "source_url": "https://testbook.com/news/rrb-alp-new-vacancy-2026-increased/"
+    }
+  ],
+  "pattern": [],
+  "syllabus": null
+}
