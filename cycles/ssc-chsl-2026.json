@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-chsl-2026",
+    "exam": "ssc-chsl",
+    "year": 2026,
+    "name_en": "SSC CHSL 2026",
+    "name_hi": "SSC CHSL 2026"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/ssc-chsl-notification-2026-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-chsl-tier-1-admit-card-2026/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "notification-date",
+      "kind": "other",
+      "label_en": "Notification date",
+      "label_hi": "Notification date",
+      "value_en": "7 Sep 2026",
+      "source_url": "https://testbook.com/news/ssc-chsl-notification-2026-out/"
+    },
+    {
+      "id": "reported-vacancies",
+      "kind": "vacancies",
+      "label_en": "Vacancies",
+      "label_hi": "Vacancies",
+      "value_en": "2,536 (tentative) for LDC/JSA and DEO/DEO Grade A, Group C",
+      "source_url": "https://testbook.com/news/ssc-chsl-notification-2026-out/"
+    },
+    {
+      "id": "apply-start",
+      "kind": "other",
+      "label_en": "Apply start",
+      "label_hi": "Apply start",
+      "value_en": "7 Sep 2026",
+      "source_url": "https://testbook.com/news/ssc-chsl-notification-2026-out/"
+    },
+    {
+      "id": "apply-end",
+      "kind": "other",
+      "label_en": "Apply end",
+      "label_hi": "Apply end",
+      "value_en": "7 Oct 2026",
+      "source_url": "https://testbook.com/news/ssc-chsl-notification-2026-out/"
+    },
+    {
+      "id": "fee-payment-last-date",
+      "kind": "other",
+      "label_en": "Fee payment last date",
+      "label_hi": "Fee payment last date",
+      "value_en": "8 Oct 2026",
+      "source_url": "https://testbook.com/news/ssc-chsl-notification-2026-out/"
+    },
+    {
+      "id": "correction-window",
+      "kind": "other",
+      "label_en": "Correction window",
+      "label_hi": "Correction window",
+      "value_en": "14–16 Oct 2026",
+      "source_url": "https://testbook.com/news/ssc-chsl-notification-2026-out/"
+    },
+    {
+      "id": "application-fee",
+      "kind": "fee",
+      "label_en": "Application fee",
+      "label_hi": "Application fee",
+      "value_en": "Rs 100 for General/OBC; exempt for women, SC, ST, PwBD, EWS (male), ex-servicemen",
+      "source_url": "https://testbook.com/news/ssc-chsl-notification-2026-out/"
+    },
+    {
+      "id": "age-limit",
+      "kind": "age",
+      "label_en": "Age limit",
+      "label_hi": "Age limit",
+      "value_en": "18–27 years as on 1 Aug 2026",
+      "source_url": "https://testbook.com/news/ssc-chsl-notification-2026-out/"
+    },
+    {
+      "id": "eligibility",
+      "kind": "qualification",
+      "label_en": "Eligibility",
+      "label_hi": "Eligibility",
+      "value_en": "Class 12 pass (12th Science with Maths for some DEO/DEO Grade A posts)",
+      "source_url": "https://testbook.com/news/ssc-chsl-notification-2026-out/"
+    },
+    {
+      "id": "exam-date-tier1",
+      "kind": "other",
+      "label_en": "Exam date tier1",
+      "label_hi": "Exam date tier1",
+      "value_en": "3–31 Dec 2026 (18 exam days: 3, 4, 5, 14–19, 21–24, 26, 28–31 Dec), CBT, 60 min",
+      "source_url": "https://testbook.com/news/ssc-chsl-tier-1-admit-card-2026/"
+    },
+    {
+      "id": "city-slip-date",
+      "kind": "other",
+      "label_en": "City slip date",
+      "label_hi": "City slip date",
+      "value_en": "23 Nov 2026",
+      "source_url": "https://testbook.com/news/ssc-chsl-tier-1-admit-card-2026/"
+    },
+    {
+      "id": "admit-card-date",
+      "kind": "other",
+      "label_en": "Admit card date",
+      "label_hi": "Admit card date",
+      "value_en": "30 Nov 2026 onwards, phase-wise",
+      "source_url": "https://testbook.com/news/ssc-chsl-tier-1-admit-card-2026/"
+    },
+    {
+      "id": "candidates",
+      "kind": "other",
+      "label_en": "Candidates",
+      "label_hi": "Candidates",
+      "value_en": "15,71,342",
+      "source_url": "https://testbook.com/news/ssc-chsl-tier-1-admit-card-2026/"
+    },
+    {
+      "id": "official-link",
+      "kind": "other",
+      "label_en": "Official link",
+      "label_hi": "Official link",
+      "value_en": "ssc.gov.in",
+      "source_url": "https://testbook.com/news/ssc-chsl-notification-2026-out/"
+    }
+  ]
+}
