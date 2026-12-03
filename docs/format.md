@@ -28,6 +28,23 @@ Allowed domains include their subdomains. Each URL must match the allowlist for 
 | Official, SSC | `ssc.gov.in`, `nic.in` |
 | Official, RRB | `rrb*.gov.in`, `indianrailways.gov.in`, `nic.in` |
 
+## Format v1 validator rules
+
+The importer enforces these rules in [`checks/import-cycles.mjs`](../checks/import-cycles.mjs).
+
+- **Exam.** Use `exam: null` for an existing exam. An exam object requires non-blank strings for
+  `name_en`, `name_hi`, `short_en`, and `short_hi`. Its `level` must be one of `10th`, `12th`,
+  `graduate`, `diploma`, or `mixed`.
+- **Documents.** Every `documents[]` entry requires a real publication date in `pdf_date`, as a
+  `YYYY-MM-DD` string. Omitting the field or setting it to `null` fails validation.
+- **Notices.** Every `notices[]` entry requires both `title_en` and `title_hi` as non-blank strings.
+- **Extra facts.** Every `extra_facts[]` entry must use a `kind` from `FACT_KINDS` — `vacancies`,
+  `fee`, `age`, `qualification`, `stages`, `pay`, or `other`.
+- **Tables.** Each table requires non-blank `title_en` and `title_hi`. The `head_en` and `head_hi`
+  properties must be non-empty arrays of non-blank strings with the same number of columns.
+  The `rows` array must contain at least one row. Each row is an array with one cell per column,
+  in header order. Cells may be strings or numbers.
+
 ## G1 checks
 
 - Dates use real ISO calendar days (`YYYY-MM-DD`). The application end must be on or after its start.
