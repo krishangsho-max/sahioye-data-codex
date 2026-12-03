@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "rrb-paramedical-cen-05-2026",
+    "exam": "rrb-paramedical",
+    "year": 2026,
+    "name_en": "RRB Paramedical CEN 05/2026",
+    "name_hi": "आरआरबी पैरामेडिकल CEN 05/2026"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/rrb-paramedical-answer-key-2026-out/",
+      "pdf_title": "RRB Paramedical Answer Key 2026",
+      "dates": [
+        {
+          "label_en": "Computer Based Examination (Day 1)",
+          "start": "2026-11-23",
+          "end": null,
+          "kind": "exam"
+        },
+        {
+          "label_en": "Computer Based Examination (Day 2)",
+          "start": "2026-11-25",
+          "end": null,
+          "kind": "exam"
+        }
+      ],
+      "vacancies": {
+        "total": 590
+      }
+    },
+    {
+      "pdf_url": "https://testbook.com/news/rrb-paramedical-admit-card-2026-out-cen-05-2026/",
+      "pdf_title": "RRB Paramedical Admit Card 2026 (CEN 05/2026)"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/rrb-paramedical-city-intimation-slip-2026-link/",
+      "pdf_title": "RRB Paramedical City Intimation Slip 2026",
+      "pdf_date": "2026-11-15"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/rrb-paramedical-new-exam-date-2026-out/",
+      "pdf_title": "RRB Paramedical New Exam Date 2026",
+      "pdf_date": "2026-11-13"
+    }
+  ],
+  "notices": [
+    {
+      "date": "2026-10-18",
+      "type": "notice",
+      "title_en": "RRB Paramedical CEN 05/2026 exam schedule notice",
+      "url": "https://testbook.com/news/rrb-paramedical-new-exam-date-2026-out/"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "admit-card-date",
+      "kind": "date",
+      "label_en": "Admit card date",
+      "label_hi": "प्रवेश पत्र तिथि",
+      "value_en": "19 Nov 2026 (23 Nov exam); 21 Nov 2026 (25 Nov exam)",
+      "source_url": "https://testbook.com/news/rrb-paramedical-admit-card-2026-out-cen-05-2026/"
+    },
+    {
+      "id": "city-slip-date",
+      "kind": "date",
+      "label_en": "City intimation slip date",
+      "label_hi": "शहर सूचना पर्ची तिथि",
+      "value_en": "14 Nov 2026 (23 Nov exam); 15 Nov 2026 (25 Nov exam)",
+      "source_url": "https://testbook.com/news/rrb-paramedical-city-intimation-slip-2026-link/"
+    },
+    {
+      "id": "answer-key-status",
+      "kind": "status",
+      "label_en": "Answer key status",
+      "label_hi": "उत्तर कुंजी स्थिति",
+      "value_en": "Awaited (link inactive)",
+      "source_url": "https://testbook.com/news/rrb-paramedical-answer-key-2026-out/"
+    },
+    {
+      "id": "answer-key-date",
+      "kind": "date",
+      "label_en": "Answer key date",
+      "label_hi": "उत्तर कुंजी तिथि",
+      "value_en": "2nd week of Dec 2026 (expected; exact date not_announced)",
+      "source_url": "https://testbook.com/news/rrb-paramedical-answer-key-2026-out/"
+    },
+    {
+      "id": "marking",
+      "kind": "marking",
+      "label_en": "Marking scheme",
+      "label_hi": "अंकन योजना",
+      "value_en": "+1 correct, -1/3 wrong, 0 unattempted; 100 questions / 100 marks",
+      "source_url": "https://testbook.com/news/rrb-paramedical-answer-key-2026-out/"
+    },
+    {
+      "id": "result-date",
+      "kind": "date",
+      "label_en": "Result date",
+      "label_hi": "परिणाम तिथि",
+      "value_en": "January 2027 (expected; exact date not_announced)",
+      "source_url": "https://testbook.com/news/rrb-paramedical-answer-key-2026-out/"
+    },
+    {
+      "id": "official-link",
+      "kind": "link",
+      "label_en": "Official link",
+      "label_hi": "आधिकारिक लिंक",
+      "value_en": "rrb.indianrailways.gov.in; answer-key portal rrb.digialm.com",
+      "source_url": "https://testbook.com/news/rrb-paramedical-answer-key-2026-out/"
+    }
+  ],
+  "tables": [],
+  "pattern": [],
+  "syllabus": null
+}
