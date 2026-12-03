@@ -8,7 +8,7 @@ import { pathToFileURL } from "node:url";
 export const MAX_BYTES = 300_000;
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const SYNC_REF = /^sync\/g1-[0-9a-f]{7,40}$/;
-const SYNC_PATH = /^(?:AGENTS\.md|docs\/format\.md|\.github\/workflows\/(?:data-check|merge-fetch|import-bridge)\.yml|(?:checks|scripts)\/.+|ref\/content\/(?:ssc|rrb|upsc)\/(?:exams\.json|cycles\/[^/]+\.json))$/;
+const SYNC_PATH = /^(?:AGENTS\.md|docs\/format\.md|\.github\/workflows\/(?:data-check|merge-fetch|import-bridge)\.yml|(?:checks|scripts)\/.+|ref\/content\/(?:ssc|rrb|upsc|ibps)\/(?:exams\.json|cycles\/[^/]+\.json))$/;
 
 export function checkChanges(changes, read, { dir = "cycles", sync = false } = {}) {
   const folder = dir.replace(/\/+$/, "");

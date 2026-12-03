@@ -4,7 +4,7 @@
  "exam": "rrb-je",
  "year": 2026,
  "name": { "en": "RRB JE 2026 (CEN 04/2026)", "hi": "RRB JE 2026 (CEN 04/2026)" },
- "updatedAt": "2026-11-29",
+ "updatedAt": "2026-12-04",
  "sources": {
   "P": {
    "title": { "en": "RRB portal: notices of CEN 04/2026", "hi": "RRB पोर्टल: CEN 04/2026 की सूचनाएँ" },
@@ -110,6 +110,20 @@
    "url": "https://pareeksha.in/rrb-je/exam-pattern",
    "official": false,
    "site": "pareeksha.in"
+  },
+  "P1": {
+   "title": { "en": "RRB JE Admit Card 2026 Out", "hi": "RRB JE Admit Card 2026 Out" },
+   "url": "https://testbook.com/news/rrb-je-admit-card-2026-out-hall-ticket-download-link-active/",
+   "date": "2026-10-30",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "P3": {
+   "title": { "en": "RRB JE Answer Key 2026 Out", "hi": "RRB JE Answer Key 2026 Out" },
+   "url": "https://testbook.com/news/rrb-je-answer-key-2026-out/",
+   "date": "2026-11-18",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -165,6 +179,14 @@
    "source": "N5"
   },
   {
+   "id": "rrb-je-2026.city-slip",
+   "kind": "city-slip",
+   "label": { "en": "Exam city slip", "hi": "परीक्षा शहर पर्ची" },
+   "start": "2026-10-17",
+   "verified": false,
+   "source": "P1"
+  },
+  {
    "id": "rrb-je-2026.admit-card-cbt-1",
    "kind": "admit-card",
    "label": { "en": "CBT-1 admit card", "hi": "CBT-1 प्रवेश पत्र" },
@@ -172,6 +194,22 @@
    "tier": "cbt-1",
    "verified": true,
    "source": "P"
+  },
+  {
+   "id": "rrb-je-2026.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2026-10-23",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "rrb-je-2026.admit-card-2",
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2026-10-24",
+   "verified": false,
+   "source": "P1"
   },
   {
    "id": "rrb-je-2026.exam-cbt-1",
@@ -185,6 +223,31 @@
    "source": "G"
   },
   {
+   "id": "rrb-je-2026.exam",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2026-10-27",
+   "end": "2026-10-28",
+   "verified": false,
+   "source": "P3"
+  },
+  {
+   "id": "rrb-je-2026.admit-card-3",
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2026-10-30",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "rrb-je-2026.exam-2",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2026-11-02",
+   "verified": false,
+   "source": "P3"
+  },
+  {
    "id": "rrb-je-2026.answer-key-cbt-1",
    "kind": "answer-key",
    "label": { "en": "CBT-1 answer key", "hi": "CBT-1 उत्तर कुंजी" },
@@ -193,6 +256,23 @@
    "tier": "cbt-1",
    "verified": true,
    "source": "N8"
+  },
+  {
+   "id": "rrb-je-2026.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer key", "hi": "उत्तर कुंजी" },
+   "start": "2026-11-11",
+   "verified": false,
+   "source": "P3"
+  },
+  {
+   "id": "rrb-je-2026.objection-end",
+   "kind": "objection-end",
+   "label": { "en": "Last date for objections", "hi": "आपत्ति की अंतिम तिथि" },
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "verified": false,
+   "source": "P3"
   },
   {
    "id": "rrb-je-2026.objection-end-cbt-1",
@@ -205,12 +285,12 @@
    "source": "AG"
   },
   {
-    "id": "rrb-je-2026.application-status",
-    "kind": "other",
-    "label": { "en": "Application status", "hi": "आवेदन स्थिति" },
-    "start": "2026-10-07",
-    "verified": false,
-    "source": "SR"
+   "id": "rrb-je-2026.application-status",
+   "kind": "other",
+   "label": { "en": "Application status", "hi": "आवेदन स्थिति" },
+   "start": "2026-10-07",
+   "verified": false,
+   "source": "SR"
   },
   {
    "id": "rrb-je-2026.result",
@@ -302,6 +382,14 @@
    "value": { "en": "A-3, B-1, B-2 or C-1, depending on the post.", "hi": "पद के अनुसार A-3, B-1, B-2 या C-1।" },
    "verified": false,
    "source": "PK"
+  },
+  {
+   "id": "rrb-je-2026.objection-fee",
+   "kind": "fee",
+   "label": { "en": "Objection fee", "hi": "आपत्ति शुल्क" },
+   "value": "Rs 50 per question + bank charges (refundable if accepted)",
+   "verified": false,
+   "source": "P3"
   }
  ],
  "notices": [

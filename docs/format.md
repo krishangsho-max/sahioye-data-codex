@@ -1,7 +1,7 @@
 # Cycle file format v1
 
 A data PR adds or edits JSON under `cycles/`. Each file contains one cycle object and is named
-`<cycle-id>.json` or `<cycle-id>-<part>.json` for a partial update. SSC, RRB and UPSC use this format.
+`<cycle-id>.json` or `<cycle-id>-<part>.json` for a partial update. SSC, RRB, UPSC and IBPS use this format.
 A partial update carries the cycle metadata and just the blocks it supplies. Omitted values leave existing data in place.
 
 ## Fields
@@ -20,7 +20,7 @@ A partial update carries the cycle metadata and just the blocks it supplies. Omi
 | `syllabus` | An object or null. The cycle preview leaves syllabus data to its separate mapping. |
 
 Every `source_url` must be declared by a document or notice in the same file. Use HTTP(S) URLs.
-Allowed domains include their subdomains. Each URL must match the allowlist for the file's `source_type`.
+Allowed subdomains depend on the board. Each URL must match the allowlist for the file's `source_type`.
 
 | Source type | Allowed domains |
 | --- | --- |
@@ -28,12 +28,22 @@ Allowed domains include their subdomains. Each URL must match the allowlist for 
 | Official, SSC | `ssc.gov.in`, `nic.in` |
 | Official, RRB | `rrb*.gov.in`, `indianrailways.gov.in`, `nic.in` |
 | Official, UPSC | `upsc.gov.in`, `upsconline.nic.in` |
+| Official, IBPS | `ibps.in`, `ibpsreg.ibps.in` (apply portal) |
 
 For `upsc-cse`, use `kind: "exam"` and `tier: "interview"` for interview dates.
 List descriptive Mains papers as pattern rows with marks and omit `questions` when the source
 provides no fixed count. Record qualifying-paper treatment in the bilingual pattern notes.
 For vacancy splits, use `kind: "vacancies"` and groups of the form `service: <service>`
 or `post: <post>`. Keep the overall vacancy total ungrouped.
+
+For `ibps-po`, use `kind: "exam"` and `tier: "interview"` for interview dates.
+Record the non-qualifying Personality Test in `stages`.
+List the Mains descriptive paper as a pattern row with `questions: 2` and `marks: 25`.
+Use `kind: "vacancies"` and groups of the form `bank: <bank>` for bank-wise splits.
+Keep the overall vacancy total ungrouped.
+IBPS never releases an answer key, so omit answer-key and objection dates.
+Only official `ibps.in` sources can verify records. Use `ibpsreg.ibps.in` for apply links.
+Result and scorecard links can expire after their display window.
 
 ## Format v1 validator rules
 

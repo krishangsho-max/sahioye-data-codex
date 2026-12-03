@@ -4,7 +4,7 @@
  "exam": "rrb-technician",
  "year": 2026,
  "name": { "en": "RRB Technician 2026 (CEN 02/2026)", "hi": "RRB तकनीशियन 2026 (CEN 02/2026)" },
- "updatedAt": "2026-11-29",
+ "updatedAt": "2026-12-04",
  "sources": {
   "P": {
    "title": { "en": "RRB portal: notices of CEN 02/2026", "hi": "RRB पोर्टल: CEN 02/2026 की सूचनाएँ" },
@@ -79,6 +79,13 @@
    "url": "https://guidely.in/exams/railway/rrb-technician-vacancy",
    "official": false,
    "site": "guidely.in"
+  },
+  "P1": {
+   "title": { "en": "RRB Technician Grade 1 3 Answer Key 2026", "hi": "RRB Technician Grade 1 3 Answer Key 2026" },
+   "url": "https://testbook.com/news/rrb-technician-grade-1-3-answer-key-2026/",
+   "date": "2026-10-17",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -265,6 +272,14 @@
    "value": { "en": "Grade I (Signal): B-1. Grade III depends on the trade: Track Machine A-3, Crane Driver B-2, open-line trades B-1, workshop and production-unit trades C-1.", "hi": "ग्रेड I (सिग्नल): B-1। ग्रेड III में ट्रेड के अनुसार मानक हैं: ट्रैक मशीन A-3, क्रेन चालक B-2, ओपन लाइन ट्रेड B-1 और वर्कशॉप व उत्पादन इकाई के ट्रेड C-1।" },
    "verified": false,
    "source": "GDV"
+  },
+  {
+   "id": "rrb-technician-2026.objection-fee",
+   "kind": "fee",
+   "label": { "en": "Objection fee", "hi": "आपत्ति शुल्क" },
+   "value": "Rs 50 per question + bank charges (refundable if accepted)",
+   "verified": false,
+   "source": "P1"
   }
  ],
  "notices": [
@@ -711,6 +726,26 @@
      "",
      "Grade III Total",
      "7002"
+    ]
+   ],
+   "verified": false,
+   "source": "TB"
+  },
+  {
+   "id": "rrb-technician-2026.vacancies-by-grade",
+   "title": { "en": "Vacancies by grade", "hi": "ग्रेडवार रिक्तियां" },
+   "head": [
+    { "en": "Grade", "hi": "ग्रेड" },
+    { "en": "Vacancies", "hi": "रिक्तियाँ" }
+   ],
+   "rows": [
+    [
+     "Technician Grade I Signal",
+     323
+    ],
+    [
+     "Technician Grade III",
+     7002
     ]
    ],
    "verified": false,

@@ -4,7 +4,7 @@
  "exam": "rrb-paramedical",
  "year": 2026,
  "name": { "en": "RRB Paramedical 2026 (CEN 05/2026)", "hi": "RRB पैरामेडिकल 2026 (CEN 05/2026)" },
- "updatedAt": "2026-11-29",
+ "updatedAt": "2026-12-04",
  "sources": {
   "P": {
    "title": { "en": "RRB portal: notices of CEN 05/2026", "hi": "RRB पोर्टल: CEN 05/2026 की सूचनाएँ" },
@@ -53,6 +53,27 @@
    "url": "https://guidely.in/exams/railway/rrb-paramedical",
    "official": false,
    "site": "guidely.in"
+  },
+  "P1": {
+   "title": { "en": "RRB Paramedical Answer Key 2026", "hi": "RRB Paramedical Answer Key 2026" },
+   "url": "https://testbook.com/news/rrb-paramedical-answer-key-2026-out/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "P2": {
+   "title": { "en": "RRB Paramedical Admit Card 2026 (CEN 05/2026)", "hi": "RRB Paramedical Admit Card 2026 (CEN 05/2026)" },
+   "url": "https://testbook.com/news/rrb-paramedical-admit-card-2026-out-cen-05-2026/",
+   "date": "2026-11-24",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "P3": {
+   "title": { "en": "RRB Paramedical City Intimation Slip 2026", "hi": "RRB Paramedical City Intimation Slip 2026" },
+   "url": "https://testbook.com/news/rrb-paramedical-city-intimation-slip-2026-link/",
+   "date": "2026-11-15",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -115,6 +136,14 @@
    "source": "N4"
   },
   {
+   "id": "rrb-paramedical-2026.city-slip-2",
+   "kind": "city-slip",
+   "label": { "en": "Exam city slip", "hi": "परीक्षा शहर पर्ची" },
+   "start": "2026-11-15",
+   "verified": false,
+   "source": "P3"
+  },
+  {
    "id": "rrb-paramedical-2026.admit-card",
    "kind": "admit-card",
    "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
@@ -122,6 +151,14 @@
    "note": { "en": "E-call letters for the 23 November exam from 19 November; for the 25 November exam from 21 November.", "hi": "23 नवंबर की परीक्षा के ई-कॉल लेटर 19 नवंबर से; 25 नवंबर की परीक्षा के 21 नवंबर से।" },
    "verified": true,
    "source": "P"
+  },
+  {
+   "id": "rrb-paramedical-2026.admit-card-2",
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2026-11-21",
+   "verified": false,
+   "source": "P2"
   },
   {
    "id": "rrb-paramedical-2026.exam",
@@ -146,6 +183,14 @@
    "label": { "en": "Result", "hi": "परिणाम" },
    "verified": false,
    "source": "N1"
+  },
+  {
+   "id": "rrb-paramedical-2026.exam-2",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2026-11-25",
+   "verified": false,
+   "source": "P1"
   }
  ],
  "facts": [
