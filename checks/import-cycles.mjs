@@ -19,6 +19,7 @@ export const BOARDS = {
   rrb: { name: "RRB", hosts: [/(^|\.)rrbcdg\.gov\.in$/, /(^|\.)rrbapply\.gov\.in$/, /(^|\.)indianrailways\.gov\.in$/, /(^|\.)rrb[a-z0-9-]*\.gov\.in$/, /(^|\.)nic\.in$/] },
   upsc: { name: "UPSC", hosts: [/(^|\.)upsc\.gov\.in$/, /^upsconline\.nic\.in$/] },
   ibps: { name: "IBPS", hosts: [/^ibps\.in$/, /^ibpsreg\.ibps\.in$/] },
+  uppolice: { name: "UP Police", hosts: [/^uppbpb\.gov\.in$/, /^(apply\.)?upprpb\.in$/] },
 };
 /** The board part of an exam or cycle id ("rrb-ntpc-2099" -> "rrb"), or null. */
 export const boardOf = (id) => {
@@ -72,6 +73,7 @@ const VERIFIED_SITE = {
   rrb: /^https?:\/\/(([a-z0-9-]+\.)*rrb[a-z0-9-]*\.gov\.in|rrb\.indianrailways\.gov\.in)(\/|$)/i,
   upsc: /^https?:\/\/([a-z0-9-]+\.)*upsc\.gov\.in(\/|$)/i,
   ibps: /^https?:\/\/ibps\.in(\/|$)/i,
+  uppolice: /^https?:\/\/uppbpb\.gov\.in(\/|$)/i,
 };
 
 function allowedUrl(url, sourceType, board) {

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "exams": [
+    {
+      "id": "uppolice-constable",
+      "name": { "en": "UP Police Constable", "hi": "यूपी पुलिस कांस्टेबल" },
+      "short": { "en": "UP Police Constable", "hi": "यूपी पुलिस कांस्टेबल" },
+      "level": "12th"
+    }
+  ]
+}

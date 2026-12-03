@@ -1,7 +1,7 @@
 # Cycle file format v1
 
 A data PR adds or edits JSON under `cycles/`. Each file contains one cycle object and is named
-`<cycle-id>.json` or `<cycle-id>-<part>.json` for a partial update. SSC, RRB, UPSC and IBPS use this format.
+`<cycle-id>.json` or `<cycle-id>-<part>.json` for a partial update. SSC, RRB, UPSC, IBPS and UP Police use this format.
 A partial update carries the cycle metadata and just the blocks it supplies. Omitted values leave existing data in place.
 
 ## Fields
@@ -29,6 +29,7 @@ Allowed subdomains depend on the board. Each URL must match the allowlist for th
 | Official, RRB | `rrb*.gov.in`, `indianrailways.gov.in`, `nic.in` |
 | Official, UPSC | `upsc.gov.in`, `upsconline.nic.in` |
 | Official, IBPS | `ibps.in`, `ibpsreg.ibps.in` (apply portal) |
+| Official, UP Police | `uppbpb.gov.in`, `upprpb.in` and `apply.upprpb.in` (apply links only) |
 
 For `upsc-cse`, use `kind: "exam"` and `tier: "interview"` for interview dates.
 List descriptive Mains papers as pattern rows with marks and omit `questions` when the source
@@ -44,6 +45,22 @@ Keep the overall vacancy total ungrouped.
 IBPS never releases an answer key, so omit answer-key and objection dates.
 Only official `ibps.in` sources can verify records. Use `ibpsreg.ibps.in` for apply links.
 Result and scorecard links can expire after their display window.
+
+For `uppolice-constable`, the stages described in issue #69 are the written exam, document
+verification and Physical Standard Test (DV/PST), Physical Efficiency Test (PET), medical
+examination and final merit. Omit an interview stage. Record DV/PST and PET in `stages` and
+treat PET as qualifying only.
+
+The study describes a written pattern of 150 questions, 300 marks and 120 minutes with no
+negative marking. Omit subject-wise `questions` where the notice provides no count.
+Use `kind: "vacancies"` and groups of the form `post: <post>` for post-wise splits.
+Keep the overall vacancy total ungrouped. Record provisional and final answer keys and
+the objection window when supplied. Treat result and scorecard links as windowed links
+that expire.
+
+The study details in issue #69 are unverified. Check them against the official notification
+before adding the first cycle. Only official `uppbpb.gov.in` sources can verify records.
+Use `upprpb.in` and `apply.upprpb.in` only for apply links.
 
 ## Format v1 validator rules
 
