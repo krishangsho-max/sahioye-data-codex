@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-gd-2026",
+    "exam": "ssc-gd",
+    "year": 2026,
+    "name_en": "SSC GD Constable 2026",
+    "name_hi": "SSC GD कांस्टेबल 2026"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/ssc-gd-answer-key-2026-link-active/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-gd-result-2026-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-gd-final-answer-key-2026-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-gd-pet-pst-admit-card-2026-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-gd-constable-merit-list-2026-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "reported-vacancies",
+      "kind": "vacancies",
+      "label_en": "Vacancies",
+      "label_hi": "Vacancies",
+      "value_en": "25,487 (23,467 male, 2,020 female)",
+      "source_url": "https://testbook.com/news/ssc-gd-answer-key-2026-link-active/"
+    },
+    {
+      "id": "exam-date-cbt",
+      "kind": "other",
+      "label_en": "Exam date cbt",
+      "label_hi": "Exam date cbt",
+      "value_en": "27 Apr–30 May 2026",
+      "source_url": "https://testbook.com/news/ssc-gd-result-2026-out/"
+    },
+    {
+      "id": "answer-key-provisional-date",
+      "kind": "other",
+      "label_en": "Answer key provisional date",
+      "label_hi": "Answer key provisional date",
+      "value_en": "15 Jun 2026 (6:00 PM)",
+      "source_url": "https://testbook.com/news/ssc-gd-answer-key-2026-link-active/"
+    },
+    {
+      "id": "objection-window",
+      "kind": "other",
+      "label_en": "Objection window",
+      "label_hi": "Objection window",
+      "value_en": "15 Jun 2026 (6:00 PM)–20 Jun 2026 (6:00 PM)",
+      "source_url": "https://testbook.com/news/ssc-gd-answer-key-2026-link-active/"
+    },
+    {
+      "id": "objection-fee",
+      "kind": "fee",
+      "label_en": "Objection fee",
+      "label_hi": "Objection fee",
+      "value_en": "Rs 50 per question",
+      "source_url": "https://testbook.com/news/ssc-gd-answer-key-2026-link-active/"
+    },
+    {
+      "id": "result-date-cbt",
+      "kind": "other",
+      "label_en": "Result date cbt",
+      "label_hi": "Result date cbt",
+      "value_en": "12 Oct 2026",
+      "source_url": "https://testbook.com/news/ssc-gd-result-2026-out/"
+    },
+    {
+      "id": "revised-result-date",
+      "kind": "other",
+      "label_en": "Revised result date",
+      "label_hi": "Revised result date",
+      "value_en": "23 Oct 2026 (revised lists for female List-I and male List-II, category clarification; no change in selection)",
+      "source_url": "https://testbook.com/news/ssc-gd-result-2026-out/"
+    },
+    {
+      "id": "candidates-shortlisted-pet-pst",
+      "kind": "other",
+      "label_en": "Candidates shortlisted pet pst",
+      "label_hi": "Candidates shortlisted pet pst",
+      "value_en": "1,97,408 (15,782 female; 1,81,251 male other than SSF; 375 male SSF)",
+      "source_url": "https://testbook.com/news/ssc-gd-result-2026-out/"
+    },
+    {
+      "id": "candidates-appeared-cbt",
+      "kind": "other",
+      "label_en": "Candidates appeared cbt",
+      "label_hi": "Candidates appeared cbt",
+      "value_en": "21,56,776 (of 48,83,309 applicants)",
+      "source_url": "https://testbook.com/news/ssc-gd-result-2026-out/"
+    },
+    {
+      "id": "cutoff-marks",
+      "kind": "other",
+      "label_en": "Cutoff marks",
+      "label_hi": "Cutoff marks",
+      "value_en": "Released with result on 12 Oct 2026 (category-wise, state-wise)",
+      "source_url": "https://testbook.com/news/ssc-gd-result-2026-out/"
+    },
+    {
+      "id": "final-answer-key-date",
+      "kind": "other",
+      "label_en": "Final answer key date",
+      "label_hi": "Final answer key date",
+      "value_en": "3 Nov 2026",
+      "source_url": "https://testbook.com/news/ssc-gd-final-answer-key-2026-out/"
+    },
+    {
+      "id": "scorecard-date",
+      "kind": "other",
+      "label_en": "Scorecard date",
+      "label_hi": "Scorecard date",
+      "value_en": "3 Nov 2026",
+      "source_url": "https://testbook.com/news/ssc-gd-final-answer-key-2026-out/"
+    },
+    {
+      "id": "download-window",
+      "kind": "other",
+      "label_en": "Download window",
+      "label_hi": "Download window",
+      "value_en": "3 Nov 2026 (5:00 PM)–17 Nov 2026 (5:00 PM); not available after",
+      "source_url": "https://testbook.com/news/ssc-gd-final-answer-key-2026-out/"
+    },
+    {
+      "id": "pet-pst-exam-dates",
+      "kind": "other",
+      "label_en": "Pet pst exam dates",
+      "label_hi": "Pet pst exam dates",
+      "value_en": "26 Nov-11 Dec 2026 (tentative; Testbook table; page text elsewhere says 12 Dec — conflict)",
+      "source_url": "https://testbook.com/news/ssc-gd-pet-pst-admit-card-2026-out/"
+    },
+    {
+      "id": "pet-pst-admit-card-date",
+      "kind": "other",
+      "label_en": "Pet pst admit card date",
+      "label_hi": "Pet pst admit card date",
+      "value_en": "12 Nov 2026",
+      "source_url": "https://testbook.com/news/ssc-gd-pet-pst-admit-card-2026-out/"
+    },
+    {
+      "id": "merit-list-revision",
+      "kind": "other",
+      "label_en": "Merit list revision",
+      "label_hi": "Merit list revision",
+      "value_en": "Revised result 23 Oct 2026 after CAT order 25 Sep 2025 (one-question correction); 2,187 female candidates held back by court order, not in the list",
+      "source_url": "https://testbook.com/news/ssc-gd-constable-merit-list-2026-out/"
+    },
+    {
+      "id": "official-link",
+      "kind": "other",
+      "label_en": "Official link",
+      "label_hi": "Official link",
+      "value_en": "ssc.gov.in",
+      "source_url": "https://testbook.com/news/ssc-gd-final-answer-key-2026-out/"
+    }
+  ]
+}
