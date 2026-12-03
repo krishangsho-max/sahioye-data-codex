@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-steno-ldce-2025",
+    "exam": "ssc-steno",
+    "year": 2025,
+    "name_en": "SSC Stenographer LDCE 2025",
+    "name_hi": "SSC आशुलिपिक विभागीय प्रतियोगी परीक्षा 2025"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/ssc-stenographer-ldce-final-answer-key-2025-26/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "final-answer-key-date",
+      "kind": "other",
+      "label_en": "Final answer key date",
+      "label_hi": "Final answer key date",
+      "value_en": "17 Sep 2026 (6 PM)",
+      "source_url": "https://testbook.com/news/ssc-stenographer-ldce-final-answer-key-2025-26/"
+    },
+    {
+      "id": "availability-window",
+      "kind": "other",
+      "label_en": "Availability window",
+      "label_hi": "Availability window",
+      "value_en": "17 Sep–2 Oct 2026 (till 6 PM)",
+      "source_url": "https://testbook.com/news/ssc-stenographer-ldce-final-answer-key-2025-26/"
+    },
+    {
+      "id": "result-date-cbt",
+      "kind": "other",
+      "label_en": "Result date cbt",
+      "label_hi": "Result date cbt",
+      "value_en": "25 Aug 2026",
+      "source_url": "https://testbook.com/news/ssc-stenographer-ldce-final-answer-key-2025-26/"
+    },
+    {
+      "id": "official-link",
+      "kind": "other",
+      "label_en": "Official link",
+      "label_hi": "Official link",
+      "value_en": "ssc.gov.in (login with Roll Number + Password)",
+      "source_url": "https://testbook.com/news/ssc-stenographer-ldce-final-answer-key-2025-26/"
+    }
+  ]
+}
