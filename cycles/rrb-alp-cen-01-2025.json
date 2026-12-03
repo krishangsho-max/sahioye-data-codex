@@ -79,7 +79,7 @@
   "extra_facts": [
     {
       "id": "cbt1-result-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "CBT-1 result date",
       "label_hi": "सीबीटी-1 परिणाम तिथि",
       "value_en": "12 Jun 2026",
@@ -87,7 +87,7 @@
     },
     {
       "id": "admit-card-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Admit card date",
       "label_hi": "प्रवेश पत्र तिथि",
       "value_en": "4 days before exam (CBT-1); CBT-2 admit card 24 Jul 2026",
@@ -95,7 +95,7 @@
     },
     {
       "id": "result-date-cbt2",
-      "kind": "date",
+      "kind": "other",
       "label_en": "CBT-2 result date",
       "label_hi": "सीबीटी-2 परिणाम तिथि",
       "value_en": "1 Oct 2026",
@@ -103,7 +103,7 @@
     },
     {
       "id": "cbat-re-exam-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "CBAT re-exam date",
       "label_hi": "सीबीएटी पुनः परीक्षा तिथि",
       "value_en": "12 Nov 2026 (4 postponed centres + technical cases)",
@@ -111,7 +111,7 @@
     },
     {
       "id": "final-result-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Final result date",
       "label_hi": "अंतिम परिणाम तिथि",
       "value_en": "not_announced (CBAT result awaited as of late Nov 2026)",
@@ -119,7 +119,7 @@
     },
     {
       "id": "official-link",
-      "kind": "link",
+      "kind": "other",
       "label_en": "Official link",
       "label_hi": "आधिकारिक लिंक",
       "value_en": "Results on regional RRB sites, e.g. rrbcdg.gov.in",
