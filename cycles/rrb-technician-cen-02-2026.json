@@ -28,11 +28,13 @@
           "end": "2026-10-09",
           "kind": "exam"
         }
-      ]
+      ],
+      "pdf_date": "2026-10-15"
     },
     {
       "pdf_url": "https://testbook.com/news/rrb-technician-admit-card-2026-link-active/",
-      "pdf_title": "RRB Technician Admit Card 2026"
+      "pdf_title": "RRB Technician Admit Card 2026",
+      "pdf_date": "2026-10-02"
     }
   ],
   "notices": [
@@ -40,13 +42,14 @@
       "date": "2026-10-16",
       "type": "corrigendum",
       "title_en": "RRB Technician CEN 02/2026 Corrigendum No. 1 — vacancies revised to 7,325",
-      "url": "https://testbook.com/news/rrb-technician-vacancy-2026-zone-wise/"
+      "url": "https://testbook.com/news/rrb-technician-vacancy-2026-zone-wise/",
+      "title_hi": "आरआरबी तकनीशियन CEN 02/2026 शुद्धिपत्र संख्या 1 — संशोधित रिक्तियाँ 7,325"
     }
   ],
   "extra_facts": [
     {
       "id": "notification-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Notification date",
       "label_hi": "अधिसूचना तिथि",
       "value_en": "29 Jun 2026",
@@ -54,7 +57,7 @@
     },
     {
       "id": "admit-card-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Admit card date",
       "label_hi": "प्रवेश पत्र तिथि",
       "value_en": "2 Oct 2026 onwards (staggered, 4 days before each exam date)",
@@ -62,7 +65,7 @@
     },
     {
       "id": "answer-key-date",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Answer key date",
       "label_hi": "उत्तर कुंजी तिथि",
       "value_en": "15 Oct 2026",
@@ -70,7 +73,7 @@
     },
     {
       "id": "objection-window",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Objection window",
       "label_hi": "आपत्ति अवधि",
       "value_en": "Till 22 Oct 2026",
@@ -86,7 +89,7 @@
     },
     {
       "id": "marking",
-      "kind": "marking",
+      "kind": "other",
       "label_en": "Marking scheme",
       "label_hi": "अंकन योजना",
       "value_en": "+1 correct, -1/3 wrong, 0 unattempted",
@@ -94,7 +97,7 @@
     },
     {
       "id": "official-link",
-      "kind": "link",
+      "kind": "other",
       "label_en": "Official link",
       "label_hi": "आधिकारिक लिंक",
       "value_en": "https://rrb.digialm.com/; regional RRB sites",
@@ -106,21 +109,25 @@
       "id": "vacancies-by-grade",
       "title_en": "Vacancies by grade",
       "title_hi": "ग्रेडवार रिक्तियां",
-      "columns_en": [
+      "rows": [
+        [
+          "Technician Grade I Signal",
+          323
+        ],
+        [
+          "Technician Grade III",
+          7002
+        ]
+      ],
+      "source_url": "https://testbook.com/news/rrb-technician-vacancy-2026-zone-wise/",
+      "head_en": [
         "Grade",
         "Vacancies"
       ],
-      "rows": [
-        {
-          "grade_en": "Technician Grade I Signal",
-          "vacancies": 323
-        },
-        {
-          "grade_en": "Technician Grade III",
-          "vacancies": 7002
-        }
-      ],
-      "source_url": "https://testbook.com/news/rrb-technician-vacancy-2026-zone-wise/"
+      "head_hi": [
+        "ग्रेड",
+        "रिक्तियाँ"
+      ]
     }
   ],
   "pattern": [],
