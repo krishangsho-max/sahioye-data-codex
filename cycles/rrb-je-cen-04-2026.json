@@ -1,0 +1,66 @@
+{
+ "version": 1,
+ "source_type": "competitor",
+ "exam": null,
+ "cycle": {
+  "id": "rrb-je-cen-04-2026",
+  "exam": "rrb-je",
+  "year": 2026,
+  "name_en": "RRB Junior Engineer / DMS / CMA CEN 04/2026",
+  "name_hi": "आरआरबी जूनियर इंजीनियर / डीएमएस / सीएमए CEN 04/2026"
+ },
+ "documents": [
+  {
+   "pdf_url": "https://testbook.com/news/rrb-je-admit-card-2026-out-hall-ticket-download-link-active/",
+   "pdf_title": "RRB JE Admit Card 2026 Out",
+   "pdf_date": "2026-10-30",
+   "dates": [
+    {
+     "label_en": "City intimation slip",
+     "start": "2026-10-17",
+     "end": null,
+     "kind": "city-slip"
+    },
+    {
+     "label_en": "Admit card (27 Oct exam)",
+     "start": "2026-10-23",
+     "end": null,
+     "kind": "admit-card"
+    },
+    {
+     "label_en": "Admit card (28 Oct exam)",
+     "start": "2026-10-24",
+     "end": null,
+     "kind": "admit-card"
+    },
+    {
+     "label_en": "Revised admit card (2 Nov exam)",
+     "start": "2026-10-30",
+     "end": null,
+     "kind": "admit-card"
+    }
+   ]
+  },
+  {
+   "pdf_url": "https://testbook.com/news/rrb-je-form-fill-up-2026/",
+   "pdf_title": "RRB JE Form Fill Up 2026",
+   "vacancies": {
+    "total": 4487
+   },
+   "pdf_date": "2026-11-13"
+  }
+ ],
+ "notices": [
+  {
+   "date": "2026-11-04",
+   "type": "notice",
+   "title_en": "RRB JE CEN 04/2026 Corrigendum No. 2 — vacancies 4,487",
+   "url": "https://testbook.com/news/rrb-je-form-fill-up-2026/",
+   "title_hi": "आरआरबी जेई CEN 04/2026 शुद्धिपत्र सं. 2 — रिक्तियाँ 4,487"
+  }
+ ],
+ "extra_facts": [],
+ "tables": [],
+ "pattern": [],
+ "syllabus": null
+}
