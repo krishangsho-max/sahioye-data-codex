@@ -36,13 +36,14 @@
       "date": "2026-11-30",
       "type": "notice",
       "title_en": "RRB NTPC Undergraduate CEN 07/2026 indicative exam notice",
-      "url": "https://testbook.com/news/rrb-ntpc-ug-exam-date-2026-kab-hogi/"
+      "url": "https://testbook.com/news/rrb-ntpc-ug-exam-date-2026-kab-hogi/",
+      "title_hi": "आरआरबी एनटीपीसी स्नातक-पूर्व CEN 07/2026 परीक्षा की सांकेतिक सूचना"
     }
   ],
   "extra_facts": [
     {
       "id": "exam-date-cbt1",
-      "kind": "date",
+      "kind": "other",
       "label_en": "CBT-1 exam date",
       "label_hi": "सीबीटी-1 परीक्षा तिथि",
       "value_en": "First week of Jan 2027 (tentative / indicative; exact dates not_announced)",
@@ -50,7 +51,7 @@
     },
     {
       "id": "city-slip",
-      "kind": "date",
+      "kind": "other",
       "label_en": "City intimation slip",
       "label_hi": "शहर सूचना पर्ची",
       "value_en": "About 10 days before the exam",
@@ -58,7 +59,7 @@
     },
     {
       "id": "admit-card",
-      "kind": "date",
+      "kind": "other",
       "label_en": "Admit card",
       "label_hi": "प्रवेश पत्र",
       "value_en": "About 4 days before the exam (exact date not_announced)",
@@ -66,7 +67,7 @@
     },
     {
       "id": "official-link",
-      "kind": "link",
+      "kind": "other",
       "label_en": "Official link",
       "label_hi": "आधिकारिक लिंक",
       "value_en": "rrb.indianrailways.gov.in",
@@ -78,29 +79,33 @@
       "id": "vacancies-by-post",
       "title_en": "Vacancies by post",
       "title_hi": "पदवार रिक्तियां",
-      "columns_en": [
+      "rows": [
+        [
+          "Commercial cum Ticket Clerk",
+          700
+        ],
+        [
+          "Accounts Clerk cum Typist",
+          200
+        ],
+        [
+          "Junior Clerk cum Typist",
+          600
+        ],
+        [
+          "Trains Clerk",
+          188
+        ]
+      ],
+      "source_url": "https://testbook.com/news/rrb-ntpc-ug-exam-date-2026-kab-hogi/",
+      "head_en": [
         "Post",
         "Vacancies"
       ],
-      "rows": [
-        {
-          "post_en": "Commercial cum Ticket Clerk",
-          "vacancies": 700
-        },
-        {
-          "post_en": "Accounts Clerk cum Typist",
-          "vacancies": 200
-        },
-        {
-          "post_en": "Junior Clerk cum Typist",
-          "vacancies": 600
-        },
-        {
-          "post_en": "Trains Clerk",
-          "vacancies": 188
-        }
-      ],
-      "source_url": "https://testbook.com/news/rrb-ntpc-ug-exam-date-2026-kab-hogi/"
+      "head_hi": [
+        "पद",
+        "रिक्तियाँ"
+      ]
     }
   ],
   "pattern": [
