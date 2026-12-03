@@ -5,7 +5,7 @@
  "year": 2026,
  "name": { "en": "SSC CPO 2026", "hi": "SSC CPO 2026" },
  "lead": { "en": "Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026. Applications are closed; Paper I is being held 23 to 28 Nov 2026.", "hi": "दिल्ली पुलिस और केंद्रीय सशस्त्र पुलिस बल में उप-निरीक्षक परीक्षा, 2026। आवेदन बंद हो चुके हैं; पेपर I 23 से 28 नवंबर 2026 तक हो रहा है।" },
- "updatedAt": "2026-11-24",
+ "updatedAt": "2026-12-03",
  "sources": {
   "N1": {
    "title": { "en": "CPO 2026 notification (English)", "hi": "CPO 2026 अधिसूचना (अंग्रेज़ी)" },
@@ -62,13 +62,17 @@
    "site": "guidely.in"
   },
   "P4": {
-    "title": {
-      "en": "SSC CPO 2026 re-exam notice",
-      "hi": "SSC CPO 2026 पुनः परीक्षा सूचना"
-    },
-    "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_for_re-exam_SICPO_2026_27112026.pdf",
-    "date": "2026-11-27",
-    "official": true
+   "title": { "en": "SSC CPO 2026 re-exam notice", "hi": "SSC CPO 2026 पुनः परीक्षा सूचना" },
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_for_re-exam_SICPO_2026_27112026.pdf",
+   "date": "2026-11-27",
+   "official": true
+  },
+  "P5": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-cpo-notification-2026-out/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -129,17 +133,14 @@
    "source": "P3"
   },
   {
-    "id": "ssc-cpo-2026.exam-tier-1-reexam",
-    "kind": "exam",
-    "label": {
-      "en": "Paper I re-exam",
-      "hi": "पेपर I पुनः परीक्षा"
-    },
-    "start": "2026-12-02",
-    "note": { "en": "Only for candidates of Shift-I on 26 Nov 2026; that shift was cancelled.", "hi": "केवल 26 नवंबर 2026 की शिफ्ट-I के उम्मीदवारों के लिए; वह शिफ्ट रद्द हुई थी।" },
-    "tier": "paper-1",
-    "verified": true,
-    "source": "P4"
+   "id": "ssc-cpo-2026.exam-tier-1-reexam",
+   "kind": "exam",
+   "label": { "en": "Paper I re-exam", "hi": "पेपर I पुनः परीक्षा" },
+   "start": "2026-12-02",
+   "note": { "en": "Only for candidates of Shift-I on 26 Nov 2026; that shift was cancelled.", "hi": "केवल 26 नवंबर 2026 की शिफ्ट-I के उम्मीदवारों के लिए; वह शिफ्ट रद्द हुई थी।" },
+   "tier": "paper-1",
+   "verified": true,
+   "source": "P4"
   },
   {
    "id": "ssc-cpo-2026.city-slip-paper-1",
@@ -162,16 +163,13 @@
    "source": "S1"
   },
   {
-    "id": "ssc-cpo-2026.admit-card-paper-1-reexam",
-    "kind": "admit-card",
-    "label": {
-      "en": "Paper I re-exam admit card",
-      "hi": "पेपर I पुनः परीक्षा प्रवेश पत्र"
-    },
-    "start": "2026-11-28",
-    "tier": "paper-1",
-    "verified": true,
-    "source": "P4"
+   "id": "ssc-cpo-2026.admit-card-paper-1-reexam",
+   "kind": "admit-card",
+   "label": { "en": "Paper I re-exam admit card", "hi": "पेपर I पुनः परीक्षा प्रवेश पत्र" },
+   "start": "2026-11-28",
+   "tier": "paper-1",
+   "verified": true,
+   "source": "P4"
   },
   {
    "id": "ssc-cpo-2026.answer-key-paper-1",
@@ -339,6 +337,38 @@
    "shortLabel": { "en": "Stages", "hi": "चरण" },
    "verified": false,
    "source": "N1"
+  },
+  {
+   "id": "ssc-cpo-2026.reported-vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "Vacancies" },
+   "value": "1,871 (tentative): Delhi Police SI 317 (205 male, 112 female), SI (GD) CAPFs 1,320 (BSF 457, CISF 250, CRPF 254, ITBP 187, SSB 172), SI (Fire) CISF 234; male 1,612, female 259",
+   "verified": false,
+   "source": "P5"
+  },
+  {
+   "id": "ssc-cpo-2026.eligibility",
+   "kind": "qualification",
+   "label": { "en": "Eligibility", "hi": "Eligibility" },
+   "value": "Bachelor's degree in any discipline",
+   "verified": false,
+   "source": "P5"
+  },
+  {
+   "id": "ssc-cpo-2026.age-limit",
+   "kind": "age",
+   "label": { "en": "Age limit", "hi": "Age limit" },
+   "value": "20–25 years (SI Fire: 18–30 years)",
+   "verified": false,
+   "source": "P5"
+  },
+  {
+   "id": "ssc-cpo-2026.selection-process",
+   "kind": "stages",
+   "label": { "en": "Selection process", "hi": "Selection process" },
+   "value": "Paper 1, PET/PST, Paper 2, medical exam, document verification",
+   "verified": false,
+   "source": "P5"
   }
  ],
  "notices": [

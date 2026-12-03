@@ -4,7 +4,7 @@
  "exam": "ssc-cpo",
  "year": 2025,
  "name": { "en": "SSC CPO SI 2025", "hi": "SSC CPO SI 2025" },
- "updatedAt": "2026-11-26",
+ "updatedAt": "2026-12-03",
  "sources": {
   "S1": {
    "title": { "en": "SSC CPO SI 2025 on sarkariresult.com", "hi": "SSC CPO SI 2025 on sarkariresult.com" },
@@ -109,6 +109,13 @@
    "title": { "en": "Paper 2 Exam City Notice", "hi": "Paper 2 Exam City Notice" },
    "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_18112026.pdf",
    "official": true
+  },
+  "P3": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-cpo-pet-pst-result-2026-out/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -350,6 +357,14 @@
    "value": "Bachelor's degree from a recognised university or equivalent",
    "verified": true,
    "source": "L16"
+  },
+  {
+   "id": "ssc-cpo-2025.reported-vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "Vacancies" },
+   "value": "3,073 Sub-Inspector posts in Delhi Police and CAPFs (2025 cycle figure — differs from 1,871 for the 2026 cycle)",
+   "verified": false,
+   "source": "P3"
   }
  ],
  "notices": [

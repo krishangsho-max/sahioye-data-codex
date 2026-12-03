@@ -172,6 +172,13 @@
     "note": { "en": "Revised application status.", "hi": "संशोधित आवेदन स्थिति।" },
     "verified": false,
     "source": "SR"
+  },
+  {
+   "id": "rrb-alp-2026.result",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "verified": false,
+   "source": "N1"
   }
  ],
  "facts": [

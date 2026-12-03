@@ -1,20 +1,17 @@
-# Checks every data branch and pull request. Synced from sahioye (data-repo/); do not edit here.
-# - Push to a data/** branch: run the check; when it is green and the branch has no pull request,
-#   open one (arena cannot open pull requests itself).
-# - Pull request into main (Codex, Antigravity): run the check.
+# Synced from sahioye. Keep G1 free of cross-repository credentials.
 name: Data check
-
 on:
   push:
-    branches: ["data/**"]
+    branches: ['data/**']
   pull_request:
     branches: [main]
+    types: [opened, reopened, synchronize, ready_for_review, edited]
 
 permissions:
   contents: read
 
 concurrency:
-  group: data-check-${{ github.head_ref || github.ref_name }}
+  group: data-check-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -22,31 +19,27 @@ jobs:
     name: Data check
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    defaults:
-      run:
-        shell: bash
+    env:
+      BASE_SHA: ${{ github.event.pull_request.base.sha }}
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
-
-      - name: Only cycles/*.json (named after the cycle) and catalog/<board>-exams.json
-        run: node checks/check-data-pr.mjs --dir cycles --catalog-dir catalog --strict --base origin/main
-
-      - name: Format and sources (importer dry run)
+          node-version: 24
+      - name: G1 scope
+        run: node checks/check-data-pr.mjs --base "${BASE_SHA:-origin/main}"
+      - name: G1 import dry run
         run: |
-          {
-            echo '### Importer dry run'
-            echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
-          status=0
-          node checks/import-cycles.mjs --dry --inbox cycles --catalog catalog --content ref/content | tee -a "$GITHUB_STEP_SUMMARY" || status=$?
-          echo '```' >> "$GITHUB_STEP_SUMMARY"
-          exit $status
+          set -euo pipefail
+          base=$(git merge-base "${BASE_SHA:-origin/main}" HEAD)
+          inbox=$(mktemp -d)
+          while IFS= read -r -d '' file; do
+            install -D -- "$file" "$inbox/${file#cycles/}"
+          done < <(git diff --name-only -z "$base" HEAD -- cycles/)
+          node checks/import-cycles.mjs --dry --inbox "$inbox" --content ref/content
 
   open-pr:
     name: Open the pull request
@@ -56,17 +49,16 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      BRANCH: ${{ github.ref_name }}
+      HEAD_SHA: ${{ github.sha }}
     steps:
-      - name: Open a pull request into main if there is none
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-          BRANCH: ${{ github.ref_name }}
-        run: |
-          if [ -n "$(gh pr list -R "$REPO" --head "$BRANCH" --state open --json number -q '.[].number')" ]; then
-            echo "A pull request for $BRANCH is already open."
+      - run: |
+          set -euo pipefail
+          if [[ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]]; then
             exit 0
           fi
-          title=$(gh api "repos/$REPO/commits/$BRANCH" -q '.commit.message' | head -n 1)
-          gh pr create -R "$REPO" --base main --head "$BRANCH" --title "$title" \
-            --body "Opened by the Data check after a green run on \`$BRANCH\`. Merge only if the check is green."
+          title=$(gh api "repos/$GH_REPO/commits/$HEAD_SHA" --jq '.commit.message | split("\n")[0]')
+          gh pr create --base main --head "$BRANCH" --title "$title" --body 'Opened after a green Data check.'

@@ -4,7 +4,7 @@
  "exam": "ssc-cgl",
  "year": 2025,
  "name": { "en": "SSC CGL 2025", "hi": "SSC CGL 2025" },
- "updatedAt": "2026-11-29",
+ "updatedAt": "2026-12-03",
  "sources": {
   "S1": {
    "title": { "en": "SSC CGL 2025 on sarkariresult.com", "hi": "SSC CGL 2025 on sarkariresult.com" },
@@ -118,6 +118,13 @@
    "official": false,
    "site": "sarkariresult.com",
    "listed": true
+  },
+  "P6": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-cgl-tier-2-answer-key-2025-26-out/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -372,6 +379,14 @@
    "value": "Bachelor's degree in any stream from a recognised university in India",
    "verified": false,
    "source": "S1"
+  },
+  {
+   "id": "ssc-cgl-2025.reported-vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "Vacancies" },
+   "value": "14,582 Group B and Group C posts",
+   "verified": false,
+   "source": "P6"
   }
  ],
  "notices": [
@@ -828,10 +843,10 @@
     [
      "C36",
      { "en": "Statistical Investigator Grade II, Registrar General and Census Commissioner of India", "hi": "सांख्यिकीय अन्वेषक ग्रेड II, भारत के महापंजीयक और जनगणना आयुक्त" },
-     384.0,
+     384,
      372.5,
      368.5,
-     366.0,
+     366,
      342.5
     ],
     [
@@ -864,54 +879,54 @@
     [
      "B01",
      { "en": "Inspector (Examiner), CBIC", "hi": "निरीक्षक (परीक्षक), CBIC" },
-     325.0,
-     326.0,
-     323.0,
-     308.0,
-     299.0
+     325,
+     326,
+     323,
+     308,
+     299
     ],
     [
      "B02",
      { "en": "Inspector (Preventive Officer), CBIC", "hi": "निरीक्षक (निवारक अधिकारी), CBIC" },
-     320.0,
-     318.0,
-     319.0,
-     303.0,
-     293.0
+     320,
+     318,
+     319,
+     303,
+     293
     ],
     [
      "B03",
      { "en": "Assistant/ASO, EPFO", "hi": "सहायक/ASO, EPFO" },
-     338.0,
-     330.0,
-     331.0,
-     315.0,
-     312.0
+     338,
+     330,
+     331,
+     315,
+     312
     ],
     [
      "B04",
      { "en": "Inspector (Central Excise), CBIC", "hi": "निरीक्षक (केंद्रीय उत्पाद शुल्क), CBIC" },
-     319.0,
-     316.0,
-     315.0,
-     305.0,
-     292.0
+     319,
+     316,
+     315,
+     305,
+     292
     ],
     [
      "B05",
      { "en": "Assistant Enforcement Officer, Enforcement Directorate", "hi": "सहायक प्रवर्तन अधिकारी, प्रवर्तन निदेशालय" },
-     362.0,
-     342.0,
+     362,
+     342,
      "–",
-     336.0,
-     326.0
+     336,
+     326
     ],
     [
      "B06",
      { "en": "Assistant/ASO, National Informatics Centre", "hi": "सहायक/ASO, राष्ट्रीय सूचना विज्ञान केंद्र" },
-     344.0,
+     344,
      "–",
-     347.0,
+     347,
      "–",
      "–"
     ],
@@ -920,104 +935,104 @@
      { "en": "Assistant/ASO, Central Administrative Tribunal", "hi": "सहायक/ASO, केंद्रीय प्रशासनिक अधिकरण" },
      "–",
      "–",
-     343.0,
+     343,
      "–",
      "–"
     ],
     [
      "B08",
      { "en": "Inspector, Central Bureau of Narcotics", "hi": "निरीक्षक, केंद्रीय नारकोटिक्स ब्यूरो" },
-     361.0,
-     355.0,
-     355.0,
-     333.0,
+     361,
+     355,
+     355,
+     333,
      "–"
     ],
     [
      "B09",
      { "en": "Assistant/ASO, Ministry of External Affairs", "hi": "सहायक/ASO, विदेश मंत्रालय" },
-     348.0,
-     343.0,
-     345.0,
-     328.0,
-     329.0
+     348,
+     343,
+     345,
+     328,
+     329
     ],
     [
      "B10",
      { "en": "Assistant/ASO, Election Commission of India", "hi": "सहायक/ASO, भारत निर्वाचन आयोग" },
      "–",
-     346.0,
-     349.0,
+     346,
+     349,
      "–",
      "–"
     ],
     [
      "B11",
      { "en": "Assistant/ASO, Ministry of Electronics and IT", "hi": "सहायक/ASO, इलेक्ट्रॉनिक्स और आईटी मंत्रालय" },
-     360.0,
+     360,
      "–",
      "–",
      "–",
-     320.0
+     320
     ],
     [
      "B12",
      { "en": "Assistant/ASO, Intelligence Bureau", "hi": "सहायक/ASO, इंटेलिजेंस ब्यूरो" },
-     332.0,
-     329.0,
-     332.0,
-     314.0,
-     304.0
+     332,
+     329,
+     332,
+     314,
+     304
     ],
     [
      "B13",
      { "en": "Sub Inspector, CBI", "hi": "उप निरीक्षक, CBI" },
-     330.0,
-     329.0,
-     334.0,
-     311.0,
-     303.0
+     330,
+     329,
+     334,
+     311,
+     303
     ],
     [
      "B14",
      { "en": "Assistant/ASO, Ministry of Railways", "hi": "सहायक/ASO, रेल मंत्रालय" },
-     350.0,
-     346.0,
-     349.0,
-     335.0,
-     325.0
+     350,
+     346,
+     349,
+     335,
+     325
     ],
     [
      "B15",
      { "en": "Income Tax Inspector, CBDT", "hi": "आयकर निरीक्षक, CBDT" },
-     342.0,
-     334.0,
-     334.0,
-     322.0,
-     313.0
+     342,
+     334,
+     334,
+     322,
+     313
     ],
     [
      "B16",
      { "en": "Assistant Section Officer, DoPT (Central Secretariat Service)", "hi": "सहायक अनुभाग अधिकारी, DoPT (केंद्रीय सचिवालय सेवा)" },
-     331.0,
-     324.0,
-     327.0,
-     311.0,
-     299.0
+     331,
+     324,
+     327,
+     311,
+     299
     ],
     [
      "B17",
      { "en": "Assistant Section Officer, Armed Forces Headquarters", "hi": "सहायक अनुभाग अधिकारी, सशस्त्र बल मुख्यालय" },
-     328.0,
-     323.0,
-     326.0,
-     310.0,
-     298.0
+     328,
+     323,
+     326,
+     310,
+     298
     ],
     [
      "B18",
      { "en": "Assistant, Ministry of Tourism", "hi": "सहायक, पर्यटन मंत्रालय" },
-     347.0,
+     347,
      "–",
      "–",
      "–",
@@ -1026,26 +1041,26 @@
     [
      "B19",
      { "en": "Inspector of Posts, Department of Posts", "hi": "डाक निरीक्षक, डाक विभाग" },
-     331.0,
-     328.0,
-     331.0,
-     311.0,
-     306.0
+     331,
+     328,
+     331,
+     311,
+     306
     ],
     [
      "B20",
      { "en": "Executive Assistant, CBIC", "hi": "कार्यकारी सहायक, CBIC" },
-     316.0,
-     313.0,
-     314.0,
-     297.0,
-     288.0
+     316,
+     313,
+     314,
+     297,
+     288
     ],
     [
      "B21",
      { "en": "Assistant, Enforcement Directorate", "hi": "सहायक, प्रवर्तन निदेशालय" },
      "–",
-     326.0,
+     326,
      "–",
      "–",
      "–"
@@ -1053,17 +1068,17 @@
     [
      "B22",
      { "en": "Assistant, TRAI", "hi": "सहायक, TRAI" },
-     326.0,
+     326,
      "–",
      "–",
-     310.0,
+     310,
      "–"
     ],
     [
      "B23",
      { "en": "Assistant, Department of Official Language", "hi": "सहायक, राजभाषा विभाग" },
-     331.0,
-     331.0,
+     331,
+     331,
      "–",
      "–",
      "–"
@@ -1074,22 +1089,22 @@
      "–",
      "–",
      "–",
-     306.0,
+     306,
      "–"
     ],
     [
      "B25",
      { "en": "Assistant, Ministry of Mines", "hi": "सहायक, खान मंत्रालय" },
-     319.0,
-     317.0,
-     313.0,
-     304.0,
-     288.0
+     319,
+     317,
+     313,
+     304,
+     288
     ],
     [
      "B26",
      { "en": "Assistant, Ministry of Textiles", "hi": "सहायक, वस्त्र मंत्रालय" },
-     329.0,
+     329,
      "–",
      "–",
      "–",
@@ -1098,53 +1113,53 @@
     [
      "B27",
      { "en": "Assistant, Indian Coast Guard", "hi": "सहायक, भारतीय तटरक्षक" },
-     325.0,
-     321.0,
-     325.0,
-     309.0,
-     301.0
+     325,
+     321,
+     325,
+     309,
+     301
     ],
     [
      "B28",
      { "en": "Assistant, Directorate of Forensic Science Services", "hi": "सहायक, फॉरेंसिक विज्ञान सेवा निदेशालय" },
      { "en": "Marks not shown", "hi": "अंक नहीं दिए" },
-     327.0,
-     324.0,
+     327,
+     324,
      "–",
      "–"
     ],
     [
      "B29",
      { "en": "Assistant/ASO, Narcotics Control Bureau", "hi": "सहायक/ASO, नारकोटिक्स कंट्रोल ब्यूरो" },
-     331.0,
-     330.0,
+     331,
+     330,
      "–",
-     317.0,
-     314.0
+     317,
+     314
     ],
     [
      "B30",
      { "en": "Sub-Inspector/JIO, Narcotics Control Bureau", "hi": "उप निरीक्षक/JIO, नारकोटिक्स कंट्रोल ब्यूरो" },
-     323.0,
-     322.0,
-     322.0,
-     303.0,
-     295.0
+     323,
+     322,
+     322,
+     303,
+     295
     ],
     [
      "B31",
      { "en": "Sub Inspector, National Investigation Agency", "hi": "उप निरीक्षक, राष्ट्रीय जांच एजेंसी" },
-     328.0,
-     320.0,
-     328.0,
-     306.0,
-     294.0
+     328,
+     320,
+     328,
+     306,
+     294
     ],
     [
      "B32",
      { "en": "Assistant, Ministry of Statistics and Programme Implementation", "hi": "सहायक, सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय" },
      "–",
-     323.0,
+     323,
      "–",
      "–",
      "–"
@@ -1152,25 +1167,25 @@
     [
      "B33",
      { "en": "Office Superintendent, CBDT", "hi": "कार्यालय अधीक्षक, CBDT" },
-     317.0,
-     311.0,
-     313.0,
-     296.0,
-     283.0
+     317,
+     311,
+     313,
+     296,
+     283
     ],
     [
      "B34",
      { "en": "Section Head, Directorate General of Foreign Trade", "hi": "अनुभाग प्रमुख, विदेश व्यापार महानिदेशालय" },
-     323.0,
-     318.0,
-     318.0,
-     300.0,
-     290.0
+     323,
+     318,
+     318,
+     300,
+     290
     ],
     [
      "B35",
      { "en": "Assistant, Department of Commerce", "hi": "सहायक, वाणिज्य विभाग" },
-     325.0,
+     325,
      "–",
      "–",
      "–",
@@ -1179,124 +1194,124 @@
     [
      "D38",
      { "en": "Accountant/Junior Accountant, Comptroller and Auditor General of India", "hi": "लेखाकार/कनिष्ठ लेखाकार, भारत के नियंत्रक और महालेखा परीक्षक" },
-     315.0,
-     311.0,
-     312.0,
-     296.0,
-     282.0
+     315,
+     311,
+     312,
+     296,
+     282
     ],
     [
      "D39",
      { "en": "Auditor, Controller General of Defence Accounts", "hi": "लेखा परीक्षक, रक्षा लेखा महानियंत्रक" },
-     312.0,
-     309.0,
-     310.0,
-     294.0,
-     280.0
+     312,
+     309,
+     310,
+     294,
+     280
     ],
     [
      "D40",
      { "en": "Accountant/Junior Accountant, Department of Posts", "hi": "लेखाकार/कनिष्ठ लेखाकार, डाक विभाग" },
-     311.0,
-     310.0,
-     312.0,
-     294.0,
-     282.0
+     311,
+     310,
+     312,
+     294,
+     282
     ],
     [
      "D41",
      { "en": "Accountant/Junior Accountant, Controller General of Communication Accounts", "hi": "लेखाकार/कनिष्ठ लेखाकार, संचार लेखा महानियंत्रक" },
-     313.0,
-     310.0,
-     311.0,
-     295.0,
-     281.0
+     313,
+     310,
+     311,
+     295,
+     281
     ],
     [
      "D42",
      { "en": "UDC/SSA, Office of Development Commissioner (MSME)", "hi": "UDC/SSA, विकास आयुक्त कार्यालय (MSME)" },
-     310.0,
-     309.0,
-     310.0,
-     293.0,
-     279.0
+     310,
+     309,
+     310,
+     293,
+     279
     ],
     [
      "D43",
      { "en": "Tax Assistant, CBIC", "hi": "कर सहायक, CBIC" },
-     308.0,
-     307.0,
-     308.0,
-     292.0,
-     276.0
+     308,
+     307,
+     308,
+     292,
+     276
     ],
     [
      "D44",
      { "en": "UDC/SSA, Department of Science and Technology", "hi": "UDC/SSA, विज्ञान और प्रौद्योगिकी विभाग" },
-     309.0,
-     308.0,
-     309.0,
-     293.0,
-     278.0
+     309,
+     308,
+     309,
+     293,
+     278
     ],
     [
      "D45",
      { "en": "UDC/SSA, Central Bureau of Narcotics", "hi": "UDC/SSA, केंद्रीय नारकोटिक्स ब्यूरो" },
-     313.0,
-     310.0,
-     311.0,
-     297.0,
+     313,
+     310,
+     311,
+     297,
      "–"
     ],
     [
      "D46",
      { "en": "Sub Inspector, Central Bureau of Narcotics", "hi": "उप निरीक्षक, केंद्रीय नारकोटिक्स ब्यूरो" },
-     322.0,
-     322.0,
+     322,
+     322,
      "–",
-     314.0,
+     314,
      "–"
     ],
     [
      "D47",
      { "en": "UDC/SSA, Ministry of Mines", "hi": "UDC/SSA, खान मंत्रालय" },
-     309.0,
-     308.0,
-     308.0,
-     293.0,
-     277.0
+     309,
+     308,
+     308,
+     293,
+     277
     ],
     [
      "D48",
      { "en": "UDC/SSA, Directorate General Defence Estates", "hi": "UDC/SSA, रक्षा संपदा महानिदेशालय" },
-     309.0,
-     308.0,
-     309.0,
-     294.0,
-     278.0
+     309,
+     308,
+     309,
+     294,
+     278
     ],
     [
      "D49",
      { "en": "UDC/SSA, Ministry of Electronics and IT", "hi": "UDC/SSA, इलेक्ट्रॉनिक्स और आईटी मंत्रालय" },
-     319.0,
-     312.0,
-     312.0,
-     300.0,
-     278.0
+     319,
+     312,
+     312,
+     300,
+     278
     ],
     [
      "D50",
      { "en": "UDC/SSA, Ministry of Textiles", "hi": "UDC/SSA, वस्त्र मंत्रालय" },
-     309.0,
-     309.0,
-     308.0,
+     309,
+     309,
+     308,
      "–",
-     288.0
+     288
     ],
     [
      "D51",
      { "en": "UDC/SSA, Department of Water Resources, River Development and Ganga Rejuvenation", "hi": "UDC/SSA, जल संसाधन, नदी विकास और गंगा संरक्षण विभाग" },
-     309.0,
+     309,
      "–",
      "–",
      "–",
@@ -1305,25 +1320,25 @@
     [
      "D52",
      { "en": "UDC/SSA, Border Roads Organisation (male only)", "hi": "UDC/SSA, सीमा सड़क संगठन (केवल पुरुष)" },
-     308.0,
+     308,
      "–",
-     307.0,
+     307,
      { "en": "Marks not shown", "hi": "अंक नहीं दिए" },
      "–"
     ],
     [
      "D53",
      { "en": "UDC/SSA, Department of Agriculture Cooperation and Farmers Welfare", "hi": "UDC/SSA, कृषि सहकारिता और किसान कल्याण विभाग" },
-     309.0,
+     309,
      "–",
-     308.0,
+     308,
      "–",
      "–"
     ],
     [
      "D54",
      { "en": "UDC/SSA, Directorate General of Health Services", "hi": "UDC/SSA, स्वास्थ्य सेवा महानिदेशालय" },
-     310.0,
+     310,
      "–",
      "–",
      "–",
@@ -1332,19 +1347,19 @@
     [
      "D55",
      { "en": "Tax Assistant, CBDT", "hi": "कर सहायक, CBDT" },
-     309.0,
-     308.0,
-     308.0,
-     293.0,
-     277.0
+     309,
+     308,
+     308,
+     293,
+     277
     ],
     [
      "D56",
      { "en": "UDC, Department of Consumer Affairs", "hi": "UDC, उपभोक्ता मामले विभाग" },
-     309.0,
+     309,
      "–",
      "–",
-     295.0,
+     295,
      "–"
     ],
     [
@@ -1353,7 +1368,7 @@
      "–",
      "–",
      "–",
-     293.0,
+     293,
      "–"
     ]
    ],

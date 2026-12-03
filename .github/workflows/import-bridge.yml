@@ -1,0 +1,149 @@
+# Synced from sahioye. Install the pipeline GitHub App on the data repos and sahioye.
+# Configure PIPELINE_APP_ID and PIPELINE_APP_PRIVATE_KEY on the data repos.
+name: Import merged cycles
+on:
+  pull_request:
+    branches: [main]
+    types: [closed]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: import-${{ github.event.pull_request.number }}
+
+jobs:
+  import:
+    if: >-
+      github.event.pull_request.merged == true &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.head.repo.fork == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      DATA_REPO: ${{ github.repository }}
+      SITE_REPO: ${{ github.repository_owner }}/sahioye
+      PR_NUMBER: ${{ github.event.pull_request.number }}
+      MERGE_SHA: ${{ github.event.pull_request.merge_commit_sha }}
+      MERGED_AT: ${{ github.event.pull_request.merged_at }}
+    steps:
+      - name: Collect changed cycle JSON from the merge commit
+        id: collect
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHANGED_FILES: ${{ github.event.pull_request.changed_files }}
+        run: |
+          set -euo pipefail
+          [[ "$DATA_REPO" =~ ^krishangsho-max/sahioye-data-(codex|arena|antigravity)$ ]] || exit 1
+          [[ "$MERGE_SHA" =~ ^[a-f0-9]{40}$ && "$PR_NUMBER" =~ ^[0-9]+$ ]] || exit 1
+          files=$(gh api --paginate --slurp "repos/$DATA_REPO/pulls/$PR_NUMBER/files?per_page=100" | jq 'add')
+          if ! jq -e --argjson count "$CHANGED_FILES" '
+            length > 0 and length == $count and all(
+              (.status == "added" or .status == "modified") and
+              (.filename | test("^cycles/[a-z0-9]+(-[a-z0-9]+)*\\.json$"))
+            )' <<<"$files" >/dev/null; then
+            echo 'Skipping merge outside the cycle-only scope.'
+            exit 0
+          fi
+          INBOX=$(mktemp -d)
+          echo "INBOX=$INBOX" >> "$GITHUB_ENV"
+          while IFS= read -r file; do
+            gh api -H 'Accept: application/vnd.github.raw+json' \
+              "repos/$DATA_REPO/contents/$file?ref=$MERGE_SHA" > "$INBOX/${file#cycles/}"
+          done < <(jq -r '.[].filename' <<<"$files")
+          cycle=$(jq -ers 'map(.cycle.id) | unique | if length == 1 then .[0] else "cycles" end |
+            select(type == "string" and test("^[a-z0-9]+(-[a-z0-9]+)*$"))' "$INBOX"/*.json)
+          [[ "$MERGED_AT" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$ ]] || exit 1
+          echo "branch=muse/import-$cycle-${MERGED_AT//:/}-${DATA_REPO##*-}-$PR_NUMBER" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/create-github-app-token@v2
+        if: steps.collect.outputs.branch != ''
+        id: app
+        with:
+          app-id: ${{ vars.PIPELINE_APP_ID }}
+          private-key: ${{ secrets.PIPELINE_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: sahioye
+          permission-contents: write
+          permission-pull-requests: write
+
+      - name: Check for an existing import PR
+        if: steps.collect.outputs.branch != ''
+        id: pending
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          GH_REPO: ${{ env.SITE_REPO }}
+          BRANCH: ${{ steps.collect.outputs.branch }}
+        run: |
+          set -euo pipefail
+          existing=$(gh pr list --base main --head "$BRANCH" --state all --json url --jq '.[].url')
+          if [[ -n "$existing" ]]; then
+            echo "Import PR already exists at $existing"
+          else
+            echo 'needed=true' >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.pending.outputs.needed == 'true'
+        with:
+          repository: ${{ env.SITE_REPO }}
+          ref: main
+          token: ${{ steps.app.outputs.token }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        if: steps.pending.outputs.needed == 'true'
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Import and verify before opening a PR
+        if: steps.pending.outputs.needed == 'true'
+        id: verify
+        run: |
+          set -euo pipefail
+          node scripts/import-cycles.mjs --write --inbox "$INBOX"
+          git add -- data/ssc/cycles data/rrb/cycles app/lib/data/cycles.ts app/lib/data/rrb.ts
+          if git diff --cached --quiet; then
+            echo 'The merged data makes no changes to the site.'
+            exit 0
+          fi
+          npm ci
+          npx next typegen
+          npx tsc --noEmit
+          npx eslint app
+          npm test
+          npm run data:validate
+          npm run data:validate -- --board rrb
+          npm run build
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+
+      - name: Open the import PR
+        if: steps.verify.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          GH_REPO: ${{ env.SITE_REPO }}
+          BRANCH: ${{ steps.collect.outputs.branch }}
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          prior=$(git ls-remote origin "refs/heads/$BRANCH" | cut -f1)
+          git -c user.name='Sahioye Import Bridge' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m "Import cycles from $DATA_REPO#$PR_NUMBER"
+          if [[ -n "$prior" ]]; then
+            git fetch --no-tags origin "$prior"
+            if [[ $(git rev-parse 'HEAD^{tree}') != "$(git rev-parse 'FETCH_HEAD^{tree}')" ]]; then
+              echo "::error::Existing import branch has different content: $BRANCH"
+              exit 1
+            fi
+          else
+            git push origin "HEAD:refs/heads/$BRANCH"
+          fi
+          gh pr create --base main --head "$BRANCH" --title "Import cycles from $DATA_REPO#$PR_NUMBER" \
+            --body "Imports the changed cycles from https://github.com/$DATA_REPO/pull/$PR_NUMBER at merge commit $MERGE_SHA."
+
+      - name: Log import failure
+        if: failure()
+        run: echo "::error::Import bridge failed for $DATA_REPO#$PR_NUMBER at $MERGE_SHA. The data merge remains in main."

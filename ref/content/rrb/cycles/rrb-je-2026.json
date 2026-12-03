@@ -211,6 +211,13 @@
     "start": "2026-10-07",
     "verified": false,
     "source": "SR"
+  },
+  {
+   "id": "rrb-je-2026.result",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "verified": false,
+   "source": "N1"
   }
  ],
  "facts": [

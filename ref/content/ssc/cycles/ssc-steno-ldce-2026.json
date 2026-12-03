@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "id": "ssc-steno-ldce-2026",
+ "exam": "ssc-steno",
+ "year": 2026,
+ "name": { "en": "SSC Stenographer LDCE 2026", "hi": "SSC आशुलिपिक विभागीय प्रतियोगी परीक्षा 2026" },
+ "updatedAt": "2026-12-03",
+ "sources": {
+  "P1": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-steno-ldce-recruitment-2026-notification-out/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
+  }
+ },
+ "dates": [],
+ "facts": [
+  {
+   "id": "ssc-steno-ldce-2026.reported-vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "Vacancies" },
+   "value": "320 (tentative); UR 231, SC 69, ST 20; largest share Central Secretariat Stenographers Service 287",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-steno-ldce-2026.eligibility",
+   "kind": "qualification",
+   "label": { "en": "Eligibility", "hi": "Eligibility" },
+   "value": "Only serving Stenographer Grade D employees of six participating services/cadres; 3–6 years approved service depending on cadre",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "ssc-steno-ldce-2026.selection-process",
+   "kind": "stages",
+   "label": { "en": "Selection process", "hi": "Selection process" },
+   "value": "CBT (200 marks) + Stenography Skill Test (200) + Evaluation of Service Records (100); total 500",
+   "verified": false,
+   "source": "P1"
+  }
+ ],
+ "notices": [],
+ "tables": [],
+ "pattern": []
+}

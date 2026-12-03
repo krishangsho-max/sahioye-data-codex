@@ -5,8 +5,10 @@
  "year": 2026,
  "name": { "en": "SSC CHSL 2026", "hi": "SSC CHSL 2026" },
  "lead": { "en": "Combined Higher Secondary (10+2) Level Examination, 2026. Tier 1 runs 3 to 31 Dec 2026; exam city details are live since 23 Nov, and the admit card comes 2 to 3 days before your exam date.", "hi": "संयुक्त उच्चतर माध्यमिक (10+2) स्तर परीक्षा, 2026। टियर 1 परीक्षा 3 से 31 दिसंबर 2026 तक है; परीक्षा शहर की जानकारी 23 नवंबर से उपलब्ध है, और प्रवेश पत्र आपकी परीक्षा से 2 से 3 दिन पहले मिलेगा।" },
- "updatedAt": "2026-11-29",
- "sectionState": { "cutoffs": "not_announced" },
+ "updatedAt": "2026-12-03",
+ "sectionState": {
+  "cutoffs": "not_announced"
+ },
  "sources": {
   "N1": {
    "title": { "en": "CHSL 2026 notification", "hi": "CHSL 2026 अधिसूचना" },
@@ -41,6 +43,13 @@
   "S2": {
    "title": { "en": "CHSL Tier 1 exam date and admit card (Testbook)", "hi": "CHSL टियर 1 परीक्षा तिथि और प्रवेश पत्र (टेस्टबुक)" },
    "url": "https://testbook.com/news/ssc-chsl-exam-date-2026-out/",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "P2": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-chsl-notification-2026-out/",
+   "date": "2026-12-03",
    "official": false,
    "site": "testbook.com"
   }
@@ -236,6 +245,38 @@
    "value": { "en": "₹200 for the first correction, ₹500 for the second", "hi": "पहले सुधार के लिए ₹200, दूसरे के लिए ₹500" },
    "verified": false,
    "source": "S1"
+  },
+  {
+   "id": "ssc-chsl-2026.reported-vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies", "hi": "Vacancies" },
+   "value": "2,536 (tentative) for LDC/JSA and DEO/DEO Grade A, Group C",
+   "verified": false,
+   "source": "P2"
+  },
+  {
+   "id": "ssc-chsl-2026.application-fee",
+   "kind": "fee",
+   "label": { "en": "Application fee", "hi": "Application fee" },
+   "value": "Rs 100 for General/OBC; exempt for women, SC, ST, PwBD, EWS (male), ex-servicemen",
+   "verified": false,
+   "source": "P2"
+  },
+  {
+   "id": "ssc-chsl-2026.age-limit",
+   "kind": "age",
+   "label": { "en": "Age limit", "hi": "Age limit" },
+   "value": "18–27 years as on 1 Aug 2026",
+   "verified": false,
+   "source": "P2"
+  },
+  {
+   "id": "ssc-chsl-2026.eligibility",
+   "kind": "qualification",
+   "label": { "en": "Eligibility", "hi": "Eligibility" },
+   "value": "Class 12 pass (12th Science with Maths for some DEO/DEO Grade A posts)",
+   "verified": false,
+   "source": "P2"
   }
  ],
  "notices": [

@@ -159,6 +159,20 @@
    "note": { "en": "Window closed 22 Oct 2026 at 11:55 PM for both Grade I (Signal) and Grade III. Objection fee ₹50 per question.", "hi": "विंडो 22 अक्टूबर 2026 रात 11:55 बजे बंद हुई, Grade I (Signal) और Grade III दोनों के लिए। आपत्ति शुल्क ₹50 प्रति प्रश्न।" },
    "verified": false,
    "source": "BOE"
+  },
+  {
+   "id": "rrb-technician-2026.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit Card", "hi": "एडमिट कार्ड" },
+   "verified": false,
+   "source": "N1"
+  },
+  {
+   "id": "rrb-technician-2026.result",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "verified": false,
+   "source": "N1"
   }
  ],
  "facts": [
