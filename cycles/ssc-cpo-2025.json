@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-cpo-2025",
+    "exam": "ssc-cpo",
+    "year": 2025,
+    "name_en": "SSC CPO SI 2025",
+    "name_hi": "SSC CPO SI 2025"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/ssc-cpo-pet-pst-result-2026-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    },
+    {
+      "pdf_url": "https://testbook.com/news/ssc-cpo-paper-2-exam-city-slip-2025-26-out/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03"
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "reported-vacancies",
+      "kind": "vacancies",
+      "label_en": "Vacancies",
+      "label_hi": "Vacancies",
+      "value_en": "3,073 Sub-Inspector posts in Delhi Police and CAPFs (2025 cycle figure — differs from 1,871 for the 2026 cycle)",
+      "source_url": "https://testbook.com/news/ssc-cpo-pet-pst-result-2026-out/"
+    },
+    {
+      "id": "paper1-result-date",
+      "kind": "other",
+      "label_en": "Paper1 result date",
+      "label_hi": "Paper1 result date",
+      "value_en": "30 Mar 2026",
+      "source_url": "https://testbook.com/news/ssc-cpo-pet-pst-result-2026-out/"
+    },
+    {
+      "id": "pet-pst-exam-dates",
+      "kind": "other",
+      "label_en": "Pet pst exam dates",
+      "label_hi": "Pet pst exam dates",
+      "value_en": "21-30 Jul 2026",
+      "source_url": "https://testbook.com/news/ssc-cpo-pet-pst-result-2026-out/"
+    },
+    {
+      "id": "pet-pst-result-date",
+      "kind": "other",
+      "label_en": "Pet pst result date",
+      "label_hi": "Pet pst result date",
+      "value_en": "29 Oct 2026",
+      "source_url": "https://testbook.com/news/ssc-cpo-pet-pst-result-2026-out/"
+    },
+    {
+      "id": "candidates-qualified-pet-pst",
+      "kind": "other",
+      "label_en": "Candidates qualified pet pst",
+      "label_hi": "Candidates qualified pet pst",
+      "value_en": "10,676 of 48,387 who had qualified in Paper 1 (page splits as 518 women + 10,298 men = 10,816 — internally inconsistent)",
+      "source_url": "https://testbook.com/news/ssc-cpo-pet-pst-result-2026-out/"
+    },
+    {
+      "id": "paper2-exam-date",
+      "kind": "other",
+      "label_en": "Paper2 exam date",
+      "label_hi": "Paper2 exam date",
+      "value_en": "28 Nov 2026, in two shifts",
+      "source_url": "https://testbook.com/news/ssc-cpo-paper-2-exam-city-slip-2025-26-out/"
+    },
+    {
+      "id": "paper2-city-slip-date",
+      "kind": "other",
+      "label_en": "Paper2 city slip date",
+      "label_hi": "Paper2 city slip date",
+      "value_en": "18 Nov 2026",
+      "source_url": "https://testbook.com/news/ssc-cpo-paper-2-exam-city-slip-2025-26-out/"
+    },
+    {
+      "id": "paper2-admit-card-date",
+      "kind": "other",
+      "label_en": "Paper2 admit card date",
+      "label_hi": "Paper2 admit card date",
+      "value_en": "25 Nov 2026",
+      "source_url": "https://testbook.com/news/ssc-cpo-paper-2-exam-city-slip-2025-26-out/"
+    },
+    {
+      "id": "official-link",
+      "kind": "other",
+      "label_en": "Official link",
+      "label_hi": "Official link",
+      "value_en": "ssc.gov.in (Result section); admit-card link https://ssc.gov.in/login",
+      "source_url": "https://testbook.com/news/ssc-cpo-paper-2-exam-city-slip-2025-26-out/"
+    }
+  ]
+}
