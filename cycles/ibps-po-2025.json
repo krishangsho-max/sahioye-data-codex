@@ -1,0 +1,529 @@
+{
+ "version": 1,
+ "source_type": "official",
+ "exam": null,
+ "cycle": {
+  "id": "ibps-po-2025",
+  "exam": "ibps-po",
+  "year": 2025,
+  "name_en": "IBPS CRP PO/MT-XV 2025 — Probationary Officer / Management Trainee",
+  "name_hi": "आईबीपीएस सीआरपी पीओ/एमटी-XV 2025 — परिवीक्षाधीन अधिकारी / प्रबंधन प्रशिक्षु",
+  "lead_en": "IBPS ran the CRP PO/MT-XV recruitment for Probationary Officer / Management Trainee posts in 11 public sector banks for vacancies of 2026-27. The detailed notification of 1 July 2025 listed 5,208 indicative vacancies; the final allotment notice of 15 January 2026 raised the total to 6,189. Selection ran through an online Prelims (17, 23 and 24 August 2025), an online Mains (12 October 2025), a non-qualifying Personality Test and an Interview, with the final result and provisional allotment declared on 15 January 2026.",
+  "lead_hi": "IBPS ne 11 sarkari banks mein Probationary Officer / Management Trainee padon ke liye CRP PO/MT-XV bharti 2026-27 ke liye nikali thi. 1 July 2025 ki notification mein 5,208 vacancies thi, jabki 15 January 2026 ke final allotment notice mein kul 6,189 vacancies ho gayi. Chayan Prelims (17, 23 aur 24 August 2025), Mains (12 October 2025), Personality Test aur Interview se hua, aur final result tatha provisional allotment 15 January 2026 ko ghoshit hua."
+ },
+ "documents": [
+  {
+   "pdf_url": "https://ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XV.pdf",
+   "pdf_title": "Detailed Notification CRP PO/MT-XV",
+   "pdf_date": "2025-07-01",
+   "dates": [
+    {
+     "label_en": "Notification",
+     "start": "2025-07-01",
+     "kind": "notification"
+    },
+    {
+     "label_en": "Application start",
+     "start": "2025-07-01",
+     "kind": "apply-start"
+    },
+    {
+     "label_en": "Application end",
+     "start": "2025-07-21",
+     "kind": "apply-end"
+    }
+   ],
+   "fee": {
+    "general": 850
+   },
+   "age": {
+    "min": 20,
+    "max": 30,
+    "as_on": "2025-07-01",
+    "relaxation_note_en": "SC/ST: 5 years, OBC-NCL: 3 years, PwBD: 10 years, Ex-servicemen: 5 years"
+   },
+   "qualification_en": "Graduation (Degree) in any discipline from a university recognised by Govt. of India, or equivalent qualification recognised by the Central Government; final result declared on or before 21.07.2025.",
+   "stages": [
+    {
+     "name_en": "Prelims"
+    },
+    {
+     "name_en": "Mains"
+    },
+    {
+     "name_en": "Personality Test"
+    },
+    {
+     "name_en": "Interview"
+    },
+    {
+     "name_en": "Provisional Allotment"
+    }
+   ]
+  },
+  {
+   "pdf_url": "https://ibps.in/wp-content/uploads/Revised_IBPS_CALENDAR_2025-26-for-Website_updated_16.6.25.pdf",
+   "pdf_title": "Revised Tentative Calendar of Online CRP for PSBs & RRBs (2025-2026)",
+   "pdf_date": "2025-06-16",
+   "dates": [
+    {
+     "label_en": "Prelims",
+     "start": "2025-08-17",
+     "kind": "exam",
+     "tier": "prelims"
+    },
+    {
+     "label_en": "Prelims",
+     "start": "2025-08-23",
+     "kind": "exam",
+     "tier": "prelims"
+    },
+    {
+     "label_en": "Prelims",
+     "start": "2025-08-24",
+     "kind": "exam",
+     "tier": "prelims"
+    },
+    {
+     "label_en": "Mains",
+     "start": "2025-10-12",
+     "kind": "exam",
+     "tier": "mains"
+    }
+   ]
+  },
+  {
+   "pdf_url": "https://ibps.in/wp-content/uploads/Notification-2.pdf",
+   "pdf_title": "Notice — Result of Online Preliminary Examination; Main Examination on 12.10.2025",
+   "pdf_date": "2025-10-06"
+  },
+  {
+   "pdf_url": "https://ibps.in/wp-content/uploads/CRP-PO-XV-WEB_NOTICE.pdf",
+   "pdf_title": "Notice — Provisional Allotment under CRP PO/MT-XV (with final vacancies Annexure A)",
+   "pdf_date": "2026-01-15",
+   "dates": [
+    {
+     "label_en": "Final result",
+     "start": "2026-01-15",
+     "kind": "result"
+    }
+   ],
+   "vacancies": {
+    "total": 6189
+   }
+  }
+ ],
+ "notices": [
+  {
+   "date": "2025-10-06",
+   "type": "notice",
+   "title_en": "Result of Online Preliminary Examination declared; Main Examination on 12.10.2025",
+   "title_hi": "ऑनलाइन प्रारंभिक परीक्षा का परिणाम घोषित, मुख्य परीक्षा 12.10.2025 को",
+   "url": "https://ibps.in/wp-content/uploads/Notification-2.pdf"
+  },
+  {
+   "date": "2026-01-15",
+   "type": "notice",
+   "title_en": "Final result and provisional allotment declared",
+   "title_hi": "अंतिम परिणाम और अनंतिम आवंटन घोषित",
+   "url": "https://ibps.in/wp-content/uploads/CRP-PO-XV-WEB_NOTICE.pdf"
+  }
+ ],
+ "extra_facts": [
+  {
+   "id": "fee-sc-st-pwbd",
+   "kind": "fee",
+   "label_en": "SC/ST/PwBD application fee",
+   "label_hi": "SC/ST/PwBD आवेदन शुल्क",
+   "value_en": "INR 175",
+   "num": 175,
+   "source_url": "https://ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XV.pdf"
+  },
+  {
+   "id": "birth-date-range",
+   "kind": "age",
+   "label_en": "Date of birth range",
+   "label_hi": "जन्म तिथि सीमा",
+   "value_en": "1995-07-02 to 2005-07-01",
+   "source_url": "https://ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XV.pdf"
+  },
+  {
+   "id": "personality-test",
+   "kind": "stages",
+   "label_en": "Personality Test",
+   "label_hi": "व्यक्तित्व परीक्षण",
+   "value_en": "non-qualifying; attendance compulsory",
+   "source_url": "https://ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XV.pdf"
+  },
+  {
+   "id": "interview-marks",
+   "kind": "stages",
+   "label_en": "Interview marks",
+   "label_hi": "साक्षात्कार अंक",
+   "value_en": "100",
+   "num": 100,
+   "source_url": "https://ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XV.pdf"
+  },
+  {
+   "id": "interview-qualifying",
+   "kind": "stages",
+   "label_en": "Interview qualifying marks",
+   "label_hi": "साक्षात्कार के अर्हक अंक",
+   "value_en": "40% (35% for SC/ST/OBC/PwBD)",
+   "source_url": "https://ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XV.pdf"
+  },
+  {
+   "id": "interview-weightage",
+   "kind": "stages",
+   "label_en": "Interview weightage",
+   "label_hi": "साक्षात्कार का भार",
+   "value_en": "Mains:Interview 80:20",
+   "source_url": "https://ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XV.pdf"
+  },
+  {
+   "id": "vacancies-bank-of-baroda",
+   "kind": "vacancies",
+   "label_en": "Bank of Baroda",
+   "label_hi": "Bank of Baroda",
+   "value_en": "1000",
+   "group": "bank: Bank of Baroda",
+   "num": 1000,
+   "source_url": "https://ibps.in/wp-content/uploads/CRP-PO-XV-WEB_NOTICE.pdf"
+  },
+  {
+   "id": "vacancies-bank-of-india",
+   "kind": "vacancies",
+   "label_en": "Bank of India",
+   "label_hi": "Bank of India",
+   "value_en": "700",
+   "group": "bank: Bank of India",
+   "num": 700,
+   "source_url": "https://ibps.in/wp-content/uploads/CRP-PO-XV-WEB_NOTICE.pdf"
+  },
+  {
+   "id": "vacancies-bank-of-maharashtra",
+   "kind": "vacancies",
+   "label_en": "Bank of Maharashtra",
+   "label_hi": "Bank of Maharashtra",
+   "value_en": "1000",
+   "group": "bank: Bank of Maharashtra",
+   "num": 1000,
+   "source_url": "https://ibps.in/wp-content/uploads/CRP-PO-XV-WEB_NOTICE.pdf"
+  },
+  {
+   "id": "vacancies-canara-bank",
+   "kind": "vacancies",
+   "label_en": "Canara Bank",
+   "label_hi": "Canara Bank",
+   "value_en": "1000",
+   "group": "bank: Canara Bank",
+   "num": 1000,
+   "source_url": "https://ibps.in/wp-content/uploads/CRP-PO-XV-WEB_NOTICE.pdf"
+  },
+  {
+   "id": "vacancies-central-bank-of-india",
+   "kind": "vacancies",
+   "label_en": "Central Bank of India",
+   "label_hi": "Central Bank of India",
+   "value_en": "500",
+   "group": "bank: Central Bank of India",
+   "num": 500,
+   "source_url": "https://ibps.in/wp-content/uploads/CRP-PO-XV-WEB_NOTICE.pdf"
+  },
+  {
+   "id": "vacancies-indian-bank",
+   "kind": "vacancies",
+   "label_en": "Indian Bank",
+   "label_hi": "Indian Bank",
+   "value_en": "700",
+   "group": "bank: Indian Bank",
+   "num": 700,
+   "source_url": "https://ibps.in/wp-content/uploads/CRP-PO-XV-WEB_NOTICE.pdf"
+  },
+  {
+   "id": "vacancies-indian-overseas-bank",
+   "kind": "vacancies",
+   "label_en": "Indian Overseas Bank",
+   "label_hi": "Indian Overseas Bank",
+   "value_en": "450",
+   "group": "bank: Indian Overseas Bank",
+   "num": 450,
+   "source_url": "https://ibps.in/wp-content/uploads/CRP-PO-XV-WEB_NOTICE.pdf"
+  },
+  {
+   "id": "vacancies-punjab-national-bank",
+   "kind": "vacancies",
+   "label_en": "Punjab National Bank",
+   "label_hi": "Punjab National Bank",
+   "value_en": "381",
+   "group": "bank: Punjab National Bank",
+   "num": 381,
+   "source_url": "https://ibps.in/wp-content/uploads/CRP-PO-XV-WEB_NOTICE.pdf"
+  },
+  {
+   "id": "vacancies-punjab-sind-bank",
+   "kind": "vacancies",
+   "label_en": "Punjab & Sind Bank",
+   "label_hi": "Punjab & Sind Bank",
+   "value_en": "358",
+   "group": "bank: Punjab & Sind Bank",
+   "num": 358,
+   "source_url": "https://ibps.in/wp-content/uploads/CRP-PO-XV-WEB_NOTICE.pdf"
+  },
+  {
+   "id": "vacancies-uco-bank",
+   "kind": "vacancies",
+   "label_en": "UCO Bank",
+   "label_hi": "UCO Bank",
+   "value_en": "100",
+   "group": "bank: UCO Bank",
+   "num": 100,
+   "source_url": "https://ibps.in/wp-content/uploads/CRP-PO-XV-WEB_NOTICE.pdf"
+  },
+  {
+   "id": "vacancies-union-bank-of-india",
+   "kind": "vacancies",
+   "label_en": "Union Bank of India",
+   "label_hi": "Union Bank of India",
+   "value_en": "0",
+   "group": "bank: Union Bank of India",
+   "num": 0,
+   "source_url": "https://ibps.in/wp-content/uploads/CRP-PO-XV-WEB_NOTICE.pdf"
+  }
+ ],
+ "tables": [
+  {
+   "id": "vacancies-by-bank",
+   "title_en": "Final vacancies by bank and category",
+   "title_hi": "बैंक और श्रेणी के अनुसार अंतिम रिक्तियाँ",
+   "head_en": [
+    "Bank",
+    "Total",
+    "SC",
+    "ST",
+    "OBC",
+    "EWS",
+    "UR"
+   ],
+   "head_hi": [
+    "बैंक",
+    "कुल",
+    "SC",
+    "ST",
+    "OBC",
+    "EWS",
+    "UR"
+   ],
+   "rows": [
+    [
+     "Total",
+     6189,
+     929,
+     437,
+     1601,
+     618,
+     2604
+    ],
+    [
+     "Bank of Baroda",
+     1000,
+     150,
+     75,
+     270,
+     100,
+     405
+    ],
+    [
+     "Bank of India",
+     700,
+     105,
+     53,
+     189,
+     70,
+     283
+    ],
+    [
+     "Bank of Maharashtra",
+     1000,
+     150,
+     75,
+     270,
+     100,
+     405
+    ],
+    [
+     "Canara Bank",
+     1000,
+     150,
+     50,
+     200,
+     100,
+     500
+    ],
+    [
+     "Central Bank of India",
+     500,
+     75,
+     37,
+     135,
+     50,
+     203
+    ],
+    [
+     "Indian Bank",
+     700,
+     105,
+     52,
+     189,
+     70,
+     284
+    ],
+    [
+     "Indian Overseas Bank",
+     450,
+     69,
+     33,
+     121,
+     44,
+     183
+    ],
+    [
+     "Punjab National Bank",
+     381,
+     57,
+     28,
+     102,
+     38,
+     156
+    ],
+    [
+     "Punjab & Sind Bank",
+     358,
+     53,
+     27,
+     98,
+     36,
+     144
+    ],
+    [
+     "UCO Bank",
+     100,
+     15,
+     7,
+     27,
+     10,
+     41
+    ],
+    [
+     "Union Bank of India",
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "source_url": "https://ibps.in/wp-content/uploads/CRP-PO-XV-WEB_NOTICE.pdf"
+  }
+ ],
+ "pattern": [
+  {
+   "title_en": "Prelims",
+   "title_hi": "प्रारंभिक परीक्षा",
+   "rows": [
+    {
+     "section_en": "English Language",
+     "section_hi": "अंग्रेज़ी भाषा",
+     "questions": 30,
+     "marks": 30,
+     "minutes": 20
+    },
+    {
+     "section_en": "Quantitative Aptitude",
+     "section_hi": "मात्रात्मक योग्यता",
+     "questions": 35,
+     "marks": 30,
+     "minutes": 20
+    },
+    {
+     "section_en": "Reasoning Ability",
+     "section_hi": "तर्क क्षमता",
+     "questions": 35,
+     "marks": 40,
+     "minutes": 20
+    }
+   ],
+   "minutes": 60,
+   "notes_en": [
+    "Total: 100 questions, 100 marks",
+    "Negative marking: 0.25"
+   ],
+   "notes_hi": [
+    "कुल: 100 प्रश्न, 100 अंक",
+    "नकारात्मक अंकन: 0.25"
+   ],
+   "source_url": "https://ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XV.pdf"
+  },
+  {
+   "title_en": "Mains objective",
+   "title_hi": "मुख्य परीक्षा वस्तुनिष्ठ",
+   "rows": [
+    {
+     "section_en": "Reasoning",
+     "section_hi": "तर्कशक्ति",
+     "questions": 40,
+     "marks": 60,
+     "minutes": 50
+    },
+    {
+     "section_en": "General/Economy/Banking Awareness",
+     "section_hi": "सामान्य/अर्थव्यवस्था/बैंकिंग जागरूकता",
+     "questions": 35,
+     "marks": 50,
+     "minutes": 25
+    },
+    {
+     "section_en": "English Language",
+     "section_hi": "अंग्रेज़ी भाषा",
+     "questions": 35,
+     "marks": 40,
+     "minutes": 40
+    },
+    {
+     "section_en": "Data Analysis & Interpretation",
+     "section_hi": "डेटा विश्लेषण और व्याख्या",
+     "questions": 35,
+     "marks": 50,
+     "minutes": 45
+    }
+   ],
+   "minutes": 160,
+   "notes_en": [
+    "Total: 145 questions, 200 marks",
+    "Negative marking: 0.25"
+   ],
+   "notes_hi": [
+    "कुल: 145 प्रश्न, 200 अंक",
+    "नकारात्मक अंकन: 0.25"
+   ],
+   "source_url": "https://ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XV.pdf"
+  },
+  {
+   "title_en": "Mains descriptive",
+   "title_hi": "मुख्य परीक्षा वर्णनात्मक",
+   "rows": [
+    {
+     "section_en": "Essay and Comprehension",
+     "section_hi": "निबंध और बोध",
+     "questions": 2,
+     "marks": 25,
+     "minutes": 30
+    }
+   ],
+   "minutes": 30,
+   "source_url": "https://ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XV.pdf"
+  }
+ ],
+ "syllabus": null
+}
