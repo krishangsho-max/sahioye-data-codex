@@ -1,0 +1,69 @@
+{
+ "version": 1,
+ "source_type": "competitor",
+ "exam": null,
+ "cycle": {
+  "id": "rrb-technician-cen-02-2026",
+  "exam": "rrb-technician",
+  "year": 2026,
+  "name_en": "RRB Technician CEN 02/2026",
+  "name_hi": "आरआरबी तकनीशियन CEN 02/2026"
+ },
+ "documents": [
+  {
+   "pdf_url": "https://testbook.com/news/rrb-technician-vacancy-2026-zone-wise/",
+   "pdf_title": "RRB Technician Vacancy 2026 Zone Wise",
+   "vacancies": {
+    "total": 7325
+   },
+   "qualification_en": "ITI / Diploma / Engineering qualified candidates.",
+   "pdf_date": "2026-10-16",
+   "dates": [
+    {
+     "label_en": "Notification",
+     "start": "2026-06-29",
+     "end": null,
+     "kind": "notification"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  {
+   "date": "2026-10-16",
+   "type": "notice",
+   "title_en": "RRB Technician CEN 02/2026 Corrigendum No. 1 — vacancies revised to 7,325",
+   "url": "https://testbook.com/news/rrb-technician-vacancy-2026-zone-wise/",
+   "title_hi": "आरआरबी टेक्नीशियन CEN 02/2026 शुद्धिपत्र सं. 1 — रिक्तियाँ बढ़कर 7,325"
+  }
+ ],
+ "extra_facts": [],
+ "tables": [
+  {
+   "id": "vacancies-by-grade",
+   "title_en": "Vacancies by grade",
+   "title_hi": "ग्रेडवार रिक्तियां",
+   "source_url": "https://testbook.com/news/rrb-technician-vacancy-2026-zone-wise/",
+   "head_en": [
+    "Grade",
+    "Vacancies"
+   ],
+   "head_hi": [
+    "ग्रेड",
+    "रिक्तियाँ"
+   ],
+   "rows": [
+    [
+     "Technician Grade I Signal",
+     323
+    ],
+    [
+     "Technician Grade III",
+     7002
+    ]
+   ]
+  }
+ ],
+ "pattern": [],
+ "syllabus": null
+}
