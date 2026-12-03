@@ -1,0 +1,92 @@
+{
+ "version": 1,
+ "source_type": "competitor",
+ "exam": null,
+ "cycle": {
+  "id": "rrb-section-controller-cen-03-2026",
+  "exam": "rrb-section-controller",
+  "year": 2026,
+  "name_en": "RRB Section Controller CEN 03/2026",
+  "name_hi": "आरआरबी सेक्शन कंट्रोलर CEN 03/2026"
+ },
+ "documents": [
+  {
+   "pdf_url": "https://testbook.com/news/rrb-section-controller-answer-key-2026-link-active/",
+   "pdf_title": "RRB Section Controller Answer Key 2026",
+   "pdf_date": "2026-10-27",
+   "dates": [
+    {
+     "label_en": "Answer key",
+     "start": "2026-10-26",
+     "end": null,
+     "kind": "answer-key"
+    },
+    {
+     "label_en": "Objection window",
+     "start": "2026-10-26",
+     "end": "2026-11-03",
+     "kind": "objection-end"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  {
+   "date": "2026-09-11",
+   "type": "notice",
+   "title_en": "RRB Section Controller CEN 03/2026 exam schedule notice",
+   "url": "https://testbook.com/news/rrb-section-controller-exam-analysis-2026/",
+   "title_hi": "आरआरबी सेक्शन कंट्रोलर CEN 03/2026 परीक्षा कार्यक्रम सूचना"
+  }
+ ],
+ "extra_facts": [
+  {
+   "id": "objection-fee",
+   "kind": "fee",
+   "label_en": "Objection fee",
+   "label_hi": "आपत्ति शुल्क",
+   "value_en": "Rs 50 per question",
+   "source_url": "https://testbook.com/news/rrb-section-controller-answer-key-2026-link-active/"
+  }
+ ],
+ "tables": [
+  {
+   "id": "vacancies-by-category",
+   "title_en": "Vacancies by category",
+   "title_hi": "श्रेणीवार रिक्तियां",
+   "source_url": "https://testbook.com/news/rrb-section-controller-exam-analysis-2026/",
+   "head_en": [
+    "Category",
+    "Vacancies"
+   ],
+   "head_hi": [
+    "श्रेणी",
+    "रिक्तियाँ"
+   ],
+   "rows": [
+    [
+     "UR",
+     50
+    ],
+    [
+     "SC",
+     19
+    ],
+    [
+     "ST",
+     12
+    ],
+    [
+     "OBC",
+     29
+    ],
+    [
+     "EWS",
+     9
+    ]
+   ]
+  }
+ ],
+ "pattern": [],
+ "syllabus": null
+}
