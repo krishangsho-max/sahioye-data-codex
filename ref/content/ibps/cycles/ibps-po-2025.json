@@ -1,0 +1,543 @@
+{
+ "version": 1,
+ "id": "ibps-po-2025",
+ "exam": "ibps-po",
+ "year": 2025,
+ "name": { "en": "IBPS CRP PO/MT-XV 2025 — Probationary Officer / Management Trainee", "hi": "आईबीपीएस सीआरपी पीओ/एमटी-XV 2025 — परिवीक्षाधीन अधिकारी / प्रबंधन प्रशिक्षु" },
+ "lead": { "en": "IBPS ran the CRP PO/MT-XV recruitment for Probationary Officer / Management Trainee posts in 11 public sector banks for vacancies of 2026-27. The detailed notification of 1 July 2025 listed 5,208 indicative vacancies; the final allotment notice of 15 January 2026 raised the total to 6,189. Selection ran through an online Prelims (17, 23 and 24 August 2025), an online Mains (12 October 2025), a non-qualifying Personality Test and an Interview, with the final result and provisional allotment declared on 15 January 2026.", "hi": "IBPS ne 11 sarkari banks mein Probationary Officer / Management Trainee padon ke liye CRP PO/MT-XV bharti 2026-27 ke liye nikali thi. 1 July 2025 ki notification mein 5,208 vacancies thi, jabki 15 January 2026 ke final allotment notice mein kul 6,189 vacancies ho gayi. Chayan Prelims (17, 23 aur 24 August 2025), Mains (12 October 2025), Personality Test aur Interview se hua, aur final result tatha provisional allotment 15 January 2026 ko ghoshit hua." },
+ "updatedAt": "2026-12-04",
+ "sources": {
+  "P1": {
+   "title": { "en": "Detailed Notification CRP PO/MT-XV", "hi": "Detailed Notification CRP PO/MT-XV" },
+   "url": "https://ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XV.pdf",
+   "date": "2025-07-01",
+   "official": true
+  },
+  "P2": {
+   "title": { "en": "Revised Tentative Calendar of Online CRP for PSBs & RRBs (2025-2026)", "hi": "Revised Tentative Calendar of Online CRP for PSBs & RRBs (2025-2026)" },
+   "url": "https://ibps.in/wp-content/uploads/Revised_IBPS_CALENDAR_2025-26-for-Website_updated_16.6.25.pdf",
+   "date": "2025-06-16",
+   "official": true
+  },
+  "P3": {
+   "title": { "en": "Notice — Result of Online Preliminary Examination; Main Examination on 12.10.2025", "hi": "Notice — Result of Online Preliminary Examination; Main Examination on 12.10.2025" },
+   "url": "https://ibps.in/wp-content/uploads/Notification-2.pdf",
+   "date": "2025-10-06",
+   "official": true
+  },
+  "P4": {
+   "title": { "en": "Notice — Provisional Allotment under CRP PO/MT-XV (with final vacancies Annexure A)", "hi": "Notice — Provisional Allotment under CRP PO/MT-XV (with final vacancies Annexure A)" },
+   "url": "https://ibps.in/wp-content/uploads/CRP-PO-XV-WEB_NOTICE.pdf",
+   "date": "2026-01-15",
+   "official": true
+  }
+ },
+ "dates": [
+  {
+   "id": "ibps-po-2025.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2025-07-01",
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ibps-po-2025.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Online application starts", "hi": "ऑनलाइन आवेदन शुरू" },
+   "start": "2025-07-01",
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ibps-po-2025.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2025-07-21",
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ibps-po-2025.exam-prelims",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2025-08-17",
+   "tier": "prelims",
+   "verified": true,
+   "source": "P2"
+  },
+  {
+   "id": "ibps-po-2025.exam-prelims-2",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2025-08-23",
+   "tier": "prelims",
+   "verified": true,
+   "source": "P2"
+  },
+  {
+   "id": "ibps-po-2025.exam-prelims-3",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2025-08-24",
+   "tier": "prelims",
+   "verified": true,
+   "source": "P2"
+  },
+  {
+   "id": "ibps-po-2025.exam-mains",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2025-10-12",
+   "tier": "mains",
+   "verified": true,
+   "source": "P2"
+  },
+  {
+   "id": "ibps-po-2025.result",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "start": "2026-01-15",
+   "verified": true,
+   "source": "P4"
+  }
+ ],
+ "facts": [
+  {
+   "id": "ibps-po-2025.age",
+   "kind": "age",
+   "label": { "en": "Age limit (as on 1 Jul 2025)", "hi": "आयु सीमा (1 जुलाई 2025 तक)" },
+   "value": "20–30",
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ibps-po-2025.age-relaxation",
+   "kind": "age",
+   "label": { "en": "Age relaxation", "hi": "आयु में छूट" },
+   "value": { "en": "SC/ST: 5 years, OBC-NCL: 3 years, PwBD: 10 years, Ex-servicemen: 5 years", "hi": "SC/ST: 5 years, OBC-NCL: 3 years, PwBD: 10 years, Ex-servicemen: 5 years" },
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ibps-po-2025.fee",
+   "kind": "fee",
+   "label": { "en": "Application fee", "hi": "आवेदन शुल्क" },
+   "value": "₹850",
+   "num": 850,
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ibps-po-2025.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "Graduation (Degree) in any discipline from a university recognised by Govt. of India, or equivalent qualification recognised by the Central Government; final result declared on or before 21.07.2025.", "hi": "Graduation (Degree) in any discipline from a university recognised by Govt. of India, or equivalent qualification recognised by the Central Government; final result declared on or before 21.07.2025." },
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ibps-po-2025.stages",
+   "kind": "stages",
+   "label": { "en": "Exam stages", "hi": "परीक्षा चरण" },
+   "value": { "en": "Prelims → Mains → Personality Test → Interview → Provisional Allotment", "hi": "Prelims → Mains → Personality Test → Interview → Provisional Allotment" },
+   "short": "5",
+   "shortLabel": { "en": "Stages", "hi": "चरण" },
+   "num": 5,
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ibps-po-2025.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies (tentative)", "hi": "रिक्तियाँ (अस्थायी)" },
+   "value": "6,189",
+   "num": 6189,
+   "verified": true,
+   "source": "P4"
+  },
+  {
+   "id": "ibps-po-2025.fee-sc-st-pwbd",
+   "kind": "fee",
+   "label": { "en": "SC/ST/PwBD application fee", "hi": "SC/ST/PwBD आवेदन शुल्क" },
+   "value": "INR 175",
+   "num": 175,
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ibps-po-2025.birth-date-range",
+   "kind": "age",
+   "label": { "en": "Date of birth range", "hi": "जन्म तिथि सीमा" },
+   "value": "1995-07-02 to 2005-07-01",
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ibps-po-2025.personality-test",
+   "kind": "stages",
+   "label": { "en": "Personality Test", "hi": "व्यक्तित्व परीक्षण" },
+   "value": "non-qualifying; attendance compulsory",
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ibps-po-2025.interview-marks",
+   "kind": "stages",
+   "label": { "en": "Interview marks", "hi": "साक्षात्कार अंक" },
+   "value": "100",
+   "num": 100,
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ibps-po-2025.interview-qualifying",
+   "kind": "stages",
+   "label": { "en": "Interview qualifying marks", "hi": "साक्षात्कार के अर्हक अंक" },
+   "value": "40% (35% for SC/ST/OBC/PwBD)",
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ibps-po-2025.interview-weightage",
+   "kind": "stages",
+   "label": { "en": "Interview weightage", "hi": "साक्षात्कार का भार" },
+   "value": "Mains:Interview 80:20",
+   "verified": true,
+   "source": "P1"
+  },
+  {
+   "id": "ibps-po-2025.vacancies-bank-of-baroda",
+   "kind": "vacancies",
+   "label": { "en": "Bank of Baroda", "hi": "Bank of Baroda" },
+   "value": "1000",
+   "num": 1000,
+   "group": "bank: Bank of Baroda",
+   "verified": true,
+   "source": "P4"
+  },
+  {
+   "id": "ibps-po-2025.vacancies-bank-of-india",
+   "kind": "vacancies",
+   "label": { "en": "Bank of India", "hi": "Bank of India" },
+   "value": "700",
+   "num": 700,
+   "group": "bank: Bank of India",
+   "verified": true,
+   "source": "P4"
+  },
+  {
+   "id": "ibps-po-2025.vacancies-bank-of-maharashtra",
+   "kind": "vacancies",
+   "label": { "en": "Bank of Maharashtra", "hi": "Bank of Maharashtra" },
+   "value": "1000",
+   "num": 1000,
+   "group": "bank: Bank of Maharashtra",
+   "verified": true,
+   "source": "P4"
+  },
+  {
+   "id": "ibps-po-2025.vacancies-canara-bank",
+   "kind": "vacancies",
+   "label": { "en": "Canara Bank", "hi": "Canara Bank" },
+   "value": "1000",
+   "num": 1000,
+   "group": "bank: Canara Bank",
+   "verified": true,
+   "source": "P4"
+  },
+  {
+   "id": "ibps-po-2025.vacancies-central-bank-of-india",
+   "kind": "vacancies",
+   "label": { "en": "Central Bank of India", "hi": "Central Bank of India" },
+   "value": "500",
+   "num": 500,
+   "group": "bank: Central Bank of India",
+   "verified": true,
+   "source": "P4"
+  },
+  {
+   "id": "ibps-po-2025.vacancies-indian-bank",
+   "kind": "vacancies",
+   "label": { "en": "Indian Bank", "hi": "Indian Bank" },
+   "value": "700",
+   "num": 700,
+   "group": "bank: Indian Bank",
+   "verified": true,
+   "source": "P4"
+  },
+  {
+   "id": "ibps-po-2025.vacancies-indian-overseas-bank",
+   "kind": "vacancies",
+   "label": { "en": "Indian Overseas Bank", "hi": "Indian Overseas Bank" },
+   "value": "450",
+   "num": 450,
+   "group": "bank: Indian Overseas Bank",
+   "verified": true,
+   "source": "P4"
+  },
+  {
+   "id": "ibps-po-2025.vacancies-punjab-national-bank",
+   "kind": "vacancies",
+   "label": { "en": "Punjab National Bank", "hi": "Punjab National Bank" },
+   "value": "381",
+   "num": 381,
+   "group": "bank: Punjab National Bank",
+   "verified": true,
+   "source": "P4"
+  },
+  {
+   "id": "ibps-po-2025.vacancies-punjab-sind-bank",
+   "kind": "vacancies",
+   "label": { "en": "Punjab & Sind Bank", "hi": "Punjab & Sind Bank" },
+   "value": "358",
+   "num": 358,
+   "group": "bank: Punjab & Sind Bank",
+   "verified": true,
+   "source": "P4"
+  },
+  {
+   "id": "ibps-po-2025.vacancies-uco-bank",
+   "kind": "vacancies",
+   "label": { "en": "UCO Bank", "hi": "UCO Bank" },
+   "value": "100",
+   "num": 100,
+   "group": "bank: UCO Bank",
+   "verified": true,
+   "source": "P4"
+  },
+  {
+   "id": "ibps-po-2025.vacancies-union-bank-of-india",
+   "kind": "vacancies",
+   "label": { "en": "Union Bank of India", "hi": "Union Bank of India" },
+   "value": "0",
+   "num": 0,
+   "group": "bank: Union Bank of India",
+   "verified": true,
+   "source": "P4"
+  }
+ ],
+ "notices": [
+  {
+   "id": "ibps-po-2025.notice-p3",
+   "date": "2025-10-06",
+   "type": "notice",
+   "title": { "en": "Result of Online Preliminary Examination declared; Main Examination on 12.10.2025", "hi": "ऑनलाइन प्रारंभिक परीक्षा का परिणाम घोषित, मुख्य परीक्षा 12.10.2025 को" },
+   "source": "P3"
+  },
+  {
+   "id": "ibps-po-2025.notice-p4",
+   "date": "2026-01-15",
+   "type": "notice",
+   "title": { "en": "Final result and provisional allotment declared", "hi": "अंतिम परिणाम और अनंतिम आवंटन घोषित" },
+   "source": "P4"
+  }
+ ],
+ "tables": [
+  {
+   "id": "ibps-po-2025.vacancies-by-bank",
+   "title": { "en": "Final vacancies by bank and category", "hi": "बैंक और श्रेणी के अनुसार अंतिम रिक्तियाँ" },
+   "head": [
+    { "en": "Bank", "hi": "बैंक" },
+    { "en": "Total", "hi": "कुल" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "UR", "hi": "UR" }
+   ],
+   "rows": [
+    [
+     "Total",
+     6189,
+     929,
+     437,
+     1601,
+     618,
+     2604
+    ],
+    [
+     "Bank of Baroda",
+     1000,
+     150,
+     75,
+     270,
+     100,
+     405
+    ],
+    [
+     "Bank of India",
+     700,
+     105,
+     53,
+     189,
+     70,
+     283
+    ],
+    [
+     "Bank of Maharashtra",
+     1000,
+     150,
+     75,
+     270,
+     100,
+     405
+    ],
+    [
+     "Canara Bank",
+     1000,
+     150,
+     50,
+     200,
+     100,
+     500
+    ],
+    [
+     "Central Bank of India",
+     500,
+     75,
+     37,
+     135,
+     50,
+     203
+    ],
+    [
+     "Indian Bank",
+     700,
+     105,
+     52,
+     189,
+     70,
+     284
+    ],
+    [
+     "Indian Overseas Bank",
+     450,
+     69,
+     33,
+     121,
+     44,
+     183
+    ],
+    [
+     "Punjab National Bank",
+     381,
+     57,
+     28,
+     102,
+     38,
+     156
+    ],
+    [
+     "Punjab & Sind Bank",
+     358,
+     53,
+     27,
+     98,
+     36,
+     144
+    ],
+    [
+     "UCO Bank",
+     100,
+     15,
+     7,
+     27,
+     10,
+     41
+    ],
+    [
+     "Union Bank of India",
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "verified": true,
+   "source": "P4"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "Prelims", "hi": "प्रारंभिक परीक्षा" },
+   "rows": [
+    {
+     "section": { "en": "English Language", "hi": "अंग्रेज़ी भाषा" },
+     "questions": 30,
+     "marks": 30,
+     "minutes": 20
+    },
+    {
+     "section": { "en": "Quantitative Aptitude", "hi": "मात्रात्मक योग्यता" },
+     "questions": 35,
+     "marks": 30,
+     "minutes": 20
+    },
+    {
+     "section": { "en": "Reasoning Ability", "hi": "तर्क क्षमता" },
+     "questions": 35,
+     "marks": 40,
+     "minutes": 20
+    }
+   ],
+   "minutes": 60,
+   "notes": [
+    { "en": "Total: 100 questions, 100 marks", "hi": "कुल: 100 प्रश्न, 100 अंक" },
+    { "en": "Negative marking: 0.25", "hi": "नकारात्मक अंकन: 0.25" }
+   ],
+   "source": "P1"
+  },
+  {
+   "title": { "en": "Mains objective", "hi": "मुख्य परीक्षा वस्तुनिष्ठ" },
+   "rows": [
+    {
+     "section": { "en": "Reasoning", "hi": "तर्कशक्ति" },
+     "questions": 40,
+     "marks": 60,
+     "minutes": 50
+    },
+    {
+     "section": { "en": "General/Economy/Banking Awareness", "hi": "सामान्य/अर्थव्यवस्था/बैंकिंग जागरूकता" },
+     "questions": 35,
+     "marks": 50,
+     "minutes": 25
+    },
+    {
+     "section": { "en": "English Language", "hi": "अंग्रेज़ी भाषा" },
+     "questions": 35,
+     "marks": 40,
+     "minutes": 40
+    },
+    {
+     "section": { "en": "Data Analysis & Interpretation", "hi": "डेटा विश्लेषण और व्याख्या" },
+     "questions": 35,
+     "marks": 50,
+     "minutes": 45
+    }
+   ],
+   "minutes": 160,
+   "notes": [
+    { "en": "Total: 145 questions, 200 marks", "hi": "कुल: 145 प्रश्न, 200 अंक" },
+    { "en": "Negative marking: 0.25", "hi": "नकारात्मक अंकन: 0.25" }
+   ],
+   "source": "P1"
+  },
+  {
+   "title": { "en": "Mains descriptive", "hi": "मुख्य परीक्षा वर्णनात्मक" },
+   "rows": [
+    {
+     "section": { "en": "Essay and Comprehension", "hi": "निबंध और बोध" },
+     "questions": 2,
+     "marks": 25,
+     "minutes": 30
+    }
+   ],
+   "minutes": 30,
+   "notes": [],
+   "source": "P1"
+  }
+ ]
+}

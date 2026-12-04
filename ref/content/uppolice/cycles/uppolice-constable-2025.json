@@ -1,0 +1,411 @@
+{
+ "version": 1,
+ "id": "uppolice-constable-2025",
+ "exam": "uppolice-constable",
+ "year": 2025,
+ "name": { "en": "UP Police Constable Civil Police and Equivalent Posts Direct Recruitment 2025 (Advt. 07/2025)", "hi": "उत्तर प्रदेश पुलिस आरक्षी नागरिक पुलिस एवं समकक्ष पद सीधी भर्ती-2025 (विज्ञापन 07/2025)" },
+ "lead": { "en": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB). Complete - final result declared 14 October 2026; score card available 16 November 2026.", "hi": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड। पूर्ण - अंतिम परिणाम 14 अक्टूबर 2026 को घोषित; स्कोर कार्ड 16 नवंबर 2026 से उपलब्ध।" },
+ "updatedAt": "2026-12-04",
+ "sources": {
+  "P1": {
+   "title": { "en": "SarkariResult recruitment and updates (notification date)", "hi": "SarkariResult recruitment and updates (notification date)" },
+   "url": "https://www.sarkariresult.com/2026/up-police-constable-jan26/",
+   "date": "2025-12-31",
+   "official": false,
+   "site": "sarkariresult.com"
+  },
+  "A1": {
+   "title": { "en": "Testbook exam pattern (written exam start date)", "hi": "Testbook परीक्षा पैटर्न (लिखित परीक्षा की प्रारंभ तिथि)" },
+   "url": "https://testbook.com/up-police-constable/syllabus-exam-pattern",
+   "date": "2026-06-08",
+   "official": false,
+   "site": "testbook.com"
+  }
+ },
+ "dates": [
+  {
+   "id": "uppolice-constable-2025.notification",
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2025-12-31",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.apply-start",
+   "kind": "apply-start",
+   "label": { "en": "Online application starts", "hi": "ऑनलाइन आवेदन शुरू" },
+   "start": "2025-12-31",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.apply-end",
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2026-01-30",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.fee-end",
+   "kind": "fee-end",
+   "label": { "en": "Last date to pay fee", "hi": "शुल्क भुगतान की अंतिम तिथि" },
+   "start": "2026-01-30",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.correction",
+   "kind": "correction",
+   "label": { "en": "Correction window", "hi": "सुधार विंडो" },
+   "start": "2026-01-31",
+   "end": "2026-02-03",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.admit-card",
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2026-06-05",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.exam",
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "start": "2026-06-08",
+   "end": "2026-06-10",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.answer-key",
+   "kind": "answer-key",
+   "label": { "en": "Answer key", "hi": "उत्तर कुंजी" },
+   "start": "2026-06-20",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.result-written",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "start": "2026-07-31",
+   "tier": "written",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.admit-card-dv-pst",
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2026-08-10",
+   "tier": "dv-pst",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.admit-card-pet",
+   "kind": "admit-card",
+   "label": { "en": "PET/PST admit card", "hi": "PET/PST प्रवेश पत्र" },
+   "start": "2026-09-24",
+   "tier": "pet",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.exam-pet",
+   "kind": "exam",
+   "label": { "en": "PET/PST exam", "hi": "PET/PST परीक्षा" },
+   "start": "2026-10-01",
+   "tier": "pet",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.result-final",
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "start": "2026-10-14",
+   "tier": "final",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.marks",
+   "kind": "marks",
+   "label": { "en": "Marks", "hi": "अंक" },
+   "start": "2026-11-16",
+   "verified": false,
+   "source": "P1"
+  }
+ ],
+ "facts": [
+  {
+   "id": "uppolice-constable-2025.vacancies",
+   "kind": "vacancies",
+   "label": { "en": "Vacancies (tentative)", "hi": "रिक्तियाँ (अस्थायी)" },
+   "value": "32,679",
+   "num": 32679,
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.fee",
+   "kind": "fee",
+   "label": { "en": "Application fee", "hi": "आवेदन शुल्क" },
+   "value": "₹500",
+   "num": 500,
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.qualification",
+   "kind": "qualification",
+   "label": { "en": "Qualification", "hi": "योग्यता" },
+   "value": { "en": "10+2 (Intermediate) pass from a recognised board", "hi": "10+2 (Intermediate) pass from a recognised board" },
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.stages",
+   "kind": "stages",
+   "label": { "en": "Exam stages", "hi": "परीक्षा चरण" },
+   "value": { "en": "Written examination (OMR) → Document verification → Physical Standard Test (height/chest) → Physical Efficiency Test (qualifying run: male 4.8 km/25 min, female 2.4 km/14 min) → Medical examination → Final result", "hi": "Written examination (OMR) → Document verification → Physical Standard Test (height/chest) → Physical Efficiency Test (qualifying run: male 4.8 km/25 min, female 2.4 km/14 min) → Medical examination → Final result" },
+   "short": "6",
+   "shortLabel": { "en": "Stages", "hi": "चरण" },
+   "num": 6,
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.age-male",
+   "kind": "age",
+   "label": { "en": "Male age limit as on 1 July 2025", "hi": "1 जुलाई 2025 को पुरुष आयु सीमा" },
+   "value": "18–25",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.age-female",
+   "kind": "age",
+   "label": { "en": "Female age limit as on 1 July 2025", "hi": "1 जुलाई 2025 को महिला आयु सीमा" },
+   "value": "18–28",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.additional-age-relaxation",
+   "kind": "age",
+   "label": { "en": "Age relaxation", "hi": "आयु में छूट" },
+   "value": { "en": "Age relaxation extra as per UP Police PRPB Constable Recruitment Rules 2026 (as stated on the source page; the underlying relaxation notice PDF was not re-verified from the official site in this run)", "hi": "उत्तर प्रदेश पुलिस भर्ती बोर्ड के आरक्षी भर्ती नियम 2026 के अनुसार अतिरिक्त आयु छूट (स्रोत पृष्ठ पर जैसा लिखा है)" },
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.fee-sc-st",
+   "kind": "fee",
+   "label": { "en": "SC/ST application fee", "hi": "SC/ST आवेदन शुल्क" },
+   "value": "₹400",
+   "num": 400,
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.fee-payment-mode",
+   "kind": "fee",
+   "label": { "en": "Payment mode", "hi": "भुगतान का तरीका" },
+   "value": { "en": "Cash through e-challan, debit card, credit card, net banking", "hi": "ई-चालान के माध्यम से नकद, डेबिट कार्ड, क्रेडिट कार्ड, नेट बैंकिंग" },
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.vacancies-post-1",
+   "kind": "vacancies",
+   "label": { "en": "Constable Civil Police (Male/Female)", "hi": "आरक्षी नागरिक पुलिस" },
+   "value": "10,469",
+   "num": 10469,
+   "group": "post: Constable Civil Police (Male/Female)",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.vacancies-post-2",
+   "kind": "vacancies",
+   "label": { "en": "Constable PAC / Armed Police (Male)", "hi": "आरक्षी पीएसी / सशस्त्र पुलिस" },
+   "value": "15,131",
+   "num": 15131,
+   "group": "post: Constable PAC / Armed Police (Male)",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.vacancies-post-3",
+   "kind": "vacancies",
+   "label": { "en": "Constable Special Security Force (Male)", "hi": "आरक्षी विशेष सुरक्षा बल" },
+   "value": "1,341",
+   "num": 1341,
+   "group": "post: Constable Special Security Force (Male)",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.vacancies-post-4",
+   "kind": "vacancies",
+   "label": { "en": "Women Battalion Constable (Female)", "hi": "महिला बटालियन आरक्षी" },
+   "value": "2,282",
+   "num": 2282,
+   "group": "post: Women Battalion Constable (Female)",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.vacancies-post-5",
+   "kind": "vacancies",
+   "label": { "en": "Constable Mounted Police (Male)", "hi": "आरक्षी घुड़सवार पुलिस" },
+   "value": "71",
+   "num": 71,
+   "group": "post: Constable Mounted Police (Male)",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.vacancies-post-6",
+   "kind": "vacancies",
+   "label": { "en": "Jail Warder (Male)", "hi": "जेल वार्डर (पुरुष)" },
+   "value": "3,279",
+   "num": 3279,
+   "group": "post: Jail Warder (Male)",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "id": "uppolice-constable-2025.vacancies-post-7",
+   "kind": "vacancies",
+   "label": { "en": "Jail Warder (Female)", "hi": "जेल वार्डर (महिला)" },
+   "value": "106",
+   "num": 106,
+   "group": "post: Jail Warder (Female)",
+   "verified": false,
+   "source": "P1"
+  }
+ ],
+ "notices": [],
+ "tables": [
+  {
+   "id": "uppolice-constable-2025.vacancies-by-post-and-category",
+   "title": { "en": "Vacancies by post and category", "hi": "पद और श्रेणी के अनुसार रिक्तियाँ" },
+   "head": [
+    { "en": "Post", "hi": "पद" },
+    { "en": "UR", "hi": "UR" },
+    { "en": "EWS", "hi": "EWS" },
+    { "en": "OBC", "hi": "OBC" },
+    { "en": "SC", "hi": "SC" },
+    { "en": "ST", "hi": "ST" },
+    { "en": "Total", "hi": "कुल" }
+   ],
+   "rows": [
+    [
+     "Constable Civil Police (Male/Female)",
+     4191,
+     1046,
+     2826,
+     2198,
+     208,
+     10469
+    ],
+    [
+     "Constable PAC / Armed Police (Male)",
+     6060,
+     1512,
+     4083,
+     3176,
+     300,
+     15131
+    ],
+    [
+     "Constable Special Security Force (Male)",
+     538,
+     134,
+     362,
+     281,
+     26,
+     1341
+    ],
+    [
+     "Women Battalion Constable (Female)",
+     916,
+     228,
+     615,
+     478,
+     45,
+     2282
+    ],
+    [
+     "Constable Mounted Police (Male)",
+     30,
+     7,
+     19,
+     14,
+     1,
+     71
+    ],
+    [
+     "Jail Warder (Male)",
+     1314,
+     327,
+     885,
+     688,
+     65,
+     3279
+    ],
+    [
+     "Jail Warder (Female)",
+     44,
+     10,
+     28,
+     22,
+     2,
+     106
+    ],
+    [
+     "Total",
+     13093,
+     3264,
+     8818,
+     6857,
+     647,
+     32679
+    ]
+   ],
+   "verified": false,
+   "source": "P1"
+  }
+ ],
+ "pattern": [
+  {
+   "title": { "en": "Written examination (OMR)", "hi": "लिखित परीक्षा (OMR)" },
+   "rows": [
+    {
+     "section": { "en": "All subjects", "hi": "सभी विषय" },
+     "questions": 150,
+     "marks": 300
+    }
+   ],
+   "minutes": 120,
+   "notes": [
+    { "en": "Offline, OMR-based, objective", "hi": "ऑफलाइन, OMR आधारित, वस्तुनिष्ठ" },
+    { "en": "Subjects: General Knowledge, General Hindi, Numerical and Mental Ability, Mental Aptitude / Intelligence / Reasoning", "hi": "विषय: सामान्य ज्ञान, सामान्य हिंदी, संख्यात्मक एवं मानसिक योग्यता, मानसिक अभिरुचि / बुद्धि / तर्कशक्ति" },
+    { "en": "2 marks per correct answer", "hi": "प्रत्येक सही उत्तर के लिए 2 अंक" },
+    { "en": "CONFLICT, unresolved from allowlisted sources: Testbook's pattern sections say 0.5 mark deducted per wrong answer, its FAQ on the same page says 0.25, and no second allowlisted source carries the figure. Task 218 had found the 2025 notification/procedure notice provides no deduction, but that reading came from a now-rejected host and was not re-verified here. No single value is used.", "hi": "विरोधाभास — Testbook के एक ही पृष्ठ पर -0.5 और -0.25 दोनों दिए गए हैं; कोई एक मान इस्तेमाल नहीं किया गया।" },
+    { "en": "Testbook's own page contradicts itself on mode: its Highlights table says Online, but the note under its pattern table says objective-based OMR written exam. Offline OMR is used here because the SarkariResult source page links a Sample OMR Sheet and the exam ran on OMR.", "hi": "Testbook की मुख्य तालिका में ऑनलाइन लिखा है और पैटर्न के नीचे OMR परीक्षा का उल्लेख है। SarkariResult पर नमूना OMR शीट उपलब्ध है।" },
+    { "en": "Subject split per Testbook only (not on the SarkariResult page): the page's main table labels the first subject 'General Science' 38 questions/76 marks, while its FAQ and pattern note call the same row 'General Knowledge'. Totals 150 questions/300 marks are confirmed on both allowlisted sources.", "hi": "Testbook की मुख्य तालिका में पहले विषय को सामान्य विज्ञान (38 प्रश्न, 76 अंक) कहा गया है, जबकि FAQ और पैटर्न नोट में सामान्य ज्ञान लिखा है।" },
+    { "en": "Normalisation method and qualifying marks: missing", "hi": "सामान्यीकरण पद्धति और अर्हक अंक उपलब्ध नहीं हैं।" }
+   ],
+   "source": "A1"
+  }
+ ]
+}
