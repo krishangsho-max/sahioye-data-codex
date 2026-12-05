@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "source_type": "competitor",
+  "exam": null,
+  "cycle": {
+    "id": "ssc-jht-2026",
+    "exam": "ssc-jht",
+    "year": 2026,
+    "name_en": "SSC JHT 2026",
+    "name_hi": "SSC JHT 2026"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://testbook.com/news/ssc-jht-answer-key-2026/",
+      "pdf_title": "Testbook source snapshot in the approved 2026-12-03 backlog",
+      "pdf_date": "2026-12-03",
+      "dates": [
+        {
+          "label_en": "Answer key objections close (11 PM)",
+          "label_hi": "उत्तर कुंजी आपत्ति बंद (रात 11 बजे)",
+          "kind": "objection-end",
+          "tier": "paper-1",
+          "start": "2026-09-24",
+          "verified": false
+        }
+      ]
+    }
+  ]
+}
