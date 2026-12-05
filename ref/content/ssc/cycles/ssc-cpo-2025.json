@@ -4,7 +4,7 @@
  "exam": "ssc-cpo",
  "year": 2025,
  "name": { "en": "SSC CPO SI 2025", "hi": "SSC CPO SI 2025" },
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-04",
  "sources": {
   "S1": {
    "title": { "en": "SSC CPO SI 2025 on sarkariresult.com", "hi": "SSC CPO SI 2025 on sarkariresult.com" },
@@ -227,6 +227,16 @@
    "tier": "paper-1",
    "verified": true,
    "source": "L7"
+  },
+  {
+   "kind": "exam",
+   "tier": "pet",
+   "label": { "en": "PET/PST exam", "hi": "PET/PST परीक्षा" },
+   "start": "2026-07-21",
+   "end": "2026-07-30",
+   "id": "ssc-cpo-2025.date.pet-pst-exam-dates",
+   "verified": false,
+   "source": "P3"
   },
   {
    "id": "ssc-cpo-2025.result-pet",

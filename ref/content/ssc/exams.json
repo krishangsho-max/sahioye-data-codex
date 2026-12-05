@@ -110,7 +110,8 @@
         "hi": "MTS"
       },
       "level": "10th",
-      "syllabus": "ssc-mts"
+      "syllabus": "ssc-mts",
+      "answerKey": "ssc-mts"
     },
     {
       "id": "ssc-jht",
@@ -123,7 +124,8 @@
         "hi": "JHT"
       },
       "level": "graduate",
-      "syllabus": "ssc-jht"
+      "syllabus": "ssc-jht",
+      "answerKey": "ssc-jht"
     },
     {
       "id": "ssc-delhi-police",

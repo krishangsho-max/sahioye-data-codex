@@ -8,16 +8,36 @@ import { pathToFileURL } from "node:url";
 export const MAX_BYTES = 300_000;
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const SYNC_REF = /^sync\/g1-[0-9a-f]{7,40}$/;
-const SYNC_PATH = /^(?:AGENTS\.md|docs\/format\.md|\.github\/workflows\/(?:data-check|merge-fetch|import-bridge)\.yml|(?:checks|scripts)\/.+|ref\/content\/(?:ssc|rrb|upsc|ibps|uppolice)\/(?:exams\.json|cycles\/[^/]+\.json))$/;
+const SYNC_PATH = /^(?:AGENTS\.md|docs\/format\.md|\.github\/workflows\/(?:data-check|merge-fetch|import-bridge)\.yml|(?:checks|scripts)\/.+|ref\/content\/(?:boards\.json|(?:ssc|rrb|upsc|ibps|uppolice)\/(?:exams\.json|cycles\/[^/]+\.json)))$/;
+
+const BOARD_REFERENCE = /^ref\/content\/([a-z][a-z0-9]*)\/(?:exams\.json|cycles\/[^/]+\.json)$/;
 
 export function checkChanges(changes, read, { dir = "cycles", sync = false } = {}) {
+  // A tools-only PR can add or update the diff tool without submitting cycle data.
+  if (changes.every(({ status, path }) =>
+    (status === "A" || status === "M") && path.startsWith("tools/diff-result/"),
+  )) return [];
+
   const folder = dir.replace(/\/+$/, "");
   const problems = [];
+  let registered;
+  const isRegisteredReference = (path) => {
+    const id = path.match(BOARD_REFERENCE)?.[1];
+    if (!id) return false;
+    if (!registered) {
+      try {
+        registered = new Set(JSON.parse(read("ref/content/boards.json")).map((board) => board.id));
+      } catch {
+        registered = new Set();
+      }
+    }
+    return registered.has(id);
+  };
   for (const { status, path } of changes) {
     // Allow documentation edits and updates to this scope checker on ordinary PRs.
     if (/^docs\/.+/.test(path)) continue;
     if (path === "checks/check-data-pr.mjs" && (status === "A" || status === "M")) continue;
-    if (sync && SYNC_PATH.test(path) && (status === "A" || status === "M")) continue;
+    if (sync && (status === "A" || status === "M") && (SYNC_PATH.test(path) || isRegisteredReference(path))) continue;
     if (!path.startsWith(`${folder}/`) || !path.endsWith(".json")) {
       problems.push(`${path}: a data PR may only change JSON files under ${folder}/`);
       continue;

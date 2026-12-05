@@ -4,9 +4,35 @@
  "exam": "ssc-steno",
  "year": 2025,
  "name": { "en": "SSC Stenographer LDCE 2025", "hi": "SSC आशुलिपिक विभागीय प्रतियोगी परीक्षा 2025" },
- "updatedAt": "2026-12-03",
- "sources": {},
- "dates": [],
+ "updatedAt": "2026-12-04",
+ "sources": {
+  "P1": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-stenographer-ldce-final-answer-key-2025-26/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
+  }
+ },
+ "dates": [
+  {
+   "kind": "result",
+   "label": { "en": "Result", "hi": "परिणाम" },
+   "start": "2026-08-25",
+   "id": "ssc-steno-ldce-2025.date.result-date-cbt",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "kind": "final-answer-key",
+   "label": { "en": "Final answer key", "hi": "अंतिम उत्तर कुंजी" },
+   "start": "2026-09-17",
+   "endNote": { "en": "(6 PM)", "hi": "(6 PM)" },
+   "id": "ssc-steno-ldce-2025.date.final-answer-key-date",
+   "verified": false,
+   "source": "P1"
+  }
+ ],
  "facts": [],
  "notices": [],
  "tables": [],

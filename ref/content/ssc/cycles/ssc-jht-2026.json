@@ -5,7 +5,7 @@
  "year": 2026,
  "name": { "en": "SSC JHT 2026", "hi": "SSC JHT 2026" },
  "lead": { "en": "Combined Hindi Translators Examination, 2026 (CHT: JHT, JTO, JT, SHT, STO). Paper-I (computer based) was held on 8 and 13 September and the tentative answer key is out. Paper-II is not scheduled and the Paper-I result is awaited.", "hi": "संयुक्त हिंदी अनुवादक परीक्षा, 2026 (CHT: JHT, JTO, JT, SHT, STO)। पेपर-I (कंप्यूटर आधारित) 8 और 13 सितंबर को हुआ और अस्थायी उत्तर कुंजी आ चुकी है। पेपर-II की तिथि तय नहीं है और पेपर-I के परिणाम का इंतज़ार है।" },
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-05",
  "sources": {
   "JHT-NOTICE-2026": {
    "title": { "en": "CHT 2026 notification", "hi": "CHT 2026 अधिसूचना" },
@@ -210,6 +210,14 @@
    "tier": "paper-2",
    "verified": false,
    "source": "JHT-NB-241126"
+  },
+  {
+   "kind": "objection-end",
+   "label": { "en": "Last date for objections", "hi": "आपत्ति की अंतिम तिथि" },
+   "raw": "21/22 Sep–24 Sep 2026 (closes 11 PM on 24 Sep)",
+   "id": "ssc-jht-2026.date.objection-window",
+   "verified": false,
+   "source": "P2"
   }
  ],
  "facts": [
@@ -881,6 +889,14 @@
     { "en": "SSC prints '100/100' against each part (questions/marks). The count of 100 questions per part is read from that cell, not printed separately.", "hi": "SSC हर भाग के आगे '100/100' (प्रश्न/अंक) छापता है। हर भाग में 100 प्रश्न उसी कॉलम से पढ़े गए हैं, अलग से छपे नहीं हैं।" }
    ],
    "source": "JHT-NOTICE-2026"
+  }
+ ],
+ "other": [
+  {
+   "path": "/documents/0/dates/0/verified",
+   "value": false,
+   "source_url": "https://testbook.com/news/ssc-jht-answer-key-2026/",
+   "verified": false
   }
  ]
 }

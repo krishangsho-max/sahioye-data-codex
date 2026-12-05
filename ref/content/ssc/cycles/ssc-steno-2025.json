@@ -4,7 +4,7 @@
  "exam": "ssc-steno",
  "year": 2025,
  "name": { "en": "SSC Stenographer 2025", "hi": "SSC Stenographer 2025" },
- "updatedAt": "2026-11-20",
+ "updatedAt": "2026-12-04",
  "sources": {
   "S1": {
    "title": { "en": "SSC Stenographer 2025 on sarkariresult.com", "hi": "SSC Stenographer 2025 on sarkariresult.com" },
@@ -113,6 +113,13 @@
    "official": false,
    "site": "sarkariresult.com",
    "listed": true
+  },
+  "P8": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-stenographer-score-card-2026-out/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -252,6 +259,15 @@
    "raw": "07/10/2026",
    "verified": true,
    "source": "L2"
+  },
+  {
+   "kind": "marks",
+   "label": { "en": "Scorecard last date", "hi": "Scorecard last date" },
+   "start": "2026-11-06",
+   "endNote": { "en": "(6:00 PM)", "hi": "(6:00 PM)" },
+   "id": "ssc-steno-2025.date.scorecard-last-date",
+   "verified": false,
+   "source": "P8"
   }
  ],
  "facts": [

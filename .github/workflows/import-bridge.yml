@@ -52,10 +52,8 @@ jobs:
             gh api -H 'Accept: application/vnd.github.raw+json' \
               "repos/$DATA_REPO/contents/$file?ref=$MERGE_SHA" > "$INBOX/${file#cycles/}"
           done < <(jq -r '.[].filename' <<<"$files")
-          cycle=$(jq -ers 'map(.cycle.id) | unique | if length == 1 then .[0] else "cycles" end |
-            select(type == "string" and test("^[a-z0-9]+(-[a-z0-9]+)*$"))' "$INBOX"/*.json)
           [[ "$MERGED_AT" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$ ]] || exit 1
-          echo "branch=muse/import-$cycle-${MERGED_AT//:/}-${DATA_REPO##*-}-$PR_NUMBER" >> "$GITHUB_OUTPUT"
+          echo "branch=muse/import-${MERGED_AT//:/}-${DATA_REPO##*-}-$PR_NUMBER" >> "$GITHUB_OUTPUT"
 
       - uses: actions/create-github-app-token@v2
         if: steps.collect.outputs.branch != ''
@@ -104,9 +102,8 @@ jobs:
         run: |
           set -euo pipefail
           node scripts/import-cycles.mjs --write --inbox "$INBOX"
-          git add -- \
-            data/ssc/cycles data/rrb/cycles data/ibps/cycles data/uppolice/cycles \
-            app/lib/data/cycles.ts app/lib/data/rrb.ts app/lib/data/ibps.ts app/lib/data/uppolice.ts
+          # The site importer stages accepted cycles and queues new board submissions.
+          git add -- data app/lib/data
           if git diff --cached --quiet; then
             echo 'The merged data makes no changes to the site.'
             exit 0
@@ -116,8 +113,7 @@ jobs:
           npx tsc --noEmit
           npx eslint app
           npm test
-          npm run data:validate
-          npm run data:validate -- --board rrb
+          npm run data:validate -- --all
           npm run build
           echo 'changed=true' >> "$GITHUB_OUTPUT"
 
