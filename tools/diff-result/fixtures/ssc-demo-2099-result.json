@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "exam": null,
+  "cycle": {
+    "id": "ssc-demo-2099",
+    "exam": "ssc-demo",
+    "year": 2099,
+    "name_en": "SSC Demo 2099",
+    "name_hi": "SSC Demo 2099"
+  },
+  "documents": [
+    {
+      "pdf_url": "https://ssc.gov.in/demo/result.pdf",
+      "pdf_title": "Tier I result",
+      "pdf_date": "2099-05-01"
+    }
+  ],
+  "notices": [
+    {
+      "url": "https://ssc.gov.in/demo/result.pdf",
+      "type": "result",
+      "date": "2099-05-01",
+      "title_en": "Result",
+      "title_hi": "Result"
+    },
+    {
+      "url": "https://ssc.gov.in/demo/dv.pdf",
+      "type": "notice",
+      "date": "2099-06-02",
+      "title_en": "Document verification",
+      "title_hi": "Document verification"
+    }
+  ],
+  "tables": [
+    {
+      "id": "cut-offs",
+      "title_en": "Cut-offs",
+      "title_hi": "Cut-offs",
+      "head_en": [
+        "Category",
+        "Marks"
+      ],
+      "head_hi": [
+        "Category",
+        "Marks"
+      ],
+      "rows": [
+        [
+          "UR",
+          82
+        ]
+      ],
+      "source_url": "https://ssc.gov.in/demo/result.pdf"
+    }
+  ]
+}
