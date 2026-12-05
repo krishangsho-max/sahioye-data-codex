@@ -10,6 +10,7 @@ A partial update carries the cycle metadata and just the blocks it supplies. Omi
 | --- | --- |
 | `version` | Must be `1`. |
 | `source_type` | Required on the cycle file. Use `competitor` or `official`. |
+| `board_name_en` | Optional English display name for a new board. Supply it on the first submission when known. |
 | `exam` | `null` for a known exam, or its id, EN/HI names and short names, and level. |
 | `cycle` | Id, exam id, year, EN/HI names, and optional EN/HI lead. The exam id identifies the board. |
 | `documents[]` | Source documents or pages with `pdf_url`, `pdf_title`, optional `pdf_title_hi`, and `pdf_date`. Dates, vacancy total, age, fee, qualification and stages use the existing document fields. |
@@ -61,6 +62,27 @@ that expire.
 The study details in issue #69 are unverified. Check them against the official notification
 before adding the first cycle. Only official `uppbpb.gov.in` sources can verify records.
 Use `upprpb.in` and `apply.upprpb.in` only for apply links.
+
+## New board submissions
+
+Use a new lowercase board prefix of letters and digits in the exam and cycle ids. Keep it consistent across
+submissions. Include the `exam` object when introducing an exam. The dry run reports unknown boards as pending.
+The site importer's `--write` saves the original submissions under `data/pending-boards/<board>/`. This folder is
+outside the public build. An import PR can carry these drafts alongside updates for existing boards.
+
+Harsh reviews the pending board's name and official website. Run the confirmation in a site checkout containing
+the queued submissions. Use `--name-en` only when the English name was omitted.
+
+```sh
+node scripts/import-cycles.mjs --confirm-board <board> --name-hi '<Hindi name>' --website '<official website URL>'
+```
+
+Confirmation checks the names and website against existing boards, replays the queued inputs through the normal
+importer, and removes the drafts after saving the accepted data. If the name or website is already registered,
+review the incoming ids and submit them with the existing board prefix. A new board's official source URL must match
+its confirmed hostname, with or without `www.`. Competitor data stays unverified. After the data changes pass normal
+review and deploy, the board appears in the homepage filters and its cycle pages are available. Sync the G1 checks
+and reference data with `node scripts/data-repos.mjs sync` for data repositories using the separate G1 gate.
 
 ## Format v1 validator rules
 

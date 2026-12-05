@@ -5,7 +5,7 @@
  "year": 2026,
  "name": { "en": "SSC CGL 2026", "hi": "SSC CGL 2026" },
  "lead": { "en": "Combined Graduate Level Examination, 2026. Tier 1 is over (30 Sep–28 Oct); the tentative answer key came out on 4 Nov and objections closed on 7 Nov. The Tier 1 result is awaited, and Tier 2 is due in December 2026 (tentative).", "hi": "संयुक्त स्नातक स्तर परीक्षा, 2026। टियर 1 समाप्त (30 सितंबर–28 अक्टूबर); अस्थायी उत्तर कुंजी 4 नवंबर को आई और आपत्तियाँ 7 नवंबर को बंद हुईं। टियर 1 परिणाम का इंतज़ार है, और टियर 2 दिसंबर 2026 (अस्थायी) में होगा।" },
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-04",
  "sectionState": {
   "cutoffs": "not_announced"
  },
@@ -77,6 +77,20 @@
    "date": "2026-12-03",
    "official": false,
    "site": "testbook.com"
+  },
+  "P4": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-cgl-exam-city-intimation-slip-2026-date/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
+  },
+  "P5": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-cgl-admit-card-2026/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -120,6 +134,23 @@
    "end": "2026-07-01",
    "verified": true,
    "source": "N1"
+  },
+  {
+   "kind": "city-slip",
+   "label": { "en": "Exam city slip", "hi": "परीक्षा शहर पर्ची" },
+   "start": "2026-09-21",
+   "id": "ssc-cgl-2026.date.city-slip-date",
+   "verified": false,
+   "source": "P4"
+  },
+  {
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "start": "2026-09-27",
+   "endNote": { "en": "onwards, phased (2–3 days before each exam)", "hi": "onwards, phased (2–3 days before each exam)" },
+   "id": "ssc-cgl-2026.date.admit-card-date",
+   "verified": false,
+   "source": "P5"
   },
   {
    "id": "ssc-cgl-2026.exam-tier-1",

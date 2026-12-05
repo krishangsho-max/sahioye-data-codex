@@ -4,7 +4,7 @@
  "exam": "ssc-steno",
  "year": 2026,
  "name": { "en": "SSC Stenographer LDCE 2026", "hi": "SSC आशुलिपिक विभागीय प्रतियोगी परीक्षा 2026" },
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-04",
  "sources": {
   "P1": {
    "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
@@ -14,7 +14,50 @@
    "site": "testbook.com"
   }
  },
- "dates": [],
+ "dates": [
+  {
+   "kind": "notification",
+   "label": { "en": "Notification", "hi": "अधिसूचना" },
+   "start": "2026-11-17",
+   "endNote": { "en": "(Notice No. 4/12/2026-CONF-5)", "hi": "(Notice No. 4/12/2026-CONF-5)" },
+   "id": "ssc-steno-ldce-2026.date.notification-date",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "kind": "apply-start",
+   "label": { "en": "Online application starts", "hi": "ऑनलाइन आवेदन शुरू" },
+   "start": "2026-11-17",
+   "id": "ssc-steno-ldce-2026.date.apply-start",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "kind": "apply-end",
+   "label": { "en": "Last date to apply", "hi": "आवेदन की अंतिम तिथि" },
+   "start": "2026-12-08",
+   "endNote": { "en": "(11 PM)", "hi": "(11 PM)" },
+   "id": "ssc-steno-ldce-2026.date.apply-end",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "kind": "exam",
+   "label": { "en": "Exam", "hi": "परीक्षा" },
+   "raw": "February–March 2027 (tentative), Delhi-NCR only; exact dates not_announced",
+   "id": "ssc-steno-ldce-2026.date.exam-date",
+   "verified": false,
+   "source": "P1"
+  },
+  {
+   "kind": "admit-card",
+   "label": { "en": "Admit card", "hi": "प्रवेश पत्र" },
+   "raw": "3–4 days before exam",
+   "id": "ssc-steno-ldce-2026.date.admit-card",
+   "verified": false,
+   "source": "P1"
+  }
+ ],
  "facts": [
   {
    "id": "ssc-steno-ldce-2026.reported-vacancies",

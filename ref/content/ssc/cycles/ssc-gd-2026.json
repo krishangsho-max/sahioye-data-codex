@@ -5,7 +5,7 @@
  "year": 2026,
  "name": { "en": "SSC GD Constable 2026", "hi": "SSC GD कांस्टेबल 2026" },
  "lead": { "en": "Constable (GD) in CAPFs and SSF, and Rifleman (GD) in Assam Rifles, 2026. The computer based exam result is out and the PET/PST admit card is out; the physical tests started on 20 November 2026 and are underway. Listed as GD 2025 on some sites.", "hi": "CAPF और SSF में कांस्टेबल (GD) तथा असम राइफल्स में राइफलमैन (GD), 2026। कंप्यूटर आधारित परीक्षा का परिणाम आ गया है और PET/PST प्रवेश पत्र भी जारी हो गया है; शारीरिक परीक्षा 20 नवंबर 2026 से शुरू हो गई है और चल रही है। कुछ साइटों पर GD 2025 के नाम से दर्ज।" },
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-04",
  "sources": {
   "N1": {
    "title": { "en": "GD 2026 notification", "hi": "GD 2026 अधिसूचना" },
@@ -175,6 +175,13 @@
    "date": "2026-12-03",
    "official": false,
    "site": "testbook.com"
+  },
+  "P3": {
+   "title": { "en": "Testbook source snapshot in the approved 2026-12-03 backlog", "hi": "Testbook source snapshot in the approved 2026-12-03 backlog" },
+   "url": "https://testbook.com/news/ssc-gd-final-answer-key-2026-out/",
+   "date": "2026-12-03",
+   "official": false,
+   "site": "testbook.com"
   }
  },
  "dates": [
@@ -261,6 +268,17 @@
    "source": "N13"
   },
   {
+   "kind": "objection-end",
+   "label": { "en": "Last date for objections", "hi": "आपत्ति की अंतिम तिथि" },
+   "start": "2026-06-15",
+   "end": "2026-06-20",
+   "note": { "en": "15 Jun 2026 (6:00 PM)–20 Jun 2026 (6:00 PM)", "hi": "15 Jun 2026 (6:00 PM)–20 Jun 2026 (6:00 PM)" },
+   "endNote": { "en": "(6:00 PM)", "hi": "(6:00 PM)" },
+   "id": "ssc-gd-2026.date.objection-window",
+   "verified": false,
+   "source": "P2"
+  },
+  {
    "id": "ssc-gd-2026.result",
    "kind": "result",
    "label": { "en": "Exam result, PET/PST shortlist", "hi": "परीक्षा परिणाम, PET/PST सूची" },
@@ -277,6 +295,15 @@
    "source": "N15"
   },
   {
+   "kind": "result",
+   "label": { "en": "Revised result date", "hi": "Revised result date" },
+   "start": "2026-10-23",
+   "endNote": { "en": "(revised lists for female List-I and male List-II, category clarification; no change in selection)", "hi": "(revised lists for female List-I and male List-II, category clarification; no change in selection)" },
+   "id": "ssc-gd-2026.date.revised-result-date",
+   "verified": false,
+   "source": "T3"
+  },
+  {
    "id": "ssc-gd-2026.final-answer-key",
    "kind": "final-answer-key",
    "label": { "en": "Final answer key and marks online", "hi": "अंतिम उत्तर कुंजी और अंक ऑनलाइन" },
@@ -285,6 +312,14 @@
    "note": { "en": "Till 5 PM", "hi": "शाम 5 बजे तक" },
    "verified": true,
    "source": "N16"
+  },
+  {
+   "kind": "marks",
+   "label": { "en": "Marks", "hi": "अंक" },
+   "start": "2026-11-03",
+   "id": "ssc-gd-2026.date.scorecard-date",
+   "verified": false,
+   "source": "P3"
   },
   {
    "id": "ssc-gd-2026.admit-card-pet",
