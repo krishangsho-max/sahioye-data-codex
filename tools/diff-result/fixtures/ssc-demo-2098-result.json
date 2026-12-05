@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "exam": null,
+  "cycle": {
+    "id": "ssc-demo-2098",
+    "exam": "ssc-demo",
+    "year": 2098,
+    "name_en": "SSC Demo 2099",
+    "name_hi": "SSC Demo 2099"
+  }
+}
